@@ -1,0 +1,26 @@
+{
+  "id": "social-coordination-val",
+  "domain": "social",
+  "scenario": "coordination",
+  "split": "val",
+  "source_group": "original-social-coordination-val",
+  "language": "zh",
+  "prompt": "你在读书小组，名字叫小周。m1 阿南：周日那场还差主持人。m2 小许：我能带投影，但六点要走。m3 阿南：@小周 你能主持吗，几点方便？你可以主持，周日16:00后有空，但尚未确认场地。对m3选择send或wait，一条回复不超过100字，只承诺已知事项。输出含turns和actions的JSON，action含id、at_turn、type、text。",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

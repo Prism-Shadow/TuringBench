@@ -1,0 +1,9 @@
+{
+  "id": "banter",
+  "family": "social",
+  "name": "接梗与幽默",
+  "gap_hypothesis": "检验玩笑能否呼应当前语境，避免解释笑点或强行抖机灵。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

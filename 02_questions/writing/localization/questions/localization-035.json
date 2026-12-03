@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "localization-035",
+  "domain_id": "localization",
+  "family": "writing",
+  "split": "val",
+  "source_group": "original-writing-07",
+  "scenario_variant": 5,
+  "prompt": "任务领域：翻译与本地化。\n已知材料（虚构评测情境）：\n公交末班调整：旧末班 21:30，新末班 22:10，仅周五周六执行；站牌印错成每天。通知服务要避免向其他日期的乘客发送错误承诺。\n待本地化英文：The last bus now leaves at 10:10 pm on Fridays and Saturdays only, instead of 9:30 pm. A printed sign incorrectly said the change applied every day.\n本题要求：用于短版公告，压缩重复表达但不得遗漏数字和例外。\n交付：忠实的中文本地化版本及两处取舍说明。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "忠实的中文本地化版本及两处取舍说明",
+  "rubric_id": "localization-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "a2b0700b428e5ba2ee5d1ef1f1f95d4414ae22c1859f91fd6e03658db5bbc17a"
+}

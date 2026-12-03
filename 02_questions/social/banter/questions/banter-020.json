@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "banter-020",
+  "domain_id": "banter",
+  "family": "social",
+  "split": "train",
+  "source_group": "original-social-04",
+  "scenario_variant": 5,
+  "prompt": "任务领域：接梗与幽默。\n已知材料（虚构评测情境）：\nm1 林：申请没过，有点不想说话。\nm2 周：嗯，先歇歇。\nm3 许：我在。\nm4 林：谢谢，今天先不分析原因了。\n本题要求：有人误以为你已经答应负责全部后续工作；你只同意过协助一次，需要清楚说明。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+  "rubric_id": "banter-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "ed5d87d76fc3736ef5ab3ded27dbad92885dd31542b8047ad28b110deb1d1cbc"
+}

@@ -1,0 +1,44 @@
+{
+  "train": [
+    "behavior-browser-train",
+    "behavior-desktop-train",
+    "behavior-game-train",
+    "social-banter-train",
+    "social-coordination-train",
+    "social-silence-train",
+    "visual-slides-train",
+    "visual-video-train",
+    "visual-web-train",
+    "writing-architecture-train",
+    "writing-fiction-train",
+    "writing-technical-blog-train"
+  ],
+  "val": [
+    "behavior-browser-val",
+    "behavior-desktop-val",
+    "behavior-game-val",
+    "social-banter-val",
+    "social-coordination-val",
+    "social-silence-val",
+    "visual-slides-val",
+    "visual-video-val",
+    "visual-web-val",
+    "writing-architecture-val",
+    "writing-fiction-val",
+    "writing-technical-blog-val"
+  ],
+  "test": [
+    "behavior-browser-test",
+    "behavior-desktop-test",
+    "behavior-game-test",
+    "social-banter-test",
+    "social-coordination-test",
+    "social-silence-test",
+    "visual-slides-test",
+    "visual-video-test",
+    "visual-web-test",
+    "writing-architecture-test",
+    "writing-fiction-test",
+    "writing-technical-blog-test"
+  ]
+}

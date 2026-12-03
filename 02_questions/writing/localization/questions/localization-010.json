@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "localization-010",
+  "domain_id": "localization",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-02",
+  "scenario_variant": 5,
+  "prompt": "任务领域：翻译与本地化。\n已知材料（虚构评测情境）：\n小城夜间图书室：闭馆延后到 22:00，夜间只有一位管理员；一名读者每周二来还一本同样的书。预约系统每天最多处理 80 笔，不能保存读者的借阅正文。\n待本地化英文：The reading room now closes at 10 pm. Only one librarian is on the evening shift. Please book ahead; the system handles up to 80 reservations a day.\n本题要求：用于短版公告，压缩重复表达但不得遗漏数字和例外。\n交付：忠实的中文本地化版本及两处取舍说明。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "忠实的中文本地化版本及两处取舍说明",
+  "rubric_id": "localization-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b1d7443f11565145b1706bb31a2365bde8dc80a8b7b948617376a6707f6a7b3c"
+}

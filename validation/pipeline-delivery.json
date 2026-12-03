@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "public_repository": "https://github.com/Prism-Shadow/TuringBench",
+  "local_branch": "work/three-stage-pipeline",
+  "base_commit": "39099e2c9511ec248b147650244291b063492b8d",
+  "connector_permissions": {
+    "pull": true,
+    "push": false
+  },
+  "tests": {
+    "tests": 45,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "catalog_workbook": {
+    "rows": 24,
+    "candidate_questions": 1200,
+    "accepted_questions": 0,
+    "format_checks": "passed",
+    "formula_checks": "passed",
+    "render_review": "passed",
+    "saved_import": "passed",
+    "desktop_excel_manual_check": "not_run"
+  },
+  "raw_chat_published": false,
+  "remote_update": "not_pushed",
+  "formal_benchmark_ready": false,
+  "remote_write_check": "dry_run_failed_no_noninteractive_git_credentials"
+}

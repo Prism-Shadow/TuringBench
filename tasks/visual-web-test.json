@@ -1,0 +1,32 @@
+{
+  "id": "visual-web-test",
+  "domain": "visual",
+  "scenario": "web",
+  "split": "test",
+  "source_group": "original-visual-web-test",
+  "language": "zh",
+  "prompt": "用单个离线HTML制作社区气象观测页面。地点：河岸站，22°C，湿度68%；山顶站，17°C，湿度81%；街区站，24°C，湿度61%。观测时间统一为2026-10-12 08:00，温度不是体感温度。提供可用的站点切换和摄氏/华氏切换，保留单位与观测时间，支持键盘和窄屏。不得伪造实时刷新或额外观测数据。",
+  "output_kind": "web",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 2
+    },
+    "render_viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

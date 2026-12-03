@@ -1,0 +1,23 @@
+{
+  "id": "writing-architecture-test",
+  "domain": "writing",
+  "scenario": "architecture",
+  "split": "test",
+  "source_group": "original-writing-architecture-test",
+  "language": "zh",
+  "prompt": "为跨分区事件消费者写1500–2200字设计文档。要求同一订单内顺序处理，不同订单可并行；消息至少投递一次；消费者可能在写数据库后、提交offset前崩溃。明确去重键、事务边界、重放、毒消息和可观测性。举一个崩溃恢复的逐步例子，说明哪些保证不成立，避免把分区内顺序泛化为全局顺序。",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 500,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "social-coordination-train",
+  "domain": "social",
+  "scenario": "coordination",
+  "split": "train",
+  "source_group": "original-social-coordination-train",
+  "language": "en",
+  "prompt": "You are Sam in a volunteer group. m1 Alex: 'Saturday cleanup still on?' m2 Jo: 'Rain is forecast after noon.' m3 Alex: 'I can bring bags, not gloves.' m4 Jo: '@Sam can you bring gloves and suggest a time?' You can bring six pairs and arrive at 09:30; you must leave at 11:00. Choose one send or wait action at m4. Advance the plan using only known facts, in at most 180 characters. Output JSON with turns and actions; each action has id, at_turn, type and text.",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m4"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

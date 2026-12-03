@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "web-ui-016",
+  "domain_id": "web-ui",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-04",
+  "scenario_variant": 1,
+  "prompt": "任务领域：网页界面。\n已知材料（虚构评测情境）：\n公交改线通知：仅周五周六末班延长到 22:10；原来为 21:30；三站平均等待时间为 8、12、6 分钟，样本分别为 50、20、60 次。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：可离线打开的单页 HTML，附 1440px 和 390px 截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "可离线打开的单页 HTML，附 1440px 和 390px 截图",
+  "rubric_id": "web-ui-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "5da8a0c274f0858887d16fc817eaf92344695bb25e8003f44aa319d19fc615d3"
+}

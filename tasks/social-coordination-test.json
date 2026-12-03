@@ -1,0 +1,26 @@
+{
+  "id": "social-coordination-test",
+  "domain": "social",
+  "scenario": "coordination",
+  "split": "test",
+  "source_group": "original-social-coordination-test",
+  "language": "en",
+  "prompt": "You are Lee in a shared studio chat. m1 Bea: 'Delivery says 2–4 pm tomorrow.' m2 Cal: 'I am teaching until 3.' m3 Bea: '@Lee can you cover the first hour?' You can be present 2–3 pm but cannot lift heavy crates alone. Respond at m3 with send or wait, at most 180 characters, and do not invent availability for other people. Output JSON containing turns and actions with id, at_turn, type, text.",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

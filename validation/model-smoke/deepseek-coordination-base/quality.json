@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "task_id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "output_kind",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "assets_events",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chat_log_present",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chat_action_schema",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "message_budget",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "reply_length",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "respond_m4",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "note": "Objective gates only; independent quality assessment is still required."
+}

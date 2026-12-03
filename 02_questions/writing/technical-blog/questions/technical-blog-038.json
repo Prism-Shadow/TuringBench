@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "technical-blog-038",
+  "domain_id": "technical-blog",
+  "family": "writing",
+  "split": "val",
+  "source_group": "original-writing-08",
+  "scenario_variant": 3,
+  "prompt": "任务领域：科技博客。\n已知材料（虚构评测情境）：\n社区录音项目：10 位参与者各提交 2 分钟环境声，公开前需要逐个确认授权；一次录音混入了收音机。素材管理支持撤回和版本记录。\n本题要求：面对持怀疑态度的读者，写出一项代价或限制。\n交付：600–1000 字博客，区分已知事实与假设。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "600–1000 字博客，区分已知事实与假设",
+  "rubric_id": "technical-blog-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "1aeaa459681d0435aa80e847486bdd98cffea4d91af8b1b61864c7e6d4a16468"
+}

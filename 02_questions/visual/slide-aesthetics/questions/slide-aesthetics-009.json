@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "slide-aesthetics-009",
+  "domain_id": "slide-aesthetics",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-02",
+  "scenario_variant": 4,
+  "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n夜间图书室开放：周二至周日 18:00–22:00，需安静；4 周来访人数为 80、120、110、160，座位数固定 20。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+  "rubric_id": "slide-aesthetics-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "74bcb9773881ec3c71c71c4ba919585d92eee3ec2ebcc5a86865b1030a996534"
+}
