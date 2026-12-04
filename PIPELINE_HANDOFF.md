@@ -24,9 +24,11 @@
 
 ## 本地与远端
 
-公共仓库已经存在。当前 GitHub 连接的权限快照为 pull=true、push=false。源码工作目录仍为 `H:\RSI\turingbench`，本地分支为 `work/three-stage-pipeline`，基于真正的 TuringBench 上游 `39099e2` 初始化提交。没有修改上游默认分支。
+2026-12-04 更新：已接受 `passengerxuhongli` 的仓库 Write 邀请，并成功推送 [work/three-stage-pipeline](https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline)。[PR #1](https://github.com/Prism-Shadow/TuringBench/pull/1) 为待合并草稿。首次核验提交为 `f57de9d`，远端 Git tree 与本地一致，GitHub Actions 已通过；后续提交的 CI 状态以 PR 为准。
 
-本轮发布/提交结果写入 `validation/pipeline-delivery.json`。若远端仍无法写入，使用本地 commit 或补丁交接；不要把本地保存描述为已经上传。旧 `H:\RSI\penguin-harness-benchmark` 是另一个仓库快照，不应与当前数据仓库混淆。
+此前 2026-12-03 的权限快照为 pull=true、push=false，保存在交付回执的 previous_remote_check 中。源码工作目录仍为 `H:\RSI\turingbench`，本地分支为 `work/three-stage-pipeline`，基于真正的 TuringBench 上游 `39099e2` 初始化提交。上游默认分支尚未合并这份改动。
+
+本轮推送和首次远端核验写入 `validation/pipeline-delivery.json`，本地补丁作为备用交接。旧 `H:\RSI\penguin-harness-benchmark` 是另一个仓库快照，不应与当前数据仓库混淆。
 
 ## 接续工作
 

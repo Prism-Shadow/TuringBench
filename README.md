@@ -2,9 +2,11 @@
 
 目标公共仓库：[Prism-Shadow/TuringBench](https://github.com/Prism-Shadow/TuringBench)。当前按“阶段 / 大领域 / 问题类型 / 具体条目”组织，支持多人横向扩展。**候选数据尚未完成真人筛选，不是正式 benchmark 结果。**
 
+已推送至 [work/three-stage-pipeline 工作分支](https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline)，[PR #1](https://github.com/Prism-Shadow/TuringBench/pull/1) 为待合并草稿。首次远端核验与 CI 结果保存在 [交付回执](validation/pipeline-delivery.json)；后续提交与检查状态以 PR 为准。
+
 ## 直接查阅
 
-下载仓库后，用浏览器打开根目录的 [index.html](index.html)。这是单文件离线查阅页，内嵌 24 类领域、1200 道候选题、评分规则、当前审核记录、拟上传文件清单和必要文档。可以搜索、筛选、逐题阅读并下载原始题目 JSON，不需要启动服务或连接模型。GitHub 的普通文件页面只展示源码；需下载后在浏览器打开。
+下载仓库后，用浏览器打开根目录的 [index.html](index.html)。这是单文件离线查阅页，内嵌 24 类领域、1200 道候选题、评分规则、当前审核记录、交付文件清单和必要文档。可以搜索、筛选、逐题阅读并下载原始题目 JSON，不需要启动服务或连接模型。GitHub 的普通文件页面只展示源码；需下载后在浏览器打开。
 
 页面另列 50 条 HelpSteer2 偏好标注对和早期 36 道原型题，不混入候选题计数。领域总表下还记录了**论文写作尚未覆盖**的缺口，以及按“学科评测组 × 写作环节”扩展的建议；这些建议尚未变成题目。
 
@@ -105,6 +107,6 @@ python -m turingbench quality tasks/social-coordination-train.json outputs/new-c
 
 已发生两次真实模型调用，证据保存在 [validation/model-smoke](validation/model-smoke)：一次群聊通过现有客观约束；一次网页在输出上限截断并保留为失败尝试。均无拟人度评分，费用未核定。不得将其称为完整模型基线。
 
-[PROTOCOL.md](PROTOCOL.md) 说明分数含义；[validation/report.json](validation/report.json) 与 [validation/pytest.xml](validation/pytest.xml) 保存本轮验证；[HANDOFF.md](HANDOFF.md) 记录未完成验收项。没有发布数据、提交 PR、运行 PenguinHarness RSI 或向维护者发送消息。
+[PROTOCOL.md](PROTOCOL.md) 说明分数含义；[validation/report.json](validation/report.json) 与 [validation/pytest.xml](validation/pytest.xml) 保存早期验证；[HANDOFF.md](HANDOFF.md) 记录当时未完成的验收项。当前分支与 PR 状态见页首；尚未运行 PenguinHarness RSI 或发布正式 benchmark。
 
 代码和原创任务声明 Apache-2.0；后续真人作品需各自的明确授权。2021 年同名 TURINGBENCH 数据未打包进本项目，不继承聚合站的许可声明。

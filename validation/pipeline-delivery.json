@@ -5,7 +5,7 @@
   "base_commit": "39099e2c9511ec248b147650244291b063492b8d",
   "connector_permissions": {
     "pull": true,
-    "push": false
+    "push": true
   },
   "tests": {
     "tests": 45,
@@ -24,7 +24,28 @@
     "desktop_excel_manual_check": "not_run"
   },
   "raw_chat_published": false,
-  "remote_update": "not_pushed",
+  "remote_update": "pushed_branch",
   "formal_benchmark_ready": false,
-  "remote_write_check": "dry_run_failed_no_noninteractive_git_credentials"
+  "remote_write_check": "authenticated_git_push_succeeded",
+  "previous_remote_check": {
+    "date": "2026-12-03",
+    "remote_update": "not_pushed",
+    "remote_write_check": "dry_run_failed_no_noninteractive_git_credentials",
+    "connector_permissions": {
+      "pull": true,
+      "push": false
+    }
+  },
+  "remote_verified_at": "2026-12-04T15:56:08.799750+00:00",
+  "published_commit": "f57de9d741595a96b30a2bcdf93277ff45e0f916",
+  "published_tree": "f0a60e45b5cd837dda39ddf52581f7bcee304df8",
+  "branch_url": "https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline",
+  "pull_request_url": "https://github.com/Prism-Shadow/TuringBench/pull/1",
+  "pull_request_state": "draft_open",
+  "initial_github_actions": {
+    "url": "https://github.com/Prism-Shadow/TuringBench/actions/runs/47369689604",
+    "conclusion": "success",
+    "head_sha": "f57de9d741595a96b30a2bcdf93277ff45e0f916"
+  },
+  "verification_note": "Commit and tree identify the first verified upload. Later documentation commits and current CI are visible on the branch and pull request."
 }
