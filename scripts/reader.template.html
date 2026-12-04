@@ -48,7 +48,35 @@
 <script id="bench-data" type="application/json">__TURINGBENCH_DATA__</script>
 <script>
 "use strict";
-const DATA=JSON.parse(document.getElementById('bench-data').textContent);
+function bootReader(){
+let DATA;
+try{
+ DATA=JSON.parse(document.getElementById('bench-data').textContent);
+}catch{
+ const content=document.getElementById('main');
+ const title=document.createElement('h1');
+ const explanation=document.createElement('p');
+ explanation.className='section-gap';
+ if(location.pathname.endsWith('/scripts/reader.template.html')){
+  const target=new URL('../index.html',location.href);
+  target.hash=location.hash;
+  title.textContent='正在打开完整查阅页…';
+  explanation.textContent='当前文件是生成模板。完整的题库保存在仓库根目录的 index.html。';
+  const entry=document.createElement('a');
+  entry.href=target.href;
+  entry.textContent='打开 TuringBench 查阅页 →';
+  const action=document.createElement('p');
+  action.className='section-gap';
+  action.append(entry);
+  content.replaceChildren(title,explanation,action);
+  location.replace(target.href);
+ }else{
+  title.textContent='查阅页数据没有载入';
+  explanation.textContent='请打开仓库根目录的 index.html。如果文件不完整，可在仓库中运行 python scripts/build_reader.py 重新生成。';
+  content.replaceChildren(title,explanation);
+ }
+ return;
+}
 const FAMILY={writing:'深度文字',visual:'视觉与多模态',social:'群聊与社交',behavior:'交互与操作'};
 const STATUS={needs_human_review:'待人工审核',needs_environment:'缺运行环境',needs_ai_review:'待 AI 预审',needs_revision:'需修订',needs_adjudication:'待人工裁决',accepted:'筛选通过',rejected:'已淘汰'};
 const SPLIT={train:'训练集',val:'验证集',test:'测试集'};
@@ -117,6 +145,8 @@ document.getElementById('close-copy').addEventListener('click',()=>document.getE
 window.addEventListener('hashchange',()=>{restoreRoute();navigate(state.view,false)});
 document.getElementById('side-date').textContent=`快照 ${DATA.meta.snapshot_date}`;
 restoreRoute();navigate(state.view,false);
+}
+bootReader();
 </script>
 </body>
 </html>
