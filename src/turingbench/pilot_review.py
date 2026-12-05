@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+import hashlib
 from pathlib import Path, PurePosixPath
 import json
 import math
@@ -21,6 +22,21 @@ REL = '{http://schemas.openxmlformats.org/officeDocument/2006/relationships}'
 PACKAGE_REL = '{http://schemas.openxmlformats.org/package/2006/relationships}'
 PILOT_REL = Path('03_curation/pilots/pilot-001')
 DECISIONS = {'接受': 'accept', '修订': 'revise', '淘汰': 'reject'}
+HELDOUT_HASH_FORMAT = 'relative-path-nul-plus-lf-normalized-file-bytes-v1'
+
+
+def heldout_digest(root: Path) -> str:
+    """Hash tracked text as Git stores it, independent of checkout newlines.
+
+    .gitattributes declares text with LF. Preserve all content and spacing;
+    normalize only CRLF, without rewriting any validation/test files.
+    """
+    result = hashlib.sha256()
+    for path in sorted((root / '02_questions').glob('*/*/questions/*.json')):
+        if read(path)['split'] in {'val', 'test'}:
+            content = path.read_bytes().replace(b'\r\n', b'\n')
+            result.update(path.relative_to(root).as_posix().encode() + b'\0' + content)
+    return result.hexdigest()
 
 
 def read_xlsx(path: Path) -> dict:

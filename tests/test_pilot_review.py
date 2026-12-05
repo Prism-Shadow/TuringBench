@@ -8,7 +8,7 @@ import pytest
 
 from turingbench.io import Invalid, digest, read, write
 from turingbench.pipeline import question_hash, review_validate
-from turingbench.pilot_review import (PILOT_REL, export_reviews, prepare_records,
+from turingbench.pilot_review import (PILOT_REL, export_reviews, heldout_digest, prepare_records,
     read_xlsx, records_from_workbook)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,8 +68,20 @@ def test_packet_revision_integrity_and_holdout_isolation():
     heldout = hashlib.sha256()
     for p in sorted((ROOT / '02_questions').glob('*/*/questions/*.json')):
         if read(p)['split'] in {'val', 'test'}:
-            heldout.update(p.relative_to(ROOT).as_posix().encode() + b'\0' + p.read_bytes())
+            heldout.update(p.relative_to(ROOT).as_posix().encode() + b'\0' + p.read_bytes().replace(b'\r\n', b'\n'))
     assert heldout.hexdigest() == sources['heldout_sha256'] == manifest['heldout_sha256']
+
+
+def test_holdout_digest_handles_checkout_newlines_but_detects_content_changes(tmp_path):
+    path = tmp_path / '02_questions/writing/fixture/questions/fixture-001.json'
+    path.parent.mkdir(parents=True)
+    lf = b'{\n  "split": "test",\n  "prompt": "original"\n}\n'
+    path.write_bytes(lf)
+    expected = heldout_digest(tmp_path)
+    path.write_bytes(lf.replace(b'\n', b'\r\n'))
+    assert heldout_digest(tmp_path) == expected
+    path.write_bytes(lf.replace(b'original', b'changed'))
+    assert heldout_digest(tmp_path) != expected
 
 
 @pytest.mark.parametrize('slot', ['A', 'B'])

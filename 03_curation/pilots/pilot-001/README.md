@@ -38,6 +38,8 @@ A、B 是表单编号，不是审核者身份。请由两位实际独立的人�
 
 原题全文保存在 [source-snapshots.json](source-snapshots.json)，基准提交为 `77b5b82`。当前版本与原版本哈希、入选理由、来源组、评分锚点版本均见 [manifest.json](manifest.json)。`fiction-001` 旧版的真实 DeepSeek 预审继续保留，但已失效，不计入修订稿的当前审核数。
 
+val/test 摘要按 `.gitattributes` 的 LF 文本格式计算，只规范换行，不改文件内容。首次 Windows 工作区的原始字节摘要另存为 original_worktree_heldout_sha256；这样 Linux 与 Windows 可以核验同一份题库。
+
 试审包中的 `rubric.json` 是比原规则更具体的试验锚点，没有替换全领域 50 题的默认评分规则。群聊 wait 的口语自然度为 N/A，应分开报告动作决策与实际发言质量；现有通用 `score_dimensions` 不支持该处理，不能直接据此输出本试审包的总分。
 
 ## 回收与版本校验

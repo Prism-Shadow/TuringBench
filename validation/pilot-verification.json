@@ -2,7 +2,7 @@
   "date": "2026-12-05",
   "pilot_id": "pilot-001",
   "source_commit": "77b5b8200739737f9d9b43149feaaf2d6332ee59",
-  "manifest_sha256": "34aff44332dda6cc69c66f2be59f6675d1b2ab1da0af25ff02574e63da468eb8",
+  "manifest_sha256": "92c5da452e9d91fc707ecafaa209b8011aed1ffc018781f4c7de23d622b7c505",
   "selected_questions": 30,
   "by_domain": {
     "fiction": 10,
@@ -13,9 +13,9 @@
   "topic_families": 13,
   "split": "train",
   "heldout_questions_unchanged": 480,
-  "heldout_sha256": "220dda7a8c2a7b9d1e5ab55a930697ac1d482dff37d76585f86e7648bc4f576b",
+  "heldout_sha256": "bce43f9a16ea4836dfc39a081fa18d999dc38a9d5ea73a067451ff2f3ded3ae5",
   "pytest": {
-    "tests": 60,
+    "tests": 61,
     "failures": 0,
     "errors": 0
   },
@@ -67,5 +67,13 @@
     "03_curation/writing/fiction/reviews/fiction-001-dddc63a8805226e2d6e87bb1.json"
   ],
   "formal_benchmark_ready": false,
-  "raw_chat_published": false
+  "raw_chat_published": false,
+  "heldout_hash_format": "relative-path-nul-plus-lf-normalized-file-bytes-v1",
+  "cross_platform_hash_check": {
+    "status": "passed",
+    "normalization": "CRLF to LF only, matching .gitattributes",
+    "content_change_detection": "passed",
+    "original_worktree_digest_preserved": true,
+    "portable_digest_matches_observed_linux_digest": true
+  }
 }

@@ -9,7 +9,6 @@ import argparse
 from collections import Counter
 import copy
 import csv
-import hashlib
 import html
 import json
 import os
@@ -21,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from turingbench.io import Invalid, digest, read, write
 from turingbench.pipeline import question_hash, review_queue, validate
+from turingbench.pilot_review import HELDOUT_HASH_FORMAT, heldout_digest
 from pilot_001_content import (FICTION, SLIDES, SOCIAL, FICTION_CONTRACT,
     SLIDES_CONTRACT, SOCIAL_CONTRACT, DOMAIN_ANCHORS, REVIEW_CRITERIA)
 
@@ -34,14 +34,6 @@ DOMAINS = [('writing', 'fiction', '小说写作', FICTION, FICTION_CONTRACT),
 
 def relative(target: Path, folder: Path) -> str:
     return Path(os.path.relpath(target, folder)).as_posix()
-
-
-def heldout_digest(root: Path) -> str:
-    result = hashlib.sha256()
-    for path in sorted((root / '02_questions').glob('*/*/questions/*.json')):
-        if read(path)['split'] in {'val', 'test'}:
-            result.update(path.relative_to(root).as_posix().encode() + b'\0' + path.read_bytes())
-    return result.hexdigest()
 
 
 def definitions():
@@ -70,10 +62,12 @@ def original_sources(root: Path, specs: list[dict]) -> dict:
     path = root / PILOT_REL / 'source-snapshots.json'
     if path.exists():
         sources = read(path)
-        if sources['source_commit'] != BASE or set(sources['questions']) != {s['id'] for s in specs}:
+        if (sources['source_commit'] != BASE or set(sources['questions']) != {s['id'] for s in specs}
+            or sources.get('heldout_hash_format') != HELDOUT_HASH_FORMAT):
             raise Invalid('Pilot source snapshot identity changed')
     else:
-        sources = {'source_commit': BASE, 'heldout_sha256': heldout_digest(root), 'questions': {}}
+        sources = {'source_commit': BASE, 'heldout_sha256': heldout_digest(root),
+                   'heldout_hash_format': HELDOUT_HASH_FORMAT, 'questions': {}}
         for s in specs:
             data = subprocess.check_output(['git', '-C', str(root), 'show', f"{BASE}:{s['source_path']}"])
             sources['questions'][s['id']] = json.loads(data)
@@ -185,7 +179,7 @@ def build(root: Path, apply_revisions: bool = False) -> dict:
                 'by_domain': dict(Counter(e['domain_id'] for e in entries)),
                 'declared_source_groups': len({e['source_group'] for e in entries}),
                 'topic_families': len({e['topic_family'] for e in entries}),
-                'heldout_sha256': sources['heldout_sha256'],
+                'heldout_sha256': sources['heldout_sha256'], 'heldout_hash_format': HELDOUT_HASH_FORMAT,
                 'independent_sample_count': None, 'human_reviews': 0, 'human_accepted': 0,
                 'note': '30 个训练候选组成试审包。原题已修订但不是新增题。作者 AI 自查不属于独立裁判或人工审核。',
                 'entries': entries}
