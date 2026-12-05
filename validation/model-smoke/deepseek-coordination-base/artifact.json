@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "task_id": "social-coordination-train",
+  "kind": "chat",
+  "producer": {
+    "type": "model",
+    "id": "deepseek-v4-pro",
+    "model": "deepseek-v4-pro",
+    "state_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "assets": [
+    {
+      "id": "body",
+      "path": "chat.json",
+      "media_type": "events",
+      "sha256": "62d9202983a009e521112d0302041dc292970480758ffbbeca40a6217db03daa"
+    }
+  ]
+}

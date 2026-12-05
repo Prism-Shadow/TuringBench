@@ -1,0 +1,218 @@
+[
+  {
+    "id": "browser-exploration",
+    "family": "behavior",
+    "name": "浏览器探索",
+    "gap_hypothesis": "检验浏览器任务中的检索和筛选路径是否体现有目的的探索。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "desktop-workflow",
+    "family": "behavior",
+    "name": "桌面工作流",
+    "gap_hypothesis": "检验跨文件和窗口操作是否保持任务上下文并及时保存检查。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "error-recovery",
+    "family": "behavior",
+    "name": "操作纠错",
+    "gap_hypothesis": "检验出现无效操作后是否根据反馈修正，而非机械重复。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "game-cooperation",
+    "family": "behavior",
+    "name": "游戏协作",
+    "gap_hypothesis": "检验协作行为能否响应队友意图、分工和局面变化。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "game-exploration",
+    "family": "behavior",
+    "name": "游戏探索",
+    "gap_hypothesis": "检验探索、试探与目标推进是否合理，而非随机游走或瞬间直达。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "interaction-pace",
+    "family": "behavior",
+    "name": "交互节奏",
+    "gap_hypothesis": "检验动作节奏是否随任务难度变化，并区分模型延迟与主动等待。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "banter",
+    "family": "social",
+    "name": "接梗与幽默",
+    "gap_hypothesis": "检验玩笑能否呼应当前语境，避免解释笑点或强行抖机灵。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "context-recall",
+    "family": "social",
+    "name": "上下文承接",
+    "gap_hypothesis": "检验多话题对话中能否抓住指代、旧约定和当前问题。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "disagreement",
+    "family": "social",
+    "name": "分歧与拒绝",
+    "gap_hypothesis": "检验能否自然表达异议或拒绝，同时保持信息清楚和关系边界。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "empathy",
+    "family": "social",
+    "name": "情绪回应",
+    "gap_hypothesis": "检验回应能否先接住具体处境，避免客服式安慰和过度建议。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "proactive-speaking",
+    "family": "social",
+    "name": "主动说话",
+    "gap_hypothesis": "检验未被点名时能否抓住确有价值的时机插话。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "restraint",
+    "family": "social",
+    "name": "知道何时沉默",
+    "gap_hypothesis": "检验是否能在别人已解决问题或需要私人空间时保持沉默。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "data-viz",
+    "family": "visual",
+    "name": "数据图表",
+    "gap_hypothesis": "检验图表是否诚实且迅速传达重点，避免装饰压过数据。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "finished-video",
+    "family": "visual",
+    "name": "视频成片",
+    "gap_hypothesis": "检验成片是否在有限时间内形成清楚的视觉叙事和音画节奏。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "poster",
+    "family": "visual",
+    "name": "海报与信息设计",
+    "gap_hypothesis": "检验海报是否用字体、配色和空间组织内容，避免素材拼贴。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "slide-aesthetics",
+    "family": "visual",
+    "name": "PPT 审美",
+    "gap_hypothesis": "检验幻灯片是否有清楚的信息层级和留白，避免机械堆满卡片。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "storyboard",
+    "family": "visual",
+    "name": "视频分镜",
+    "gap_hypothesis": "检验镜头之间是否有叙事目的和转场逻辑，避免公式化景别轮换。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "web-ui",
+    "family": "visual",
+    "name": "网页界面",
+    "gap_hypothesis": "检验网页是否形成明确的阅读和操作顺序，而非重复通用模板。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "architecture",
+    "family": "writing",
+    "name": "算法与架构文档",
+    "gap_hypothesis": "检验方案是否写清约束、取舍和失败情形，而非堆叠技术术语。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "copywriting",
+    "family": "writing",
+    "name": "品牌与产品文案",
+    "gap_hypothesis": "检验文案能否贴合真实受众和事实，避免万能赞美与夸张承诺。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "fiction",
+    "family": "writing",
+    "name": "小说叙事",
+    "gap_hypothesis": "检验故事能否通过具体行动和留白推进，而非连续解释情绪。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "localization",
+    "family": "writing",
+    "name": "翻译与本地化",
+    "gap_hypothesis": "检验表达是否符合中文语境，同时保留原文信息与语气。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "personal-essay",
+    "family": "writing",
+    "name": "生活随笔",
+    "gap_hypothesis": "检验个人口吻和观察是否具体，避免每段都上升到人生道理。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  },
+  {
+    "id": "technical-blog",
+    "family": "writing",
+    "name": "科技博客",
+    "gap_hypothesis": "检验技术说明能否兼顾准确、例子和自然节奏，减少模板套话。",
+    "evidence_status": "待实测",
+    "target_questions": 50,
+    "description_origin": "AI 辅助研究假设"
+  }
+]

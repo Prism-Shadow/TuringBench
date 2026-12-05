@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "fiction-013",
+  "domain_id": "fiction",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-03",
+  "scenario_variant": 3,
+  "prompt": "虚构评测情境。\n已知材料：河边三次观鸟分别记录到 8、11、7 只鸟，观察时长依次为 20、40、20 分钟，地点相同。参加者中有人把数量变化当成种群变化的证据。\n任务：用那位急于证明“鸟变多了”的参加者第一人称写一次记录争议。他起初把别人的提醒理解成针对自己，后来看到一条原本忽略的记录。允许叙述者保留一点嘴硬，重点是读者能从行动中看出他是否改变。\n提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。\n可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。\n材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。\n允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。",
+  "deliverable": "800–1200 字短篇",
+  "rubric_id": "fiction-v1",
+  "quality_requirements": [
+    "提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。",
+    "可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。",
+    "材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。",
+    "允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b45aedae897d6c4a20d1dbd389ddf2d80ce38742864c33036391572f77eca183"
+}

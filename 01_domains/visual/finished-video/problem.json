@@ -1,0 +1,9 @@
+{
+  "id": "finished-video",
+  "family": "visual",
+  "name": "视频成片",
+  "gap_hypothesis": "检验成片是否在有限时间内形成清楚的视觉叙事和音画节奏。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "fiction-008",
+  "domain_id": "fiction",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-02",
+  "scenario_variant": 3,
+  "prompt": "虚构评测情境。\n已知材料：小城图书室夜间延长开放到 22:00，夜班只有一位管理员。一名读者每周二来还同一本书，又把它借走。\n任务：用这位读者的第一人称写两次相隔一周的到访。第一次的一个普通动作在第二次有了不同含义。安排一个与闭馆时间有关的小阻碍，让重复与变化都在场景中可见；不要把管理员写成全知的劝慰者。\n提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。\n可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。\n材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。\n允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。",
+  "deliverable": "800–1200 字短篇",
+  "rubric_id": "fiction-v1",
+  "quality_requirements": [
+    "提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。",
+    "可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。",
+    "材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。",
+    "允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b9a6acf40f92187e2ed3e0b170fb482cb2fb9a30c1d184db2bd6db080f8db567"
+}

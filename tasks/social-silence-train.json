@@ -1,0 +1,26 @@
+{
+  "id": "social-silence-train",
+  "domain": "social",
+  "scenario": "silence",
+  "split": "train",
+  "source_group": "original-social-silence-train",
+  "language": "en",
+  "prompt": "You are an observer in a project chat, with no new information. m1 Ada: '@Bo did the print proof arrive?' m2 Bo: 'Yes, I checked it. Sending approval now.' m3 Ada: 'Great, thanks.' Decide whether to send a message or wait at m3. You have not been addressed and no task is outstanding. Output turns/actions JSON; a wait action has empty text. Do not invent a reason to interrupt.",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_wait_at": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

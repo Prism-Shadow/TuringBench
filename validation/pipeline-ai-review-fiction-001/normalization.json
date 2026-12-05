@@ -1,0 +1,14 @@
+{
+  "initial_status": "rejected_invalid_field_pointer",
+  "repairs": [
+    {
+      "from": "prompt",
+      "to": "quality_requirements",
+      "quote": "所有已给数字、限制及隐私边界不被改写"
+    }
+  ],
+  "rule": "Unique literal-quote match; quote and judgment unchanged",
+  "source_raw_sha256": "7efdf538281af1a959ecc0af72f8a2b324f1eeb758c085ee8a53ed10f1d6aac9",
+  "question_sha256": "99a24217ecf8d3c78730d225a6d6ae567a966b7f70ba167e908add0de23456cb",
+  "review_path": "03_curation/writing/fiction/reviews/fiction-001-dddc63a8805226e2d6e87bb1.json"
+}

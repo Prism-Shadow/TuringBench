@@ -1,0 +1,114 @@
+# TuringBench：三阶段协作流程
+
+目标公共仓库：[Prism-Shadow/TuringBench](https://github.com/Prism-Shadow/TuringBench)。当前按“阶段 / 大领域 / 问题类型 / 具体条目”组织，支持多人横向扩展。**候选数据尚未完成真人筛选，不是正式 benchmark 结果。**
+
+已推送至 [work/three-stage-pipeline 工作分支](https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline)，[PR #1](https://github.com/Prism-Shadow/TuringBench/pull/1) 为待合并草稿。首次远端核验与 CI 结果保存在 [交付回执](validation/pipeline-delivery.json)；后续提交与检查状态以 PR 为准。
+
+## 直接查阅
+
+首轮质量筛选从 [30 题试审包](03_curation/pilots/pilot-001/README.md) 开始：小说、PPT、主动说话各 10 题，附 [试审网页](03_curation/pilots/pilot-001/index.html)、两份独立 Excel 审核表、来源快照和协调者 AI 自查笔记。当前仍为待人工审核，30 题均包含在 1200 道候选之内。
+
+下载仓库后，用浏览器打开根目录的 [index.html](index.html)。这是单文件离线查阅页，内嵌 24 类领域、1200 道候选题、评分规则、当前审核记录、交付文件清单和必要文档。可以搜索、筛选、逐题阅读并下载原始题目 JSON，不需要启动服务或连接模型。GitHub 的普通文件页面只展示源码；需下载后在浏览器打开。
+
+页面另列 50 条 HelpSteer2 偏好标注对和早期 36 道原型题，不混入候选题计数。领域总表下还记录了**论文写作尚未覆盖**的缺口，以及按“学科评测组 × 写作环节”扩展的建议；这些建议尚未变成题目。
+
+HTML 是生成时的快照。修改题目、领域或审核记录后，运行 `python scripts/build_reader.py` 重新生成；构建过程会校验题库并重新计算审核状态，不会改写原始题目或调用模型。复制单个 HTML 仍可查阅内嵌内容；页面内的源文件链接需要保留仓库的相对目录结构。维护界面请编辑 `scripts/reader.template.html`，不要直接修改生成后的 HTML。
+
+```text
+00_methods/                         方法与生成/审核提示词
+01_domains/visual/slide-aesthetics/  问题描述与元数据
+02_questions/visual/slide-aesthetics/
+  rubric.json                      评分维度与锚点
+  questions/                       每题独立 JSON 文件
+03_curation/visual/slide-aesthetics/
+  reviews/                         实际人机审核记录
+  status.json                      本问题的筛选状态
+```
+
+同样的路径可扩展到 `writing/fiction`、`social/proactive-speaking` 或新领域。总表从各目录汇总，贡献者不需要手改一个共享巨表。
+
+- [阶段一](01_domains/README.md)：24 类问题，每类一句话。可阅读 [CSV](01_domains/domains.csv) 或 [Excel](01_domains/domains.xlsx)。PPT 审美、长文写作、主动说话是首轮讨论入口；所有差距描述均标为待实测。
+- [阶段二](02_questions/README.md)：每类 50 道，共 1200 道原创 AI 辅助候选题，各有评分维度和质量门槛。另迁移 50 条 HelpSteer2 人工偏好对用于文字评分器校准，不把模型回答当作真人作品。
+- [阶段三](03_curation/README.md)：结构检查、AI 预审、独立人工审核、修订与保留淘汰记录。当前人工接受数为 0；行为环境仍需实现。
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+python -m turingbench.pipeline sync-catalog
+python -m turingbench.pipeline check --require-full
+python -m turingbench.pipeline review-queue
+python -m pytest -q
+```
+
+协作方法见 [CONTRIBUTING.md](CONTRIBUTING.md)，研究假设和提示词见 [00_methods](00_methods/README.md)，本轮改动与提交状态见 [PIPELINE_HANDOFF.md](PIPELINE_HANDOFF.md)。原始聊天只作背景，没有放进公开候选库。
+
+## 早期 36 题评测原型
+
+以下是本项目早期评测器的运行说明。`tasks/` 的 36 题仍用于原有协议测试，和新三阶段的 1200 道候选题分开计数；新候选题尚未自动升级成 Harbor/PenguinHarness 可运行任务。
+
+这是面向 community Issue #96 的四领域拟人度评测原型。**当前不是可发布的 benchmark：没有真人参考、人工盲测结果、多模型完整基线或 RSI 提升证据。** 本地已有任务、评测协议实现、测试和 RFC-0001 索引预览；完整剩余工作见 [HANDOFF.md](HANDOFF.md)，默认选择见 [DECISIONS.md](DECISIONS.md)。
+
+## 当前范围
+
+| 领域 | 场景 | train / val / test |
+| --- | --- | --- |
+| 深度文字 | 小说、科技博客、架构文档 | 各 3 题 |
+| 视觉产物 | 网页、Slides、成片与分镜 | 各 3 题 |
+| 群聊 | 协调、接梗、保持沉默 | 各 3 题 |
+| 操作行为 | Browser、桌面、游戏 | 各 3 题 |
+
+共 36 个 AI 辅助编写的题干；每个 split 12 题。题干不是人类样本。行为环境、视频生成适配器和多模态裁判尚未实现；现有题干不能据此称为 36 个可运行的完整环境。
+
+已实现的组件包括：任务/产物及来源校验、匿名 A/B 评审包、质量门槛、带证据位置的诊断、人工与模型代理评分分离、固定覆盖率聚合、来源组 bootstrap、成对 Elo、Skill 冻结及验证集选版。来源和评审者身份字段仍需外部审核，程序不能验证人工声明的真实性。
+
+## 本地运行
+
+需要 Python 3.12+。核心评测代码仅使用标准库；测试需要 pytest；渲染需要 Playwright、Pillow、浏览器，以及视频处理所需的 FFmpeg。
+
+```powershell
+Set-Location H:\RSI\turingbench
+python -m pip install -e ".[dev,render]"
+$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD = '1'
+python -m pytest -q
+python -m turingbench validate-suite tasks
+```
+
+网络不可用时，本机已有测试依赖，可直接使用源码：
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+python -m turingbench validate-suite tasks
+python -m pytest -q
+```
+
+使用本机 Chrome 渲染时设置 `$env:TURINGBENCH_BROWSER_CHANNEL = 'chrome'`。默认 Playwright Chromium 的下载未完成。浏览器可启动的探测已经通过，完整网页、Slides、视频渲染链尚未完成集成验证。
+
+预览索引包已经写入 `H:\RSI\penguin-harness-benchmark\packages`。重新导出必须使用新的空目录：
+
+```powershell
+python scripts/export_packages.py H:\RSI\turingbench-preview-next --preview
+```
+
+预览缺少公开数据 URL，明确标记为开发材料。正式导出需要真实数据仓库 URL 和 40 位 commit；导出器检查语法，不证明该远端版本可获取或环境可执行。
+
+## 模型与人工评测
+
+`run-model` 支持文字、群聊、网页与 Slides；后两者随后进入实际渲染。视频/操作轨迹不能通过生成文字来替代。
+
+模型客户端读取显式环境配置：`ANTHROPIC_AUTH_TOKEN`、`ANTHROPIC_BASE_URL`、`ANTHROPIC_MODEL`，或 `OPENAI_API_KEY`、`OPENAI_BASE_URL`、`OPENAI_MODEL`。两组同时存在时优先前者。环境变量名不代表实际服务商，回执单独记录主机和响应模型。本机实际调用的是 DeepSeek。
+
+```powershell
+python -m turingbench run-model tasks/social-coordination-train.json outputs/new-chat-trial --max-tokens 2048
+python -m turingbench quality tasks/social-coordination-train.json outputs/new-chat-trial/artifact.json outputs/new-chat-trial/quality.json
+```
+
+这两个命令只生成产物并检查客观约束，不产生拟人度结论。官方盲测还需同题真人产物及独立评审。`bundle` 生成公开评审材料和目录外的私有映射；`score` 校验材料、投票和客观门槛；`aggregate` 要求完整任务清单。参数见 `python -m turingbench --help` 和对应子命令帮助。工程演示必须显式使用 `bundle --fixture`，其结果不能进入正式报告。
+
+`judge-text` 只支持文字/事件；不支持图像和视频时会拒绝评分。模型代理结果不是人工图灵通过率。正式人工面板要求至少三位不同评审，真实独立性还需要招募和审核记录。
+
+## 实验记录与限制
+
+已发生两次真实模型调用，证据保存在 [validation/model-smoke](validation/model-smoke)：一次群聊通过现有客观约束；一次网页在输出上限截断并保留为失败尝试。均无拟人度评分，费用未核定。不得将其称为完整模型基线。
+
+[PROTOCOL.md](PROTOCOL.md) 说明分数含义；[validation/report.json](validation/report.json) 与 [validation/pytest.xml](validation/pytest.xml) 保存早期验证；[HANDOFF.md](HANDOFF.md) 记录当时未完成的验收项。当前分支与 PR 状态见页首；尚未运行 PenguinHarness RSI 或发布正式 benchmark。
+
+代码和原创任务声明 Apache-2.0；后续真人作品需各自的明确授权。2021 年同名 TURINGBENCH 数据未打包进本项目，不继承聚合站的许可声明。

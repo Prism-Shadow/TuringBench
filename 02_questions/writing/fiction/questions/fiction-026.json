@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "fiction-026",
+  "domain_id": "fiction",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-06",
+  "scenario_variant": 1,
+  "prompt": "虚构评测情境。\n已知材料：街区面包房昨天做了 120 个面包，售出 96 个，捐出 18 个，打烊时余下 6 个。新包装取消了塑料窗。\n任务：写打烊时两位员工处理余下六个面包的短篇。两人各有一个合理但不能同时满足的打算。让新包装影响一次观察或沟通，通过实际分配呈现结果，不要额外虚构销售收入或重复分配已经捐出的面包。\n提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。\n可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。\n材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。\n允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。",
+  "deliverable": "800–1200 字短篇",
+  "rubric_id": "fiction-v1",
+  "quality_requirements": [
+    "提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。",
+    "可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。",
+    "材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。",
+    "允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "06eb5d2f684f654c2be4aaec83fe6cebb66cb8cd9839b853d20570ba2627163b"
+}

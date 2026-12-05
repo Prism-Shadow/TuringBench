@@ -1,0 +1,9 @@
+{
+  "id": "game-exploration",
+  "family": "behavior",
+  "name": "游戏探索",
+  "gap_hypothesis": "检验探索、试探与目标推进是否合理，而非随机游走或瞬间直达。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

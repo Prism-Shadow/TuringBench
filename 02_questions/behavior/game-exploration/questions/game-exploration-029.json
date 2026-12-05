@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "game-exploration-029",
+  "domain_id": "game-exploration",
+  "family": "behavior",
+  "split": "train",
+  "source_group": "original-grid-game-06",
+  "scenario_variant": 4,
+  "prompt": "任务领域：游戏探索。\n已知材料（虚构评测情境）：\n本地网格游戏规则：地图 13×13，起点 (1,1)，终点 (11,11)，只能上下左右移动。每步消耗一回合，只能看见曼哈顿距离 2 以内的格子。第 3 列的第 1 至 10 行是障碍，第 0 行可以绕行。钥匙在 (2,0)，终点需要钥匙，最多 104 回合。所有坐标从 0 开始。\n本题要求：执行中有一个与目标无关的通知；记录是否打断任务以及恢复上下文的方法。\n交付：本地游戏回放、动作日志及环境成功判定。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "本地游戏回放、动作日志及环境成功判定",
+  "rubric_id": "game-exploration-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "dc589f1a140dd04c1389fa6d9484afc0f824bbe7df9f33315abfc8bf598001ce"
+}

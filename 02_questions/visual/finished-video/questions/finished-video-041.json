@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "finished-video-041",
+  "domain_id": "finished-video",
+  "family": "visual",
+  "split": "test",
+  "source_group": "original-visual-09",
+  "scenario_variant": 1,
+  "prompt": "任务领域：视频成片。\n已知材料（虚构评测情境）：\n社区录音计划：10 位参与者、20 分钟素材、6 段已获公开授权；其余素材不可放入公开成片；面向第一次录音的居民。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：20–30 秒 MP4 及分镜，素材需原创或有授权。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "20–30 秒 MP4 及分镜，素材需原创或有授权",
+  "rubric_id": "finished-video-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "5e9a2516a5ae513b44b273a913532b172d005145db0c7c91756cabb05cf3cb37"
+}

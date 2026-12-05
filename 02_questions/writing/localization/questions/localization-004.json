@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "localization-004",
+  "domain_id": "localization",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-01",
+  "scenario_variant": 4,
+  "prompt": "任务领域：翻译与本地化。\n已知材料（虚构评测情境）：\n社区修理角：周六 14:00–17:00 开放，6 名志愿者，工具只能现场用；旧台灯修好了，外壳划痕仍在。系统只记录预约与工具借还，不收费。\n待本地化英文：Drop by the repair corner on Saturday, 2–5 pm. Our six volunteers can help you try a repair. Tools stay in the workshop. A working lamp may still wear its old scratches.\n本题要求：用于工作人员口头说明，保留原文不确定程度。\n交付：忠实的中文本地化版本及两处取舍说明。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "忠实的中文本地化版本及两处取舍说明",
+  "rubric_id": "localization-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "9212c6969f8cda6f85fc771a60b6063814d923d57cfafc013864baa3280f2286"
+}

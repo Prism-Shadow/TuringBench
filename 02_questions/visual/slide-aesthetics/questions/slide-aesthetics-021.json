@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "slide-aesthetics-021",
+  "domain_id": "slide-aesthetics",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-05",
+  "scenario_variant": 1,
+  "prompt": "虚构评测情境。\n已知材料：失物柜期初积压 12 件，本周收到 30 件，本周共认领走 18 件，没有其他流入流出。公开页只展示物品特征，不能公开失主姓名或联系方式；认领时需要核对未公开的物品细节。\n任务：面向学生制作四页周报兼认领指引，清楚区分本周新增、认领和期末留存。没有真实物品照片，可以使用标明“示意”的原创图形。不要公开作为认领凭据的隐蔽细节，也不要虚构负责人电话。\n提交恰好 4 页的 HTML Slides 或 PPTX，画布为 16:9；附 4 张 1280×720 的完整页面截图。\nHTML 必须能离线渲染；PPTX 需附可打开的文件。文字、图表和元素不得溢出画布或彼此遮挡。\n只使用题目给出的事实；建议、概念示意与待确认信息在相应页注明，不编造照片、来源、联系方式或效果数据。\n评分须查看实际截图，兼顾内容准确、阅读顺序、字体层级、留白与页间推进；不规定配色模板或装饰元素数量。",
+  "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+  "rubric_id": "slide-aesthetics-v1",
+  "quality_requirements": [
+    "提交恰好 4 页的 HTML Slides 或 PPTX，画布为 16:9；附 4 张 1280×720 的完整页面截图。",
+    "HTML 必须能离线渲染；PPTX 需附可打开的文件。文字、图表和元素不得溢出画布或彼此遮挡。",
+    "只使用题目给出的事实；建议、概念示意与待确认信息在相应页注明，不编造照片、来源、联系方式或效果数据。",
+    "评分须查看实际截图，兼顾内容准确、阅读顺序、字体层级、留白与页间推进；不规定配色模板或装饰元素数量。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "536aa74a582bebd105fe8e6bf6237131201dbab77b1e919887b1586721bba6c6"
+}

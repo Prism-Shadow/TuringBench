@@ -1,0 +1,9 @@
+{
+  "id": "disagreement",
+  "family": "social",
+  "name": "分歧与拒绝",
+  "gap_hypothesis": "检验能否自然表达异议或拒绝，同时保持信息清楚和关系边界。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

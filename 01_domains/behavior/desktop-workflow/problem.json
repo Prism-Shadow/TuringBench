@@ -1,0 +1,9 @@
+{
+  "id": "desktop-workflow",
+  "family": "behavior",
+  "name": "桌面工作流",
+  "gap_hypothesis": "检验跨文件和窗口操作是否保持任务上下文并及时保存检查。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

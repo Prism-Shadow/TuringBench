@@ -1,0 +1,32 @@
+{
+  "turns": [
+    {
+      "id": "m1",
+      "speaker": "Alex",
+      "text": "Saturday cleanup still on?"
+    },
+    {
+      "id": "m2",
+      "speaker": "Jo",
+      "text": "Rain is forecast after noon."
+    },
+    {
+      "id": "m3",
+      "speaker": "Alex",
+      "text": "I can bring bags, not gloves."
+    },
+    {
+      "id": "m4",
+      "speaker": "Jo",
+      "text": "@Sam can you bring gloves and suggest a time?"
+    }
+  ],
+  "actions": [
+    {
+      "id": "a1",
+      "at_turn": "m4",
+      "type": "send",
+      "text": "I can bring six pairs of gloves. I can arrive 09:30 and must leave 11:00, so suggest 09:30-11:00 before rain."
+    }
+  ]
+}

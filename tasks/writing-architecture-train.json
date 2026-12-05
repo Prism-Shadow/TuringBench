@@ -1,0 +1,23 @@
+{
+  "id": "writing-architecture-train",
+  "domain": "writing",
+  "scenario": "architecture",
+  "split": "train",
+  "source_group": "original-writing-architecture-train",
+  "language": "en",
+  "prompt": "Prepare a 600–900 word design note for an idempotent order-creation API. Clients retry after timeout, requests carry an idempotency key scoped to an account, and a retry may arrive after the server committed but before the client saw a response. Specify persistent states, atomicity boundaries, conflicts when payload changes under the same key, expiry, a sequence example and failure tests. Do not promise exactly-once network delivery.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,538 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Museum — Events</title>
+    <style>
+        :root {
+            --color-bg: #f6f2ec;
+            --color-card: #ffffff;
+            --color-primary: #1a3c34;
+            --color-primary-dark: #0f2b25;
+            --color-accent: #c44536;
+            --color-accent-soft: #f2e0dc;
+            --color-text: #292420;
+            --color-text-secondary: #6b6560;
+            --color-border: #e5ded5;
+            --color-free: #2e7d32;
+            --color-free-bg: #e8f5e9;
+            --color-shadow: rgba(26, 60, 52, 0.08);
+            --color-shadow-hover: rgba(26, 60, 52, 0.16);
+            --radius-card: 14px;
+            --radius-badge: 999px;
+            --radius-btn: 999px;
+            --transition: 180ms ease;
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+            --font-serif: Georgia, "Times New Roman", serif;
+            --max-width: 1100px;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* ---------- Header ---------- */
+        .site-header {
+            background-color: var(--color-primary);
+            color: #ffffff;
+            padding: 2rem 1.5rem 2.2rem;
+            border-bottom: 4px solid var(--color-accent);
+        }
+
+        .site-header .header-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .museum-name {
+            font-family: var(--font-serif);
+            font-size: clamp(1.6rem, 3vw, 2.4rem);
+            font-weight: 700;
+            letter-spacing: 0.02em;
+            margin-bottom: 0.35rem;
+        }
+
+        .museum-tagline {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.82);
+            font-weight: 400;
+        }
+
+        /* ---------- Main ---------- */
+        main {
+            flex: 1;
+            max-width: var(--max-width);
+            width: 100%;
+            margin: 0 auto;
+            padding: 2.5rem 1.5rem 3.5rem;
+        }
+
+        .events-heading {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 1.75rem;
+        }
+
+        .events-heading h2 {
+            font-family: var(--font-serif);
+            font-size: clamp(1.5rem, 2.5vw, 2rem);
+            color: var(--color-primary);
+            font-weight: 700;
+        }
+
+        .events-count {
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            background: var(--color-card);
+            padding: 0.3rem 0.85rem;
+            border-radius: var(--radius-badge);
+            border: 1px solid var(--color-border);
+            font-weight: 500;
+        }
+
+        /* ---------- Filters ---------- */
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            margin-bottom: 2rem;
+            align-items: center;
+        }
+
+        .filters-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-text-secondary);
+            font-weight: 600;
+            margin-right: 0.25rem;
+        }
+
+        .filter-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.5rem 1.15rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            font-family: var(--font-sans);
+            color: var(--color-text);
+            background-color: var(--color-card);
+            border: 1.5px solid var(--color-border);
+            border-radius: var(--radius-btn);
+            cursor: pointer;
+            transition: background-color var(--transition), border-color var(--transition), color var(--transition), box-shadow var(--transition);
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .filter-btn:hover {
+            border-color: var(--color-primary);
+            background-color: #faf8f5;
+        }
+
+        .filter-btn:focus-visible {
+            outline: 3px solid var(--color-accent);
+            outline-offset: 2px;
+        }
+
+        .filter-btn[aria-pressed="true"] {
+            background-color: var(--color-primary);
+            border-color: var(--color-primary);
+            color: #ffffff;
+            box-shadow: 0 2px 8px rgba(26, 60, 52, 0.25);
+        }
+
+        .filter-btn[aria-pressed="true"]:hover {
+            background-color: var(--color-primary-dark);
+            border-color: var(--color-primary-dark);
+        }
+
+        /* ---------- Events Grid ---------- */
+        .events-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .event-card {
+            background-color: var(--color-card);
+            border-radius: var(--radius-card);
+            border: 1px solid var(--color-border);
+            box-shadow: 0 2px 10px var(--color-shadow);
+            padding: 1.5rem 1.4rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition), opacity var(--transition);
+        }
+
+        .event-card:hover {
+            box-shadow: 0 6px 24px var(--color-shadow-hover);
+            transform: translateY(-2px);
+            border-color: #d5cec4;
+        }
+
+        .event-card.is-hidden {
+            display: none;
+        }
+
+        .event-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.9rem;
+        }
+
+        .category-badge {
+            display: inline-flex;
+            align-items: center;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 0.28rem 0.75rem;
+            border-radius: var(--radius-badge);
+            background-color: var(--color-accent-soft);
+            color: var(--color-accent);
+            border: 1px solid rgba(196, 69, 54, 0.2);
+        }
+
+        .category-badge.workshop {
+            background-color: #e8f0fe;
+            color: #1a5a9c;
+            border-color: rgba(26, 90, 156, 0.18);
+        }
+
+        .category-badge.talk {
+            background-color: #f3e8fd;
+            color: #6b3fa0;
+            border-color: rgba(107, 63, 160, 0.18);
+        }
+
+        .seats-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            white-space: nowrap;
+        }
+
+        .seats-chip .dot {
+            display: inline-block;
+            width: 0.45rem;
+            height: 0.45rem;
+            border-radius: 50%;
+            background-color: #4a7c59;
+            flex-shrink: 0;
+        }
+
+        .event-card h3 {
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .event-time {
+            font-size: 1rem;
+            color: var(--color-text-secondary);
+            font-weight: 500;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+
+        .event-time .day {
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        .event-time .separator {
+            color: #bcb4aa;
+        }
+
+        .event-meta-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--color-border);
+            margin-top: auto;
+        }
+
+        .event-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .event-price.free {
+            color: var(--color-free);
+        }
+
+        .event-price.paid {
+            color: var(--color-text);
+        }
+
+        .event-price .price-label {
+            display: block;
+            font-size: 0.7rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-text-secondary);
+            margin-bottom: 0.1rem;
+        }
+
+        /* ---------- Details (native <details>) ---------- */
+        .event-details {
+            margin-top: 0.9rem;
+            border-top: 1px solid var(--color-border);
+            padding-top: 0.75rem;
+        }
+
+        .event-details summary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            cursor: pointer;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--color-primary);
+            list-style: none;
+            padding: 0.3rem 0.4rem;
+            border-radius: 6px;
+            transition: background-color var(--transition), color var(--transition);
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+
+        .event-details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .event-details summary::after {
+            content: "";
+            display: inline-block;
+            width: 0.5rem;
+            height: 0.5rem;
+            border-right: 2px solid currentColor;
+            border-bottom: 2px solid currentColor;
+            transform: rotate(45deg) translateY(-1px);
+            transition: transform var(--transition);
+            flex-shrink: 0;
+        }
+
+        .event-details[open] summary::after {
+            transform: rotate(-135deg) translateY(-1px);
+        }
+
+        .event-details summary:hover {
+            background-color: #f0ece6;
+            color: var(--color-primary-dark);
+        }
+
+        .event-details summary:focus-visible {
+            outline: 3px solid var(--color-accent);
+            outline-offset: 2px;
+        }
+
+        .event-details .details-content {
+            padding: 0.85rem 0.5rem 0.2rem;
+            font-size: 0.9rem;
+            color: var(--color-text-secondary);
+            line-height: 1.6;
+        }
+
+        .event-details .details-content p+ :is(p, ul) {
+            margin-top: 0.6rem;
+        }
+
+        .event-details .details-content ul {
+            padding-left: 1.2rem;
+        }
+
+        .event-details .details-content li {
+            margin-bottom: 0.25rem;
+        }
+
+        /* ---------- Empty state ---------- */
+        .empty-state {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 3rem 1rem;
+            background: var(--color-card);
+            border-radius: var(--radius-card);
+            border: 1px dashed var(--color-border);
+            color: var(--color-text-secondary);
+            font-size: 1rem;
+            display: none;
+        }
+
+        .empty-state.visible {
+            display: block;
+        }
+
+        /* ---------- Footer ---------- */
+        .site-footer {
+            background-color: var(--color-primary);
+            color: rgba(255, 255, 255, 0.75);
+            text-align: center;
+            padding: 1.25rem 1.5rem;
+            font-size: 0.85rem;
+            border-top: 3px solid var(--color-accent);
+        }
+
+        /* ---------- Responsive ---------- */
+        @media (max-width: 900px) {
+            .events-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .events-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .site-header {
+                padding: 1.5rem 1.2rem 1.7rem;
+            }
+
+            main {
+                padding: 1.75rem 1.2rem 2.5rem;
+            }
+
+            .events-heading {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.4rem;
+            }
+
+            .event-card {
+                padding: 1.25rem 1.15rem 1.1rem;
+            }
+
+            .filters {
+                gap: 0.45rem;
+            }
+
+            .filter-btn {
+                padding: 0.45rem 0.95rem;
+                font-size: 0.82rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .event-meta-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.6rem;
+            }
+        }
+
+        /* Reduced motion preference */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+            html {
+                scroll-behavior: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <h1 class="museum-name">Community Museum</h1>
+            <p class="museum-tagline">Where curiosity gathers</p>
+        </div>
+    </header>
+
+    <main>
+        <div class="events-heading">
+            <h2>Upcoming Events</h2>
+            <span class="events-count" id="events-count" aria-live="polite">3 events</span>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter events by category">
+            <span class="filters-label" aria-hidden="true">Filter:</span>
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-filter="workshop" aria-pressed="false">Workshops</button>
+            <button class="filter-btn" type="button" data-filter="talk" aria-pressed="false">Talks</button>
+        </div>
+
+        <div class="events-grid" id="events-grid">
+
+            <!-- Paper Boats -->
+            <article class="event-card" data-category="workshop">
+                <div class="event-card-top">
+                    <span class="category-badge workshop">Workshop</span>
+                    <span class="seats-chip"><span class="dot" aria-hidden="true"></span>12 seats</span>
+                </div>
+                <h3>Paper Boats</h3>
+                <div class="event-time">
+                    <span class="day">Saturday</span>
+                    <span class="separator" aria-hidden="true">·</span>
+                    <span>10:00 AM</span>
+                </div>
+                <div class="event-meta-row">
+                    <div class="event-price free">
+                        <span class="price-label">Price</span>
+                        Free
+                    </div>
+                </div>
+                <details class="event-details">
+                    <summary>Details</summary>
+                    <div class="details-content">
+                        <p>Learn the art and science of paper boat folding in this hands-on workshop. Explore buoyancy, balance, and creative design. All materials provided—just bring your curiosity!</p>
+                        <ul>
+                            <li>Ages 6–12</li>
+                            <li>Children under 8 must be accompanied by an adult</li>
+                            <li>Aprons provided</li>
+                        </ul>
+                    </div>
+                </details>
+            </article>
+
+            <!-- Night Skies -->
+            <article class="event-card" data-category="talk">
+                <div class="event-card-top">
+                    <span class="category-badge talk">Talk</span>
+                    <span class

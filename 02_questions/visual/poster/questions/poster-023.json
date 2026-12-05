@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "poster-023",
+  "domain_id": "poster",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-05",
+  "scenario_variant": 3,
+  "prompt": "任务领域：海报与信息设计。\n已知材料（虚构评测情境）：\n校园失物认领：本周收到 30 件、认领 18 件，另有此前积压 12 件；只展示物品特征，不能公开姓名或联系方式。\n本题要求：面向需要核实细节的人，保留条件、单位和信息来源区域。\n交付：1080×1440 SVG 或 PNG 海报及源文件。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "1080×1440 SVG 或 PNG 海报及源文件",
+  "rubric_id": "poster-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "7fa06a9bee3a5f45e34b0d4bf25449d0109aa2b8c215b20d8642c194f1b626c1"
+}

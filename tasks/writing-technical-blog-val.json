@@ -1,0 +1,23 @@
+{
+  "id": "writing-technical-blog-val",
+  "domain": "writing",
+  "scenario": "technical-blog",
+  "split": "val",
+  "source_group": "original-writing-technical-blog-val",
+  "language": "en",
+  "prompt": "Write a 500–800 word engineering blog from these observations: an image queue accumulated 18,000 jobs after a worker upgrade; CPU stayed at 35%; a concurrency cap changed from 32 to 4; restoring 32 drained the queue in 22 minutes. The rollout also changed a codec, so the cap is not proven to be the only cause. Explain the investigation and a controlled reproduction with rollback criteria.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

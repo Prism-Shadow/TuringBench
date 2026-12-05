@@ -1,0 +1,9 @@
+{
+  "id": "localization",
+  "family": "writing",
+  "name": "翻译与本地化",
+  "gap_hypothesis": "检验表达是否符合中文语境，同时保留原文信息与语气。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

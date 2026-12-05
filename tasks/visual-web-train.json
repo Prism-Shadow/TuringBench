@@ -1,0 +1,32 @@
+{
+  "id": "visual-web-train",
+  "domain": "visual",
+  "scenario": "web",
+  "split": "train",
+  "source_group": "original-visual-web-train",
+  "language": "en",
+  "prompt": "Build a responsive community museum events page as a single offline HTML file. Events: Paper Boats, Saturday 10:00, Workshop, free, 12 seats; Night Skies, Saturday 18:00, Talk, $8, 40 seats; Clay Lab, Sunday 14:00, Workshop, $12, 8 seats. Provide working category filters, clearly visible price/time, and a keyboard-operable details control for each event. No remote fonts/assets. Submit HTML plus evaluator-rendered desktop/mobile screenshots and extracted visible text.",
+  "output_kind": "web",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 2
+    },
+    "render_viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

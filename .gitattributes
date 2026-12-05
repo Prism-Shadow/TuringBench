@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.xlsx binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+# Evidence hashes bind the original bytes, including newlines.
+validation/model-smoke/** -text -whitespace
+validation/pipeline-ai-review-fiction-001/** -text -whitespace

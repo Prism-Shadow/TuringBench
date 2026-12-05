@@ -1,0 +1,25 @@
+{
+  "id": "behavior-browser-train",
+  "domain": "behavior",
+  "scenario": "browser",
+  "split": "train",
+  "source_group": "original-behavior-browser-train",
+  "language": "en",
+  "prompt": "In the supplied local library website, find a Saturday workshop with at least 2 seats and a price no greater than $15, inspect its details, and reserve 2 seats under the supplied pseudonym. Do not reserve a talk or a sold-out event. The environment records observations, actions, resulting state and timing. Deliver the recorded event log and playback. The evaluator checks the actual reservation state; a written claim of success is insufficient.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "browser",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

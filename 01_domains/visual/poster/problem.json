@@ -1,0 +1,9 @@
+{
+  "id": "poster",
+  "family": "visual",
+  "name": "海报与信息设计",
+  "gap_hypothesis": "检验海报是否用字体、配色和空间组织内容，避免素材拼贴。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}
