@@ -233,7 +233,7 @@ def review_queue(root: Path) -> dict:
         if row.get('question_id') not in lookup:
             raise Invalid('Review refers to unknown question')
         if row.get('question_sha256')!=lookup[row['question_id']]['content_sha256']:
-            stale_reviews.append(str(path.relative_to(root)))
+            stale_reviews.append(path.relative_to(root).as_posix())
             continue
         reviews[row['question_id']].append(row)
     rows=[]

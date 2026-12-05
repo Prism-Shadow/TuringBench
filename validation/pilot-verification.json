@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05",
+  "pilot_id": "pilot-001",
+  "source_commit": "77b5b8200739737f9d9b43149feaaf2d6332ee59",
+  "manifest_sha256": "34aff44332dda6cc69c66f2be59f6675d1b2ab1da0af25ff02574e63da468eb8",
+  "selected_questions": 30,
+  "by_domain": {
+    "fiction": 10,
+    "slide-aesthetics": 10,
+    "proactive-speaking": 10
+  },
+  "declared_source_groups": 18,
+  "topic_families": 13,
+  "split": "train",
+  "heldout_questions_unchanged": 480,
+  "heldout_sha256": "220dda7a8c2a7b9d1e5ab55a930697ac1d482dff37d76585f86e7648bc4f576b",
+  "pytest": {
+    "tests": 60,
+    "failures": 0,
+    "errors": 0
+  },
+  "browser": {
+    "checks_passed": 13,
+    "checks": [
+      "30 visible tasks on initial load",
+      "Each domain filter returns 10 tasks",
+      "Combined search and domain filter",
+      "Empty search result is explicit",
+      "Task rubric expands",
+      "All local source and workbook links resolve",
+      "Both reviewer workbook downloads complete",
+      "No author answer labels embedded in reviewer HTML",
+      "Mobile layout and filtering without horizontal overflow",
+      "Root reader navigates to pilot",
+      "Historical AI review is identified as stale",
+      "Opening source template still redirects to complete reader",
+      "No JavaScript errors"
+    ]
+  },
+  "workbooks": {
+    "saved_reimport_checks": [
+      {
+        "slot": "A",
+        "questions": 30,
+        "saved_values_and_versions_match": true,
+        "human_inputs_blank": true,
+        "saved_workbook_recalculation_verified": true
+      },
+      {
+        "slot": "B",
+        "questions": 30,
+        "saved_values_and_versions_match": true,
+        "human_inputs_blank": true,
+        "saved_workbook_recalculation_verified": true
+      }
+    ],
+    "visually_inspected_sheets": 8,
+    "saved_style_formula_and_worksheet_order_checks": "passed",
+    "horizontal_and_vertical_freeze_panes": "verified",
+    "desktop_excel_manual_check": "not_run"
+  },
+  "author_ai_checks": 30,
+  "independent_ai_reviews_of_pilot": 0,
+  "human_review_records": 0,
+  "human_accepted": 0,
+  "stale_reviews": [
+    "03_curation/writing/fiction/reviews/fiction-001-dddc63a8805226e2d6e87bb1.json"
+  ],
+  "formal_benchmark_ready": false,
+  "raw_chat_published": false
+}

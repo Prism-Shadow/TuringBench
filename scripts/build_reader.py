@@ -24,6 +24,7 @@ DOC_FILES = (
     "00_methods/question-authoring.md", "00_methods/curation.md",
     "01_domains/README.md", "02_questions/README.md", "03_curation/README.md",
     "02_questions/calibration/helpsteer2/README.md",
+    "03_curation/pilots/pilot-001/README.md",
 )
 
 

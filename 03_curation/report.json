@@ -45,8 +45,10 @@
     "needs_human_review": 900
   },
   "human_review_records": 0,
-  "ai_review_records": 1,
+  "ai_review_records": 0,
   "accepted_ids": [],
-  "stale_reviews": [],
+  "stale_reviews": [
+    "03_curation/writing/fiction/reviews/fiction-001-dddc63a8805226e2d6e87bb1.json"
+  ],
   "source_group_warning": "Five variants share each source stimulus; do not report them as five independent samples."
 }

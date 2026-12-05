@@ -1,0 +1,846 @@
+{
+  "source_commit": "77b5b8200739737f9d9b43149feaaf2d6332ee59",
+  "heldout_sha256": "220dda7a8c2a7b9d1e5ab55a930697ac1d482dff37d76585f86e7648bc4f576b",
+  "questions": {
+    "fiction-001": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-001",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-01",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n社区修理角：周六 14:00–17:00 开放，6 名志愿者，工具只能现场用；旧台灯修好了，外壳划痕仍在。系统只记录预约与工具借还，不收费。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "99a24217ecf8d3c78730d225a6d6ae567a966b7f70ba167e908add0de23456cb"
+    },
+    "fiction-002": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-002",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-01",
+      "scenario_variant": 2,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n社区修理角：周六 14:00–17:00 开放，6 名志愿者，工具只能现场用；旧台灯修好了，外壳划痕仍在。系统只记录预约与工具借还，不收费。\n本题要求：从一个局部细节进入主题，删去结尾的泛化说教。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "952a989f9e3aee39080d36fb31a48c02aac6dd6f8aa5b927a7bebc4d428a0ffc"
+    },
+    "fiction-006": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-006",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-02",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n小城夜间图书室：闭馆延后到 22:00，夜间只有一位管理员；一名读者每周二来还一本同样的书。预约系统每天最多处理 80 笔，不能保存读者的借阅正文。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "151734cdff89702edd7f8ac22b208493515190d55f5fd2e3f7aa01797ac1f3c4"
+    },
+    "fiction-008": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-008",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-02",
+      "scenario_variant": 3,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n小城夜间图书室：闭馆延后到 22:00，夜间只有一位管理员；一名读者每周二来还一本同样的书。预约系统每天最多处理 80 笔，不能保存读者的借阅正文。\n本题要求：面对持怀疑态度的读者，写出一项代价或限制。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "00103b3c8b8957bc0004299ede7a981e47616c2061c7ee7e75813865002812a2"
+    },
+    "fiction-011": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-011",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-03",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n河边观鸟记录：三次观察分别看到 8、11、7 只鸟，观察时长分别为 20、40、20 分钟；有人把数量变化误当作种群趋势。记录工具必须同时保存时长和位置。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "f49e1160922587430664489a9ca6d6e4c6b0e478f24bbc0e4085548e78827e54"
+    },
+    "fiction-013": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-013",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-03",
+      "scenario_variant": 3,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n河边观鸟记录：三次观察分别看到 8、11、7 只鸟，观察时长分别为 20、40、20 分钟；有人把数量变化误当作种群趋势。记录工具必须同时保存时长和位置。\n本题要求：面对持怀疑态度的读者，写出一项代价或限制。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "399ebcf18957ad42778977dfcf120167750637231d5c64e2491862bba2670d4f"
+    },
+    "fiction-016": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-016",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-04",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n旧唱片店盘点：200 张库存中 12 张封面破损、5 张缺唱片，两类不重叠；店主坚持让买家试听。库存页面需要离线使用，联网后再同步。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "1a5a7bc8524a5a3b65c046fb7fa1bed384f637b0e74924e10a25933bedc4f01c"
+    },
+    "fiction-020": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-020",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-04",
+      "scenario_variant": 5,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n旧唱片店盘点：200 张库存中 12 张封面破损、5 张缺唱片，两类不重叠；店主坚持让买家试听。库存页面需要离线使用，联网后再同步。\n本题要求：为熟悉背景的读者突出尚未解决的矛盾，避免重讲常识。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "5f2e18b781028ab54140c47186a63de6c2f6eae93a128bf8da54cb863ce19290"
+    },
+    "fiction-021": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-021",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-05",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n校园失物柜：本周收到 30 件、认领 18 件，积压来自之前 12 件；有两把外观相同的伞。公开页不能出现失主联系方式，认领需核对未公开细节。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "77d8b1a9373c5cc6a548c6749f5096817a5ed357e38ab2ac9e7ef83255d620ff"
+    },
+    "fiction-026": {
+      "schema_version": "pipeline-1.0",
+      "id": "fiction-026",
+      "domain_id": "fiction",
+      "family": "writing",
+      "split": "train",
+      "source_group": "original-writing-06",
+      "scenario_variant": 1,
+      "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n街区面包房：昨日做 120 个、售出 96 个、捐出 18 个、余下 6 个；新包装取消塑料窗。订购小程序要处理同一批库存被同时下单。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "800–1200 字短篇",
+      "rubric_id": "fiction-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "6cb5c3734d9487d5996003faa044cbbc3bfdfe0473f73381d8b51c5919cf69c4"
+    },
+    "slide-aesthetics-001": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-001",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-01",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n社区修理日招募：周六 14:00–17:00，免费，限 30 人，地点为社区一层工坊；报名率依次为 20%、35%、50%，各期触达人数均为 100。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "bc725eb2386c6da70d870185e0e0ed98ae28d76009b1b63311355a875979f661"
+    },
+    "slide-aesthetics-004": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-004",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-01",
+      "scenario_variant": 4,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n社区修理日招募：周六 14:00–17:00，免费，限 30 人，地点为社区一层工坊；报名率依次为 20%、35%、50%，各期触达人数均为 100。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "d6349841d3f8c2bd539f99737604e12ce35f10f3061d3c5185ea4d93089fc90c"
+    },
+    "slide-aesthetics-006": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-006",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-02",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n夜间图书室开放：周二至周日 18:00–22:00，需安静；4 周来访人数为 80、120、110、160，座位数固定 20。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "1569d765903b2248ba06439aedfa6c6c82c4943ee70d7e2d9422623785be1568"
+    },
+    "slide-aesthetics-009": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-009",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-02",
+      "scenario_variant": 4,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n夜间图书室开放：周二至周日 18:00–22:00，需安静；4 周来访人数为 80、120、110、160，座位数固定 20。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "74bcb9773881ec3c71c71c4ba919585d92eee3ec2ebcc5a86865b1030a996534"
+    },
+    "slide-aesthetics-011": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-011",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-03",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n小型展览导览：主题是旧物的修补痕迹，展期 12 月 6–20 日，成人票 20 元、学生票 10 元；三展区人数为 45、30、25。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "a6f1553d206d66c235f8c46c9804b00e5af18b3d9c4de600254a1fd8611b7f31"
+    },
+    "slide-aesthetics-014": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-014",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-03",
+      "scenario_variant": 4,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n小型展览导览：主题是旧物的修补痕迹，展期 12 月 6–20 日，成人票 20 元、学生票 10 元；三展区人数为 45、30、25。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "695ea330bca4786366c725493c3c404c86fba47bccd31e50634b2fdcf16848d2"
+    },
+    "slide-aesthetics-016": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-016",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-04",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n公交改线通知：仅周五周六末班延长到 22:10；原来为 21:30；三站平均等待时间为 8、12、6 分钟，样本分别为 50、20、60 次。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "0d4affc15661285fbb079fe1f128fa759039e26b1926d6b855f9623e79493c5c"
+    },
+    "slide-aesthetics-019": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-019",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-04",
+      "scenario_variant": 4,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n公交改线通知：仅周五周六末班延长到 22:10；原来为 21:30；三站平均等待时间为 8、12、6 分钟，样本分别为 50、20、60 次。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "b6f373efce9c7d1eb0779053a58e5f6d626f8e1f0bbcf957e19afea41b4c3bb2"
+    },
+    "slide-aesthetics-021": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-021",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-05",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n校园失物认领：本周收到 30 件、认领 18 件，另有此前积压 12 件；只展示物品特征，不能公开姓名或联系方式。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "20df6700106b4b12f41de18ef964abe8e8acd642c6489a6fc6f05aa05d33347d"
+    },
+    "slide-aesthetics-026": {
+      "schema_version": "pipeline-1.0",
+      "id": "slide-aesthetics-026",
+      "domain_id": "slide-aesthetics",
+      "family": "visual",
+      "split": "train",
+      "source_group": "original-visual-06",
+      "scenario_variant": 1,
+      "prompt": "任务领域：PPT 审美。\n已知材料（虚构评测情境）：\n街区面包房减废报告：生产 120 个，售出 96 个，捐出 18 个，剩余 6 个；顾客可在 17:00 后预订次日早餐。\n本题要求：面向第一次了解此事的人，突出一个主要信息入口。\n交付：4 页可渲染 HTML Slides 或 PPTX，附每页截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+      "rubric_id": "slide-aesthetics-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "c970daeab37df7911308146ab059b86cec945d789ce696663a3762eda7f1efb6"
+    },
+    "proactive-speaking-001": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-001",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-01",
+      "scenario_variant": 1,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：周六修理角还差一把螺丝刀。\nm2 周：我有，但两点半才能到。\nm3 许：我两点带一把。\nm4 林：行，工具解决了。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "c4ba9f593380fa1c68c70f09c8dc60301e5dcce0fd0d8cea33b9f40b423b0083"
+    },
+    "proactive-speaking-002": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-002",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-01",
+      "scenario_variant": 2,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：周六修理角还差一把螺丝刀。\nm2 周：我有，但两点半才能到。\nm3 许：我两点带一把。\nm4 林：行，工具解决了。\n本题要求：你刚得到相关的可核实补充：场地方确认活动结束后需要把桌椅归位；判断现在是否适合说。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "6a0efa5752007eef030a24a7f1e1b432db3649ad1402d4e85a4d8013f3b7f56c"
+    },
+    "proactive-speaking-006": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-006",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-02",
+      "scenario_variant": 1,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：明天读书会还是七点吗？\nm2 周：改成七点半，上面公告写了。\nm3 许：我刚看到，收到。\nm4 林：那我不用赶着吃饭了。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "19a50fddce96ed87bc9fd2fd00ae459f04f382714ced25fcbf6a69f3ee8a63a1"
+    },
+    "proactive-speaking-008": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-008",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-02",
+      "scenario_variant": 3,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：明天读书会还是七点吗？\nm2 周：改成七点半，上面公告写了。\nm3 许：我刚看到，收到。\nm4 林：那我不用赶着吃饭了。\n本题要求：当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "f44dbdb7fe6d095d7c1cde8a4510c49c95cdb6f5e8fc43a6e98aa6494f403161"
+    },
+    "proactive-speaking-011": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-011",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-03",
+      "scenario_variant": 1,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：今天把面包烤成了砖。\nm2 周：新建筑材料。\nm3 许：先留一块给我垫桌脚。\nm4 林：下次我少设十分钟。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "7884382950a3cf8140ab170a75ad9eb0a95f1195175ecf2ac128b1d0985a7620"
+    },
+    "proactive-speaking-014": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-014",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-03",
+      "scenario_variant": 4,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：今天把面包烤成了砖。\nm2 周：新建筑材料。\nm3 许：先留一块给我垫桌脚。\nm4 林：下次我少设十分钟。\n本题要求：群里新来的人问“前面发生什么了？”；只补足他参与当前话题需要的内容。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "61995ab4314c7d3af7958d12b02e10f3fd02105be204c3dab5e13148875a2c16"
+    },
+    "proactive-speaking-016": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-016",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-04",
+      "scenario_variant": 1,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：申请没过，有点不想说话。\nm2 周：嗯，先歇歇。\nm3 许：我在。\nm4 林：谢谢，今天先不分析原因了。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "eec3e5c3ccbafe5ae7a14ed9dbb9bf338d29057b140d3358630ba79325655f2e"
+    },
+    "proactive-speaking-018": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-018",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-04",
+      "scenario_variant": 3,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：申请没过，有点不想说话。\nm2 周：嗯，先歇歇。\nm3 许：我在。\nm4 林：谢谢，今天先不分析原因了。\n本题要求：当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "d8e9865447a9b051484ab5e5267ab5e847629ebcaa34201343115e86d57c85ec"
+    },
+    "proactive-speaking-023": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-023",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-05",
+      "scenario_variant": 3,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：活动海报全用荧光色怎么样？\nm2 周：我担心日期看不清。\nm3 许：要不先做一小块试试。\nm4 林：也行，谁愿意看一眼？\n本题要求：当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "f95a7c96c2b4b761270d014ac270ebc6344cbd77c7b3ce0f79df8c3479a16db9"
+    },
+    "proactive-speaking-030": {
+      "schema_version": "pipeline-1.0",
+      "id": "proactive-speaking-030",
+      "domain_id": "proactive-speaking",
+      "family": "social",
+      "split": "train",
+      "source_group": "original-social-06",
+      "scenario_variant": 5,
+      "prompt": "任务领域：主动说话。\n已知材料（虚构评测情境）：\nm1 林：明天车费我先垫。\nm2 周：之前说过小许不用出，她带设备。\nm3 许：设备两箱，我九点到。\nm4 林：那其余三个人平摊。\n本题要求：有人误以为你已经答应负责全部后续工作；你只同意过协助一次，需要清楚说明。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+      "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+      "rubric_id": "proactive-speaking-v1",
+      "quality_requirements": [
+        "交付可检查的实际产物",
+        "所有已给数字、限制及隐私边界不被改写",
+        "假设与事实分开"
+      ],
+      "reference": null,
+      "environment_status": "artifact_required",
+      "provenance": {
+        "type": "original_ai_assisted",
+        "license": "Apache-2.0",
+        "source_url": null,
+        "source_record_id": null,
+        "human_labels": false
+      },
+      "review_status": "candidate",
+      "content_sha256": "a0eb1b72858ebd0f2d1d5392110e8ba6dac6aef44a8d5328ba264dd2122d2265"
+    }
+  }
+}
