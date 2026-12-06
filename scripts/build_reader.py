@@ -25,6 +25,7 @@ DOC_FILES = (
     "01_domains/README.md", "02_questions/README.md", "03_curation/README.md",
     "02_questions/calibration/helpsteer2/README.md",
     "03_curation/pilots/pilot-001/README.md",
+    "03_curation/pilots/blind-essay-001/README.md",
     "03_curation/collections/public-001/README.md",
     "03_curation/collections/public-001/essay-review/README.md",
     "validation/essay-generation-001/README.md",

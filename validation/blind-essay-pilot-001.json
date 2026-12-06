@@ -1,0 +1,25 @@
+{
+  "synthetic_inputs_only": true,
+  "checks": [
+    "offline anonymous packets; no author/model metadata or preselected judgments",
+    "blank download remains an unscored draft",
+    "abstention clears confidence; invented quotation flagged",
+    "per-packet autosave survives reload",
+    "browser export validates; abstention separate from decided accuracy",
+    "attribution retained separately; opening it marks source exposure",
+    "390px mobile without horizontal overflow",
+    "no browser script errors"
+  ],
+  "passed": 8,
+  "page_errors": [],
+  "actual_human_votes": 0,
+  "formal_score": null,
+  "date": "2026-12-06",
+  "pytest_passed": 105,
+  "reviewer_packets": 3,
+  "pairs_per_packet": 2,
+  "independent_author_groups": 2,
+  "excluded_truncated_generations": 1,
+  "distribution_artifacts_published": false,
+  "private_mapping_published": false
+}

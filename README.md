@@ -6,7 +6,9 @@
 
 ## 直接查阅
 
-下一步先打开 [10 篇散文试审页](03_curation/collections/public-001/essay-review/index.html)：从《背影》《落花生》《藤野先生》开始，对照原文与提示词，填写保留、修改或排除意见，再下载审阅记录。支持分次填写和导入备份；[操作说明](03_curation/collections/public-001/essay-review/README.md) 写明后续生成、盲测和 RSI 的顺序。这是原有作品的试审表，不新增作品或人工验收数。
+看完已有 AI 成稿后，可按 [两组散文独立盲测试审说明](03_curation/pilots/blind-essay-001/README.md) 生成三份匿名评审包，各交一位未见来源对照的审核者。表格将质量、自然程度、来源判断与原作识别分开记录；汇总不会把弃答或认出名篇当成模型通过。只有两组材料，属于流程试审。实际分发包、答案映射和回收意见位于忽略目录，不随仓库公开。
+
+真人作品选样使用 [10 篇散文试审页](03_curation/collections/public-001/essay-review/index.html)：从《背影》《落花生》《藤野先生》开始，对照原文与提示词，填写保留、修改或排除意见，再下载审阅记录。支持分次填写和导入备份；[操作说明](03_curation/collections/public-001/essay-review/README.md) 写明后续生成、盲测和 RSI 的顺序。这是原有作品的试审表，不新增作品或人工验收数。
 
 查阅页中文现以简体呈现，保留原始文献与校验和。旧版审阅记录可保留选择并转为新版草稿；通用建议与作品引文分开填写。已执行 [三篇散文生成试运行](validation/essay-generation-001/README.md)：DeepSeek 两次正常结束、一次因 token 上限截断，完整输入与失败证据均保留，尚未做正式拟人度计分。
 
