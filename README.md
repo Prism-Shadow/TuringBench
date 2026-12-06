@@ -6,7 +6,9 @@
 
 ## 直接查阅
 
-新增 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、空白人工审核网页、原始回执核验与仅训练组反馈导出。用法见 [本轮交付说明](validation/essay-discriminator/README.md)。
+已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页、原始回执核验与仅训练组反馈导出。用法见 [本轮交付说明](validation/essay-discriminator/README.md)。
+
+最新 [生成实验与查阅页](validation/essay-generator-001/index.html)：只用训练/验证组，局部修订使 7 篇验证稿的客观达标数从 5 篇增至 7 篇。本轮 29 次真实调用；内容代理检查仅 1/7 通过，另有 4 次检查协议失败、2 篇内容疑点，待人工核验。这是生成工作流验证，尚无判别器校准或 RSI 增益。
 
 后续散文改按 [选样与同题条件 v2](00_methods/essay-sampling-v2.md)：避开高辨识度教材名篇，明确双方时代背景、正文篇幅及素材要求。[下一批散文候选](03_curation/collections/essay-next-001/index.html) 已补齐 20 篇完整页面正文及时代、篇幅、素材，17 篇可试生成，3 篇试题命中暂缓；已收到 1 位评审覆盖全部 20 篇的整体反馈：质量好、此前不熟悉、素材公平。正式接受数仍为 0。已完成两轮 [散文判别器真实试运行](validation/essay-discriminator/index.html)，请求数为 18 / 10；可比测试对均为 0，判别器尚未校准。
 

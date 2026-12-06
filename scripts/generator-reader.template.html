@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuringBench · 散文生成实验</title>
+<style>
+:root{color-scheme:light;--ink:#243936;--soft:#62736d;--line:#d6ddd5;--paper:#fcfbf6;--accent:#2b6253}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1120px;margin:auto;padding:40px 24px 80px}h1{font-size:30px;margin:6px 0}h2{font-size:22px;margin:0 0 10px}h3{font-size:17px}p{margin:10px 0}
+a{color:var(--accent)}.eyebrow,.muted{color:var(--soft)}.eyebrow{font-size:13px;letter-spacing:.1em}.notice{border-left:3px solid #a58e59;padding:10px 16px;background:#f3eee0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.stat{padding:16px;border:1px solid var(--line)}.stat strong{font-size:23px;display:block}
+.filters{display:flex;gap:16px;align-items:end;flex-wrap:wrap;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+label{font-size:14px}select,input[type=search]{display:block;margin-top:6px;padding:9px 10px;font:inherit;border:1px solid #aab9b0;border-radius:3px;background:white;max-width:100%}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b69138;outline-offset:3px}
+.card{margin:24px 0;padding:24px;background:white;border:1px solid var(--line)}.meta{display:flex;gap:8px;flex-wrap:wrap}.tag{padding:3px 9px;background:#eef2ed;font-size:13px}.issue{background:#f7ead6;color:#715124}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}.prose{max-width:760px;margin:22px auto;font:18px/1.95 "Noto Serif SC","SimSun",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7f3;padding:14px;font:14px/1.7 system-ui,sans-serif}.reason{padding:10px 14px;margin:12px 0;border-left:2px solid #aebcb0}blockquote{margin:8px 0;color:#54665d}
+.table{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);white-space:nowrap}footer{margin-top:36px;color:var(--soft);font-size:14px}
+@media(max-width:650px){main{padding:24px 14px}.stats{grid-template-columns:1fr}.card{padding:17px}h1{font-size:26px}.prose{font-size:17px}}
+</style>
+<main><div class="eyebrow">TURINGBENCH / GENERATOR DEVELOPMENT</div><h1>散文生成实验</h1>
+<p id="scope"></p><p class="notice">本轮检查成稿、篇幅和素材执行。内容检查由同一模型服务提供，不能当作真人质量评分、真假判别准确率或 RSI 提升证据。</p>
+<div id="stats" class="stats"></div><div class="table"><table><thead><tr><th>运行阶段</th><th>初稿客观达标</th><th>末稿客观达标</th><th>内容代理检查通过</th><th>调用</th></tr></thead><tbody id="runs"></tbody></table></div>
+<p class="muted">客观达标 = 正常结束 + 基本格式 + 冻结篇幅范围。复测同一篇作品不增加独立样本数。<span id="groups"></span></p>
+<div class="filters"><label>运行阶段<select id="phase"></select></label><label>查找作品<input id="search" type="search" placeholder="篇名、作者、来源 ID"></label><label><input id="issues" type="checkbox"> 仅显示未通过项</label></div>
+<p id="count" class="muted" aria-live="polite"></p><div id="cards"></div>
+<footer>验证集使用预先冻结的版本；本轮结束后保留失败，不按验证反馈追加重写。公开页面不包含真人全文、生成稿或诊断引文。</footer></main>
+<script type="application/json" id="data">__GENERATOR_DATA__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+function el(tag,text,cls){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n;}
+function detail(parent,title,text,cls='prose'){const d=el('details');d.append(el('summary',title),el('div',text||'无正文',cls));parent.append(d);return d;}
+const states={pass:'通过',fail:'未通过',uncertain:'待确认',covered:'已覆盖',partial:'部分覆盖',missing:'缺失',contradicted:'矛盾',validated:'引文与结构已核验',failed:'检查协议失败',skipped_objective_failure:'因客观不达标未检查'};
+function quality(card,item){
+ const q=item.quality;const d=el('details');d.append(el('summary','内容检查与证据'));card.append(d);
+ if(!q.prediction){d.append(el('p',states[q.status]||q.status));if(q.error)d.append(el('p',q.error));if(item.quality_raw)detail(d,'查看未通过协议核验的原始检查响应',item.quality_raw,'muted');return;}
+ const p=q.prediction;
+ for(const [k,name] of [['era','时代'],['perspective','视角'],['coherence','连贯性']])d.append(el('p',`${name}：${states[p[k].status]}。${p[k].reason}`));
+ for(const m of p.materials){const block=el('div',undefined,'reason');block.append(el('strong',`素材 ${m.index+1} · ${states[m.status]}`),el('p',m.reason));for(const e of m.evidence||[]){block.append(el('blockquote',e.quote),el('small',`正文字符位置：${e.occurrences.map(x=>`${x.start}–${x.end}`).join('、')}（从 0 开始）`));}d.append(block);}
+ for(const u of p.unsupported_details)d.append(el('p',`疑似新增关键事实：${u.reason}`),el('blockquote',u.quote));
+}
+function render(){
+ $('cards').replaceChildren();let n=0;
+ const term=$('search').value.trim().toLowerCase();
+ for(const [ridx,run] of data.runs.entries()){
+  if($('phase').value!=='all'&&$('phase').value!==String(ridx))continue;
+  for(const item of run.items){
+   if(term&&!`${item.title} ${item.author} ${item.source_id}`.toLowerCase().includes(term))continue;
+   if($('issues').checked&&item.quality_proxy_qualified)continue;n++;
+   const card=el('section',undefined,'card');card.append(el('p',run.label,'eyebrow'),el('h2',`${item.title} · ${item.author}`));
+   const meta=el('div',undefined,'meta');meta.append(el('span',`篇幅 ${item.initial.character_count} → ${item.final.character_count} / 要求 ${item.length.minimum}–${item.length.maximum}`,'tag'),el('span',item.final.passed?'客观达标':'客观未达标','tag'+(item.final.passed?'':' issue')),el('span',item.quality_proxy_qualified?'内容代理检查通过':'内容代理检查未通过','tag'+(item.quality_proxy_qualified?'':' issue')),el('span',`${item.call_count} 次调用`,'tag'));card.append(meta);
+   const source=el('p',item.source_id+' · ','muted');const a=el('a','查看公开来源');try{const u=new URL(item.url);if(['http:','https:'].includes(u.protocol)){a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';source.append(a);}}catch{}card.append(source);
+   if(data.private){
+    detail(card,'阅读最终 AI 成稿',item.final_text);
+    detail(card,'共同生成要求',JSON.stringify(item.conditions,null,2),'prose');
+    quality(card,item);
+    detail(card,'查看初稿',item.initial_text);
+    detail(card,'查看真人参照（显示出处，非独立盲测）',item.reference);
+   }else{
+    card.append(el('p',`内容检查状态：${states[item.quality_status]||item.quality_status}`));
+    if(item.quality_error)card.append(el('p',item.quality_error,'muted'));
+    if(item.material_statuses)card.append(el('p',item.material_statuses.map(m=>`素材 ${m.index+1}：${states[m.status]}`).join('；')));
+    if(item.unsupported_detail_count)card.append(el('p',`疑似新增关键事实：${item.unsupported_detail_count} 处`));
+   }
+   if(item.edits.length)detail(card,'局部修订记录',item.edits.map(e=>`第 ${e.revision} 次：${e.accepted?'采用':'未采用'}；候选 ${e.candidate_count??'无完整响应'} 字；${e.reason}`).join('\n'),'muted');
+   $('cards').append(card);
+  }
+ }
+ $('count').textContent=`显示 ${n} 条运行记录`;
+}
+$('scope').textContent=data.private?'本地质量查阅 · 显示作者和出处，不是独立盲测。可以对照共同条件、AI 成稿、真人原文及检查意见。':'公开结果摘要 · 全文及原始请求保存在本地，页面仅展示可核验元数据。';
+const items=data.runs.flatMap(r=>r.items),works=new Set(items.map(i=>i.source_id)).size,calls=items.reduce((a,i)=>a+i.call_count,0);
+for(const [n,label] of [[works,'不同作品'],[items.length,'作品运行次数（含复测）'],[calls,'真实模型调用']]){const s=el('div',undefined,'stat');s.append(el('strong',String(n)),el('span',label));$('stats').append(s);}
+$('groups').textContent=data.runs.filter(r=>r.split==='validation').map(r=>`${r.label}，来自 ${r.author_groups} 个作者组。`).join(' ');
+$('phase').append(new Option('全部阶段','all'));
+for(const [i,r] of data.runs.entries()){
+ $('phase').append(new Option(r.label,String(i)));const tr=el('tr'),n=r.items.length;
+ for(const t of [r.label,`${r.items.filter(x=>x.initial.passed).length}/${n}`,`${r.items.filter(x=>x.final.passed).length}/${n}`,`${r.items.filter(x=>x.quality_proxy_qualified).length}/${n}`,r.items.reduce((s,x)=>s+x.call_count,0)])tr.append(el('td',String(t)));$('runs').append(tr);
+ if(r.split==='validation')$('phase').value=String(i);
+}
+for(const id of ['phase','search','issues'])$(id).addEventListener('input',render);render();
+</script></html>

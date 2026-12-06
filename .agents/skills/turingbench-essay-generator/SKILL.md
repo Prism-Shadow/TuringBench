@@ -1,0 +1,33 @@
+---
+name: turingbench-essay-generator
+description: "在 TuringBench 的训练与验证材料上生成散文，用实测字数驱动有上限的局部修订，核对素材与时代并保留可复算记录。用于建立稳定生成基线；不使用考试裁判反馈或真人原文改写。"
+---
+
+# TuringBench 散文生成器
+
+使用会话中已知的 TuringBench checkout；核对 `pyproject.toml` 和 `03_curation/`，从根目录运行。先读 `00_methods/essay-generator.md`，查看已有运行及预算。执行既有授权范围内的开发实验，保留失败与旧版本。
+
+## 生成与修订
+
+- 只用 train / validation 中可试生成的材料。时代、素材和字数范围由数据版本提供，不为了提高通过率改门槛，不读取 test 内容或 D_test 诊断。
+- 先按原条件独立成稿。编辑必须收到明确的待替换原文及分开的前后文，不能仅让模型数段落编号。由程序计算需要的片段字数、执行替换、确认未选文字未变，再决定是否采用。
+- 原稿、所有响应、被拒修订和实际调用数全部记录。程序不截字、不复制填充，也不允许助手手写正文来冒充被测模型输出。停止条件由冻结计划决定。
+- 真人正文单独放在私有 reference 文件，不传给生成或内容检查模型。内容检查只审素材覆盖、时代、视角、连贯性；引文逐字核验，重复引文列出全部匹配位置。它是质量代理，不能算人类偏好或来源判别准确率。
+
+```powershell
+python scripts/essay_corpus.py check --cache outputs/essay-next-001
+python scripts/essay_generator.py prepare outputs/generator-train-NEW --cache outputs/essay-next-001 --split train
+python scripts/essay_generator.py run outputs/generator-train-NEW
+python scripts/verify_essay_generator.py verify outputs/generator-train-NEW
+python scripts/verify_essay_generator.py export outputs/generator-train-NEW validation/generator-train-NEW
+```
+
+每篇最多 5 次请求：初稿 1 次、局部修订至多 3 次、合格后内容检查 1 次。先说明总预算再执行；网络失败不自动重试。修改策略只依据训练证据，验证组使用冻结版本。随后把命令中的 `--split train` 换为 `--split validation`，使用新的输出目录。现有数据是开发集，部分作品曾试跑，不能冒充全新最终测试。
+
+## 核验与交接
+
+核验器重建每次提示词、编辑和质量检查；检查正文、角色、回执及预算。导出器保存公开元数据和代码快照，全文与诊断引文留在忽略目录。旧版本复算可加 `--code-root validation/某运行/code`，该目录必须是本项目记录的代码快照。
+
+用 `python scripts/build_generator_reader.py --runs outputs/某次已完成运行 --output private/generator-reading-NEW.html` 生成全文查阅页，显示来源、共同要求、初稿、末稿与检查意见。它用于质量核对，不是独立盲测；检查协议失败与文章内容缺陷必须分开解释。
+
+报告初稿与末稿的客观达标数、内容代理检查、每个失败原因、作者组与请求数。分开列出训练复测和验证结果，不把同一作品的多次尝试算多篇。只有后续独立盲评证明自然度提升、质量不退化，才讨论拟人度或 RSI 增益。

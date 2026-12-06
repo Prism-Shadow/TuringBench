@@ -38,6 +38,9 @@ DOC_FILES = (
     "validation/essay-discriminator-002/README.md",
     ".agents/skills/turingbench-curation/SKILL.md",
     ".agents/skills/turingbench-essay-discriminator/SKILL.md",
+    ".agents/skills/turingbench-essay-generator/SKILL.md",
+    "00_methods/essay-generator.md",
+    "validation/essay-generator-001/README.md",
 )
 
 
