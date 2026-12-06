@@ -1,5 +1,7 @@
 # 阶段三：人机共同筛选
 
+公开真人作品先用 [10 篇散文试审页](collections/public-001/essay-review/index.html) 核对原作质量和反推任务，下载实际意见交协调者复核。它复用已有作品，使用独立版本快照，不写入下述原创题目审核账本；见 [操作说明](collections/public-001/essay-review/README.md)。
+
 首轮可直接使用 [30 题试审包](pilots/pilot-001/README.md)，其中包含离线查阅页、独立审核表 A/B、评分锚点草案和版本校验导入工具。作者 AI 自查单独保存，不计入正式审核记录。
 
 路径与前两阶段一致：`大领域/问题类型/reviews/` 保存不可覆盖的审核记录，`status.json` 是该类状态汇总。全局 `review_queue.csv` 可用 Excel 打开，`report.json` 为程序输出。

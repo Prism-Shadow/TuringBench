@@ -26,6 +26,7 @@ DOC_FILES = (
     "02_questions/calibration/helpsteer2/README.md",
     "03_curation/pilots/pilot-001/README.md",
     "03_curation/collections/public-001/README.md",
+    "03_curation/collections/public-001/essay-review/README.md",
     "00_methods/human-works-collection.md",
 )
 

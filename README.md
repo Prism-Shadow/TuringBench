@@ -6,9 +6,11 @@
 
 ## 直接查阅
 
+下一步先打开 [10 篇散文试审页](03_curation/collections/public-001/essay-review/index.html)：从《背影》《落花生》《藤野先生》开始，对照原文与提示词，填写保留、修改或排除意见，再下载审阅记录。支持分次填写和导入备份；[操作说明](03_curation/collections/public-001/essay-review/README.md) 写明后续生成、盲测和 RSI 的顺序。这是原有作品的试审表，不新增作品或人工验收数。
+
 新增 [真人作品与生成任务查阅页](03_curation/collections/public-001/index.html)：首批 49 张来源—任务卡，其中 27 条优质作品候选，涵盖知名作家散文、经典小说及专业视觉作品。作者、原作链接、反推提示词、具体核对项和暂缓原因可逐条查看。另含一般真人对照和待补线索，均独立于旧 1200 题计数；尚未完成独立人工验收。范围与使用条件见 [收集说明](03_curation/collections/public-001/README.md)。
 
-首轮质量筛选从 [30 题试审包](03_curation/pilots/pilot-001/README.md) 开始：小说、PPT、主动说话各 10 题，附 [试审网页](03_curation/pilots/pilot-001/index.html)、两份独立 Excel 审核表、来源快照和协调者 AI 自查笔记。当前仍为待人工审核，30 题均包含在 1200 道候选之内。
+原创候选题另有 [30 题试审包](03_curation/pilots/pilot-001/README.md)：小说、PPT、主动说话各 10 题，附 [试审网页](03_curation/pilots/pilot-001/index.html)、两份独立 Excel 审核表、来源快照和协调者 AI 自查笔记。当前仍为待人工审核，30 题均包含在 1200 道候选之内，与本次真人作品试审分开记录。
 
 下载仓库后，用浏览器打开根目录的 [index.html](index.html)。这是单文件离线查阅页，内嵌 24 类领域、1200 道候选题、评分规则、当前审核记录、交付文件清单和必要文档。可以搜索、筛选、逐题阅读并下载原始题目 JSON，不需要启动服务或连接模型。GitHub 的普通文件页面只展示源码；需下载后在浏览器打开。
 

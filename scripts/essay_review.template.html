@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuringBench · 十篇散文试审</title>
+<style>
+:root{--ink:#193940;--muted:#596f74;--paper:#f4f6f5;--line:#cbd9d7;--teal:#176b69;--light:#e5f0eb;--amber:#80531b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}header{padding:20px 3vw;background:#fff;border-bottom:1px solid var(--line)}.top,.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}a{color:var(--teal);text-underline-offset:4px}h1{font-size:27px;letter-spacing:-.5px;margin:18px 0 5px}h2{font-size:22px;margin:0 0 8px}h3{font-size:16px;margin:18px 0 8px}p{margin:8px 0}.intro{max-width:970px;color:var(--muted)}.badge{font-size:12px;background:var(--light);padding:4px 9px}.tools{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin-top:22px}.tools label{font-size:13px}.tools input[type=text]{width:180px}button,.button{cursor:pointer;background:white;border:1px solid var(--line);color:var(--teal);padding:9px 14px;border-radius:3px;font:inherit;display:inline-block;text-decoration:none}.primary{background:var(--teal);color:#fff;border-color:var(--teal)}button:disabled{cursor:default;opacity:.45}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c48636;outline-offset:2px}input,select,textarea{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:3px;padding:8px;max-width:100%}input[type=text],select,textarea{width:100%;display:block;margin-top:4px}input[type=checkbox]{width:17px;height:17px;vertical-align:middle}textarea{min-height:90px;resize:vertical}main{display:grid;grid-template-columns:205px minmax(0,1fr) minmax(330px,410px);gap:24px;padding:26px 3vw;align-items:start}aside{position:sticky;top:16px}#essays{display:grid;gap:7px}.essay{text-align:left;padding:12px 13px;color:var(--ink);display:block;width:100%}.essay[aria-current=true]{border-left:4px solid var(--teal);background:var(--light);padding-left:10px}.essay small{display:block;color:var(--muted);font-size:12px}.essay .row-state{color:var(--teal);float:right;font-size:11px}.panel{padding:25px;background:#fff;border:1px solid var(--line);min-width:0}.reference{font:17px/2 "Noto Serif CJK SC","Songti SC",SimSun,serif;white-space:pre-wrap;overflow-wrap:anywhere;max-height:76vh;overflow:auto;padding:16px 12px 16px 0;border-top:1px solid var(--line);margin-top:20px}.prompt{white-space:pre-wrap;background:#edf3f1;padding:14px;border-left:3px solid var(--teal);font-size:14px}.meta{color:var(--muted);font-size:12px;overflow-wrap:anywhere}.review label{display:block;margin-top:15px;font-size:13px;font-weight:600}.review small{display:block;font-size:12px;color:var(--muted);font-weight:400}.review .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}details{border-top:1px solid var(--line);padding-top:14px;margin-top:20px}summary{cursor:pointer;color:var(--teal)}details ul{padding-left:20px}.guidance{margin:0 3vw 26px;padding:24px;background:#fff;border:1px solid var(--line)}.guidance ol{padding-left:22px}.guidance li{margin:8px 0}#message{min-height:26px;padding-top:8px;font-size:13px;color:var(--amber)}#progress{font-size:13px;display:block;margin-bottom:12px}#row-feedback{font-size:12px;color:var(--amber);min-height:40px;margin:18px 0}#boot-error{margin:20px;padding:20px;background:#f7ead5}footer{padding:18px 3vw;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.hidden{display:none!important}
+@media(max-width:1100px){main{grid-template-columns:170px minmax(0,1fr)}.review{grid-column:2}aside{grid-row:span 2}.reference{max-height:560px}}
+@media(max-width:700px){main{display:block;padding:20px 4vw}.panel{padding:18px;margin-top:18px}aside{position:static}#essays{grid-template-columns:1fr 1fr;max-height:225px;overflow:auto}.essay{font-size:13px;padding:9px}.tools{align-items:start;gap:12px}.tools .attest{width:100%}h1{font-size:25px}.reference{max-height:430px;font-size:16px}.guidance{margin:0 4vw 20px;padding:18px}.review .grid{grid-template-columns:1fr;gap:0}}
+@media print{header .tools,aside,.actions,footer,#message{display:none}main{display:block}.reference{max-height:none;overflow:visible}.panel{break-inside:avoid}.review{page-break-before:always}}
+</style></head><body>
+<header><div class="top"><strong>TuringBench / 真人作品试审</strong><a href="../index.html">返回全部作品</a></div>
+<h1>先审三篇，再看其余七篇</h1><p class="intro">从《背影》《落花生》《藤野先生》开始，各看一位作者。对照原文和提示词，判断这件作品是否值得选、任务是否公平。这是选样审阅，后续还需单独安排隐藏来源的盲测。</p>
+<div class="tools"><label>审核者代号<input id="reviewer" type="text" maxlength="100" placeholder="例如 reviewer-A" autocomplete="off"></label>
+<label class="attest"><input id="attest" type="checkbox"> 这些意见由我本人阅读后填写</label>
+<button class="primary" id="export">下载审阅记录</button><button id="import">导入已有记录</button><input id="import-file" class="hidden" type="file" accept=".json,application/json"></div>
+<div id="message" role="status" aria-live="polite">在本浏览器暂存；离开前请下载记录，换浏览器或清理缓存可能丢失进度。不会自动上传。</div></header>
+<div id="boot-error">正在载入内嵌原文与空白审核表。若一直显示此提示，请重新下载完整页面。</div>
+<main><aside><span id="progress"></span><nav id="essays" aria-label="十篇散文"></nav><p class="meta">10 篇 · 3 位作者<br>公开经典，仅作流程校准。</p></aside>
+<article class="panel"><div class="top"><span class="badge" id="position"></span><span class="meta" id="author"></span></div><h2 id="title"></h2><p class="meta" id="locator"></p><a id="source" target="_blank" rel="noopener noreferrer">核对原作出处 ↗</a><div class="reference" id="reference" tabindex="0" aria-label="真人原文"></div>
+<details><summary>来源、许可和已知限制</summary><p class="meta" id="source-evidence"></p><p class="meta" id="license"></p><ul id="limitations"></ul></details></article>
+<section class="panel review" aria-label="任务与审阅表"><h2>对应的生成任务</h2><div class="prompt" id="prompt"></div><p class="meta">这是研究者反推的任务，不是原作者当时收到的指令。重点检查：不认识名篇的人，拿到这些信息是否也能完成同类作品？</p>
+<div class="grid"><label>来源核验<select id="source-check"><option value="">待填写</option><option value="verified">已核对作者、版本与正文</option><option value="uncertain">仍有不确定项</option></select></label>
+<label>作品质量<select id="quality"><option value="">待填写</option><option value="1">1 · 明显不适用</option><option value="2">2 · 有较大缺陷</option><option value="3">3 · 普通合格</option><option value="4">4 · 值得作为优秀候选</option><option value="5">5 · 有突出的作品级依据</option></select></label></div>
+<label>提示词是否公平<select id="fairness"><option value="">待填写</option><option value="pass">范围、素材和要求基本对应</option><option value="revise">需要改提示词或原文范围</option><option value="uncertain">暂时无法判断</option></select><small>检查长度、视角、素材充分性；是否直接唤起原作记忆，或要求原作本身没有做到的事情。</small></label>
+<label>处理意见<select id="decision"><option value="">待填写</option><option value="keep">保留候选，进入下一步</option><option value="revise">修改后再审</option><option value="exclude">从本轮排除</option></select><small>保留需要：来源已核对、质量 ≥ 4、提示词基本对应。保留不等于正式金标。</small></label>
+<label>具体依据：复制一处原文或提示词<textarea id="quote" maxlength="20000" placeholder="至少四个字，保持原文繁简字；可直接从旁边复制。"></textarea></label>
+<label>你的判断，以及需要怎样修改<textarea id="reason" maxlength="20000" placeholder="例如：哪一段值得作为参照？生成器还缺少什么信息？为何应排除？"></textarea></label>
+<p id="row-feedback" aria-live="polite"></p><div class="actions"><button id="prev">上一篇</button><button id="next" class="primary">下一篇</button></div></section></main>
+<section class="guidance"><h2>交回记录后，怎么继续</h2><ol><li>下载审阅记录并交回；可以先交前 3 篇，无须一次填完。其他审核者从空白页面独立填写，用不同代号。</li><li>根据意见修改任务并复审。保留项先生成一轮 AI 作品，记录模型版本和完整提示词；生成器只拿任务和必要素材。</li><li>统一呈现格式，做重复原文检查，再安排未看过来源映射的审核者盲判。熟悉名篇的人须报告“认出原作”。</li><li>另取来源组隔离的数据校准判别器；冻结判别器后才比较生成器改进。当前 10 篇、3 位作者不能支撑泛化或 RSI 提升结论。</li></ol><a href="README.md">查看完整操作说明</a></section>
+<footer>本页包含真人答案与作者，仅供选样。不要把这个 HTML、pack.json 或审阅记录交给生成器、匿名判别器。独立人审验收仍未完成。</footer>
+<script id="review-data" type="application/json">__ESSAY_REVIEW_DATA__</script>
+<script>
+try {
+const D=JSON.parse(document.getElementById('review-data').textContent), $=id=>document.getElementById(id);
+const storageKey='turingbench-essay-review:'+D.pack_sha256, clone=x=>JSON.parse(JSON.stringify(x));
+const normalize=s=>s.normalize('NFC').replace(/\s+/gu,'');
+const blank=()=>({schema:D.schema,pack_id:D.pack_id,pack_sha256:D.pack_sha256,reviewer_alias:'',human_attestation:false,rows:D.cards.map(c=>({id:c.id,snapshot_sha256:c.snapshot_sha256,source_check:'',quality_score:null,input_fairness:'',decision:'',evidence_quote:'',reason:''}))});
+let state=blank(),current=0;
+const message=s=>$('message').textContent=s;
+const fields={'source-check':'source_check',quality:'quality_score',fairness:'input_fairness',decision:'decision',quote:'evidence_quote',reason:'reason'};
+const row=()=>state.rows.find(r=>r.id===D.cards[current].id);
+const sameKeys=(o,keys)=>o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).sort().join('|')===[...keys].sort().join('|');
+function validate(candidate){
+ if(!sameKeys(candidate,Object.keys(blank())))throw Error('记录字段不完整或包含不支持的字段');
+ for(const k of ['schema','pack_id','pack_sha256'])if(candidate[k]!==D[k])throw Error('这份记录来自其他版本，请保留旧文件并重新核对');
+ if(typeof candidate.reviewer_alias!=='string'||candidate.reviewer_alias.length>100||typeof candidate.human_attestation!=='boolean')throw Error('审核者信息格式有误');
+ if(!Array.isArray(candidate.rows)||candidate.rows.length!==D.cards.length)throw Error('需要十篇完整的记录结构，可保留未填项');
+ const seen=new Set();
+ for(const r of candidate.rows){
+  if(!sameKeys(r,Object.keys(blank().rows[0])))throw Error('单篇记录字段有误');
+  const c=D.cards.find(c=>c.id===r.id);
+  if(!c||seen.has(r.id)||r.snapshot_sha256!==c.snapshot_sha256)throw Error('出现未知、重复或已改版的作品');seen.add(r.id);
+  for(const [k,values] of Object.entries({source_check:['','verified','uncertain'],input_fairness:['','pass','revise','uncertain'],decision:['','keep','revise','exclude']}))if(!values.includes(r[k]))throw Error('存在不支持的选项');
+  if(r.quality_score!==null&&(!Number.isInteger(r.quality_score)||r.quality_score<1||r.quality_score>5))throw Error('质量评分必须为 1—5 的整数');
+  for(const k of ['evidence_quote','reason'])if(typeof r[k]!=='string'||r[k].length>20000)throw Error('说明文字格式有误');
+ }
+ return candidate;
+}
+function issues(r,c){
+ const errors=[];
+ for(const [k,n] of Object.entries({source_check:'来源核验',quality_score:'作品质量',input_fairness:'提示词公平性',decision:'处理意见'}))if(!r[k])errors.push('未填写'+n);
+ const q=normalize(r.evidence_quote);
+ if(q.length<4||![c.reference_text,c.prompt_text].some(t=>normalize(t).includes(q)))errors.push('依据须逐字存在于原文或提示词中，至少四个字');
+ if(r.reason.trim().length<4)errors.push('请填写具体理由');
+ if(r.decision==='keep'&&(r.source_check!=='verified'||r.input_fairness!=='pass'||r.quality_score<4))errors.push('保留需要来源核对、质量至少4分且提示词公平');
+ return errors;
+}
+function persist(){try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{message('浏览器未允许暂存。请下载审阅记录备份，页面关闭后填写内容可能丢失。')}}
+function updateProgress(){
+ const complete=state.rows.filter(r=>issues(r,D.cards.find(c=>c.id===r.id)).length===0).length;
+ $('progress').textContent=`填写完整 ${complete} / ${D.cards.length} · 待协调复核`;
+ document.querySelectorAll('.essay').forEach((b,i)=>{const r=state.rows.find(r=>r.id===D.cards[i].id);b.setAttribute('aria-current',i===current?'true':'false');b.querySelector('.row-state').textContent=issues(r,D.cards[i]).length===0?'已填':r.decision?'待补':''});
+ $('row-feedback').textContent=issues(row(),D.cards[current]).join('；')||'本条已填写完整。离开前请下载记录，仍需协调者复核。';
+}
+function capture(){
+ const r=row();for(const [id,k] of Object.entries(fields))r[k]=id==='quality'?($('quality').value?Number($('quality').value):null):$(id).value;
+ state.reviewer_alias=$('reviewer').value;state.human_attestation=$('attest').checked;persist();updateProgress();
+}
+function show(index){
+ current=index;const c=D.cards[index],r=row();
+ $('position').textContent=`${index+1} / ${D.cards.length}`;$('title').textContent=c.source.title;$('author').textContent=c.source.author;
+ $('locator').textContent=c.reference.locator+' · '+c.source.publication_date;
+ $('reference').textContent=c.reference_text.replace(/\n{3,}/g,'\n\n');$('reference').scrollTop=0;$('prompt').textContent=c.prompt_text;
+ $('source').href=c.source.version_url||c.source.url;$('source-evidence').textContent=c.source.human_evidence;$('license').textContent=c.source.license;
+ $('limitations').replaceChildren(...c.selection.limitations.map(text=>{const li=document.createElement('li');li.textContent=text;return li}));
+ for(const [id,k] of Object.entries(fields))$(id).value=r[k]??'';
+ $('reviewer').value=state.reviewer_alias;$('attest').checked=state.human_attestation;
+ $('prev').disabled=index===0;$('next').disabled=index===D.cards.length-1;updateProgress();
+}
+for(const [i,c] of D.cards.entries()){
+ const b=document.createElement('button');b.className='essay';b.dataset.id=c.id;
+ const status=document.createElement('span');status.className='row-state';b.append(status,document.createTextNode((i+1)+'. '+c.source.title.replace(/^朝花夕拾·/,'')));
+ const author=document.createElement('small');author.textContent=c.source.author;b.append(author);b.onclick=()=>show(i);$('essays').append(b);
+}
+try{const saved=localStorage.getItem(storageKey);if(saved){state=validate(JSON.parse(saved));message('已恢复本浏览器暂存。离开前请下载记录；第二位审核者请使用其他浏览器或无痕窗口。')}}catch{message('无法恢复本浏览器暂存，已显示空白表。可导入你下载过的审阅记录。')}
+for(const id of [...Object.keys(fields),'reviewer','attest'])$(id).addEventListener('input',capture);
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
+$('export').onclick=()=>{
+ capture();validate(state);
+ const blob=new Blob([JSON.stringify(state,null,2)+'\n'],{type:'application/json;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='essay-review-'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ message('已下载审阅记录。可以先交回部分意见；未填写完整或未声明审核身份的内容保留为草稿。');
+};
+$('import').onclick=()=>$('import-file').click();
+$('import-file').onchange=async e=>{
+ try{const file=e.target.files[0];if(!file)return;if(file.size>1000000)throw Error('文件超过 1 MB，请选择原始审阅 JSON');const incoming=validate(JSON.parse((await file.text()).replace(/^\uFEFF/,'')));
+  if(JSON.stringify(state)!==JSON.stringify(blank())&&!confirm('导入会替换本页当前填写内容。请确认已有下载备份。'))return;
+  state=clone(incoming);persist();show(0);message('已导入同版本审阅记录。请继续检查未填项。');
+ }catch(error){message('未导入：'+error.message+'。当前填写内容未改变。')}finally{e.target.value=''}
+};
+$('boot-error').classList.add('hidden');show(0);
+}catch(error){document.getElementById('boot-error').textContent='页面无法载入：'+error.message+'。请重新下载生成后的 index.html。'}
+</script></body></html>
