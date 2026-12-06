@@ -8,7 +8,7 @@
 
 两个真实判别器试运行已执行，实际请求数 18 / 10。生成末稿篇幅合格分别 1/6 与 1/4；可比测试对均为 0，未校准。原始代码与配置冻结，独立核验通过，详情见 [实验交接](validation/essay-discriminator/README.md)。121 项自动化测试通过；旧 public-001 数据与上一轮真人反馈没有改算为新成果。
 
-两个项目 Skill 在 `.agents/skills/`，安装器可复制到用户 Skill 目录。新本地审核页在 `private/essay-curation-002/reviewer-01.html`，为空白人工表单，支持分次审核。下一步优先实际人审、训练组稳定成稿、不同生成家族与新作者测试，尚未启动 PenguinHarness RSI。
+两个项目 Skill 在 `.agents/skills/`，安装器可复制到用户 Skill 目录。新本地审核页在 `private/essay-curation-002/reviewer-01.html`，支持分次审核。后续已收到一位评审对全部 20 篇的整体选样反馈：质量好、此前不熟悉、素材公平；匿名记录存于集合的 `qualitative-reviews/`，原话和范围确认留在私有回执。正式接受与判别盲测数未增加，三篇试题命中仍暂缓。下一步优先训练组稳定成稿、不同生成家族与新作者测试，尚未启动 PenguinHarness RSI。
 
 ## 结构与实际数量
 

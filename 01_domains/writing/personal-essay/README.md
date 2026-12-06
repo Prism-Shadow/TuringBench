@@ -13,6 +13,6 @@
 
 公开真人作品的下一轮采集采用 [散文选样与同题条件 v2](../../../00_methods/essay-sampling-v2.md)：优先知名作者较少被熟记的作品，避开《背影》《落花生》等教材名篇；篇幅按所选真人正文实测，不套用上述原创候选题的 500–800 字范围。每题另列叙述年代、回忆年代、素材与可自由发挥部分。
 
-已整理 [20 篇具名候选与共同要求](../../../03_curation/collections/essay-next-001/index.html)，17 篇可试生成、3 篇暂缓，独立人审 0。[判别器实验](../../../validation/essay-discriminator/README.md) 已执行两轮真实调用，可比测试对仍为 0，尚未达到有效性验收。
+已整理 [20 篇具名候选与共同要求](../../../03_curation/collections/essay-next-001/index.html)，17 篇可试生成、3 篇暂缓；1 位评审已确认全部 20 篇质量好、此前不熟悉、素材公平，这是选样意见，未计作判别器盲评。[判别器实验](../../../validation/essay-discriminator/README.md) 已执行两轮真实调用，可比测试对仍为 0，尚未达到有效性验收。
 
 修改本目录 problem.json 后运行 sync-catalog；总表由目录自动汇总。

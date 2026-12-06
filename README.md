@@ -8,7 +8,7 @@
 
 新增 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、空白人工审核网页、原始回执核验与仅训练组反馈导出。用法见 [本轮交付说明](validation/essay-discriminator/README.md)。
 
-后续散文改按 [选样与同题条件 v2](00_methods/essay-sampling-v2.md)：避开高辨识度教材名篇，明确双方时代背景、正文篇幅及素材要求。[下一批散文候选](03_curation/collections/essay-next-001/index.html) 已补齐 20 篇完整页面正文及时代、篇幅、素材，17 篇可试生成，3 篇试题命中暂缓，独立人审 0。已完成两轮 [散文判别器真实试运行](validation/essay-discriminator/index.html)，请求数为 18 / 10；可比测试对均为 0，判别器尚未校准。
+后续散文改按 [选样与同题条件 v2](00_methods/essay-sampling-v2.md)：避开高辨识度教材名篇，明确双方时代背景、正文篇幅及素材要求。[下一批散文候选](03_curation/collections/essay-next-001/index.html) 已补齐 20 篇完整页面正文及时代、篇幅、素材，17 篇可试生成，3 篇试题命中暂缓；已收到 1 位评审覆盖全部 20 篇的整体反馈：质量好、此前不熟悉、素材公平。正式接受数仍为 0。已完成两轮 [散文判别器真实试运行](validation/essay-discriminator/index.html)，请求数为 18 / 10；可比测试对均为 0，判别器尚未校准。
 
 看完已有 AI 成稿后，可按 [两组散文独立盲测试审说明](03_curation/pilots/blind-essay-001/README.md) 生成三份匿名评审包，各交一位未见来源对照的审核者。表格将质量、自然程度、来源判断与原作识别分开记录；汇总不会把弃答或认出名篇当成模型通过。只有两组材料，属于流程试审。实际分发包、答案映射和回收意见位于忽略目录，不随仓库公开。
 

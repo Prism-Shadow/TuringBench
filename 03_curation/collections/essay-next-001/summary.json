@@ -6,5 +6,9 @@
   "formal_benchmark_tasks": 0,
   "public_full_texts": 0,
   "local_snapshot_recheck": "run check --cache outputs/essay-next-001",
-  "part_of_public_001": false
+  "part_of_public_001": false,
+  "human_qualitative_reviewers": 1,
+  "human_qualitative_reviewed_works": 20,
+  "human_blind_calibration_reviews": 0,
+  "qualitative_scope": "unblinded source selection; no numeric scores, independent consensus or classifier validation"
 }

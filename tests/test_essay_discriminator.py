@@ -141,6 +141,32 @@ def test_human_review_intake_does_not_promote_or_invent_identity(tmp_path,monkey
     assert not result['identity_and_independence_verified']
 
 
+def test_scoped_chat_feedback_preserves_categories_and_deduplicates_people(tmp_path):
+    from turingbench.essay_data import COLLECTION
+    from turingbench.essay_review_intake import qualitative_feedback
+    records=[{'id':k,'generator_input_sha256':k+'-input','presentation_sha256':k+'-body'} for k in ('one','two')]
+    assert qualitative_feedback(tmp_path,records)['summary']['human_qualitative_reviewed_works']==0
+    folder=tmp_path/COLLECTION/'qualitative-reviews'
+    feedback={'schema':'essay-qualitative-feedback/1','review_id':'fixture-1','reviewer_alias':'same-person',
+              'received_date':'2026-12-06','corpus_sha256':digest(records),'source_ids':['one','two'],
+              'review_method':'unblinded_source_selection_chat','scope_confirmation':'explicit_source_ids_confirmed_by_reviewer',
+              'findings':{'quality_label':'good','prior_familiarity':'unfamiliar','materials_fair':True},'private_receipt_sha256':'a'*64}
+    write(folder/'one.json',feedback)
+    # A repeated submission from one reader is not a second independent reader.
+    write(folder/'two.json',dict(feedback,review_id='fixture-2',source_ids=['one']))
+    summary=qualitative_feedback(tmp_path,records)
+    assert summary['summary']['human_qualitative_reviewers']==1
+    assert summary['summary']['human_qualitative_reviewed_works']==2
+    assert summary['summary']['human_blind_calibration_reviews']==0
+    assert 'quality' not in summary['by_source']['one'][0]  # No invented numeric score.
+    bad=copy.deepcopy(feedback);bad['scope_confirmation']='inferred_all'
+    write(folder/'one.json',bad)
+    with pytest.raises(Invalid,match='explicitly confirm'):qualitative_feedback(tmp_path,records)
+    bad=copy.deepcopy(feedback);bad['corpus_sha256']='old-version'
+    write(folder/'one.json',bad)
+    with pytest.raises(Invalid,match='different corpus'):qualitative_feedback(tmp_path,records)
+
+
 def test_forced_accuracy_does_not_hide_unusable_abstention_coverage():
     rows=[row('human',.4,'g1'),row('ai',.6,'g1'),row('human',.4,'g2'),row('ai',.6,'g2')]
     result=d.summarize(rows,dict(d.POLICY,minimum_per_class=1,minimum_author_groups=2))
