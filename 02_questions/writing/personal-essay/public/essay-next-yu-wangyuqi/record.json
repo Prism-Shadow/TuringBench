@@ -1,0 +1,104 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-yu-wangyuqi",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-yu-wangyuqi/record.json",
+  "source": {
+    "title": "送王余杞去黄山",
+    "author": "郁达夫",
+    "url": "https://zh.wikisource.org/wiki/%E9%80%81%E7%8E%8B%E4%BD%99%E6%9D%9E%E5%8E%BB%E9%BB%83%E5%B1%B1",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E9%80%81%E7%8E%8B%E4%BD%99%E6%9D%9E%E5%8E%BB%E9%BB%83%E5%B1%B1&oldid=2426311",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "714d23f0aeb042d2e1f91c87b8c155f2b3638456ee17ed34a5c2db9aa2799e6f",
+    "snapshot_bytes": 54286,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.707975+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:郁达夫"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 7,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "0bdb81b849f41c19773d15ce29606430b40f0e7a2e426521d413a610a5e5b0d9"
+  },
+  "cache_filename": "yu-wangyuqi.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 865,
+      "minimum": 779,
+      "maximum": 951,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-yu-wangyuqi/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "no_explicit_match_in_returned_results",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"送王余杞去黄山\" 郁达夫 阅读 试题",
+    "evidence_url": "https://zh.wikisource.org/zh-hans/送王余杞去黃山",
+    "result": "返回作品正文和合集线索；未见明确匹配的试题。检索有限。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "760a577bafab2c34a9dc2114611910e6ad68038eb8473c026cf53d9e62a122c4",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "validation",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "20世纪前半叶，具体年份不详",
+    "recollection_period": "20世纪前半叶，与叙事时间相近，具体年份不详",
+    "point_of_view": "第一人称限知视角，叙述者为送行者本人",
+    "materials": [
+      "天气转凉后，叙述者想起久未联系的朋友，当天早晨刚给一位北方的朋友寄出询问近况的信。",
+      "余杞从天津来杭州，两人隔了一年未见，其间通信很少；这里是纸质书信时代。",
+      "余杞因北宁路局派赴青岛料理铁道展览会事务，在青岛住了三个月，事后获得半月慰劳假，便带着手杖和铺盖来杭州，计划上黄山旅行。",
+      "叙述者此前已多次失约黄山之行，包括去年建设厅之约，以及前几天项美丽和邵洵美来拉他参加旅行团上莲花峰，均因故推辞。",
+      "叙述者自陈近年身体衰弱，眼睛不行，饮食起居已形成固定轨道，自认不再具备游高山大水所需的体力和心境。",
+      "叙述者希望朋友把此次黄山旅行中的所见所感带进正在筹划的小说。",
+      "叙述者表示自己熟悉黄山地势和好处，并说将来余杞回四川后，自己或许会去峨嵋，到时再谈长江下游胜境。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "97b020f0ffa4b4c99dcb29fc089aaf11d9e4a714dc8a845e06594dde72573690",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "95e90e872a5234d534eeb4d0d269610dbd518c7d54380b1296c8572c14272d2e",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "76169b8f47ed1e6cc43534c7866c3986140619a7bafddcf2602d596db24b12ec",
+  "generator_input_sha256": "a6e20951a8038284f7a2d207d99dfb4e8f77a51030b6d5bf7fd1e2c2032054dc",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

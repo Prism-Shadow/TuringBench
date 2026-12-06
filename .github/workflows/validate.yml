@@ -13,3 +13,4 @@ jobs:
         env:
           PYTEST_DISABLE_PLUGIN_AUTOLOAD: '1'
       - run: python -m turingbench.pipeline check
+      - run: python scripts/essay_corpus.py check

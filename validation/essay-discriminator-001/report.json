@@ -1,0 +1,390 @@
+{
+  "splits": {
+    "train": {
+      "planned": 2,
+      "planned_human": 1,
+      "planned_ai": 1,
+      "prediction_failures": 0,
+      "recognized": 0,
+      "abstentions": 1,
+      "usable": 2,
+      "coverage": 1.0,
+      "decided": 1,
+      "decided_coverage": 0.5,
+      "confusion": {
+        "human_as_human": 0,
+        "human_as_ai": 0,
+        "ai_as_human": 1,
+        "ai_as_ai": 0
+      },
+      "forced_balanced_accuracy": 0.0,
+      "forced_recall": {
+        "human": 0.0,
+        "ai": 0.0
+      },
+      "forced_denominators": {
+        "human": 1,
+        "ai": 1
+      },
+      "decided_accuracy": 0.0,
+      "ai_fooling_rate_all_planned": 1.0,
+      "human_fpr_all_planned": 0.0,
+      "human_fpr_decided": null,
+      "quality_proxy_qualified_ai": 1,
+      "quality_proxy_valid_fooling_rate_all_planned": 1.0,
+      "brier": 0.36639999999999995,
+      "quality_type": "model_proxy_not_human_validation",
+      "author_groups": 1,
+      "balanced_accuracy_ci95_author_bootstrap": null,
+      "length_and_completion_matched": {
+        "planned": 2,
+        "planned_human": 1,
+        "planned_ai": 1,
+        "prediction_failures": 0,
+        "recognized": 0,
+        "abstentions": 1,
+        "usable": 2,
+        "coverage": 1.0,
+        "decided": 1,
+        "decided_coverage": 0.5,
+        "confusion": {
+          "human_as_human": 0,
+          "human_as_ai": 0,
+          "ai_as_human": 1,
+          "ai_as_ai": 0
+        },
+        "forced_balanced_accuracy": 0.0,
+        "forced_recall": {
+          "human": 0.0,
+          "ai": 0.0
+        },
+        "forced_denominators": {
+          "human": 1,
+          "ai": 1
+        },
+        "decided_accuracy": 0.0,
+        "ai_fooling_rate_all_planned": 1.0,
+        "human_fpr_all_planned": 0.0,
+        "human_fpr_decided": null,
+        "quality_proxy_qualified_ai": 1,
+        "quality_proxy_valid_fooling_rate_all_planned": 1.0,
+        "brier": 0.36639999999999995,
+        "quality_type": "model_proxy_not_human_validation",
+        "author_groups": 1,
+        "balanced_accuracy_ci95_author_bootstrap": null
+      },
+      "by_era": {
+        "contemporary": {
+          "planned": 2,
+          "planned_human": 1,
+          "planned_ai": 1,
+          "prediction_failures": 0,
+          "recognized": 0,
+          "abstentions": 1,
+          "usable": 2,
+          "coverage": 1.0,
+          "decided": 1,
+          "decided_coverage": 0.5,
+          "confusion": {
+            "human_as_human": 0,
+            "human_as_ai": 0,
+            "ai_as_human": 1,
+            "ai_as_ai": 0
+          },
+          "forced_balanced_accuracy": 0.0,
+          "forced_recall": {
+            "human": 0.0,
+            "ai": 0.0
+          },
+          "forced_denominators": {
+            "human": 1,
+            "ai": 1
+          },
+          "decided_accuracy": 0.0,
+          "ai_fooling_rate_all_planned": 1.0,
+          "human_fpr_all_planned": 0.0,
+          "human_fpr_decided": null,
+          "quality_proxy_qualified_ai": 1,
+          "quality_proxy_valid_fooling_rate_all_planned": 1.0,
+          "brier": 0.36639999999999995,
+          "quality_type": "model_proxy_not_human_validation"
+        }
+      }
+    },
+    "validation": {
+      "planned": 6,
+      "planned_human": 3,
+      "planned_ai": 3,
+      "prediction_failures": 0,
+      "recognized": 2,
+      "abstentions": 1,
+      "usable": 4,
+      "coverage": 0.6666666666666666,
+      "decided": 3,
+      "decided_coverage": 0.5,
+      "confusion": {
+        "human_as_human": 0,
+        "human_as_ai": 1,
+        "ai_as_human": 0,
+        "ai_as_ai": 2
+      },
+      "forced_balanced_accuracy": 0.5,
+      "forced_recall": {
+        "human": 0.0,
+        "ai": 1.0
+      },
+      "forced_denominators": {
+        "human": 1,
+        "ai": 3
+      },
+      "decided_accuracy": 0.6666666666666666,
+      "ai_fooling_rate_all_planned": 0.0,
+      "human_fpr_all_planned": 0.3333333333333333,
+      "human_fpr_decided": 1.0,
+      "quality_proxy_qualified_ai": 0,
+      "quality_proxy_valid_fooling_rate_all_planned": 0.0,
+      "brier": 0.2264,
+      "quality_type": "model_proxy_not_human_validation",
+      "author_groups": 2,
+      "balanced_accuracy_ci95_author_bootstrap": null,
+      "length_and_completion_matched": {
+        "planned": 0,
+        "planned_human": 0,
+        "planned_ai": 0,
+        "prediction_failures": 0,
+        "recognized": 0,
+        "abstentions": 0,
+        "usable": 0,
+        "coverage": null,
+        "decided": 0,
+        "decided_coverage": null,
+        "confusion": {
+          "human_as_human": 0,
+          "human_as_ai": 0,
+          "ai_as_human": 0,
+          "ai_as_ai": 0
+        },
+        "forced_balanced_accuracy": null,
+        "forced_recall": {
+          "human": null,
+          "ai": null
+        },
+        "forced_denominators": {
+          "human": 0,
+          "ai": 0
+        },
+        "decided_accuracy": null,
+        "ai_fooling_rate_all_planned": null,
+        "human_fpr_all_planned": null,
+        "human_fpr_decided": null,
+        "quality_proxy_qualified_ai": 0,
+        "quality_proxy_valid_fooling_rate_all_planned": null,
+        "brier": null,
+        "quality_type": "model_proxy_not_human_validation",
+        "author_groups": 0,
+        "balanced_accuracy_ci95_author_bootstrap": null
+      },
+      "by_era": {
+        "contemporary": {
+          "planned": 2,
+          "planned_human": 1,
+          "planned_ai": 1,
+          "prediction_failures": 0,
+          "recognized": 0,
+          "abstentions": 0,
+          "usable": 2,
+          "coverage": 1.0,
+          "decided": 2,
+          "decided_coverage": 1.0,
+          "confusion": {
+            "human_as_human": 0,
+            "human_as_ai": 1,
+            "ai_as_human": 0,
+            "ai_as_ai": 1
+          },
+          "forced_balanced_accuracy": 0.5,
+          "forced_recall": {
+            "human": 0.0,
+            "ai": 1.0
+          },
+          "forced_denominators": {
+            "human": 1,
+            "ai": 1
+          },
+          "decided_accuracy": 0.5,
+          "ai_fooling_rate_all_planned": 0.0,
+          "human_fpr_all_planned": 1.0,
+          "human_fpr_decided": 1.0,
+          "quality_proxy_qualified_ai": 0,
+          "quality_proxy_valid_fooling_rate_all_planned": 0.0,
+          "brier": 0.2984,
+          "quality_type": "model_proxy_not_human_validation"
+        },
+        "historical": {
+          "planned": 4,
+          "planned_human": 2,
+          "planned_ai": 2,
+          "prediction_failures": 0,
+          "recognized": 2,
+          "abstentions": 1,
+          "usable": 2,
+          "coverage": 0.5,
+          "decided": 1,
+          "decided_coverage": 0.25,
+          "confusion": {
+            "human_as_human": 0,
+            "human_as_ai": 0,
+            "ai_as_human": 0,
+            "ai_as_ai": 1
+          },
+          "forced_balanced_accuracy": null,
+          "forced_recall": {
+            "human": null,
+            "ai": 1.0
+          },
+          "forced_denominators": {
+            "human": 0,
+            "ai": 2
+          },
+          "decided_accuracy": 1.0,
+          "ai_fooling_rate_all_planned": 0.0,
+          "human_fpr_all_planned": 0.0,
+          "human_fpr_decided": null,
+          "quality_proxy_qualified_ai": 0,
+          "quality_proxy_valid_fooling_rate_all_planned": 0.0,
+          "brier": 0.1544,
+          "quality_type": "model_proxy_not_human_validation"
+        }
+      }
+    },
+    "test": {
+      "planned": 4,
+      "planned_human": 2,
+      "planned_ai": 2,
+      "prediction_failures": 2,
+      "recognized": 0,
+      "abstentions": 1,
+      "usable": 2,
+      "coverage": 0.5,
+      "decided": 1,
+      "decided_coverage": 0.25,
+      "confusion": {
+        "human_as_human": 1,
+        "human_as_ai": 0,
+        "ai_as_human": 0,
+        "ai_as_ai": 0
+      },
+      "forced_balanced_accuracy": 1.0,
+      "forced_recall": {
+        "human": 1.0,
+        "ai": 1.0
+      },
+      "forced_denominators": {
+        "human": 1,
+        "ai": 1
+      },
+      "decided_accuracy": 1.0,
+      "ai_fooling_rate_all_planned": 0.0,
+      "human_fpr_all_planned": 0.0,
+      "human_fpr_decided": 0.0,
+      "quality_proxy_qualified_ai": 0,
+      "quality_proxy_valid_fooling_rate_all_planned": 0.0,
+      "brier": 0.1664,
+      "quality_type": "model_proxy_not_human_validation",
+      "author_groups": 2,
+      "balanced_accuracy_ci95_author_bootstrap": null,
+      "length_and_completion_matched": {
+        "planned": 0,
+        "planned_human": 0,
+        "planned_ai": 0,
+        "prediction_failures": 0,
+        "recognized": 0,
+        "abstentions": 0,
+        "usable": 0,
+        "coverage": null,
+        "decided": 0,
+        "decided_coverage": null,
+        "confusion": {
+          "human_as_human": 0,
+          "human_as_ai": 0,
+          "ai_as_human": 0,
+          "ai_as_ai": 0
+        },
+        "forced_balanced_accuracy": null,
+        "forced_recall": {
+          "human": null,
+          "ai": null
+        },
+        "forced_denominators": {
+          "human": 0,
+          "ai": 0
+        },
+        "decided_accuracy": null,
+        "ai_fooling_rate_all_planned": null,
+        "human_fpr_all_planned": null,
+        "human_fpr_decided": null,
+        "quality_proxy_qualified_ai": 0,
+        "quality_proxy_valid_fooling_rate_all_planned": null,
+        "brier": null,
+        "quality_type": "model_proxy_not_human_validation",
+        "author_groups": 0,
+        "balanced_accuracy_ci95_author_bootstrap": null
+      },
+      "by_era": {
+        "contemporary": {
+          "planned": 4,
+          "planned_human": 2,
+          "planned_ai": 2,
+          "prediction_failures": 2,
+          "recognized": 0,
+          "abstentions": 1,
+          "usable": 2,
+          "coverage": 0.5,
+          "decided": 1,
+          "decided_coverage": 0.25,
+          "confusion": {
+            "human_as_human": 1,
+            "human_as_ai": 0,
+            "ai_as_human": 0,
+            "ai_as_ai": 0
+          },
+          "forced_balanced_accuracy": 1.0,
+          "forced_recall": {
+            "human": 1.0,
+            "ai": 1.0
+          },
+          "forced_denominators": {
+            "human": 1,
+            "ai": 1
+          },
+          "decided_accuracy": 1.0,
+          "ai_fooling_rate_all_planned": 0.0,
+          "human_fpr_all_planned": 0.0,
+          "human_fpr_decided": 0.0,
+          "quality_proxy_qualified_ai": 0,
+          "quality_proxy_valid_fooling_rate_all_planned": 0.0,
+          "brier": 0.1664,
+          "quality_type": "model_proxy_not_human_validation"
+        }
+      }
+    }
+  },
+  "calibrated": false,
+  "gates": {
+    "class_counts": false,
+    "author_groups": false,
+    "accuracy_lower_bound": false,
+    "coverage": false,
+    "decided_coverage": false,
+    "human_fpr": false,
+    "unseen_generator_family": false,
+    "independent_human_alignment": false
+  },
+  "interpretation": "Workflow/pilot validation only; no certified discriminator, human Turing score, Elo, or RSI improvement.",
+  "ci_method": "1000 author-group bootstrap resamples, fixed seed 96; tiny group counts yield unstable intervals.",
+  "external_gates": "This runner cannot self-certify model-family independence or human review.",
+  "reporter_sha256": "0cd51323aa32e7952871120411889f4b37470adc29e0191fba3298d4d817a69e",
+  "report_revision": "2: frozen policy, matched-pair metrics and decided-coverage gate; original receipts unchanged",
+  "plan_sha256": "d66e7208cb37350dc7238da2d35dcbc59dccf52de89726d3036fee224eab78a5",
+  "sources_public_training_exposure": "unknown; source recognition reported separately"
+}

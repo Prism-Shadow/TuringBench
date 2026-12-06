@@ -5,5 +5,8 @@
 - `domain-discovery.md`：生成阶段一问题定义的提示词。
 - `question-authoring.md`：候选题的编写与迁移要求。
 - `curation.md`：人机审核约定。实际 AI 预审消息由 `src/turingbench/pipeline.py:ai_review` 构造，原始调用回执保存在 validation。
+- [essay-sampling-v2.md](essay-sampling-v2.md)：后续散文避开高辨识度名篇，统一双方的时代背景、篇幅口径及素材要求。
+- [essay-discriminator.md](essay-discriminator.md)：匿名输入、冻结 D_train / D_test、逐字证据核验、分母与校准门槛。
+- [散文采集与审核 Skill](../.agents/skills/turingbench-curation/SKILL.md)、[散文判别器 Skill](../.agents/skills/turingbench-essay-discriminator/SKILL.md)：可执行命令、审核交接与实验边界。
 
 聊天记录只用于理解研究范围，没有作为公开题目或真人基准导入。对具体模型的个人观察、私有数据提议和聊天中报告的分数都没有当作已复现实验。

@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-yu-hongxuefan",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-yu-hongxuefan/record.json",
+  "source": {
+    "title": "追怀洪雪帆先生",
+    "author": "郁达夫",
+    "url": "https://zh.wikisource.org/wiki/%E8%BF%BD%E6%87%B7%E6%B4%AA%E9%9B%AA%E5%B8%86%E5%85%88%E7%94%9F",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E8%BF%BD%E6%87%B7%E6%B4%AA%E9%9B%AA%E5%B8%86%E5%85%88%E7%94%9F&oldid=2370227",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "5be1d8262774ba8770c5e5254f272d6873074717cfa09a9a0f94e646276310e6",
+    "snapshot_bytes": 58964,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.691738+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:郁达夫"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 15,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "5e1ee747e8d47aefe994ee0a9a34a280bff202b5037c631ba76ee82d4db199fd"
+  },
+  "cache_filename": "yu-hongxuefan.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 2219,
+      "minimum": 1998,
+      "maximum": 2440,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-yu-hongxuefan/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"追怀洪雪帆先生\" 郁达夫 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "3e380887b503cdba9b9045d62dac6787f47567352aa23feff4c2115d383cce91",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "validation",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "约1920年代至1930年代中期，具体年份不详",
+    "recollection_period": "约1930年代中期，具体年份不详",
+    "point_of_view": "第一人称限知视角",
+    "materials": [
+      "叙述者在长江轮船上因同船关系结识洪雪帆，同船者还有与洪雪帆自幼同乡的李孤帆，李孤帆为叙述者负担了船票费用。",
+      "船上三日三夜，众人喝酒打牌、夜谈至凌晨，饮食由宁波同乡买办特别置办，上岸时彼此依依不舍。",
+      "叙述者曾在船上对众人未来作过猜测，认为洪雪帆寿命最长，但此预言十数年间即被事实推翻。",
+      "洪雪帆原经营长江沿线煤炭业，后于民国十八、九年之交送数百块钱给叙述者，表示要转入出版事业，次年现代书局在上海四马路开业。",
+      "现代书局创办后，洪雪帆常与叙述者商量出杂志、出新书，经叙述者介绍不少作家作品，书局一二年内根基打定。",
+      "洪雪帆去广东开设支店数月，因事务繁杂与水土不服，身体瘦削一半；回上海后又因合伙者纠葛拖累约一年。",
+      "叙述者迁居杭州后与洪雪帆见面减少，去年夏天去青岛前在现代书局见洪雪帆，发现他瘦去十分之七，声气幽缓，吃饭只喝几瓢汤。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "b7825724711a665d7dcfb0289646b8540fedf8b21a417d249e66f1eec4f2acfe",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "55188672df8f1d574c42e08de1c6cb40a9f70d1a0b8be237632a80f58539a1ec",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "768e2b10660ac6f81fe442ce10a165ba970e17e7790c1b740150097f84492aac",
+  "generator_input_sha256": "865239925966083fb2791b308df025e7e66114acce86d122d3669ba001d0bbb8",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

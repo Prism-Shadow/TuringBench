@@ -1,0 +1,102 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-hangchuan",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-hangchuan/record.json",
+  "source": {
+    "title": "航船中的文明",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E8%88%AA%E8%88%B9%E4%B8%AD%E7%9A%84%E6%96%87%E6%98%8E",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E8%88%AA%E8%88%B9%E4%B8%AD%E7%9A%84%E6%96%87%E6%98%8E&oldid=2551015",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1924年5月3日",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "cee2c99daf8a07981a3e7844d416951c4684027324f3edd64eef4bb0d5becc17",
+    "snapshot_bytes": 56451,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.541714+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 7,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "10eb60cae71e595d1c16848bdce4236425f93ab0ef39f9d978556e42ce3c6530"
+  },
+  "cache_filename": "zhu-hangchuan.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1273,
+      "minimum": 1146,
+      "maximum": 1400,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-hangchuan/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"航船中的文明\" 朱自清 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "3e70aa6fda43366055103b36743a85342bdcf8bef881862cf06d99096b022e25",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1924年或稍早（文中未明确年份，仅知为作者自述的某次夜航经历）",
+    "recollection_period": "1924年前后（写作时间1924年5月3日，回忆内容为近期或稍早的夜航经历）",
+    "point_of_view": "第一人称限知视角（叙述者亲历夜航，因近视、暮色及男女分坐而无法看清女性乘客面容）",
+    "materials": [
+      "叙述者从绍兴府桥乘夜航船前往西兴渡口，于下午六时左右登船，不顾亲戚劝阻，意在体验旧式航船生活。",
+      "船上乘客多为小商人，另有两名军弁，叙述者自认勉强可充读书人，感叹士大夫皆改乘汽油船。",
+      "一名女性乘客因前面拥挤要求坐到后面，被船家以男女分坐规矩拦阻，她当众说出“男人女人都是人”。",
+      "船家以铁制秤钩、秤锤、铁锚作比，回应“男人女人都是人”之说，众乘客不再议论，女人坐回原处。",
+      "另一名带男伴的女性乘客上船，用绍兴口音的杭州话自称与男伴“一堆生”，要求同坐。",
+      "船家命令二人分开，男伴未作声，女乘客争辩无果后服从，随后若无其事地与他人攀谈。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "a4381054ad13cd4bdf4215d8e1bf1861dc5a1a0e1a7e6c4d93025cb3aee1a5f5",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "4d7875a0c0c53693d0b4bd1d451e7b5168519fe5fdd27a3becf9a5a5f4afeb2c",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "7cb50d773dae324c21605f1343bee417411d24599ffa1c371644dc8fc0bc7d7f",
+  "generator_input_sha256": "20b4c3def0360109bffb18d3898b67da54e154ee5552ac79ed2d1d9e690a68ea",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

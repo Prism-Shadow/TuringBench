@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-yu-xuye",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-yu-xuye/record.json",
+  "source": {
+    "title": "雪夜",
+    "author": "郁达夫",
+    "url": "https://zh.wikisource.org/wiki/%E9%9B%AA%E5%A4%9C_%28%E9%83%81%E9%81%94%E5%A4%AB%29",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E9%9B%AA%E5%A4%9C_(%E9%83%81%E9%81%94%E5%A4%AB)&oldid=2367991",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "db0e212e93eb45b70e8e672dff5be310ab0572b4eef50c8ab9131577cfb5b30a",
+    "snapshot_bytes": 59764,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.724508+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:郁达夫"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 1,
+    "paragraph_stop_exclusive": 14,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "345166d5af7ec68ae3c7673ecbcda7f5dcd607ddf68e33a49be62b4533108650"
+  },
+  "cache_filename": "yu-xuye.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 2682,
+      "minimum": 2414,
+      "maximum": 2950,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-yu-xuye/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"雪夜\" 郁达夫 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "2ac586f6850846d11b13544502cb310af80d79c577cd27da3bf0b1ecb051fb6a",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "validation",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "约1915年（民国四年）秋至同年冬，含此前数年留学东京的回顾",
+    "recollection_period": "20世纪前半叶，具体年份不详",
+    "point_of_view": "第一人称回顾性叙述",
+    "materials": [
+      "叙述者留学日本期间，感到日本明治维新后国势强盛，而中国留学生因祖国落后常受轻视，由此产生强烈的国家观念刺激。",
+      "在东京生活时，叙述者常因男女两性吸引与国际地位低下的屈辱交织而内心痛苦，认为弱国国民在两性关系中最易感到不平等。",
+      "叙述者提到东京上流社会与知识界盛行两性解放风气，各种刺激性读物和话题很多，使他这个异乡青年受到强烈冲击。",
+      "叙述者常去东京小石川植物园和武藏野井之头公园闲走，遇到良家少女时虽能短暂谈笑游乐，但对方一听“支那”便态度改变，使他陷入绝望。",
+      "民国四年秋，叙述者离开东京前往名古屋入第八高等学校，感到悲凉与咒诅，不愿再见东京。",
+      "在名古屋乡间，因寒假考后连下大雪，叙述者独自乘火车去东京，途中喝酒后于夜半小驿下车，叫人力车直奔妓楼。",
+      "叙述者在妓楼选定一名妓女，当夜饮酒狂歌并失去童贞；次日中午醒来见窗外雪晴、枕边散落樱纸，流泪悔恨，后乘车离开时产生自弃与复杂念头。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "d48275e29c1bf7fe89dedb9f75f7242c3bc67bf72d5b0b46723aa76b33101300",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "55949b32ca8ec4582754e2206e731f4cd8d8770e02c8088412978de230ea0718",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "c62f45bf81f46ac5c38884ea1fa06078d08097d6f44dda502f3a9e2d1fd2d105",
+  "generator_input_sha256": "2150e930daed9a8785c13e8ca96ceb2c901237d8ce5e04995810ba9ca3493d6c",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

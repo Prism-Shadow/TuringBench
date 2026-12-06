@@ -6,3 +6,5 @@
 # Evidence hashes bind the original bytes, including newlines.
 validation/model-smoke/** -text -whitespace
 validation/pipeline-ai-review-fiction-001/** -text -whitespace
+validation/essay-discriminator-*/runner_at_freeze.py -text -whitespace
+02_questions/writing/personal-essay/public/essay-next-*/record.json -text -whitespace

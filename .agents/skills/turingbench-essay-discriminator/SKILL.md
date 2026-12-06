@@ -1,0 +1,43 @@
+---
+name: turingbench-essay-discriminator
+description: "运行 TuringBench 散文来源判别器：按作者隔离数据，冻结 D_train 与 D_test，调用现有模型，逐字校验破绽证据，报告准确率、骗过率、真人误判与校准门槛。用于建立裁判、验证实验或导出 RSI 训练反馈。"
+---
+
+# TuringBench 散文判别器
+
+定位含 `pyproject.toml` 与 `03_curation/` 的仓库，从根目录运行。先读 `00_methods/essay-discriminator.md`。当前实现为候选判别器，不因脚本运行成功就宣称分类有效。
+
+## 冻结前
+
+1. 运行 `python scripts/essay_corpus.py check --cache outputs/essay-next-001`。按来源作者分离 train / validation / test；同作变体跟随作者。核对双方时代、篇幅与素材，排除来源不明或明显可识别名篇。
+2. 只检查显式配置的模型协议、host 和 model，不读取或输出 API 密钥。`Provider.from_env()` 支持环境变量的 Anthropic 或 OpenAI 兼容服务；缺失时先完成数据检查与离线测试，再请求缺失配置。不同 alias 不等于不同模型家族。
+3. 在结果揭盲前选定样本、预算和阈值。`prepare` 同时生成不可覆盖的 `plan.json`、`D_train.json`、`D_test.json`，绑定任务、源文本、参数与代码哈希。输出含私有标签，只放 `outputs/` / `private/`。
+
+```powershell
+python scripts/essay_discriminator.py prepare outputs/essay-d-run-NEW --cache outputs/essay-next-001 --ids essay-next-gongchen-qiaobian essay-next-niaoqi-hewan essay-next-yu-liukaiqu essay-next-yu-wangyuqi essay-next-chuxia-tianye essay-next-boru-chanyi
+python scripts/essay_discriminator.py run outputs/essay-d-run-NEW
+python scripts/essay_discriminator.py report outputs/essay-d-run-NEW
+python scripts/verify_essay_run.py outputs/essay-d-run-NEW
+python scripts/export_essay_audit.py outputs/essay-d-run-NEW validation/essay-d-run-NEW
+python scripts/essay_discriminator.py feedback outputs/essay-d-run-NEW outputs/essay-train-feedback-NEW.json
+```
+
+此例上限 18 次请求（6 次生成、12 次来源判断），不自动重试。先说明预算；已有用户授权则执行。中断或失败保留原目录，不能覆盖成功前的失败，也不能补跑到得分满意。
+
+## 运行与核验
+
+- 生成器只接收匿名共同条件。判别器仅接收单篇正文和同一条件，无作者、标签、来源网址或配对关系，也没有浏览及执行工具。
+- 按相同规则规范两类正文；保留原文和原始响应。诊断短引文必须在正文中逐字且唯一，定位以 Python 字符索引计。截断、无效 JSON、伪造引文算失败，不能算骗过。
+- 认出作品单列；拒判单列。检查强制 balanced accuracy、已决准确率、AI 骗过率、真人误判率、覆盖率、质量 proxy 和每项分母。不能用 1 个评审或同作者多篇当多个独立样本。
+- 查看按作者 bootstrap 区间和历史/当代分层。模型判断的质量仅是 proxy，真实质量与证据偏好需要独立真人抽检。
+- 当前 runner 的跨模型家族与真人对齐门槛固定未通过；后续须设计可审计的外部审核接入，不可以手工把报告的 `calibrated` 改成 true。
+
+## RSI 边界
+
+篇幅或完整性不合格时，两侧一起跳过判别，并保留计划分母。若需要一次篇幅修正，必须在 `prepare` 时加入 `--length-repairs 1`，6 对样本预算上限随之变为 24 次；修正只能参考生成稿和客观字数，不能读取裁判意见。不对网络错误重试。核验脚本重建请求摘要、检查标签绑定、证据原文位置及预算。公开导出不含原文全文；完整文字复算需要本地原始记录。
+
+参考已完成的 `validation/essay-discriminator-001/` 与 `002/`：两轮都没有可比的测试对，均未校准。不能照搬这两轮已揭盲的数据继续声称“未见测试”；先在训练/验证组解决稳定成稿，再准备新的测试作者和样本。
+
+只把 `feedback` 导出的 **train + D_train + AI** 内容交给生成 Skill 优化。验证组只用于选版本；测试组结果或诊断不能混入训练反馈。看过测试后继续调参要换测试集和实验编号。此工具没有自动实现生成器优化或 PenguinHarness 接入；完成这些前不能报告 RSI 增益。
+
+交付当前数据版本、冻结哈希、实际请求数、有效/失败数、可复算报告及未通过门槛。如果准确率接近随机，明确这位裁判尚不能区分这些样本，不能直接解释为生成器已达到真人水平。

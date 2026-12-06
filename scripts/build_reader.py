@@ -30,6 +30,14 @@ DOC_FILES = (
     "03_curation/collections/public-001/essay-review/README.md",
     "validation/essay-generation-001/README.md",
     "00_methods/human-works-collection.md",
+    "00_methods/essay-sampling-v2.md",
+    "03_curation/collections/essay-next-001/README.md",
+    "00_methods/essay-discriminator.md",
+    "validation/essay-discriminator/README.md",
+    "validation/essay-discriminator-001/README.md",
+    "validation/essay-discriminator-002/README.md",
+    ".agents/skills/turingbench-curation/SKILL.md",
+    ".agents/skills/turingbench-essay-discriminator/SKILL.md",
 )
 
 
@@ -59,7 +67,7 @@ def file_manifest(root: Path, base: str) -> list[dict]:
         # Explicit public roots only. Never recursively scan private/, outputs/,
         # environments or dependencies when rebuilding from a downloaded ZIP.
         public_roots = ("00_methods", "01_domains", "02_questions", "03_curation",
-                        "src", "scripts", "tasks", "tests", "validation", ".github")
+                        "src", "scripts", "tasks", "tests", "validation", ".github", ".agents/skills")
         paths = set(DOC_FILES) | set(READER_FILES)
         for name in public_roots:
             paths.update(p.relative_to(root).as_posix() for p in (root / name).rglob("*")

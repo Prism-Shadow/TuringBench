@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-xiao-xiaye-real",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-xiao-xiaye-real/record.json",
+  "source": {
+    "title": "夏夜",
+    "author": "萧红",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%8F%E5%A4%9C_%28%E8%95%AD%E7%B4%85%29",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%A4%8F%E5%A4%9C_(%E8%95%AD%E7%B4%85)&oldid=2085599",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "a99853c7de31361be70be2656c6c005630d1e7b6f59ea73bdfbf7e9a2176f1d7",
+    "snapshot_bytes": 56069,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.796707+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:萧红"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 39,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "ea4852e15da2747c1b583747beef709093cfef0da49e45e6062aece7cc0c172c"
+  },
+  "cache_filename": "xiao-xiaye-real.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1514,
+      "minimum": 1363,
+      "maximum": 1665,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-xiao-xiaye-real/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"夏夜\" 萧红 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "ea4852e15da2747c1b583747beef709093cfef0da49e45e6062aece7cc0c172c",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "train",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "20世纪前半叶，具体年份不详",
+    "recollection_period": "20世纪前半叶，与叙事时间相近或同时",
+    "point_of_view": "第一人称限知视角，叙述者为汪林的朋友",
+    "materials": [
+      "夏夜在院中乘凉时，汪林长时间坐在院心，小狗睡在她脚边。叙述者因胳臂疼提醒她小声说话，因为汪林的母亲在纱窗内，二人随即转换话题。",
+      "汪林瞒着母亲与叙述者、郎华等人去江上划船，到太阳岛洗澡。第二天三人租小船在江上荡舟，清凉的水气中郎华和叙述者唱歌，汪林嗓音更高。",
+      "夜晚乘凉时，叙述者因摇船导致胳臂痛、头胀，对恋爱、订婚、结婚、跳舞等话题失去兴趣，向汪林和郎华告辞回屋睡觉，误踏了脚下的小狗。",
+      "郎华告诉叙述者，汪林对他表示好感，但他以已有吟且彼此相差太远为由拒绝，并劝汪林沉静。叙述者其实早已知情。",
+      "六人同去江上划船，叙述者、郎华、陈成及其女人故意先上船，把汪林和半胖的编辑朋友留在石堤上。汪林在岸上喊“你们坏呀”。",
+      "船入湾后，汪林很快脱衣下水，和叙述者一样抓着江底泥沙爬行浮水，显得很快乐。在沙滩上汪林与编辑朋友熟识起来，打伞为他遮阳，并与陈成互相扬沙攻防。",
+      "回程中两人比其他人晚到岸边，似乎玩得尽兴；后来编辑频繁来访，二人开始单独出游。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "83e9f0b634f98d13c852cfcf9253eae98222e92e646aecc98a5c7f15b8577e37",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "4b1801b58e5ad184bebe473e8ded1196fc23aa66ede7552b6137cd0299a05732",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "57a8ea82e1309c09d2baa03d2dbec3c150681f16eb72d389632bc6f676003d6a",
+  "generator_input_sha256": "ed1b29d67766c503ed2938aefe1264d38ca550ae84effd99f2be5ceaff1f2d04",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

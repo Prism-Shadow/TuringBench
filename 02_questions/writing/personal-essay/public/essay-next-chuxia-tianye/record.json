@@ -1,0 +1,101 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-chuxia-tianye",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "source": {
+    "title": "初夏·田野",
+    "author": "沈书枝",
+    "url": "https://www.chinawriter.com.cn/n1/2020/0505/c404018-31697392.html",
+    "publisher": "北京晚报；中国作家网转载",
+    "publication_date_on_page": "2020-05-06",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "c819a05c9190116246457cadf5b5c16d94205fe539073a43ff12428c5765ecb5",
+    "snapshot_bytes": 33180,
+    "retrieval_file_timestamp": "2026-12-06T17:12:55.919162+08:00",
+    "source_group": "author:沈书枝",
+    "human_evidence": "刊载页有作者与报刊署名、刊期/日期，支持真人作品来源；尚未完成独立身份与创作方式审核。",
+    "public_reference_files": [],
+    "redistribution": "未确认整篇原文再分发许可；公开记录只含链接、元数据与自写任务草稿。"
+  },
+  "reference_scope": {
+    "scope": "article_body_full_on_linked_page",
+    "page_selector": ".end_article",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 3,
+    "paragraph_stop_exclusive": 19,
+    "excluded": "主标题、作者介绍、编辑引语与图片说明；正文中的小标题保留",
+    "body_sha256": "0aa1bae54fbe2111eafae79ade442e561bab0e434e8f995700bddc888288a066",
+    "print_edition_completeness_verified": false
+  },
+  "common_conditions": {
+    "period": "叙述时点约为2020年前后；回忆约1990—2000年代皖南乡村的童年。",
+    "period_evidence_and_uncertainty": "正文末尾说回忆距写作时十几至二十几年；年代范围为结合2020刊载日期的推定，具体年份未明。",
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 3076,
+      "minimum": 2769,
+      "maximum": 3383,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-chuxia-tianye/prompt.md",
+    "source_reference_access_for_generator": false
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "具名报纸散文；具体生活观察与劳作经验形成比较对象，需人工核验作品质量。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "query": "\"初夏·田野\" 阅读 理解 试题 教材",
+    "result": "本次返回结果未见与该篇明确匹配的教材/试题；存在转载或同题材误匹配。检索覆盖有限。",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test"
+  },
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-chuxia-tianye/record.json",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending.",
+  "cache_filename": "chuxia-tianye.html",
+  "era_cohort": "contemporary",
+  "presentation_sha256": "f83f601083a5214b333da38104bc6fba88ba89069cdaf7e72ee8904d61b326e7",
+  "split": "test",
+  "brief": {
+    "narrative_period": "约2020年前后的回顾性叙述",
+    "recollection_period": "童年乡村初夏，约叙述时十几至二十几年前；1990年代至2000年代仅为宽范围推断",
+    "point_of_view": "第一人称回顾性叙述，叙述者为曾在该乡村环境中成长的女性",
+    "materials": [
+      "孩子上学路上常在田边看蝌蚪，也会带回家养，家长有时把它们倒掉。成人关于接触蛙卵会得病的说法属于当地旧俗，不作科学事实。",
+      "周末孩子带工具和水到水田除草，弯腰和陷在泥里的劳动很累，父母提醒别伤到秧苗。",
+      "水田常见田字草、鸭舌草和眼子菜；叙述者对这些植物的熟悉来自劳动。",
+      "初夏蚕豆、豌豆成熟，家人摘豆，孩子剥壳或偷吃嫩豆，老嫩程度影响家里的做法。",
+      "回忆下雨时照看牛、把牛往山上赶的麻烦；成年后仍能想起当时的田野。",
+      "后来当地种田改用撒播、农药等办法，过去孩子参与的部分农活减少。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "b4f93f8e3a425c4b66571c56bc77fb41737678a38c06af740030622592af78a2",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "ada9f6e4f81d5f8d21c4099d5314ef317c797fb70854e2d9cf7912878f603a62",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "5a89c6c005312d80d0ea680c95a04961087e8d80d4054d1a90f68a5392e8e62f",
+  "generator_input_sha256": "fae1e1a05bf353c8698ad21558767f57840851437aa58c44ff97ad965be371f9"
+}

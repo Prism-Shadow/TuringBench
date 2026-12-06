@@ -31,12 +31,16 @@ class Provider:
 
 
 def complete(provider: Provider, prompt: str, *, system: str, max_tokens: int = 2048,
-             temperature: float = .4) -> tuple[str, dict]:
+             temperature: float = .4, thinking: str | None = None) -> tuple[str, dict]:
     parsed = urlsplit(provider.base_url)
     if parsed.scheme != "https" or parsed.username or parsed.password or parsed.query:
         raise Invalid("Provider URL must be HTTPS without embedded credentials/query")
     if not provider.model or not 1 <= max_tokens <= 8192:
         raise Invalid("An explicit model and bounded output budget are required")
+    if thinking not in (None, "disabled"):
+        raise Invalid("Only explicit disabled thinking is supported; otherwise retain provider default")
+    if thinking is not None and (provider.protocol != "anthropic" or parsed.hostname != "api.deepseek.com"):
+        raise Invalid("Explicit thinking setting is currently verified only for DeepSeek Messages API")
     key = os.environ.get(provider.key_env)
     if not key:
         raise Invalid("Configured credential environment variable is absent")
@@ -55,6 +59,8 @@ def complete(provider: Provider, prompt: str, *, system: str, max_tokens: int = 
                 "messages": [{"role": "system", "content": system}] + messages}
     else:
         raise Invalid("Unsupported provider protocol")
+    if thinking is not None:
+        body["thinking"] = {"type": thinking}
     started = time.monotonic()
     request = urllib.request.Request(url, data=json.dumps(body).encode(), headers=headers, method="POST")
     try:
@@ -85,5 +91,6 @@ def complete(provider: Provider, prompt: str, *, system: str, max_tokens: int = 
                "duration_ms": round((time.monotonic() - started) * 1000),
                "stop_reason": stop, "prompt_sha256": digest({"system": system, "prompt": prompt}),
                "max_tokens": max_tokens, "temperature": temperature, "cost_usd": None,
+               "thinking": thinking or "provider_default",
                "version_note": "Response model is provider-reported; alias immutability is not established."}
     return text, receipt

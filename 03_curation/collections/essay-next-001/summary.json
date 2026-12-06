@@ -1,0 +1,10 @@
+{
+  "candidate_cards": 20,
+  "author_groups": 7,
+  "generation_ready": 17,
+  "human_accepted": 0,
+  "formal_benchmark_tasks": 0,
+  "public_full_texts": 0,
+  "local_snapshot_recheck": "run check --cache outputs/essay-next-001",
+  "part_of_public_001": false
+}
