@@ -1,0 +1,92 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-ui-220",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "web-ui",
+  "domain_name": "网页界面",
+  "title": "CSS 展示页：Garments",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://www.csszengarden.com/220/",
+    "fetched_at": "2026-12-06T03:11:37.279738+00:00",
+    "sha256": "039ac2783f19f3840184ecd3d076e54a68404096be24f93c697ae083f6528d18",
+    "bytes": 16330,
+    "github_blob_sha": null,
+    "cache_file": "zen-220-css.css",
+    "title": "Garments",
+    "author": "Dan Mall / SuperFriendly",
+    "publication_date": "2013-12-12",
+    "license": "CSS 文件头标注 CC BY-NC-SA 1.0；图片与外部字体须另核对。",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/1.0/",
+    "source_group": "project:css-zen-garden",
+    "human_evidence": "官方 RSS zengarden.xml 列出设计名、作者和发布日；CSS 文件头再次署名。",
+    "event_type": "web_design",
+    "evidence_level": "documentary_pending_independent_audit",
+    "additional_evidence_urls": [
+      "https://github.com/mezzoblue/csszengarden.com/blob/master/zengarden.xml"
+    ]
+  },
+  "selection": {
+    "reason": "具名历史设计在同一网页主题上展示不同视觉取舍，能够检查字体、留白和节奏。",
+    "limitations": [
+      "原站使用完整旧版 HTML，本任务给的是缩减内容，当前仅设计练习；正式成对比较须恢复完全相同输入。",
+      "已查看实时浏览器截图；旧字体/远程图片可能与历史版本不同。",
+      "同一项目两款设计及文案必须同组划分；不可拆到训练和测试。",
+      "仅发布来源链接及 CSS 哈希，不把含第三方图片的整页截图重新分发。"
+    ],
+    "inspection": "browser_screenshot_reviewed"
+  },
+  "reference": {
+    "locator": "完整设计 #220；CSS 缓存校验和",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/web-ui/public/pub-ui-220/prompt.md",
+    "materials": [
+      {
+        "path": "02_questions/visual/web-ui/public/pub-ui-220/input/content.html",
+        "sha256": "33423575cdd9ccf50775faec995d1f408ab69c6735091db2d3b0572b82771838"
+      }
+    ],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "文本内容完整，导航和阅读顺序清楚",
+      "两种宽度无遮挡、无水平溢出",
+      "不依赖失效外部字体或缺失资源"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/web-ui/public/pub-ui-220/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "CSS Zen Garden 正式收录的具名设计，有原站设计编号和官方发布记录。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

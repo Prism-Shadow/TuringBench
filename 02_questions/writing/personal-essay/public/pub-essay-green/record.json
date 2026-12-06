@@ -1,0 +1,92 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-essay-green",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "domain_name": "生活随笔",
+  "title": "梅雨潭的颜色与身体感受",
+  "reference_language": "zh",
+  "output_language": "zh",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zh.wikisource.org/wiki/溫州的蹤跡",
+    "fetched_at": "2026-12-06T03:02:38.163998+00:00",
+    "sha256": "ec77a5fec136e3409927acf844dc932eb73cc024d41ab0729c28e0570ce57665",
+    "bytes": 79272,
+    "github_blob_sha": null,
+    "cache_file": "wiki-溫州的蹤跡.html",
+    "title": "温州的踪迹·绿",
+    "author": "朱自清",
+    "publication_date": "1924",
+    "license": "原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。",
+    "license_url": "https://zh.wikisource.org/wiki/溫州的蹤跡",
+    "source_group": "author:朱自清",
+    "human_evidence": "作品页给出作者、1924 年及《我们的七月》收录信息。",
+    "event_type": "literary_travel_account",
+    "evidence_level": "documentary_pending_independent_audit",
+    "revision_id": 2588575,
+    "version_url": "https://zh.wikisource.org/w/index.php?oldid=2588575"
+  },
+  "selection": {
+    "reason": "同一颜色随观察距离变化，适合检查描写层次而非堆砌形容词。",
+    "limitations": [
+      "公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。",
+      "真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。",
+      "比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "第二节《绿》",
+    "files": [
+      {
+        "path": "02_questions/writing/personal-essay/public/pub-essay-green/reference.txt",
+        "sha256": "f2189b9eee34b0fc24cd484c5ffe4086fe66d3d5b65ecff64e39acb6cfa9bb78",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/personal-essay/public/pub-essay-green/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "地点动作能让读者理解观察位置",
+      "色彩描写与水、光、距离的变化相关",
+      "不虚构门票、交通或考证结论"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/personal-essay/public/pub-essay-green/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名作家或译者的历史代表作品；保留明确篇名、署名和原作版本，不用随机互联网文章凑数。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-chat-agenda-memory",
+  "collection": "public-001",
+  "family": "social",
+  "domain": "context-recall",
+  "domain_name": "上下文承接",
+  "title": "没有把握时的议程承接",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt",
+    "fetched_at": "2026-12-06",
+    "sha256": "70e9a8e411d9457f2b17cf62f965c7a60126fbd3e25483ac04d63bbf16dec1fa",
+    "bytes": 115982,
+    "github_blob_sha": "3feb26b7a445e374c79f270d5d80f3973d46c84c",
+    "cache_file": "irc-c.txt",
+    "title": "Ubuntu IRC / ubuntu-meeting 话轮片段",
+    "author": "公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等",
+    "publication_date": "2010-11-08/09",
+    "license": "数据 CC BY 4.0；保留归属、来源与变更说明。",
+    "license_url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/LICENSE-data.txt",
+    "source_group": "session:irc-c",
+    "human_evidence": "研究者公开的历史 IRC 原始日志，含可核查日期与分钟时间戳；不是 LLM 合成对话。",
+    "event_type": "natural_public_chat",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。",
+    "limitations": [
+      "英文技术社区样本，不能直接推广到中文日常群聊。",
+      "假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。",
+      "观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。",
+      "同一日志会话的所有窗口必须同组划分。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "原日志行 199—202 为前文，203 为目标",
+    "files": [
+      {
+        "path": "02_questions/social/context-recall/public/pub-chat-agenda-memory/reference.txt",
+        "sha256": "3f99925dfd34e63ebb2c3b13d4e2d389180aaf7659053c341b5b04d6c1f0d2cc",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt",
+    "target_lines": [
+      203
+    ]
+  },
+  "generator": {
+    "prompt_path": "02_questions/social/context-recall/public/pub-chat-agenda-memory/prompt.md",
+    "materials": [
+      {
+        "path": "02_questions/social/context-recall/public/pub-chat-agenda-memory/input/context.json",
+        "sha256": "fb7ee661ab07ead9dc6a56987b858f5d0703a7057df1248f412c664544a146eb"
+      }
+    ],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。",
+    "context_last_line": 202
+  },
+  "rubric": {
+    "quality_gate": [
+      "仅使用可见消息与已知信息，不引用未来回复",
+      "人物指向、话题和事实正确",
+      "允许合理的不同表达；原回复不是唯一正确答案"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/social/context-recall/public/pub-chat-agenda-memory/record.json",
+  "transformations": [
+    "保持词句和顺序；参与者及被提及用户名替换为同一日志内稳定假名",
+    "移除入退群、机器人和会议控制命令",
+    "URL 与邮箱替换为占位符；未翻译英文",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ],
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  }
+}

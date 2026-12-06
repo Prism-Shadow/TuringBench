@@ -1,0 +1,92 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-fiction-honglou",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "fiction",
+  "domain_name": "小说叙事",
+  "title": "少女初入亲族府邸",
+  "reference_language": "zh",
+  "output_language": "zh",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zh.wikisource.org/wiki/紅樓夢/第003回",
+    "fetched_at": "2026-12-06T03:23:57.250564+00:00",
+    "sha256": "5f04caeefcfc0d48bd865bcb2f7af5092e65eed0a7197ac31b3b2d3a7a55a70b",
+    "bytes": 89352,
+    "github_blob_sha": null,
+    "cache_file": "wiki-honglou-3.html",
+    "title": "红楼梦·第三回节选",
+    "author": "曹雪芹（前八十回）",
+    "publication_date": "清代",
+    "license": "原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。",
+    "license_url": "https://zh.wikisource.org/wiki/紅樓夢/第003回",
+    "source_group": "classic-novel:honglou",
+    "human_evidence": "维基文库提供经典小说的具体回目文本及历史作品公有领域说明；保留章节与节选边界。",
+    "event_type": "fiction",
+    "evidence_level": "documentary_pending_independent_audit",
+    "revision_id": 2703828,
+    "version_url": "https://zh.wikisource.org/w/index.php?oldid=2703828"
+  },
+  "selection": {
+    "reason": "按用户要求加入经典长篇名著的明确节选；一个侧重复杂人物入场，一个侧重动作、对话和群体反应。",
+    "limitations": [
+      "仅为该回的场景节选，不是整部小说。",
+      "作品极著名，剧情/原句记忆风险很高，只可作为公开校准。",
+      "不同版本、诗词、繁简字与标点须先统一；不把古典书面语当作通用拟人标准。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "从“且說黛玉自那日…”到“次日起來…”之前",
+    "files": [
+      {
+        "path": "02_questions/writing/fiction/public/pub-fiction-honglou/reference.txt",
+        "sha256": "02c2303fc2dfacf7227b378d166f4f73d74dcf5c51b668364d3d0dbcd582c3d3",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/fiction/public/pub-fiction-honglou/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "场景与人物关系清楚，动作有前后承接",
+      "白话叙事与指定时代语境相容",
+      "只比较指定节选范围，不把整部名著计成多部作品"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/fiction/public/pub-fiction-honglou/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名作家或译者的历史代表作品；保留明确篇名、署名和原作版本，不用随机互联网文章凑数。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

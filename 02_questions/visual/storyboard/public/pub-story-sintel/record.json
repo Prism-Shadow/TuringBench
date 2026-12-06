@@ -1,0 +1,82 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-story-sintel",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "storyboard",
+  "domain_name": "视频分镜",
+  "title": "雪地遭遇战的动态分镜候选",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://durian.blender.org/news/1st-minute-animatic/",
+    "fetched_at": "2026-12-06T03:05:59.954442+00:00",
+    "sha256": "4e51bff8591caeaf5d5fa44e12fa2b93ec32a1413e14fab3995e14f590b95350",
+    "bytes": 61008,
+    "github_blob_sha": null,
+    "cache_file": "sintel-animatic.html",
+    "title": "1st Minute – Animatic",
+    "author": "Colin Levy；Jan Morgenstern（临时音轨）",
+    "publication_date": "2009-12-04",
+    "license": "Sintel 项目 CC BY 3.0；外链播放器访问和具体素材需进一步核实。",
+    "license_url": "https://durian.blender.org/about/",
+    "source_group": "film:sintel",
+    "human_evidence": "作者官方开发日志明确说明自己绘制粗分镜、团队临时配音与配乐。",
+    "event_type": "fiction_storyboard",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "能追踪到真实制作流程，适合研究草稿到成片的变化。",
+    "limitations": [
+      "作者明确称打斗分镜是粗略、缺少连贯性的早期草稿，不能当作高质量完成稿。",
+      "本轮只核读制作日志，未获取并逐帧审看动态分镜；暂缓。"
+    ],
+    "inspection": "production_log_only"
+  },
+  "reference": {
+    "locator": "2009-12-04 开发日志链接的首分钟 animatic",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/storyboard/public/pub-story-sintel/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "确有可视分镜与时长，不只是剧情简介",
+      "交锋动作方向和人物方位连续",
+      "总时长与镜头数协调"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/storyboard/public/pub-story-sintel/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-video-sintel",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "finished-video",
+  "domain_name": "视频成片",
+  "title": "奇幻旅程的短预告片",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://durian.blender.org/about/",
+    "fetched_at": "2026-12-06T03:06:08.093094+00:00",
+    "sha256": "b670602fa00934ca27c4351bb0efe7ea7a07fae57284e44226025eeed7c51254",
+    "bytes": 4372373,
+    "github_blob_sha": null,
+    "cache_file": "sintel-video.mp4",
+    "title": "Sintel trailer (480p)",
+    "author": "Blender Foundation / Durian 团队；导演 Colin Levy",
+    "publication_date": "2010",
+    "license": "CC BY 3.0；Blender / Sintel 标志另有商标要求，保留原片归属，评测去标识另作衍生说明。",
+    "license_url": "https://durian.blender.org/about/",
+    "source_group": "film:sintel",
+    "human_evidence": "官方项目关于页列出创作团队，官方下载站提供预告片；片尾含制作署名。",
+    "event_type": "fiction_animation",
+    "evidence_level": "documentary_pending_independent_audit",
+    "artifact_url": "https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4"
+  },
+  "selection": {
+    "reason": "官方开放电影原始预告片，制作团队和发布源明确，可定位到具体镜头。",
+    "limitations": [
+      "已抽看 0—50 秒每 5 秒一帧，尚未完成逐帧/音轨审核；暂不作为视听质量金标准。",
+      "真人制作的三维动画，不是真实事件纪录片。",
+      "正式比较必须统一时长、分辨率、片头片尾署名处理；公开影片有记忆风险。"
+    ],
+    "inspection": "11_sampled_frames_reviewed"
+  },
+  "reference": {
+    "locator": "官方 480p 预告片 0—52.208 秒",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/finished-video/public/pub-video-sintel/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "交付真实可播放视频而非文字分镜",
+      "角色与空间在镜头间保持可辨识连续性",
+      "时长、声音、画面与情节意图相符"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/finished-video/public/pub-video-sintel/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "有完整制作团队与官方发行的开放电影项目，片段可回溯到原始作品；视听质量仍需完整审核。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

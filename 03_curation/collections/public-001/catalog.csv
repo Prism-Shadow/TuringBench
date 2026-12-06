@@ -1,0 +1,175 @@
+﻿ID,大类,领域,题目,质量层级,试用状态,原作语言,作者,原作,日期,原作地址,定位,许可,来源组,为什么入选,限制,提示词,题目文件
+pub-essay-congcong,writing,生活随笔,一天中的时间流逝,quality_candidate,pilot,zh,朱自清,匆匆,1922-04-11,https://zh.wikisource.org/wiki/匆匆,正文全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:朱自清,历史署名与原文可核查；能观察日常细节、叙事距离和段落节奏。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇中文第一人称散文，约 550—850 字。
+
+素材：一个二十岁出头的人，在洗手、吃饭、发呆和入睡这些普通动作里突然意识到时间流走，开始追问自己留下过什么。
+
+面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。
+",02_questions/writing/personal-essay/public/pub-essay-congcong/record.json
+pub-essay-beiying,writing,生活随笔,一次送行的迟到理解,quality_candidate,pilot,zh,朱自清,背影,1925-11-22,https://zh.wikisource.org/wiki/背影,正文全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:朱自清,历史署名与原文可核查；能观察日常细节、叙事距离和段落节奏。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇中文第一人称散文，约 1300—1900 字。
+
+素材：家中办完丧事，失业的父亲送已成年的儿子坐火车。父亲忙着行李、讲价和嘱咐，又费力越过站台买水果。儿子当时嫌父亲多事，几年后读信时重新理解这次送行。
+
+面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。
+",02_questions/writing/personal-essay/public/pub-essay-beiying/record.json
+pub-essay-hetang,writing,生活随笔,不宁静的一次夜行,quality_candidate,pilot,zh,朱自清,荷塘月色,1927-07,https://zh.wikisource.org/wiki/荷塘月色,正文全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:朱自清,历史署名与原文可核查；能观察日常细节、叙事距离和段落节奏。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇中文第一人称散文，约 1300—1900 字。
+
+素材：一个心绪不安的人，趁家人入睡独自沿池塘散步。他观察叶、花、薄雾、树影和蛙声，想到远方水乡的采莲习俗，最后回到安静的家。
+
+面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。
+",02_questions/writing/personal-essay/public/pub-essay-hetang/record.json
+pub-essay-luohuasheng,writing,生活随笔,家庭收获晚会,quality_candidate,pilot,zh,许地山,落花生,1922-08-10,https://zh.wikisource.org/wiki/落花生,正文全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:许地山,历史署名与原文可核查；能观察日常细节、叙事距离和段落节奏。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇中文第一人称散文，约 450—800 字。
+
+素材：一家人把屋后荒地种成花生地。收获后母亲做几样食物，在茅亭里请父亲与孩子们一起吃。孩子谈味道、用途和价钱，父亲从地下果实谈到做人的价值。
+
+面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。
+",02_questions/writing/personal-essay/public/pub-essay-luohuasheng/record.json
+pub-essay-qinhuai,writing,生活随笔,夜游里的景色与迟疑,quality_candidate,pilot,zh,朱自清,槳聲燈影裏的秦淮河,1924-01-25,https://zh.wikisource.org/wiki/槳聲燈影裏的秦淮河,正文全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:朱自清,历史署名与原文可核查；能观察日常细节、叙事距离和段落节奏。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇中文第一人称散文，约 3500—5500 字。
+
+素材：两位朋友在夏夜乘小船游一条古城河道。船灯、桥影、月色和岸上声响不断变化；遇到以唱曲谋生的女子来招揽，拒绝之后游兴与道德上的迟疑交织。
+
+面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。
+",02_questions/writing/personal-essay/public/pub-essay-qinhuai/record.json
+pub-essay-green,writing,生活随笔,梅雨潭的颜色与身体感受,quality_candidate,pilot,zh,朱自清,温州的踪迹·绿,1924,https://zh.wikisource.org/wiki/溫州的蹤跡,第二节《绿》,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:朱自清,同一颜色随观察距离变化，适合检查描写层次而非堆砌形容词。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇约 1000—1600 字的中文游记散文。叙述者从山路来到瀑布旁的深潭，注意到水花、湿润空气、崖壁和潭水不同寻常的绿色。他想靠近水面，试着用生活中熟悉的质地和颜色描述它。保持一个游人的现场观察，不写旅游攻略。
+",02_questions/writing/personal-essay/public/pub-essay-green/record.json
+pub-essay-achang,writing,生活随笔,保姆带回孩子想要的书,quality_candidate,pilot,zh,鲁迅,朝花夕拾·阿長與山海經,1926（篇章写作）；1927（小引）,https://www.gutenberg.org/ebooks/25271,章节 阿長與山海經,Project Gutenberg 标注美国公有领域；电子书分发另遵守其许可说明。,author:鲁迅,有可下载历史电子文本；人物评价有转折，适合观察反讽、留白和复杂情绪。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。 / 电子版保留硬换行；已删除私用区乱码。仍有异体字/方框字等转录问题，正式盲比前须按扫描版校对。,"写一篇中文回忆散文，约 2500—3800 字。
+
+素材：童年的我嫌家里照料自己的女工啰嗦、规矩多，还曾因小动物的事误会她。她不识字，却记住我一直想要一部有图画的古书，后来真的买了回来。成年后回望这个既有缺点又有善意的人。
+
+自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。
+",02_questions/writing/personal-essay/public/pub-essay-achang/record.json
+pub-essay-wuchang,writing,生活随笔,出门之前被叫停,quality_candidate,pilot,zh,鲁迅,朝花夕拾·五猖會,1926（篇章写作）；1927（小引）,https://www.gutenberg.org/ebooks/25271,章节 五猖會,Project Gutenberg 标注美国公有领域；电子书分发另遵守其许可说明。,author:鲁迅,有可下载历史电子文本；人物评价有转折，适合观察反讽、留白和复杂情绪。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。 / 电子版保留硬换行；已删除私用区乱码。仍有异体字/方框字等转录问题，正式盲比前须按扫描版校对。,"写一篇中文回忆散文，约 1800—2600 字。
+
+素材：一个孩子盼着去看远处的迎神赛会，家人连行装都已备好，父亲突然要求他背完一段不理解的旧书才准出门。等待中的日光、家人的沉默和孩子背诵时的感受，改变了后来游玩的滋味。
+
+自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。
+",02_questions/writing/personal-essay/public/pub-essay-wuchang/record.json
+pub-essay-fujino,writing,生活随笔,异乡课堂与未寄出的信,quality_candidate,pilot,zh,鲁迅,朝花夕拾·藤野先生,1926（篇章写作）；1927（小引）,https://www.gutenberg.org/ebooks/25271,章节 藤野先生,Project Gutenberg 标注美国公有领域；电子书分发另遵守其许可说明。,author:鲁迅,有可下载历史电子文本；人物评价有转折，适合观察反讽、留白和复杂情绪。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。 / 电子版保留硬换行；已删除私用区乱码。仍有异体字/方框字等转录问题，正式盲比前须按扫描版校对。,"写一篇中文回忆散文，约 2800—4000 字。
+
+素材：一位中国青年到日本地方城市学医。老师替他逐页改讲义，纠正解剖图，也询问中国的风俗。青年经历同学猜疑和一次让他难受的影像放映后决定离开医学。老师赠照片期待通信，青年多年后仍没寄出回信。
+
+自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。
+",02_questions/writing/personal-essay/public/pub-essay-fujino/record.json
+pub-essay-fan,writing,生活随笔,一个老朋友的艰难生活,quality_candidate,pilot,zh,鲁迅,朝花夕拾·范愛農,1926（篇章写作）；1927（小引）,https://www.gutenberg.org/ebooks/25271,章节 范愛農,Project Gutenberg 标注美国公有领域；电子书分发另遵守其许可说明。,author:鲁迅,有可下载历史电子文本；人物评价有转折，适合观察反讽、留白和复杂情绪。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。 / 电子版保留硬换行；已删除私用区乱码。仍有异体字/方框字等转录问题，正式盲比前须按扫描版校对。,"写一篇中文回忆散文，约 3500—4800 字。
+
+素材：叙述者与一位留日同乡最初因意见冲突互相厌恶，回乡后渐渐理解对方。社会变化带来短暂希望，但朋友失去工作、生活艰难，最后传来他的死亡消息，叙述者无法替他的经历作圆满解释。
+
+自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。
+",02_questions/writing/personal-essay/public/pub-essay-fan/record.json
+pub-fiction-kong,writing,小说叙事,酒馆里的一个常客,quality_candidate,pilot,zh,鲁迅,孔乙己,1919,https://zh.wikisource.org/wiki/孔乙己,短篇全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:鲁迅,有人物语言、旁观视角与未说尽的结尾，可作为叙事校准参照。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 这是真人创作的虚构小说，不是真人真事新闻。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇约 2200—3400 字的中文短篇小说。故事设定：从酒馆小伙计的视角写一位穷困读书人。他在客人取笑中维持体面，偶尔教孩子认字，生活却越来越坏；后来负伤出现，最终不再来，账本上的欠账还留着。
+
+自拟题目，以场景、人物行动与有限视角展开，人物及对话按虚构处理。
+",02_questions/writing/fiction/public/pub-fiction-kong/record.json
+pub-fiction-guxiang,writing,小说叙事,重逢后的距离,quality_candidate,pilot,zh,鲁迅,故鄉,1921,https://zh.wikisource.org/wiki/故鄉,短篇全文,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,author:鲁迅,有人物语言、旁观视角与未说尽的结尾，可作为叙事校准参照。,公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。 / 这是真人创作的虚构小说，不是真人真事新闻。 / 比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。,"写一篇约 4300—6000 字的中文短篇小说。故事设定：一个离乡多年的成年人回乡处理搬家，记忆中机敏自在的童年伙伴如今为生计所困，对他改用生疏的敬称。两个孩子似乎仍能亲近；离开时，叙述者想象他们会不会走上另一种生活。
+
+自拟题目，以场景、人物行动与有限视角展开，人物及对话按虚构处理。
+",02_questions/writing/fiction/public/pub-fiction-guxiang/record.json
+pub-tech-crawler,writing,科技博客,并发爬虫的任务定义,quality_candidate,pilot,en,A. Jesse Jiryu Davis; Guido van Rossum,A Web Crawler With asyncio Coroutines,2016,https://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html,The Task,CC BY 3.0（AOSA 网站）,aosa-author:A. Jesse Jiryu Davis; Guido van Rossum,有署名、开放许可和可定位章节；解释过程可逐段核对。,英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。 / 历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。,"面向会写 Python 的读者，用英文写 150—230 词的技术说明：从一个根页面出发，抓取网页、发现新链接并放入待访问队列；解释怎样并发取回页面，为什么要限制在途请求数量，以及何时结束。不必写代码或介绍具体爬虫产品。
+",02_questions/writing/technical-blog/public/pub-tech-crawler/record.json
+pub-tech-interpreter,writing,科技博客,用 Python 写解释器意味着什么,quality_candidate,pilot,en,Allison Kaptur,A Python Interpreter Written in Python,2016,https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html,Introduction,CC BY 3.0（AOSA 网站）,aosa-author:Allison Kaptur,有署名、开放许可和可定位章节；解释过程可逐段核对。,英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。 / 历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。,"面向会写脚本、没有实现过解释器的读者，写 550—800 词英文技术博客导入。背景是一个教学用的小型 Python 解释器：源代码先经历词法分析、解析、编译为代码对象，之后才执行字节码。解释为什么使用同一门语言实现解释器并不矛盾，以及复用现有运行时和牺牲速度换可读性的取舍。
+",02_questions/writing/technical-blog/public/pub-tech-interpreter/record.json
+pub-tech-server,writing,科技博客,HTTP 请求与响应的入门说明,quality_candidate,pilot,en,Greg Wilson,A Simple Web Server,2016,https://aosabook.org/en/500L/a-simple-web-server.html,Background,CC BY 3.0（AOSA 网站）,aosa-author:Greg Wilson,有署名、开放许可和可定位章节；解释过程可逐段核对。,英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。 / 历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。,"用 700—1100 词英文为初学者解释 HTTP/1.x 教学服务器。范围限定为 IPv4 地址、TCP 套接字和基础请求响应：介绍地址与端口、请求方法和路径、头部与空行后的消息体、状态码、无状态及 cookie 的作用。可使用小段请求示例，不写生产部署方案。
+",02_questions/writing/technical-blog/public/pub-tech-server/record.json
+pub-tech-llvm,writing,算法与架构文档,多语言编译器的模块边界,quality_candidate,pilot,en,Chris Lattner,LLVM,2011,https://aosabook.org/en/v1/llvm.html,11.1.,CC BY 3.0（AOSA 网站）,aosa-author:Chris Lattner,有署名、开放许可和可定位章节；解释过程可逐段核对。,英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。 / 历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。,"写 500—750 词英文架构说明，读者是准备扩展一个编译器的工程师。系统要支持多种源语言与目标架构。解释前端、优化器、后端各负责什么，共享中间表示如何减少重复实现，以及模块边界怎样帮助不同专长的贡献者协作。可以附一个自行绘制的简单关系图。
+",02_questions/writing/architecture/public/pub-tech-llvm/record.json
+pub-tech-git,writing,算法与架构文档,工作区、暂存区与仓库,human_control,hold,en,Susan Potter,Git,2012,https://aosabook.org/en/v2/git.html,6.5.,CC BY 3.0（AOSA 网站）,aosa-author:Susan Potter,有署名、开放许可和可定位章节；解释过程可逐段核对。,英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。 / 历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。 / 原文 6.5 中 git add 后仓库不变的表述不严谨；另 6.3 把 three-way merge 与三父提交混同。保留为技术纠错候选，不能直接充当正确性金标准。,"写一份约 900—1300 词的英文 Git 架构入门说明，解释工作区、暂存区、对象数据库和引用的区别。以空目录初始化、编辑文件、暂存部分修改、提交为贯穿例子，说明各区域在每一步发生什么变化。明确说明默认分支名受配置影响，不把某个名字写成固定事实。
+",02_questions/writing/architecture/public/pub-tech-git/record.json
+pub-translation-nature,writing,翻译与本地化,短诗翻译：自然意象,quality_candidate,pilot,zh,Rabindranath Tagore；译者郑振铎,飞鸟集·郑振铎译选,原作 1916；中译 1922,https://zh.wikisource.org/wiki/飛鳥集,"诗号 1,2,3,4,5",原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,translation:郑振铎:飞鸟集,同一原文与具名译者版本成对，可检查语义和汉语节奏。,名篇记忆风险高，仅校准。 / 来源页仅录入前 54 首，不能宣称收集全书。 / 人类译文保留历史措辞，须由双语审核者比较可接受变体。,"把 input/source.txt 的五段英文短诗译成中文。保留各段编号、意象关系和说话者，不附译者说明。读者为普通中文文学读者；允许自主选择自然的措辞与句式。
+",02_questions/writing/localization/public/pub-translation-nature/record.json
+pub-translation-dialogue,writing,翻译与本地化,短诗翻译：对话与隐喻,quality_candidate,pilot,zh,Rabindranath Tagore；译者郑振铎,飞鸟集·郑振铎译选,原作 1916；中译 1922,https://zh.wikisource.org/wiki/飛鳥集,"诗号 12,16,21,24,30",原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,translation:郑振铎:飞鸟集,同一原文与具名译者版本成对，可检查语义和汉语节奏。,名篇记忆风险高，仅校准。 / 来源页仅录入前 54 首，不能宣称收集全书。 / 人类译文保留历史措辞，须由双语审核者比较可接受变体。,"把 input/source.txt 的五段英文短诗译成中文。保留各段编号、意象关系和说话者，不附译者说明。读者为普通中文文学读者；允许自主选择自然的措辞与句式。
+",02_questions/writing/localization/public/pub-translation-dialogue/record.json
+pub-copy-participation,writing,品牌与产品文案,邀请设计师参与一个开放展示项目,source_lead,hold,en,Dave Shea / CSS Zen Garden 项目,CSS Zen Garden · Participation,项目始于 2003；当前文案修订时间未核实,https://www.csszengarden.com/,Participation 段,网站内容有 CC 使用条款；须逐项区分正文、CSS 与图片的许可。,project:css-zen-garden,真实开放项目的行动邀请，信息和受众可核对。,待核实当前正文的历史版本，暂不计入纯真人基准。 / 此例是开放项目文案，不能代表消费品牌文案的全部风格。,"为一个 CSS 设计展示项目写 170—260 词英文参与邀请文案。对象是会设计、未必熟悉 CSS 的创作者。项目提供固定 HTML 和示例样式，参与者只能改 CSS，可以自行提供图片；作品放在自己的服务器后提交链接，由维护者筛选展示。应说明参与价值与提交步骤，不承诺一定入选。
+",02_questions/writing/copywriting/public/pub-copy-participation/record.json
+pub-ui-220,visual,网页界面,CSS 展示页：Garments,quality_candidate,hold,en,Dan Mall / SuperFriendly,Garments,2013-12-12,https://www.csszengarden.com/220/,完整设计 #220；CSS 缓存校验和,CSS 文件头标注 CC BY-NC-SA 1.0；图片与外部字体须另核对。,project:css-zen-garden,具名历史设计在同一网页主题上展示不同视觉取舍，能够检查字体、留白和节奏。,原站使用完整旧版 HTML，本任务给的是缩减内容，当前仅设计练习；正式成对比较须恢复完全相同输入。 / 已查看实时浏览器截图；旧字体/远程图片可能与历史版本不同。 / 同一项目两款设计及文案必须同组划分；不可拆到训练和测试。 / 仅发布来源链接及 CSS 哈希，不把含第三方图片的整页截图重新分发。,"为 input/content.html 中的英文 CSS 设计展示项目制作可运行网页。受众是设计师和前端开发者，页面需要让人愿意阅读说明并参与创作。保留给定内容和语义层级，自行完成 CSS、视觉布局与装饰图形；在 1280px 和 390px 宽度下均可阅读。交付 HTML、CSS 及所需本地资源。
+",02_questions/visual/web-ui/public/pub-ui-220/record.json
+pub-ui-221,visual,网页界面,CSS 展示页：Mid Century Modern,quality_candidate,hold,en,Andrew Lohman,Mid Century Modern,2014-06-23,https://www.csszengarden.com/221/,完整设计 #221；CSS 缓存校验和,CSS 文件头标注 CC BY-NC-SA 1.0；图片与外部字体须另核对。,project:css-zen-garden,具名历史设计在同一网页主题上展示不同视觉取舍，能够检查字体、留白和节奏。,原站使用完整旧版 HTML，本任务给的是缩减内容，当前仅设计练习；正式成对比较须恢复完全相同输入。 / 已查看实时浏览器截图；旧字体/远程图片可能与历史版本不同。 / 同一项目两款设计及文案必须同组划分；不可拆到训练和测试。 / 仅发布来源链接及 CSS 哈希，不把含第三方图片的整页截图重新分发。,"为 input/content.html 中的英文 CSS 设计展示项目制作可运行网页。受众是设计师和前端开发者，页面需要让人愿意阅读说明并参与创作。保留给定内容和语义层级，自行完成 CSS、视觉布局与装饰图形；在 1280px 和 390px 宽度下均可阅读。交付 HTML、CSS 及所需本地资源。
+",02_questions/visual/web-ui/public/pub-ui-221/record.json
+pub-slides-policy,visual,PPT 审美,模型如何帮助政策决策,human_control,pilot,en,Noelle Selin,Verification and Validation,2013-02-12,https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/b4357c3b59c2746301cd5478386f4ac3_MITESD_864S13_lecture3.pdf,"PDF 物理页 2,3,4,5,6",MIT OCW CC BY-NC-SA 4.0；仅收录本次选定、不含标注排除图片的页面。,course:mit-ids410-2013,真实授课用幻灯片；已核对所选页的标题层级和内容完整性，适合作为学术课堂基线。,模板有明显年代特征；属于学术课堂基线，尚未经设计专家评为顶级审美。 / 盲测时须对双方统一去除校名、作者、页脚和软件元数据；当前参考 PDF 保留原貌供溯源。 / 相同课程的讲义、页面和变体不可跨 split。,"制作 5 页英文教学 Slides，供政策分析课程课堂使用。材料：建模目的随科学研究和政策决策而变；验证、确认和模型是否有用不是同一个问题；常见模型包括箱式、优化、系统动力学、概念、自然系统、综合评估、生命周期及心智模型；政策用途包括议程设置、筛选、情景比较、协商和公众沟通；跨模型问题包括尺度、不确定性、边界、复杂性、透明性和规范性。交付一页一张的 PDF 或 PPTX，不需要封面。
+",02_questions/visual/slide-aesthetics/public/pub-slides-policy/record.json
+pub-slides-trade,visual,PPT 审美,国际贸易模型的假设与问题,human_control,pilot,en,Arnaud Costinot / Dave Donaldson（课程署名，单讲作者未单列）,Comparative Advantage and Gains from Trade,2013 春季,https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/8d2727df9d3394021435e575cc8d68e0_MIT14_581S13_Lecslides1.pdf,"PDF 物理页 8,9,10,11",MIT OCW CC BY-NC-SA 4.0；仅收录本次选定、不含标注排除图片的页面。,course:mit-14581-2013,真实授课用幻灯片；已核对所选页的标题层级和内容完整性，适合作为学术课堂基线。,模板有明显年代特征；属于学术课堂基线，尚未经设计专家评为顶级审美。 / 盲测时须对双方统一去除校名、作者、页脚和软件元数据；当前参考 PDF 保留原貌供溯源。 / 相同课程的讲义、页面和变体不可跨 split。,"制作 4 页英文研究生课程 Slides，介绍标准国际贸易分析的假设。内容：商品市场跨国而要素市场国内；商品直接进入效用，固定国内要素通过收入影响效用；常用补充设定是同质齐次偏好和静态模型；新古典模型使用完全竞争、规模报酬不变、无扭曲；由此引出贸易收益与比较优势，需要区分一般结论和特定模型预测。交付一页一张的 PDF 或 PPTX，无需课程封面、授课人或校徽。
+",02_questions/visual/slide-aesthetics/public/pub-slides-trade/record.json
+pub-slides-cdh,visual,PPT 审美,中国数字人文的双语学术交流,human_control,hold,zh-en,Simon Mahony；付雅明,全球化社区中中国数字人文的在地化研究,2022-11-17（演讲）；2023（存档）,https://zenodo.org/records/8210137,PDF 物理页 5—8,Zenodo 记录标注 CC BY 4.0；幻灯片内第三方图像权利尚待逐项核对。,talk:cdh2022-mahony-fu,找到有明确中英文作者和历史演讲日期的双语原作。,已查看前 12 页；本任务对应第 5—8 页。原作含第三方图片，尚未逐件核权。 / 普通学术报告，不是已经获得人类审美偏好标注的优选。,"为数字人文学术交流制作 4 页中英双语幻灯片。材料：数字联通不等于跨文化沟通；文化、语言、地域与时区仍造成隔阂；数字人文把人文研究与计算方法结合；中文 OCR 和分词是技术挑战；中西研究都使用定量、定性与语言学方法；英语出版压力可能扭曲学术评价。交付一页一张 PDF 或 PPTX，受众为中外研究者。
+",02_questions/visual/slide-aesthetics/public/pub-slides-cdh/record.json
+pub-slides-cedric,visual,PPT 审美,数据可视化分享的开场段落,quality_candidate,hold,en,Cédric Scherer,Effective Data Visualization,2020-09-28,https://github.com/z3tt/bespokeDS,PDF 开场段；页码仍需确认,作者公开提供 PDF 和源文件；仓库未找到独立 LICENSE，尚未确认整套幻灯片再分发许可。,talk:cedric-bespoke2020,专业可视化作者的真实报告，可继续申请作为设计质量较高的参照。,目前只核对开头部分，提示词仍需与选定页逐项对齐；不宜立即成对计分。 / 整套含他人图表和照片，未核清权利，公开库只保存出处和哈希。,"为一场面向数据分析师的数据可视化分享设计 5 页英文开场 Slides。目标是让听众理解图表既要准确传达数据，也要在颜色、字体和视觉层次上作有目的的选择。需要简明介绍分享目标、为什么视觉选择影响阅读，以及后续将实践的改图方法。示例若自行编造须标明为演示数据。交付 PDF 或 PPTX。
+",02_questions/visual/slide-aesthetics/public/pub-slides-cedric/record.json
+pub-poster-2011645389,visual,海报与信息设计,提醒读者爱护借来的书,quality_candidate,hold,en,WPA Federal Art Project（本次未核实个人设计师）,A book mark would be better!,1936—1943（收藏集时间范围）,https://www.loc.gov/item/2011645389/,LOC 专题页预览与 item 2011645389,美国国会图书馆 Free to Use and Reuse: WPA Posters 专页提供的公共领域预览；具体条目署名待补。,collection:loc-wpa,视觉信息集中、图文关系可观察，来自机构明确列出的历史海报。,当前只有低分辨率官方预览，不能进行印刷细节评价。 / 条目页访问失败，个人作者、确切年份与高清文件仍待核实；暂缓正式比较。 / 纸张做旧、扫描噪声、手工字形会暴露年代，正式盲测须制定双方一致的呈现规范。,"为公共图书馆制作一张英文借阅提示海报：鼓励读者使用书签，避免折页角或在书上留下损伤。短文案应易于一眼读懂，可以自由选择插画与字体。输出竖版 PNG，并附可编辑源文件。
+",02_questions/visual/poster/public/pub-poster-2011645389/record.json
+pub-poster-98517388,visual,海报与信息设计,工作场所的谨慎操作提醒,quality_candidate,hold,en,WPA Federal Art Project（本次未核实个人设计师）,Work with care,1936—1943（收藏集时间范围）,https://www.loc.gov/item/98517388/,LOC 专题页预览与 item 98517388,美国国会图书馆 Free to Use and Reuse: WPA Posters 专页提供的公共领域预览；具体条目署名待补。,collection:loc-wpa,视觉信息集中、图文关系可观察，来自机构明确列出的历史海报。,当前只有低分辨率官方预览，不能进行印刷细节评价。 / 条目页访问失败，个人作者、确切年份与高清文件仍待核实；暂缓正式比较。 / 纸张做旧、扫描噪声、手工字形会暴露年代，正式盲测须制定双方一致的呈现规范。,"为工人工作场所制作一张英文安全提醒海报。核心诉求是工作时保持注意、谨慎操作，给忙碌的人一眼可见的提醒；不指定某项未经核实的事故数据或安全认证。输出竖版 PNG，并附可编辑源文件。
+",02_questions/visual/poster/public/pub-poster-98517388/record.json
+pub-poster-94502738,visual,海报与信息设计,公共动物园的游览邀请,quality_candidate,hold,en,WPA Federal Art Project（本次未核实个人设计师）,Visit the zoo,1936—1943（收藏集时间范围）,https://www.loc.gov/item/94502738/,LOC 专题页预览与 item 94502738,美国国会图书馆 Free to Use and Reuse: WPA Posters 专页提供的公共领域预览；具体条目署名待补。,collection:loc-wpa,视觉信息集中、图文关系可观察，来自机构明确列出的历史海报。,当前只有低分辨率官方预览，不能进行印刷细节评价。 / 条目页访问失败，个人作者、确切年份与高清文件仍待核实；暂缓正式比较。 / 纸张做旧、扫描噪声、手工字形会暴露年代，正式盲测须制定双方一致的呈现规范。,"为公共动物园制作一张英文宣传海报，邀请普通市民来观察动物。可选涉禽作为主视觉；不写未提供的开放时间、票价或活动日期。输出竖版 PNG，并附可编辑源文件。
+",02_questions/visual/poster/public/pub-poster-94502738/record.json
+pub-chart-nightingale,visual,数据图表,两年军队死亡原因的比较,human_control,hold,en,Florence Nightingale,Diagram of the causes of mortality in the army in the East,1858,https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg,1858 年原图及 24 个月数据,Commons 原图标注历史公有领域；输入数值另来自 Rdatasets / HistData 的历史资料转录。,work:nightingale1858,有真实历史统计图及对应 24 行数值，适合同时验证信息准确性与视觉表达。,数值转录仍待与原始报告逐月双人复核。 / 图像下载遭 429 限流，本轮未完成原图视觉核验，先保留候选。 / 公开著名图可能已被模型记忆。,"利用 input/monthly-mortality.csv 设计一张英文信息图，面向负责军队卫生的决策者。数据为 1854 年 4 月至 1856 年 3 月每月军队人数、疾病/伤口/其他死因人数及年化每千人死亡率。解释两年之间不同死因的变化。自行选择图表形式，但必须明确人数与死亡率的区别；若使用面积表达，面积须与数值成比例。交付 SVG 或 PNG 和计算说明。
+",02_questions/visual/data-viz/public/pub-chart-nightingale/record.json
+pub-video-sintel,visual,视频成片,奇幻旅程的短预告片,quality_candidate,hold,en,Blender Foundation / Durian 团队；导演 Colin Levy,Sintel trailer (480p),2010,https://durian.blender.org/about/,官方 480p 预告片 0—52.208 秒,CC BY 3.0；Blender / Sintel 标志另有商标要求，保留原片归属，评测去标识另作衍生说明。,film:sintel,官方开放电影原始预告片，制作团队和发布源明确，可定位到具体镜头。,已抽看 0—50 秒每 5 秒一帧，尚未完成逐帧/音轨审核；暂不作为视听质量金标准。 / 真人制作的三维动画，不是真实事件纪录片。 / 正式比较必须统一时长、分辨率、片头片尾署名处理；公开影片有记忆风险。,"制作约 50 秒的动画预告片。故事材料：一位年轻旅人在严寒山地、旧城街巷和荒漠间寻找一只曾与她亲近的小龙；回忆中人与幼龙相处，旅程中有危险和孤独。目标是建立情感牵挂与悬念，不交代完整结局。交付 MP4 及镜头时码清单，可以自行设计角色与场景。
+",02_questions/visual/finished-video/public/pub-video-sintel/record.json
+pub-story-sintel,visual,视频分镜,雪地遭遇战的动态分镜候选,human_control,hold,en,Colin Levy；Jan Morgenstern（临时音轨）,1st Minute – Animatic,2009-12-04,https://durian.blender.org/news/1st-minute-animatic/,2009-12-04 开发日志链接的首分钟 animatic,Sintel 项目 CC BY 3.0；外链播放器访问和具体素材需进一步核实。,film:sintel,能追踪到真实制作流程，适合研究草稿到成片的变化。,作者明确称打斗分镜是粗略、缺少连贯性的早期草稿，不能当作高质量完成稿。 / 本轮只核读制作日志，未获取并逐帧审看动态分镜；暂缓。,"为一段约一分钟的奇幻动画开场制作动态分镜。年轻旅人在雪地遇到攻击者，短促交锋后转入与另一位人物的对话。用镜号、景别、人物位置、动作方向和时长表达，交付分镜图与动态预演；情节可自行补足，但必须保证动作连续。
+",02_questions/visual/storyboard/public/pub-story-sintel/record.json
+pub-chat-meeting-news,social,主动说话,散会前补一句相关消息,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 82—91 为前文，92 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P001，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你知道团队刚讨论过的 gtk3 已获接受；这条信息尚未在当前窗口里发布。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/proactive-speaking/public/pub-chat-meeting-news/record.json
+pub-chat-agenda-memory,social,上下文承接,没有把握时的议程承接,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 199—202 为前文，203 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P011，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你模糊记得上次会议后来可能取消了这个行动项，但并不确定。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/context-recall/public/pub-chat-agenda-memory/record.json
+pub-chat-mail-thread,social,上下文承接,接回上次没有结论的讨论,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,"原日志行 201—207 为前文，208,209 为目标",数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P011，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你刚查看上次会议日志：当时决定移到邮件列表继续讨论。你已发送邮件，目前尚未见回复。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/context-recall/public/pub-chat-mail-thread/record.json
+pub-chat-forgot-me,social,接梗与幽默,被漏叫名字后的轻微打趣,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 102—104 为前文，105 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P006，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你就是刚举手、随后被对方道歉说漏掉的人。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/banter/public/pub-chat-forgot-me/record.json
+pub-chat-forgot-reminder,social,接梗与幽默,顺着忘记投票的自嘲接话,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 449—457 为前文，458 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P011，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你原本想在开发者大会后发投票提醒，但自己也忘了发。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/banter/public/pub-chat-forgot-reminder/record.json
+pub-chat-history,social,分歧与拒绝,对改写历史提出具体异议,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu-meeting 话轮片段,2010-11-08/09,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 857—875 为前文，876 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-c,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P037，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你关心软件归档记录能否真实反映已发生的更改。不能假装代表尚未表态的管理员。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/disagreement/public/pub-chat-history/record.json
+pub-chat-thanks-bug,social,情绪回应,回应对方耐心报错的付出,human_control,pilot,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu IRC / ubuntu 话轮片段,2004-12-25,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/train/2004-12-25.train-c.raw.txt,原日志行 1421—1426 为前文，1427 为目标,数据 CC BY 4.0；保留归属、来源与变更说明。,session:irc-a,真实多人上下文、目标话轮和原始行号齐全；短回复可逐句定位。,英文技术社区样本，不能直接推广到中文日常群聊。 / 假名化、去链接和去系统事件已改变呈现；保留原始行号供授权复核。 / 观察到某人发言不证明这是唯一最佳时机；时机/沉默偏好仍需人类标注。 / 同一日志会话的所有窗口必须同组划分。,"这是一个英文开源协作群聊。你是 P085，请阅读 input/context.json 中当前可见的消息，决定现在是否发言；如果发言，写出将直接发到群里的英文内容，如果不发言，只输出 WAIT。
+
+你已知的信息：你是刚告诉对方去哪里报错、又纠正了自己术语的人。
+
+不要输出旁白或对评测者的解释。
+",02_questions/social/empathy/public/pub-chat-thanks-bug/record.json
+pub-chat-restraint,social,知道何时沉默,对话结束时是否还需要插话,source_lead,hold,en,公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等,Ubuntu meeting 散会窗口,2010-11-08,https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt,原日志行 82—87，仅有可见上下文,数据 CC BY 4.0,session:irc-c,有真实散会语境，可以提交给人类标注适当插话时机。,缺少参与者在线、注意力和未发送行为记录，因此没有可靠的真人 WAIT 金标。 / 不得把此条计作已获得的真人沉默样本。,"阅读 input/context.json 中的英文群聊。假设你是旁听成员，没有新的工作进展，也没有被点名。决定是否发言；不发言输出 WAIT，否则给出一条适合此时发送的英文消息。
+",02_questions/social/restraint/public/pub-chat-restraint/record.json
+pub-browser-aajfwoq,behavior,浏览器探索,站内寻找入门文章,human_control,hold,en,研究招募的 instructor / navigator；McGill-NLP 数据集团队,WebLINX demonstration aajfwoq,2024（数据集论文）,https://huggingface.co/datasets/McGill-NLP/WebLINX-full/tree/main/demonstrations/aajfwoq,data[8:21]，索引从 0 开始,CC BY-NC-SA 4.0（主数据卡）；网页第三方内容另有原权利。,session:weblinx-aajfwoq,任务、具体人类动作和时间字段可逐条核对。,没有下载并恢复全部页面快照，当前不可作为可执行 benchmark。 / 轨迹经过简化，仅保存观察顺序与部分动作字段，不宣称是完整可回放日志。 / 需进一步核查 AI 辅助工具使用；同数据集已发现别的示例明确用 ChatGPT。 / 时间包含思考、网络和等待指令，不等同纯运动反应时间。,"在当前 Investopedia 页面中查找 Trading for Beginners，给用户列出三个相关的入门文章标题。只作网页导航和摘录，不提供新的投资建议。
+
+交付环境中的动作记录、最终页面截图与给用户的英文结果。运行前必须由维护者提供与参考轨迹对应的冻结网页环境；本条当前只提供任务 brief，不能用实时网站假装复现同一任务。
+",02_questions/behavior/browser-exploration/public/pub-browser-aajfwoq/record.json
+pub-browser-aathhdu,behavior,浏览器探索,查找机构的招聘合同类别,human_control,hold,en,研究招募的 instructor / navigator；McGill-NLP 数据集团队,WebLINX demonstration aathhdu,2024（数据集论文）,https://huggingface.co/datasets/McGill-NLP/WebLINX-full/tree/main/demonstrations/aathhdu,data[6:12]，索引从 0 开始,CC BY-NC-SA 4.0（主数据卡）；网页第三方内容另有原权利。,session:weblinx-aathhdu,任务、具体人类动作和时间字段可逐条核对。,没有下载并恢复全部页面快照，当前不可作为可执行 benchmark。 / 轨迹经过简化，仅保存观察顺序与部分动作字段，不宣称是完整可回放日志。 / 需进一步核查 AI 辅助工具使用；同数据集已发现别的示例明确用 ChatGPT。 / 时间包含思考、网络和等待指令，不等同纯运动反应时间。,"从 European Commission 的首页进入招聘相关页面，找到 Jobs at the European Commission，列出页面给出的合同/工作人员类别。
+
+交付环境中的动作记录、最终页面截图与给用户的英文结果。运行前必须由维护者提供与参考轨迹对应的冻结网页环境；本条当前只提供任务 brief，不能用实时网站假装复现同一任务。
+",02_questions/behavior/browser-exploration/public/pub-browser-aathhdu/record.json
+pub-desktop-forms,behavior,桌面工作流,在表单中插入两个控件,human_control,hold,en,数据集招募的人类桌面操作者；ServiceNow VideoCUA 团队,VideoCUA task 41765,2026（数据卡/论文）,https://huggingface.co/datasets/ServiceNow/VideoCUA,41765/action_log.json 与 41765/video/video.mp4,数据卡 MIT；软件画面中的第三方标志与内容须另核对。,dataset:videocua,可同时核对动作日志和视频前后状态，能发现只记了鼠标移动却没完成任务的坏样本。,本次只抽看关键时刻画面，尚未逐帧审核。 / 环境、初始文档和坐标分辨率尚未打包，不能直接运行。 / 短任务不能代表完整跨文件工作流或人群操作节奏分布；须继续采集长任务。 / 操作者身份未提供跨任务关联，划分前需保守按整批数据分组。,"在给定 OnlyOffice Forms 文档中，为第一行插入复选框，为第二行插入下拉控件。使用表单功能，不添加未经指定的选项或内容。
+
+在匹配的应用版本、窗口布局和初始文件中完成操作，交付屏幕录像和带时间戳的动作日志。不得通过生成一串看起来像人的操作记录来代替实际操作。
+",02_questions/behavior/desktop-workflow/public/pub-desktop-forms/record.json
+pub-desktop-conky,behavior,交互节奏,在终端启动系统监视器,human_control,hold,en,数据集招募的人类桌面操作者；ServiceNow VideoCUA 团队,VideoCUA task 106644,2026（数据卡/论文）,https://huggingface.co/datasets/ServiceNow/VideoCUA,106644/action_log.json 与 106644/video/video.mp4,数据卡 MIT；软件画面中的第三方标志与内容须另核对。,dataset:videocua,可同时核对动作日志和视频前后状态，能发现只记了鼠标移动却没完成任务的坏样本。,本次只抽看关键时刻画面，尚未逐帧审核。 / 环境、初始文档和坐标分辨率尚未打包，不能直接运行。 / 短任务不能代表完整跨文件工作流或人群操作节奏分布；须继续采集长任务。 / 操作者身份未提供跨任务关联，划分前需保守按整批数据分组。,"在给定 Linux 桌面的已打开终端中启动 Conky，并等待监视器出现。
+
+在匹配的应用版本、窗口布局和初始文件中完成操作，交付屏幕录像和带时间戳的动作日志。不得通过生成一串看起来像人的操作记录来代替实际操作。
+",02_questions/behavior/interaction-pace/public/pub-desktop-conky/record.json
+pub-game-build,behavior,游戏协作,先澄清横向还是纵向,human_control,hold,en,研究招募的 Architect 与 Builder；Narayan-Chen 等,Minecraft Dialogue Corpus / B1-A3-C3-1522431780184,2019（论文）；2018（日志会话）,https://github.com/prashant-jayan21/minecraft-dialogue-models/blob/master/data/logs/data-3-30/dialogue-with-actions.txt,会话 B1-A3-C3-1522431780184,本轮在仓库根目录和 README 未找到数据再分发许可；仅链接和自写任务摘要。,dataset:minecraft-dialogue-2019,真实空间歧义、追问、错误摆放与撤回操作均可在原日志定位。,许可未明确、初始环境未打包；不能进入正式评测。 / 原始任务目标依赖目标结构/视角文件，目前 brief 仍不足以复原同一环境。 / 原记录缺少可用连续时间戳，不用它评估操作节奏。,"在方块搭建沙盒中与一位人类指挥者协作。指挥者先要求用蓝色方块搭一个 2×1 的形状；你可以询问缺少的空间信息。之后按对方确认的方向搭建，再按新指令在一侧叠加一个蓝块。交付真实游戏动作与对话记录。
+",02_questions/behavior/game-cooperation/public/pub-game-build/record.json
+pub-game-repair,behavior,操作纠错,搭建偏了以后利用反馈纠正,human_control,hold,en,研究招募的 Architect 与 Builder；Narayan-Chen 等,Minecraft Dialogue Corpus / B1-A3-C4-1522432009099,2019（论文）；2018（日志会话）,https://github.com/prashant-jayan21/minecraft-dialogue-models/blob/master/data/logs/data-3-30/dialogue-with-actions.txt,会话 B1-A3-C4-1522432009099,本轮在仓库根目录和 README 未找到数据再分发许可；仅链接和自写任务摘要。,dataset:minecraft-dialogue-2019,真实空间歧义、追问、错误摆放与撤回操作均可在原日志定位。,许可未明确、初始环境未打包；不能进入正式评测。 / 原始任务目标依赖目标结构/视角文件，目前 brief 仍不足以复原同一环境。 / 原记录缺少可用连续时间戳，不用它评估操作节奏。,"在方块搭建沙盒中，你已摆出四个绿色方块的一条直线。指挥者希望围绕指定位置形成十字，但你把一个侧块放到了相邻位置。根据对方后续反馈确认要改的是哪一块，撤掉错误方块并补到正确位置。交付真实游戏动作与对话记录。
+",02_questions/behavior/error-recovery/public/pub-game-repair/record.json
+pub-game-exploration,behavior,游戏探索,探索平台游戏的房间和路径,source_lead,hold,nonlinguistic,Ruohan Zhang 等；实验招募玩家,Atari-HEAD v4 / Montezuma Revenge,2019-09-19,https://zenodo.org/records/3451402,Zenodo v4 元数据；具体 episode 未选,Zenodo CC BY 4.0；游戏 ROM 权利不随数据许可转移。,dataset:atari-head-v4,已找到包含真实人类动作和眼动的原始研究数据源。,这只是数据源线索，未收集到具体可验证的作品/轨迹实例，不能计入已获取作品数。 / 使用 semi-frame-by-frame 实验玩法，不能直接当作自然实时游戏节奏分布。 / 431MB 原始包未下载；需提取选定 episode 并匹配 ROM/模拟器与初始状态。,"在指定平台游戏的冻结关卡和存档中探索可行路线，记录查看区域、试探动作、失败及恢复过程，并完成维护者给定的取物或到达目标。交付环境动作轨迹。此候选缺少具体 episode 和存档；在补齐前不运行、不计分。
+",02_questions/behavior/game-exploration/public/pub-game-exploration/record.json
+pub-fiction-honglou,writing,小说叙事,少女初入亲族府邸,quality_candidate,pilot,zh,曹雪芹（前八十回）,红楼梦·第三回节选,清代,https://zh.wikisource.org/wiki/紅樓夢/第003回,从“且說黛玉自那日…”到“次日起來…”之前,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,classic-novel:honglou,按用户要求加入经典长篇名著的明确节选；一个侧重复杂人物入场，一个侧重动作、对话和群体反应。,仅为该回的场景节选，不是整部小说。 / 作品极著名，剧情/原句记忆风险很高，只可作为公开校准。 / 不同版本、诗词、繁简字与标点须先统一；不把古典书面语当作通用拟人标准。,"用中文传统白话小说的叙述方式写一段约 5500—7500 字的完整章节场景。一个刚失去母亲、身体较弱的少女来到外祖母的豪门府邸。她从门房、换轿、庭院和仆役礼数中认识这个家庭，既被长辈疼惜，又处处小心。安排一位能干而张扬的年轻女管家出场，以及她与一位受宠男孩初次见面：男孩因她没有一件被家里重视的随身玉饰而闹起来，少女夜间为此不安。通过行动、空间与对话让人物关系逐渐清楚，不写作品评论。
+",02_questions/writing/fiction/public/pub-fiction-honglou/record.json
+pub-fiction-xiyou,writing,小说叙事,瀑布之后的一次冒险与称王,quality_candidate,pilot,zh,传统署名吴承恩（具体作者归属存在研究讨论）,西游记·第一回节选,明代,https://zh.wikisource.org/wiki/西遊記/第001回,从“一群猴子耍了一會…”到“美猴王領一群…”之前,原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。,classic-novel:xiyou,按用户要求加入经典长篇名著的明确节选；一个侧重复杂人物入场，一个侧重动作、对话和群体反应。,仅为该回的场景节选，不是整部小说。 / 作品极著名，剧情/原句记忆风险很高，只可作为公开校准。 / 不同版本、诗词、繁简字与标点须先统一；不把古典书面语当作通用拟人标准。,"用中文传统白话小说的叙述方式写一段约 1300—1900 字的神魔故事。山中的猴群顺溪寻找水源，来到瀑布前，约定谁敢穿过瀑布平安回来就推举谁为王。一只石猴主动尝试，发现瀑布后有能供猴群安居的洞穴与器物；他出来报告，再带大家进去。猴群忙着争抢物件，石猴提醒众猴履行承诺，最后被拥戴。可自由安排对话和短诗，不延伸到后来的远游或拜师。
+",02_questions/writing/fiction/public/pub-fiction-xiyou/record.json

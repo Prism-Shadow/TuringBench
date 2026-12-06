@@ -1,0 +1,73 @@
+[
+  {
+    "event_index": 6,
+    "timestamp_seconds": 39.303,
+    "type": "chat",
+    "speaker": "instructor",
+    "text": "Open Jobs at the European Commission and tell me the types of contract jobs."
+  },
+  {
+    "event_index": 7,
+    "timestamp_seconds": 50.00600004196167,
+    "type": "browser",
+    "intent": "scroll",
+    "state_files": {
+      "screenshot": "screenshot-1-0.png",
+      "page": "page-1-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 920.0,
+      "clientY": 330.0
+    }
+  },
+  {
+    "event_index": 8,
+    "timestamp_seconds": 60.93300008773804,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-7-1.png",
+      "page": "page-11-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 1346.25,
+      "clientY": 256.25
+    }
+  },
+  {
+    "event_index": 9,
+    "timestamp_seconds": 70.7519998550415,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-12-0.png",
+      "page": "page-15-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 712.5,
+      "clientY": 581.25
+    }
+  },
+  {
+    "event_index": 10,
+    "timestamp_seconds": 72.2409999370575,
+    "type": "browser",
+    "intent": "copy",
+    "state_files": {
+      "screenshot": "screenshot-16-1.png",
+      "page": "page-17-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 11,
+    "timestamp_seconds": 96.303,
+    "type": "chat",
+    "speaker": "navigator",
+    "text": "Below are the types of contract:-\n\t- Permanent staff\n\t- Contract staff\n\t- Seconded National Experts (SNEs)\n\t- Temporary staff\n\t- Interim staff"
+  }
+]

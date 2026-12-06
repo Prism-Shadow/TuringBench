@@ -1,0 +1,89 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-copy-participation",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "copywriting",
+  "domain_name": "品牌与产品文案",
+  "title": "邀请设计师参与一个开放展示项目",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://www.csszengarden.com/",
+    "fetched_at": "2026-12-06T03:02:47.335085+00:00",
+    "sha256": "4d4aea2433dad069a907e5f6a4787765b021590ad69067ef0e9148122ebe7812",
+    "bytes": 13503,
+    "github_blob_sha": null,
+    "cache_file": "zen-garden.html",
+    "title": "CSS Zen Garden · Participation",
+    "author": "Dave Shea / CSS Zen Garden 项目",
+    "publication_date": "项目始于 2003；当前文案修订时间未核实",
+    "license": "网站内容有 CC 使用条款；须逐项区分正文、CSS 与图片的许可。",
+    "license_url": "https://www.csszengarden.com/pages/faq/",
+    "source_group": "project:css-zen-garden",
+    "human_evidence": "项目页署名和历史项目可查；当前文案的具体版本日期仍需与历史提交核对。",
+    "event_type": "project_copy",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "真实开放项目的行动邀请，信息和受众可核对。",
+    "limitations": [
+      "待核实当前正文的历史版本，暂不计入纯真人基准。",
+      "此例是开放项目文案，不能代表消费品牌文案的全部风格。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "Participation 段",
+    "files": [
+      {
+        "path": "02_questions/writing/copywriting/public/pub-copy-participation/reference.txt",
+        "sha256": "03ca9027446004bdcbb6f5821bd40404a74c4eb9fff28a0592dc3a7bdd3b3ffe",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/copywriting/public/pub-copy-participation/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "固定 HTML、改 CSS 和提交流程清楚",
+      "没有编造奖励、入选保证或商业背书",
+      "文案让设计者知道下一步可做什么"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/copywriting/public/pub-copy-participation/record.json",
+  "quality_selection": {
+    "tier": "source_lead",
+    "basis": "缺少具体轨迹、未发送行为标签或当前作品版本的作者证据，仅保留待补线索。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}
