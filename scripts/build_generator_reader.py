@@ -7,6 +7,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'src'))
 from turingbench.essay_data import load
+from turingbench.essay_content_review import load_reviews
 from turingbench.essay_discriminator import frozen
 from turingbench.essay_generator import report
 from turingbench.io import Invalid, digest, read
@@ -41,6 +42,7 @@ def build(runs, output, private):
             if not audit['verified'] or audit['plan_sha256'] != digest(plan):
                 raise Invalid('Public export audit differs from plan')
             items = read(folder / 'artifacts.json')['items']
+        human_reviews = load_reviews(ROOT, plan, items)
         run = {'label': phase(plan), 'split': plan['split'], 'summary': summary, 'items': [],
                'author_groups': len({s['source_group'] for s in plan['samples']})}
         for sample, row in zip(plan['samples'], items, strict=True):
@@ -51,6 +53,10 @@ def build(runs, output, private):
             item = {k: row[k] for k in ('source_id', 'initial', 'final', 'call_count', 'edits', 'quality_proxy_qualified')}
             item.update(title=source['title'], author=source['author'], url=source['url'],
                         length=sample['conditions']['length'])
+            item['human_findings'] = human_reviews[rid]
+            finding_count = (len(row['quality'].get('prediction', {}).get('unsupported_details', []))
+                             if private else (row.get('unsupported_detail_count') or 0))
+            item['human_pending_findings'] = finding_count - len({j['finding_index'] for j in human_reviews[rid]})
             if private:
                 item.update(conditions=sample['conditions'], reference=refs[rid]['text'],
                             initial_text=row['initial_text'], final_text=row['final_text'], quality=row['quality'])

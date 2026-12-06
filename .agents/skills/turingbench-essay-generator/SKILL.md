@@ -31,3 +31,5 @@ python scripts/verify_essay_generator.py export outputs/generator-train-NEW vali
 用 `python scripts/build_generator_reader.py --runs outputs/某次已完成运行 --output private/generator-reading-NEW.html` 生成全文查阅页，显示来源、共同要求、初稿、末稿与检查意见。它用于质量核对，不是独立盲测；检查协议失败与文章内容缺陷必须分开解释。
 
 报告初稿与末稿的客观达标数、内容代理检查、每个失败原因、作者组与请求数。分开列出训练复测和验证结果，不把同一作品的多次尝试算多篇。只有后续独立盲评证明自然度提升、质量不退化，才讨论拟人度或 RSI 增益。
+
+用户对某条内容疑点的裁定，单独记录在集合的 `generated-content-reviews/`，绑定冻结计划、末稿和具体诊断，原话回执私有保存。只记录明确说出的条目，不代判遗漏项，不自动升级整篇通过或重算旧分数；同一评审保持同一代号。这类意见若用于改进检查器，应另备未参与校准的材料验证新版本。记录格式与边界见该目录的 README。

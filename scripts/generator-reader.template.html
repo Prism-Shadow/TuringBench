@@ -20,7 +20,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f7f3;padding:14px;
 <p id="scope"></p><p class="notice">本轮检查成稿、篇幅和素材执行。内容检查由同一模型服务提供，不能当作真人质量评分、真假判别准确率或 RSI 提升证据。</p>
 <div id="stats" class="stats"></div><div class="table"><table><thead><tr><th>运行阶段</th><th>初稿客观达标</th><th>末稿客观达标</th><th>内容代理检查通过</th><th>调用</th></tr></thead><tbody id="runs"></tbody></table></div>
 <p class="muted">客观达标 = 正常结束 + 基本格式 + 冻结篇幅范围。复测同一篇作品不增加独立样本数。<span id="groups"></span></p>
-<div class="filters"><label>运行阶段<select id="phase"></select></label><label>查找作品<input id="search" type="search" placeholder="篇名、作者、来源 ID"></label><label><input id="issues" type="checkbox"> 仅显示未通过项</label></div>
+<p id="human-note" class="notice" hidden></p>
+<div class="filters"><label>运行阶段<select id="phase"></select></label><label>查找作品<input id="search" type="search" placeholder="篇名、作者、来源 ID"></label><label><input id="issues" type="checkbox"> 仅显示模型未通过项</label></div>
 <p id="count" class="muted" aria-live="polite"></p><div id="cards"></div>
 <footer>验证集使用预先冻结的版本；本轮结束后保留失败，不按验证反馈追加重写。公开页面不包含真人全文、生成稿或诊断引文。</footer></main>
 <script type="application/json" id="data">__GENERATOR_DATA__</script>
@@ -39,6 +40,16 @@ function quality(card,item){
  for(const m of p.materials){const block=el('div',undefined,'reason');block.append(el('strong',`素材 ${m.index+1} · ${states[m.status]}`),el('p',m.reason));for(const e of m.evidence||[]){block.append(el('blockquote',e.quote),el('small',`正文字符位置：${e.occurrences.map(x=>`${x.start}–${x.end}`).join('、')}（从 0 开始）`));}d.append(block);}
  for(const u of p.unsupported_details)d.append(el('p',`疑似新增关键事实：${u.reason}`),el('blockquote',u.quote));
 }
+function humanFindings(card,item){
+ if(!item.human_findings.length)return;
+ const box=el('div',undefined,'human-review reason');box.append(el('strong','人工裁定 · 仅针对下列具体疑点'));
+ for(const j of item.human_findings){
+  const verdict=j.verdict==='confirmed_defect'?'确认缺陷':'合理补充，检查器误报';
+  box.append(el('p',`${j.issue_summary}：${verdict}。${j.comment}`));
+ }
+ if(item.human_pending_findings)box.append(el('p',`本篇另有 ${item.human_pending_findings} 条模型疑点尚未人工裁定。`));
+ box.append(el('small','未认定整篇质量合格，也未重算原始模型通过率。'));card.append(box);
+}
 function render(){
  $('cards').replaceChildren();let n=0;
  const term=$('search').value.trim().toLowerCase();
@@ -50,6 +61,7 @@ function render(){
    const card=el('section',undefined,'card');card.append(el('p',run.label,'eyebrow'),el('h2',`${item.title} · ${item.author}`));
    const meta=el('div',undefined,'meta');meta.append(el('span',`篇幅 ${item.initial.character_count} → ${item.final.character_count} / 要求 ${item.length.minimum}–${item.length.maximum}`,'tag'),el('span',item.final.passed?'客观达标':'客观未达标','tag'+(item.final.passed?'':' issue')),el('span',item.quality_proxy_qualified?'内容代理检查通过':'内容代理检查未通过','tag'+(item.quality_proxy_qualified?'':' issue')),el('span',`${item.call_count} 次调用`,'tag'));card.append(meta);
    const source=el('p',item.source_id+' · ','muted');const a=el('a','查看公开来源');try{const u=new URL(item.url);if(['http:','https:'].includes(u.protocol)){a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';source.append(a);}}catch{}card.append(source);
+   humanFindings(card,item);
    if(data.private){
     detail(card,'阅读最终 AI 成稿',item.final_text);
     detail(card,'共同生成要求',JSON.stringify(item.conditions,null,2),'prose');
@@ -70,6 +82,8 @@ function render(){
 }
 $('scope').textContent=data.private?'本地质量查阅 · 显示作者和出处，不是独立盲测。可以对照共同条件、AI 成稿、真人原文及检查意见。':'公开结果摘要 · 全文及原始请求保存在本地，页面仅展示可核验元数据。';
 const items=data.runs.flatMap(r=>r.items),works=new Set(items.map(i=>i.source_id)).size,calls=items.reduce((a,i)=>a+i.call_count,0);
+const human=items.flatMap(i=>i.human_findings);
+if(human.length){$('human-note').hidden=false;$('human-note').textContent=`已记录 ${new Set(human.map(j=>j.reviewer_alias)).size} 位评审对 ${new Set(human.map(j=>j.review_id+':'+j.source_id+':'+j.finding_index)).size} 条具体疑点的人工裁定。下面的模型通过率保留冻结结果，不代表人工验收结论。`;}
 for(const [n,label] of [[works,'不同作品'],[items.length,'作品运行次数（含复测）'],[calls,'真实模型调用']]){const s=el('div',undefined,'stat');s.append(el('strong',String(n)),el('span',label));$('stats').append(s);}
 $('groups').textContent=data.runs.filter(r=>r.split==='validation').map(r=>`${r.label}，来自 ${r.author_groups} 个作者组。`).join(' ');
 $('phase').append(new Option('全部阶段','all'));

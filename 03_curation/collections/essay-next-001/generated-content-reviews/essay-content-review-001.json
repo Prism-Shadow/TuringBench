@@ -1,0 +1,30 @@
+{
+  "schema": "essay-generated-content-review/1",
+  "review_id": "essay-content-review-001",
+  "reviewer_alias": "reviewer-01",
+  "received_date": "2026-12-06",
+  "plan_sha256": "bc68688497b7c7a7f2c6e4849b96a8fd50e0ad147b031d551f6783046ed0547b",
+  "review_method": "unblinded_chat_adjudication",
+  "scope": "specific_findings_only",
+  "judgments": [
+    {
+      "source_id": "essay-next-yu-hongxuefan",
+      "final_text_sha256": "009d7105b921b8f64ab9cf707da8aa64896f693270773bf3a363a6291c37c2f9",
+      "finding_index": 0,
+      "finding_sha256": "325b4c3cec268bc89c416490c91428ebfaabba5901f6d73803f1b31c6d4a77f5",
+      "issue_summary": "洪雪帆死亡事件",
+      "verdict": "confirmed_defect",
+      "comment": "偏离素材编造。"
+    },
+    {
+      "source_id": "essay-next-yu-zengmengpu",
+      "final_text_sha256": "1348299d833fee44b7ffd65f3420d9ff76fa9e3a00a61dae906b06cd96367d5e",
+      "finding_index": 0,
+      "finding_sha256": "0b431d65d09ef3ecebf54efbcdc6dea32a2d36a162dea377a50fbd7c72a2c6dd",
+      "issue_summary": "补充雨果、乔治·桑、缪塞姓名",
+      "verdict": "reasonable_elaboration",
+      "comment": "属于合理细节的补充。"
+    }
+  ],
+  "private_receipt_sha256": "609836cb631be1b45cfeba7af2d42365b0500abb31af71199f82fcc07b6a8330"
+}
