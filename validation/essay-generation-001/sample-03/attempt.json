@@ -1,0 +1,43 @@
+{
+  "source_id": "pub-essay-fujino",
+  "generator_input": {
+    "prompt": "写一篇中文回忆散文，约 2800—4000 字。\n\n素材：一位中国青年到日本地方城市学医。老师替他逐页改讲义，纠正解剖图，也询问中国的风俗。青年经历同学猜疑和一次让他难受的影像放映后决定离开医学。老师赠照片期待通信，青年多年后仍没寄出回信。\n\n自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。\n",
+    "output_language": "zh",
+    "materials": []
+  },
+  "source_record_sha256": "2f0f5d8e2b59a5b689eb7934721d98e0700fe8ac499bf068445a0693e12b4992",
+  "status": "incomplete_or_unrecognized_stop",
+  "artifact_path": "sample-03/generated.txt",
+  "receipt": {
+    "protocol": "anthropic",
+    "provider_host": "api.deepseek.com",
+    "requested_model": "deepseek-v4-pro",
+    "response_model": "deepseek-v4-pro",
+    "request_id": "d975e75e-4456-4d87-b07c-d3cb4ecfe6e5",
+    "usage": {
+      "input_tokens": 240,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 8192,
+      "service_tier": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 7808
+      }
+    },
+    "duration_ms": 89766,
+    "stop_reason": "max_tokens",
+    "prompt_sha256": "e0054a5f573ca7a3937d28ad5344f19008bf9f8133e51f822410cff3c5a8f43d",
+    "max_tokens": 8192,
+    "temperature": 0.4,
+    "cost_usd": null,
+    "version_note": "Response model is provider-reported; alias immutability is not established."
+  },
+  "artifact_sha256": "32ac20633bde20f01e336857d5c19eb273aa59e19e54aa2d139049069cf83fcc",
+  "overlap_diagnostic": {
+    "normalized_exact_copy": false,
+    "longest_contiguous_match_chars": 5,
+    "matching_fragment": "放在讲台上",
+    "normalization": "OpenCC t2s; remove punctuation and whitespace",
+    "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+  }
+}

@@ -83,6 +83,7 @@ def test_generated_snapshot_is_current_and_blank(pack):
     folder = ROOT / review_module.PACK
     assert json.loads((folder / 'pack.json').read_text(encoding='utf-8')) == pack
     assert json.loads((folder / 'blank-review.json').read_text(encoding='utf-8')) == review_module.blank_review(pack)
+    assert json.loads((folder / 'presentation.json').read_text(encoding='utf-8')) == review_module.make_presentation(pack)
     assert len(pack['source_groups']) == 3
 
 
@@ -92,3 +93,55 @@ def test_pack_version_changes_with_prompt_even_if_source_unchanged(pack):
     original = card.pop('snapshot_sha256')
     card['prompt_text'] += '\n新增约束'
     assert review_module.sha(card) != original
+
+
+def legacy_review(pack):
+    review = completed_review(pack)
+    review['schema'] = review_module.SCHEMA
+    del review['general_feedback'], review['presentation_sha256']
+    return review
+
+
+def test_legacy_choices_are_preserved_without_new_attestation(pack):
+    old = legacy_review(pack)
+    original = deepcopy(old)
+    result = review_module.validate_review(old, pack)
+    assert result['complete_rows'] == 10 and not result['presentation_verified']
+    new = review_module.migrate_review(old, pack)
+    assert new['rows'] == old['rows'] and new['schema'] == 'essay-curation/2'
+    assert not new['human_attestation'] and new['general_feedback'] == ''
+    assert old == original
+
+
+def test_simplified_quote_validates_against_pinned_presentation(pack):
+    review = completed_review(pack)
+    view = review_module.make_presentation(pack)
+    original = pack['cards'][0]['reference_text'][:32]
+    converted = view['cards'][0]['reference_text'][:32]
+    assert original != converted
+    review['rows'][0]['evidence_quote'] = converted
+    assert review_module.validate_review(review, pack, True)['complete_rows'] == 10
+    review['presentation_sha256'] = '0' * 64
+    with pytest.raises(ValueError, match='presentation'):
+        review_module.validate_review(review, pack)
+
+
+def test_general_feedback_cannot_replace_literary_evidence(pack):
+    review = completed_review(pack)
+    review['general_feedback'] = '建议统一中文的显示字形（测试反馈）'
+    review['rows'][0]['evidence_quote'] = ''
+    result = review_module.validate_review(review, pack)
+    assert result['complete_rows'] == 9 and result['formal_accepted'] == 0
+
+
+def test_simplification_preserves_source_identity_and_original_text(pack):
+    before = deepcopy(pack)
+    view = review_module.make_presentation(pack)
+    assert pack == before
+    for raw, converted in zip(pack['cards'], view['cards']):
+        assert raw['source']['url'] == converted['source']['url']
+        assert raw['source']['sha256'] == converted['source']['sha256']
+        assert raw['reference']['files'] == converted['reference']['files']
+        assert raw['snapshot_sha256'] == converted['snapshot_sha256']
+    assert '我与父亲' in view['cards'][0]['reference_text']
+    assert '我與父親' in pack['cards'][0]['reference_text']

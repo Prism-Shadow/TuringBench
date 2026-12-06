@@ -27,6 +27,7 @@ DOC_FILES = (
     "03_curation/pilots/pilot-001/README.md",
     "03_curation/collections/public-001/README.md",
     "03_curation/collections/public-001/essay-review/README.md",
+    "validation/essay-generation-001/README.md",
     "00_methods/human-works-collection.md",
 )
 

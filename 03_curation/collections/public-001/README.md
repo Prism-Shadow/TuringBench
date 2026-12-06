@@ -4,6 +4,8 @@
 
 开始人工选样请打开 [10 篇散文试审页](essay-review/index.html)，先审《背影》《落花生》《藤野先生》，填写作品质量、提示词公平性和具体依据，下载 JSON 交回。允许先完成 3 篇，支持分次保存与同版本导入；[下一步操作](essay-review/README.md) 包含从选样到生成和盲测的顺序。试审页复用已有 10 篇，不增加本库作品数，也不自动记录为正式验收。
 
+中文查阅内容及目录表以简体呈现，原作文件和来源 URL 保持原始版本。转换采用固定版本 OpenCC `t2s`，不做内容润色；英文材料保留英文。简体呈现不代表原作本来使用简体，也不能消除经典作品的年代和记忆偏差。生成试验与结果说明见 [三篇散文试运行](../../../validation/essay-generation-001/README.md)。
+
 2026-12-06 首批共 **49 张来源—任务卡**，映射阶段一全部 24 类问题。这不等于 49 件已验收优秀作品，更不等于 24 个领域已完成采样。当前只有 **9 个领域有优质候选**；27 条优质候选中 20 条可试审、7 条仍暂缓。全库可试审 29 条（包括一般真人对照）、暂缓 20 条。独立人工验收及正式 benchmark 任务数均为 **0**。
 
 ## 按作品质量分层
@@ -94,6 +96,7 @@ python scripts/fetch_public_source.py mit-policy-3-pdf
 新增作品沿对应领域建立 `public/<id>/record.json`，并加入 `record-index.json`，不覆盖已有来源记录或真实审核。请保留定位、反推提示词、质量门槛和未解决条件。修改后运行：
 
 ```powershell
+python -m pip install -e '.[curation]'
 python scripts/build_public_collection.py --check
 python scripts/build_public_collection.py
 python scripts/build_reader.py

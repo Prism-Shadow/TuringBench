@@ -35,6 +35,10 @@ if __name__=='__main__':
         assert set(bundle)=={'prompt','output_language','materials'}
         assert not any(x in json.dumps(bundle,ensure_ascii=False) for x in ['朱自清','背影','wikisource','pub-essay'])
         checks.append('download excludes author, original title, source URL, meaningful ID')
+        page.locator('#detail summary').first.click()
+        assert '我与父亲' in page.locator('#detail .reference').inner_text()
+        assert '我與父親' not in page.locator('#detail .reference').inner_text()
+        checks.append('public reference uses simplified display')
         page.locator('#search').fill('zero-match-sentinel')
         assert page.locator('.card').count()==0 and '没有匹配' in page.locator('#detail').inner_text();checks.append('empty search result')
         page.locator('#reset').click();assert page.locator('.card').count()==stats['quality_candidates']

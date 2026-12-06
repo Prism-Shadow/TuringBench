@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-from essay_review import PACK, ROOT, make_pack, validate_review
+from essay_review import PACK, ROOT, make_pack, make_presentation, validate_review
 
 OUT = ROOT / 'outputs/essay-review-check'
 
@@ -11,6 +11,7 @@ OUT = ROOT / 'outputs/essay-review-check'
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
     pack = make_pack()
+    presentation = make_presentation(pack)
     checks, errors = [], []
     with sync_playwright() as p:
         browser = p.chromium.launch(channel='chrome', headless=True)
@@ -25,10 +26,14 @@ if __name__ == '__main__':
         assert page.locator('#decision').input_value() == ''
         assert not page.locator('#attest').is_checked()
         checks.append('offline load; ten cards; no prefilled human decisions')
+        assert '我与父亲' in page.locator('#reference').inner_text()
+        assert '我與父親' not in page.locator('#reference').inner_text()
+        checks.append('Chinese reference is rendered in simplified characters')
         page.screenshot(path=str(OUT/'desktop.png'), full_page=False)
 
         # Exercise a partial draft using clearly marked synthetic test input.
         page.locator('#reviewer').fill('browser-fixture-not-a-human')
+        page.locator('#general-feedback').fill('统一简体显示（自动化测试意见）')
         page.locator('#source-check').select_option('verified')
         page.locator('#quality').select_option('4')
         page.locator('#fairness').select_option('pass')
@@ -37,7 +42,7 @@ if __name__ == '__main__':
         page.locator('#reason').fill('自动化测试数据，不是实际人类评审。')
         assert '逐字存在' in page.locator('#row-feedback').inner_text()
         checks.append('invented quote stays incomplete')
-        page.locator('#quote').fill(pack['cards'][0]['prompt_text'][:25])
+        page.locator('#quote').fill(presentation['cards'][0]['reference_text'][:32])
         assert '填写完整 1 / 10' in page.locator('#progress').inner_text()
         page.locator('#quality').select_option('2')
         assert '填写完整 0 / 10' in page.locator('#progress').inner_text()
@@ -61,6 +66,8 @@ if __name__ == '__main__':
         result = validate_review(draft, pack)
         assert result['complete_rows'] == 1 and not result['identity_declared']
         assert result['formal_accepted'] == 0
+        assert draft['general_feedback'] == '统一简体显示（自动化测试意见）'
+        assert result['presentation_verified']
         assert all('reference_text' not in r for r in draft['rows'])
         checks.append('download validates in Python; partial draft never accepts data')
 
@@ -97,6 +104,24 @@ if __name__ == '__main__':
         fresh.wait_for_function("!document.getElementById('import-file').value")
         assert fresh.locator('#reason').input_value() == '导入前需要保留的另一个意见。'
         checks.append('cancelled replacement preserves current review')
+
+        legacy = json.loads(json.dumps(draft))
+        legacy['schema'] = 'essay-curation/1'
+        legacy['human_attestation'] = True
+        legacy['rows'][0]['evidence_quote'] = pack['cards'][0]['reference_text'][:32]
+        del legacy['presentation_sha256'], legacy['general_feedback']
+        old_file = OUT/'synthetic-legacy.json'
+        old_file.write_text(json.dumps(legacy, ensure_ascii=False), encoding='utf-8')
+        legacy_context = browser.new_context(offline=True, accept_downloads=True)
+        legacy_page = legacy_context.new_page()
+        legacy_page.on('pageerror', lambda error: errors.append(str(error)))
+        legacy_page.goto((ROOT/PACK/'index.html').as_uri(), wait_until='networkidle')
+        legacy_page.locator('#import-file').set_input_files(old_file)
+        legacy_page.wait_for_function("document.getElementById('message').textContent.startsWith('已导入旧版')")
+        assert legacy_page.locator('#decision').input_value() == 'keep'
+        assert legacy_page.locator('#quality').input_value() == '4'
+        assert not legacy_page.locator('#attest').is_checked()
+        checks.append('legacy choices retained as draft; new presentation needs fresh attestation')
 
         page.set_viewport_size({'width':390, 'height':844})
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1')

@@ -8,6 +8,8 @@
 
 下一步先打开 [10 篇散文试审页](03_curation/collections/public-001/essay-review/index.html)：从《背影》《落花生》《藤野先生》开始，对照原文与提示词，填写保留、修改或排除意见，再下载审阅记录。支持分次填写和导入备份；[操作说明](03_curation/collections/public-001/essay-review/README.md) 写明后续生成、盲测和 RSI 的顺序。这是原有作品的试审表，不新增作品或人工验收数。
 
+查阅页中文现以简体呈现，保留原始文献与校验和。旧版审阅记录可保留选择并转为新版草稿；通用建议与作品引文分开填写。已执行 [三篇散文生成试运行](validation/essay-generation-001/README.md)：DeepSeek 两次正常结束、一次因 token 上限截断，完整输入与失败证据均保留，尚未做正式拟人度计分。
+
 新增 [真人作品与生成任务查阅页](03_curation/collections/public-001/index.html)：首批 49 张来源—任务卡，其中 27 条优质作品候选，涵盖知名作家散文、经典小说及专业视觉作品。作者、原作链接、反推提示词、具体核对项和暂缓原因可逐条查看。另含一般真人对照和待补线索，均独立于旧 1200 题计数；尚未完成独立人工验收。范围与使用条件见 [收集说明](03_curation/collections/public-001/README.md)。
 
 原创候选题另有 [30 题试审包](03_curation/pilots/pilot-001/README.md)：小说、PPT、主动说话各 10 题，附 [试审网页](03_curation/pilots/pilot-001/index.html)、两份独立 Excel 审核表、来源快照和协调者 AI 自查笔记。当前仍为待人工审核，30 题均包含在 1200 道候选之内，与本次真人作品试审分开记录。
@@ -111,7 +113,7 @@ python -m turingbench quality tasks/social-coordination-train.json outputs/new-c
 
 ## 实验记录与限制
 
-已发生两次真实模型调用，证据保存在 [validation/model-smoke](validation/model-smoke)：一次群聊通过现有客观约束；一次网页在输出上限截断并保留为失败尝试。均无拟人度评分，费用未核定。不得将其称为完整模型基线。
+早期两次真实模型连通探测保存在 [validation/model-smoke](validation/model-smoke)：一次群聊通过现有客观约束；一次网页在输出上限截断并保留为失败尝试。后续 [三篇散文试运行](validation/essay-generation-001/README.md) 单独记录，两个正常结束、一个截断。两批均无拟人度评分，费用未核定，不构成完整模型基线。
 
 [PROTOCOL.md](PROTOCOL.md) 说明分数含义；[validation/report.json](validation/report.json) 与 [validation/pytest.xml](validation/pytest.xml) 保存早期验证；[HANDOFF.md](HANDOFF.md) 记录当时未完成的验收项。当前分支与 PR 状态见页首；尚未运行 PenguinHarness RSI 或发布正式 benchmark。
 

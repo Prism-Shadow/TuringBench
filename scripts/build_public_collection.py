@@ -112,6 +112,7 @@ def csv_cell(value):
 
 
 def build(root=ROOT):
+    from chinese_text import ENGINE, display_card
     records, coverage = load_records(root)
     collection = root / COLLECTION
     stats = {'task_cards': len(records), 'quality_candidates': sum(r['quality_selection']['tier'] == 'quality_candidate' for r in records),
@@ -124,7 +125,10 @@ def build(root=ROOT):
              'conservative_source_groups': len({r['source']['source_group'] for r in records}),
              'reference_languages': dict(Counter(r['reference_language'] for r in records)),
              'human_accepted': 0, 'formal_benchmark_tasks': 0}
-    data = {'date': '2026-12-06', 'stats': stats, 'records': records, 'coverage': coverage,
+    # Rendering does not rewrite source records, reference bytes, or generator assets.
+    displayed = [display_card(r) for r in records]
+    data = {'date': '2026-12-06', 'stats': stats, 'records': displayed, 'coverage': coverage,
+            'presentation': dict(ENGINE, language='zh-Hans', source_files_unchanged=True),
             'screening': read(collection / 'screening-log.json')}
     encoded = json.dumps(data, ensure_ascii=False).replace('<', '\\u003c').replace('\u2028', '\\u2028').replace('\u2029', '\\u2029')
     template = (root / 'scripts/public_collection.template.html').read_text(encoding='utf-8')
@@ -135,7 +139,7 @@ def build(root=ROOT):
     headings = ['ID','大类','领域','题目','质量层级','试用状态','原作语言','作者','原作','日期','原作地址','定位','许可','来源组','为什么入选','限制','提示词','题目文件']
     with (collection/'catalog.csv').open('w',encoding='utf-8-sig',newline='') as f:
         writer=csv.writer(f);writer.writerow(headings)
-        for r in records:
+        for r in displayed:
             s=r['source'];writer.writerow(map(csv_cell,[r['id'],r['family'],r['domain_name'],r['title'],r['quality_selection']['tier'],r['status'],r['reference_language'],s['author'],s['title'],s['publication_date'],s['url'],r['reference']['locator'],s['license'],s['source_group'],r['selection']['reason'],' / '.join(r['selection']['limitations']),r['prompt_text'],r['record_path']]))
     return stats
 
