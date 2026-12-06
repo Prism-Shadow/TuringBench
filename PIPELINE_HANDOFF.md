@@ -4,7 +4,7 @@
 
 ## 2026-12-06：散文来源与可复核判别器
 
-生成稿人工反馈已记录两项：洪雪帆死亡为编造关键事件；补充法国作家姓名为合理细节。记录在 `03_curation/collections/essay-next-001/generated-content-reviews/`，不改原始 1/7 模型内容通过率，不增加独立评审人数。含裁定的新本地快照为 `private/essay-generator-001/reading-reviewed-001.html`；“书局关闭”仍未审，后续校准须换独立验证材料。
+生成稿人工反馈已记录三项：洪雪帆死亡、现代书局关闭均为编造关键事件；补充法国作家姓名为合理细节。记录在 `03_curation/collections/essay-next-001/generated-content-reviews/`，不改原始 1/7 模型内容通过率，不增加独立评审人数。含全部三项裁定的新本地快照为 `private/essay-generator-001/reading-reviewed-002.html`；这三条疑点均已审完，其余检查协议失败仍待处理，后续校准须换独立验证材料。
 
 后续完成 [生成器 001](validation/essay-generator-001/README.md)：训练 v1、单篇训练复测、冻结 v2 验证累计 29 次真实调用；10 篇不同作品、11 次运行。验证客观达标由 5/7 升至 7/7，内容代理检查 1/7 通过，4 次证据协议失败、2 篇内容疑点。未动 test、未追加判别器调用。新增第三项 Skill `turingbench-essay-generator`，本地全文查阅页为 `private/essay-generator-001/reading.html`；下一步是人工核对 AI 成稿及内容检查疑点，不重复审核原来 20 篇真人作品。
 

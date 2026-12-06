@@ -1,0 +1,16 @@
+{
+  "additional_judgments": 1,
+  "total_judgments": 3,
+  "reviewers": 1,
+  "confirmed_defects": 2,
+  "reasonable_elaborations": 1,
+  "remaining_unreviewed_findings_on_reviewed_works": 0,
+  "unchanged_protocol_failure_count": 4,
+  "frozen_validation_quality_rate": "1/7",
+  "both_private_receipts_verified": true,
+  "offline_readers_verified": [
+    "private",
+    "public"
+  ],
+  "new_model_calls": 0
+}
