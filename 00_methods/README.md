@@ -8,6 +8,7 @@
 - [essay-sampling-v2.md](essay-sampling-v2.md)：后续散文避开高辨识度名篇，统一双方的时代背景、篇幅口径及素材要求。
 - [essay-discriminator.md](essay-discriminator.md)：匿名输入、冻结 D_train / D_test、逐字证据核验、分母与校准门槛。
 - [essay-generator.md](essay-generator.md)：匿名条件成稿、实测字数驱动的有限局部修订与内容检查。对应 [生成器 Skill](../.agents/skills/turingbench-essay-generator/SKILL.md) 与 [真实试运行](../validation/essay-generator-001/README.md)。
+- [essay-quality-v2.md](essay-quality-v2.md)：句子编号证据、关键事实与合理补充边界、回归/控制/新材料的冻结合同。对应 [内容检查 Skill](../.agents/skills/turingbench-essay-quality/SKILL.md) 与 [未通过门槛的验证报告](../validation/essay-quality-002/README.md)。
 - [散文采集与审核 Skill](../.agents/skills/turingbench-curation/SKILL.md)、[散文判别器 Skill](../.agents/skills/turingbench-essay-discriminator/SKILL.md)：可执行命令、审核交接与实验边界。
 
 聊天记录只用于理解研究范围，没有作为公开题目或真人基准导入。对具体模型的个人观察、私有数据提议和聊天中报告的分数都没有当作已复现实验。

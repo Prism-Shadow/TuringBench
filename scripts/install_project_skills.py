@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 import shutil
 ROOT=Path(__file__).resolve().parents[1]
-NAMES=('turingbench-curation','turingbench-essay-discriminator','turingbench-essay-generator')
+NAMES=('turingbench-curation','turingbench-essay-discriminator','turingbench-essay-generator','turingbench-essay-quality')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)

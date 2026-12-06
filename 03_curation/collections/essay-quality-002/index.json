@@ -1,0 +1,43 @@
+{
+  "schema": "essay-quality-source-index/1",
+  "items": [
+    {
+      "id": "quality-fresh-bao-cangnan",
+      "record_path": "03_curation/collections/essay-quality-002/items/quality-fresh-bao-cangnan/record.json",
+      "record_sha256": "0c4a29199e3a211ca5f55997701464c8e673bca31dc0092ed029a8220cfb85aa"
+    },
+    {
+      "id": "quality-fresh-zhou-dashui",
+      "record_path": "03_curation/collections/essay-quality-002/items/quality-fresh-zhou-dashui/record.json",
+      "record_sha256": "dfe23a875aed16f9c69bb3d8510088a0b0f7b62528d397d1054850af51308975"
+    },
+    {
+      "id": "quality-fresh-su-guang",
+      "record_path": "03_curation/collections/essay-quality-002/items/quality-fresh-su-guang/record.json",
+      "record_sha256": "679d61c993bd99cb7063b1b7129956d5d661cf1d126b60eecfa540a6821bcc2b"
+    },
+    {
+      "id": "quality-fresh-hu-waipo",
+      "record_path": "03_curation/collections/essay-quality-002/items/quality-fresh-hu-waipo/record.json",
+      "record_sha256": "48cca79c1baa0aab292665118156f7ee2337c7981d11369142b48a2e6509597d"
+    }
+  ],
+  "held": [
+    {
+      "title": "在河西走廊聆听",
+      "author": "苏沧桑",
+      "url": "https://www.chinawriter.com.cn/n1/2019/1116/c404018-31458714.html",
+      "screening_hit": "https://www.hbzyz.org/4690.html",
+      "reason": "作品题名出现在阅读训练课程目录，暂缓；未下载训练材料。"
+    },
+    {
+      "title": "苍穹驿站",
+      "author": "苏沧桑",
+      "url": "https://www.chinawriter.com.cn/n1/2019/0430/c419406-31059455.html",
+      "screening_hit": "https://zy.21cnjy.com/23551269",
+      "reason": "命中包含相同段落的阅读题页面，暂缓。"
+    }
+  ],
+  "formal_accepted": 0,
+  "review_status": "pending_human"
+}

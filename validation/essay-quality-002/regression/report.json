@@ -1,0 +1,19 @@
+{
+  "schema": "essay-quality-report/2",
+  "group": "regression",
+  "plan_sha256": "6df7aef2ab59fda3a5c7db5aa4f8d41d2cd08afd06140d9a52d3f544159441db",
+  "planned_items": 7,
+  "completed_items": 7,
+  "protocol_valid": 3,
+  "actual_calls": 7,
+  "max_calls": 7,
+  "independent_groups": 2,
+  "decisions": {
+    "pass": 3,
+    "defect": 0,
+    "uncertain": 0
+  },
+  "human_quality_accuracy": null,
+  "source_discriminator_accuracy": null,
+  "rsi_claim": false
+}

@@ -1,0 +1,117 @@
+{
+  "schema": "essay-quality-fresh-source/1",
+  "id": "quality-fresh-hu-waipo",
+  "created_at": "2026-12-06T12:04:38.642185+00:00",
+  "source": {
+    "title": "外婆（《怀念》中的完整分篇）",
+    "author": "胡竹峰",
+    "url": "https://www.chinawriter.com.cn/n1/2020/0113/c430549-31546575.html",
+    "publication": "芒种2019年第8期",
+    "publication_date": "2019年第8期",
+    "web_date": "2020-01-13",
+    "scope": "组文《怀念》的完整首篇《外婆》；不含分篇标题、爷爷、奶奶及作者简介"
+  },
+  "source_group": "author:胡竹峰",
+  "prior_author_overlap": false,
+  "provenance": "中国作家网公开署名转载，原刊年代早于当前生成式模型；据此支持真人来源，私人经历未经独立逐条核实。",
+  "rights": {
+    "status": "permission_not_established",
+    "redistribute_full_text": false,
+    "storage": "ignored local outputs only"
+  },
+  "extraction": {
+    "page_selector": ".end_article",
+    "paragraph_selector": "p",
+    "nonempty_only": true,
+    "start": 1,
+    "stop_exclusive": 26,
+    "raw_html_sha256": "f626fae767cccc20f974ff573f763cec985fb6de41b697bd8cc97066ba6d0cd5",
+    "body_sha256": "948b3df9f09e8fa0a2cf33643516344aba145c16d3ec1ac3d2d42aa946df7de8",
+    "presentation_sha256": "948b3df9f09e8fa0a2cf33643516344aba145c16d3ec1ac3d2d42aa946df7de8"
+  },
+  "length": {
+    "metric": "NFC then count characters for which str.isalnum() is True",
+    "reference_body_count": 1931,
+    "minimum": 1738,
+    "maximum": 2124,
+    "tolerance": 0.1,
+    "status": "frozen_before_generation",
+    "title_and_byline_counted": false,
+    "body_subheadings_counted": true
+  },
+  "conditions": {
+    "instruction": "依据共同条件和素材独立写一篇中文散文，只输出正文，不加标题、署名、来源或创作说明。",
+    "narrative_period": "当代乡村与城市生活，外婆于2012年6月28日早晨去世；主要回忆此前数十年",
+    "recollection_period": "外婆去世后至2019年发表前的回忆，不虚构精确写作日期",
+    "point_of_view": "第一人称",
+    "materials": [
+      "叙述者早饭时得知外婆去世，回想自己成年后探望匆忙、后来因她耳背而少打电话，小时候却总盼着去外婆家拜年。",
+      "外婆住乡村，读过书、教过几年学，爱干净安静，晚年读《圣经》。叙述者给她买老花镜，旧书翻坏后送过新书。",
+      "外公早逝，外婆艰难养育女儿和三个儿子，能以贫乏食材做饭。叙述者家穷时，她曾背米翻山送来，也按乡俗送过装苹果、鸡蛋、镜子的红袋子。",
+      "外婆后来被车撞伤大腿骨，身体和精神逐渐衰弱；晚年做饭失准，仍愿为外孙煮红糖鸡蛋。她常站着吃饭，后随儿子生活，最终久坐不起。",
+      "外婆去世后老屋拆了，舅舅家留着旧衣橱；叙述者觉得亲戚相聚已失去从前的亲密，自己想再做一次红糖鸡蛋。",
+      "正文记下外婆去世日期，附记补述向母亲问得她叫秦桂香，生于1935年八月初五午时；不自行把这个生日换算成公历。回忆中的具体经历按素材叙述，不另补死因。"
+    ],
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "minimum": 1738,
+      "maximum": 2124
+    },
+    "material_scope": "私人经历只作为本次写作设定，并非独立史实核实。各条核心信息均须覆盖，可改变顺序并补足合理动作和感官，不新增关键事件、人物关系、精确史实或疗效断言。"
+  },
+  "material_source_paragraphs": [
+    [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      8,
+      17,
+      18,
+      19
+    ],
+    [
+      10,
+      20,
+      21,
+      22,
+      23
+    ],
+    [
+      12,
+      13,
+      14,
+      15,
+      16,
+      22
+    ],
+    [
+      24,
+      25
+    ]
+  ],
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "queries": [
+      "\"怀念\" \"胡竹峰\" \"外婆\" \"试题\"",
+      "\"胡竹峰\" \"怀念\" \"阅读答案\"",
+      "\"胡竹峰\" \"怀念\" \"阅读理解\""
+    ],
+    "result": "所列搜索未发现同篇明确阅读试题；不等于不存在试题或评审不熟悉。"
+  },
+  "review": {
+    "brief_author": "assistant_reverse_brief",
+    "source_quality": "pending_human",
+    "familiarity": "pending_human",
+    "material_fairness": "pending_human",
+    "accepted": false
+  },
+  "created_after_version_sha256": "60bccafad11c0813ae3b4c397b9d9052d38a0f2c182c04e364e7dd17c28021ae"
+}

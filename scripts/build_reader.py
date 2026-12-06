@@ -42,6 +42,10 @@ DOC_FILES = (
     "00_methods/essay-generator.md",
     "validation/essay-generator-001/README.md",
     "03_curation/collections/essay-next-001/generated-content-reviews/README.md",
+    "00_methods/essay-quality-v2.md",
+    "validation/essay-quality-002/README.md",
+    "03_curation/collections/essay-quality-002/README.md",
+    ".agents/skills/turingbench-essay-quality/SKILL.md",
 )
 
 

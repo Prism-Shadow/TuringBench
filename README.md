@@ -6,7 +6,9 @@
 
 ## 直接查阅
 
-已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页、原始回执核验与仅训练组反馈导出。用法见 [本轮交付说明](validation/essay-discriminator/README.md)。
+已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
+
+最新 [内容检查 Q v2 验证页](validation/essay-quality-002/index.html)：27 次调用全部完成，12 个助手编写控制样例均符合预期，但旧稿与新稿仍有 8 / 23 次输出协议失败，整体工程门槛未通过。新增 4 位作者的来源任务及可部分导出的本机人工复核页；新稿仅 1 / 4 满足篇幅要求，来源与素材公平性待人审。[完整报告](validation/essay-quality-002/README.md) 保留失败及局限，未宣称来源判别或 RSI 提升。
 
 最新 [生成实验与查阅页](validation/essay-generator-001/index.html)：只用训练/验证组，局部修订使 7 篇验证稿的客观达标数从 5 篇增至 7 篇。本轮 29 次真实调用；内容代理检查仅 1/7 通过，另有 4 次检查协议失败、2 篇内容疑点，待人工核验。这是生成工作流验证，尚无判别器校准或 RSI 增益。
 

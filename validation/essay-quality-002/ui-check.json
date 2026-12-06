@@ -1,0 +1,14 @@
+{
+  "scope": "Synthetic UI checks only; no real human review was created or imported.",
+  "passed": 7,
+  "checks": [
+    "four new disputes; human answers initially blank",
+    "empty export refused; local draft and one-answer export validate without acceptance",
+    "full human reference and blank source/familiarity/fairness review",
+    "old human verdicts read-only, no repeated review questions",
+    "controlled examples separate; all fresh works available for missed-defect audit",
+    "390px layout without horizontal overflow",
+    "public metadata report offline; no JavaScript errors"
+  ],
+  "page_errors": []
+}
