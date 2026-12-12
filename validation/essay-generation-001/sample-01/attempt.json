@@ -1,0 +1,43 @@
+{
+  "source_id": "pub-essay-beiying",
+  "generator_input": {
+    "prompt": "写一篇中文第一人称散文，约 1300—1900 字。\n\n素材：家中办完丧事，失业的父亲送已成年的儿子坐火车。父亲忙着行李、讲价和嘱咐，又费力越过站台买水果。儿子当时嫌父亲多事，几年后读信时重新理解这次送行。\n\n面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。\n",
+    "output_language": "zh",
+    "materials": []
+  },
+  "source_record_sha256": "27c5a57699045d71d8d91ee39ea005106be3cf16a217ae1842baac208b0b9404",
+  "status": "generated_pending_quality_review",
+  "artifact_path": "sample-01/generated.txt",
+  "receipt": {
+    "protocol": "anthropic",
+    "provider_host": "api.deepseek.com",
+    "requested_model": "deepseek-v4-pro",
+    "response_model": "deepseek-v4-pro",
+    "request_id": "dcb472bf-34ba-40ee-bda5-2e7d3de6faad",
+    "usage": {
+      "input_tokens": 242,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 5322,
+      "service_tier": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 3987
+      }
+    },
+    "duration_ms": 64813,
+    "stop_reason": "end_turn",
+    "prompt_sha256": "d835a6be1f9c8ce05555ce961c0ac8ab001594d5122ae7a9bd584b27e701330d",
+    "max_tokens": 8192,
+    "temperature": 0.4,
+    "cost_usd": null,
+    "version_note": "Response model is provider-reported; alias immutability is not established."
+  },
+  "artifact_sha256": "ffc93766ab787bce5ff2ea28264f2a07ae968be7837ec48cc87771ab9d884c7d",
+  "overlap_diagnostic": {
+    "normalized_exact_copy": false,
+    "longest_contiguous_match_chars": 5,
+    "matching_fragment": "买几个橘子",
+    "normalization": "OpenCC t2s; remove punctuation and whitespace",
+    "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+  }
+}

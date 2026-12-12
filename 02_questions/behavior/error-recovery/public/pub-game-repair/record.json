@@ -1,0 +1,83 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-game-repair",
+  "collection": "public-001",
+  "family": "behavior",
+  "domain": "error-recovery",
+  "domain_name": "操作纠错",
+  "title": "搭建偏了以后利用反馈纠正",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://github.com/prashant-jayan21/minecraft-dialogue-models/blob/master/data/logs/data-3-30/dialogue-with-actions.txt",
+    "fetched_at": "2026-12-06",
+    "sha256": "a44f97931d2227f887a7765a9113d5da95f456e96bc441d6e3e5c3ff41276f96",
+    "bytes": 62582,
+    "github_blob_sha": "192f98a120cb354abd1327677393afcedc58031c",
+    "cache_file": "mc-dialogue.txt",
+    "title": "Minecraft Dialogue Corpus / B1-A3-C4-1522432009099",
+    "author": "研究招募的 Architect 与 Builder；Narayan-Chen 等",
+    "publication_date": "2019（论文）；2018（日志会话）",
+    "license": "本轮在仓库根目录和 README 未找到数据再分发许可；仅链接和自写任务摘要。",
+    "license_url": "https://juliahmr.cs.illinois.edu/Minecraft/ACL2019.html",
+    "source_group": "dataset:minecraft-dialogue-2019",
+    "human_evidence": "原研究页说明人类双方协作，日志有具体会话 ID、对话及方块坐标操作。",
+    "event_type": "elicited_game_cooperation",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "真实空间歧义、追问、错误摆放与撤回操作均可在原日志定位。",
+    "limitations": [
+      "许可未明确、初始环境未打包；不能进入正式评测。",
+      "原始任务目标依赖目标结构/视角文件，目前 brief 仍不足以复原同一环境。",
+      "原记录缺少可用连续时间戳，不用它评估操作节奏。"
+    ],
+    "inspection": "dialogue_and_block_actions_read"
+  },
+  "reference": {
+    "locator": "会话 B1-A3-C4-1522432009099",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/behavior/error-recovery/public/pub-game-repair/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "恢复明确初始方块状态和相同视角",
+      "根据反馈实际完成指定搭建",
+      "最终结构与指挥者需求一致，不能只靠延长对话显得自然"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/behavior/error-recovery/public/pub-game-repair/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

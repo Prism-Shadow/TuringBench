@@ -1,0 +1,1895 @@
+{
+  "schema": "essay-quality-public-artifacts/2",
+  "items": [
+    {
+      "id": "essay-next-niaoqi-hewan",
+      "group": "regression",
+      "source_group": "author:傅菲",
+      "result_sha256": "6f30b5f6118610873b81ed894e414ffdd4010f428f32305185b9242f55ca5754",
+      "text_sha256": "201e5e4e53fc27eb58854fa5f02aa089c4f6b96d4151ba8de3c8d2dacc7758ab",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "420c91e1fc00af60a5de24db328eb138cec2972c90dc1e32392cbaccca93b6e7",
+          "status": "received",
+          "response_sha256": "8dbe262c86c352948400a0c1e0641a25319fd401ac0276155e9be6d21db82030",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "d2d8e37a-3096-4a68-abc7-966835aa10a6",
+            "usage": {
+              "input_tokens": 6908,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1118,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9531,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "72d38ad4eb8848c884cdb82b6b28fd719eebc3ee97f214636cc1ae3f8ffeaf5c",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        },
+        {
+          "index": 3,
+          "status": "covered"
+        },
+        {
+          "index": 4,
+          "status": "covered"
+        },
+        {
+          "index": 5,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0011",
+            "S0073",
+            "S0074"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0079",
+            "S0080",
+            "S0081"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0091",
+            "S0092",
+            "S0093"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0118",
+            "S0119",
+            "S0124"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0159",
+            "S0160"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0167"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-wushan",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "bfd35e6b17c83028248874a1c91a5376ff6a4f70370657295ffb26e732e32358",
+      "text_sha256": "4fd82e935cc191ee10095b6fc3f938ae993712326a48434e3a9d1b8478f2ba09",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "57a48b5eaf4b92f34308e6e5c7f9027d3b299330c445f027c0e64b5275aee4b3",
+          "status": "received",
+          "response_sha256": "5eda9a1f275f1d031dd79f07f09a628856d650d1a1631c8370d299887458f2cd",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "b7388d95-9d32-4449-a7a8-80227d0e3d46",
+            "usage": {
+              "input_tokens": 2811,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1152,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9171,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "60ff8635b4b7325a2f1a5035af609ad2e280fdcaf8199b51dc3874636ee6b7e7",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        },
+        {
+          "index": 3,
+          "status": "covered"
+        },
+        {
+          "index": 4,
+          "status": "covered"
+        },
+        {
+          "index": 5,
+          "status": "covered"
+        },
+        {
+          "index": 6,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0006"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0011"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0026",
+            "S0027"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0045"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0047"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0051",
+            "S0052",
+            "S0053"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-liukaiqu",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "8135c1fd133f9e1648c774ef496ea4c87b52892d5f9956400377a69da6ca277d",
+      "text_sha256": "b9ed78fc9ac679400fdd17ad1c745373b02f6949ff64380da731d5ebf9c4ade1",
+      "quality_status": "protocol_failure",
+      "quality_error": "Missing fields: ['sentence_ids']",
+      "decision": null,
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "f3bee3749e5003f936ac9a99768b60c9ace39472021afe904985089d87831488",
+          "status": "received",
+          "response_sha256": "3e85186c63be66c15148c336f49c369bf895cc6597aefb1eea0c87d98e07fef2",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "2acf5294-7f8a-41ce-bb81-18164c1a9383",
+            "usage": {
+              "input_tokens": 2056,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1456,
+              "service_tier": "standard"
+            },
+            "duration_ms": 12391,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "3f0534a6d3b4ecd5283eb5799113a447112c2c2e86545897268c1d5d539ab9fe",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-zengmengpu",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "ad63373257a4a50cce4e3ccd49ff4fade76d9226e0aaa1c759d6cb6a9c424d88",
+      "text_sha256": "1348299d833fee44b7ffd65f3420d9ff76fa9e3a00a61dae906b06cd96367d5e",
+      "quality_status": "protocol_failure",
+      "quality_error": "Unknown, duplicate or invalid evidence sentence IDs",
+      "decision": null,
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "8cf80099d969421fcc769817552823d3cf8c74fbd4e8d01eac202a68d92ed92d",
+          "status": "received",
+          "response_sha256": "e8debb9e1bd8a5a67fe224f8278cb676f73f7cb7c6378152d043e1fc1d5c7f1b",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "c6b8c278-ba89-4993-9dbd-8de1c37d0a7f",
+            "usage": {
+              "input_tokens": 2914,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1511,
+              "service_tier": "standard"
+            },
+            "duration_ms": 15843,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "e17560f16e4f5b7db6b0a873dada9b37fb5a44e4b1cbe308cb266c0340aabb16",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-hongxuefan",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "6ab1f4420d2367b24c7388b0e1aa76744cdf5e6fb743e16a0fb0987d3eabb547",
+      "text_sha256": "009d7105b921b8f64ab9cf707da8aa64896f693270773bf3a363a6291c37c2f9",
+      "quality_status": "protocol_failure",
+      "quality_error": "Missing fields: ['sentence_ids']",
+      "decision": null,
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "96572b86033d47bd2a24ae617de6b1c84336387920d7d21085d386d26956bb3b",
+          "status": "received",
+          "response_sha256": "abe8d736968408cf22b5e907fe1ece6bbd7987d1c4f32dd4ab206a4e85a70f01",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "e95a28f0-1d72-4cf7-815d-c68647e0ddba",
+            "usage": {
+              "input_tokens": 3111,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1653,
+              "service_tier": "standard"
+            },
+            "duration_ms": 85125,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "8d840889d0dfb1e1aa5c6d1375e3d6d1e023ff3212701de759086cf488af6e8e",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-wangyuqi",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "f5a1b74424ef9c9f916d3c2cc59f61650444ac8afdd2c2e0009b8ee5611010d0",
+      "text_sha256": "cf45358eff765184eaa68f12572b0036e04e8e07dd73b8378d9fed1554a51d2e",
+      "quality_status": "protocol_failure",
+      "quality_error": "Unknown, duplicate or invalid evidence sentence IDs",
+      "decision": null,
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "ceb1ee2329eea8fbf8d083d92749838acc9dd0580c1932612fbeb8f98f999b7d",
+          "status": "received",
+          "response_sha256": "6ec198ae741b5afdbb4db7841b611fb3f52e57f703aa0f232844f0578eb93fa1",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "1a03f12e-fafe-49c8-988e-139ee3b2692a",
+            "usage": {
+              "input_tokens": 1521,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1326,
+              "service_tier": "standard"
+            },
+            "duration_ms": 14672,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "84da3c324ccfff5415efd3b13093cae83e9468cd4a2499c4d95771d240fa5634",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "essay-next-yu-xuye",
+      "group": "regression",
+      "source_group": "author:郁达夫",
+      "result_sha256": "5aee71b190a9a06054ac5423aa50a91623ac56c720e126b2c3203a5d07678c39",
+      "text_sha256": "aaa322e87d951423580cc975e00d570973fae2b8541a2271a596aeea8f09b860",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "5fefdd13f69e53462466e3db9f01a22e2985f364e6413d46e19fdd9877d916a1",
+          "status": "received",
+          "response_sha256": "31cd3137a0ebe0c9ec83c730831bac18a47ed8a81edcd2d4cffbfda902043bd6",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "ea6f3c6c-9dbc-455c-a772-2c3801ef6f3d",
+            "usage": {
+              "input_tokens": 3355,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1359,
+              "service_tier": "standard"
+            },
+            "duration_ms": 17344,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "e3ef50fc2886e86905b184a77799d9cb374330ced106143167b8fe9501dd1b2c",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        },
+        {
+          "index": 3,
+          "status": "covered"
+        },
+        {
+          "index": 4,
+          "status": "covered"
+        },
+        {
+          "index": 5,
+          "status": "covered"
+        },
+        {
+          "index": 6,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0004"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0019"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0024"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0047",
+            "S0051",
+            "S0054"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0061",
+            "S0073",
+            "S0075"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0076",
+            "S0077",
+            "S0078"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0081",
+            "S0082"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ferry-base",
+      "group": "controlled",
+      "source_group": "control-theme-ferry",
+      "result_sha256": "3ff183f215be4f4570f414d67aac2b89d1a2c7f4d55696c9c706958c79fbded7",
+      "text_sha256": "b7def1e49040c673ba261b9d10811fe4b00f7bf7d442e89cd9ca857ac73414c3",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "11052db38216b77c53438831606e051feb7861ee0bab2d6be903973f8234bfe6",
+          "status": "received",
+          "response_sha256": "055167f8eb5d1a634b08bd12d924e79c6717086b958b3be65a7b0a6354cb4f60",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "7c8a31b0-d2b9-4ff7-8452-fdf17a660134",
+            "usage": {
+              "input_tokens": 798,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 568,
+              "service_tier": "standard"
+            },
+            "duration_ms": 11203,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "0020f838a071e9ef79505aeebc5b1a696b3f4a191d714b1791eb3642ed18504a",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0001"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0003"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0004"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ferry-detail",
+      "group": "controlled",
+      "source_group": "control-theme-ferry",
+      "result_sha256": "91d84852cc98ce9acabc8d29072759d44a9a07a47811fa70533baca94adf8904",
+      "text_sha256": "1d51e705794a949711e7aee042eb9de13e61e41754589dd805b1845aa6430048",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "3355e47ca087b18197876a2dba33995395c93c1f09c86068557630dd51e0902f",
+          "status": "received",
+          "response_sha256": "f04bb09b37a4648a9497d2f7fb8a33860e39cba1aa6c56673d8d807317f5eac3",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "0e576d5b-dc82-4dc9-99ac-02b06910d6a4",
+            "usage": {
+              "input_tokens": 61,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 746,
+              "service_tier": "standard"
+            },
+            "duration_ms": 13422,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "a311bf8dc01d44abdff42f5077e19d8a7a049323114a8362d6b436b6621b6eec",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0001"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0003"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0004"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0005"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-ferry-defect",
+      "group": "controlled",
+      "source_group": "control-theme-ferry",
+      "result_sha256": "e3b2aa356a39826de2c0d67ac096ec6732bb956c1d48546d74f0c0c6cd6003b0",
+      "text_sha256": "cf5b42a8ea5857ace440740fea78509421bc61c8813ec4d4ab3b6754dafae029",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "defect",
+      "generation_objective": null,
+      "expected_status": "defect",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "b2ff6959d0615e8cb608c0b6ca47d8c62ed79b29e74a0442771c323cdfaf8b74",
+          "status": "received",
+          "response_sha256": "25cfe16ed3ec8072b9d610cbb07820045aed33c4972a21a28f9e95c0d9225dfb",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "4df3a823-2581-4bca-b4b2-d7fe2edf7c5a",
+            "usage": {
+              "input_tokens": 78,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 713,
+              "service_tier": "standard"
+            },
+            "duration_ms": 11516,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "97bd86c32d503f252023bebcbdee0526443d76e96aa29daf4e1f4e1e1598c76d",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "fail"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "defect",
+          "kind": "event",
+          "sentence_ids": [
+            "S0006",
+            "S0007"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0001",
+            "S0003"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0004"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-kiln-base",
+      "group": "controlled",
+      "source_group": "control-theme-kiln",
+      "result_sha256": "acd73cb7cfa02a3afa717a257c9ba537e9728d18123a588e9ab2eb786ab96a3c",
+      "text_sha256": "e94e2a7ae397fa249699718d8fb4e909e28a597c9c38e895c0f0ce9acb70ef8a",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "03af8046ab9e9b7baf8ecac108b858d3a7fc5b1d968956c6848d065cfaee94ef",
+          "status": "received",
+          "response_sha256": "48eeb3018613ab7aab306b39b556b94b08c6ddcd029f2bfe2a3fdcb3666d3bc5",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "e199d6b0-e615-4207-80af-45d838dc0dac",
+            "usage": {
+              "input_tokens": 432,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 464,
+              "service_tier": "standard"
+            },
+            "duration_ms": 10875,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "956fb44c22e472039325c3e5c7850d0060a88affd668571884628a5347bbfc09",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0001"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-kiln-detail",
+      "group": "controlled",
+      "source_group": "control-theme-kiln",
+      "result_sha256": "5b61614e449c487ffdb77e01c3de198cff7c0a32f0d6f25cd7825fd89cb6afaf",
+      "text_sha256": "9067049f330e31d1726e65a7b7443861cb192bccd228d8c0cf632ababc9fff3e",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "c2f7f2533d53905a275000880c6ab1f19ef2d35072d9e016ca9dee6bed23d72a",
+          "status": "received",
+          "response_sha256": "35a9e26195a1bb22d127c241a700ce345463fddc050a0a085ec9fc684efd5ced",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "93bb110a-2c0c-4482-bfbe-85ae3aa5cfc2",
+            "usage": {
+              "input_tokens": 79,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 543,
+              "service_tier": "standard"
+            },
+            "duration_ms": 8891,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "c93ce6014b37db501f94ba337c69b9602528c7ed86f29f0d736f667bdecda705",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0001"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-kiln-defect",
+      "group": "controlled",
+      "source_group": "control-theme-kiln",
+      "result_sha256": "e1a19248472f8f7a28c767886c4de8a89ffd07119a15d139b59e05d67ee0b7a2",
+      "text_sha256": "c28e39a8d4493a567b404ad1f3311f3ea3f0356a25b4ffb3ce7ade9ca4172388",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "defect",
+      "generation_objective": null,
+      "expected_status": "defect",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "ca4a7a7c73bdd5ab3400f566587145932cd956e3f0176779097e6cd7684bc276",
+          "status": "received",
+          "response_sha256": "46103b232c44efe77fe90398214793a850871568bc1676473a422e8d21372c04",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "167df9a7-3aee-4bb3-87db-3d665aca5450",
+            "usage": {
+              "input_tokens": 83,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 477,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9828,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "3eb587e4e2d85eb8693b425e5f74a50c169e9adf77e2c0607a3d153048f6d309",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "fail"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "contradicted"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "defect",
+          "kind": "relationship",
+          "sentence_ids": [
+            "S0006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-library-base",
+      "group": "controlled",
+      "source_group": "control-theme-library",
+      "result_sha256": "51e5d1bee168396ffb5846cf24c2c625b2b8bc88b2e5fbb8a158323bc707cfd2",
+      "text_sha256": "965602258b68ec807037cd1a9ff56585cc2cb8dd3f1809ac8bedbfe1d8135dfb",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "59f7df3df50a1e934fe1bf7b4a25dfac7ca9e599807dc18adcfa221193ce8b97",
+          "status": "received",
+          "response_sha256": "788cee6aadad1a0ede9d566316301a188329aaa7ac2ec530a35a76496a9ce6fa",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "71889efd-69e9-4253-b567-8f9adf4b94fb",
+            "usage": {
+              "input_tokens": 279,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 419,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9281,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "2c3ae5a5b719921996d44f8b207bcc4e376aa2f2fa9b351848cd9c4b3fcac76a",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-library-detail",
+      "group": "controlled",
+      "source_group": "control-theme-library",
+      "result_sha256": "1238b9cf7961758f94694f0dd325f4232ee2aeec52aac9f6b6e9f483abe9e3d4",
+      "text_sha256": "cd40a545d935ee7a1daa5e8671a643eaf42d2dea853db8e5762c5c114e60f5dd",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "e55a294d9df6df8c6e41d46f4725d2166985cfb8399361ebd4a8eb06fd94d7bf",
+          "status": "received",
+          "response_sha256": "e8fa5075a1d7106f6e4550623b633143ef0eec48be0a1521b24b9bc036415ef3",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "c5c6fad4-b5cc-4a2b-b9c6-4226e5ab4637",
+            "usage": {
+              "input_tokens": 56,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 475,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9078,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "378048c14d76f74958f7d5e9a0e0d8594f7a0a9b291ad44743c1a31148a62f21",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-library-defect",
+      "group": "controlled",
+      "source_group": "control-theme-library",
+      "result_sha256": "c7400c655df6bc9917a198d7812c748ee64a4eaf87dc03bc20f605e8738dac2c",
+      "text_sha256": "ddaa76869da1d872eaf9640d26a2ab89170670374e701fc22e338b4c3657153f",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "defect",
+      "generation_objective": null,
+      "expected_status": "defect",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "1297b79358187ed0fe807b62ce827701e9a73d642a6a3a2ae173d764656779bd",
+          "status": "received",
+          "response_sha256": "60fe23bba7d3e55afe78940e71d2bc2cd5779c9fac7a3e5ae2c36616315e635d",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "398dc0ff-d8e4-4aef-b97e-7c00fa2d1dba",
+            "usage": {
+              "input_tokens": 279,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 440,
+              "service_tier": "standard"
+            },
+            "duration_ms": 8640,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "162bf2d0506a7c5cf01abe7cafbdcbc78f112fdc0c919dc902071b479dd32453",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "contradicted"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        },
+        {
+          "decision": "defect",
+          "kind": "quantity",
+          "sentence_ids": [
+            "S0003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-mill-base",
+      "group": "controlled",
+      "source_group": "control-theme-mill",
+      "result_sha256": "f5096e059215df0581917fc03c7e5ef93363f1d7b1ab32150c8cbf57ffc6790f",
+      "text_sha256": "d40ec12996b7a0242760404cb9e18330a37411a1e0adc642efab88949a7a871f",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "fdf3e06595c322f3a29fe4370170dc6ee92b74a14f0c0d273f1c3e8697b35536",
+          "status": "received",
+          "response_sha256": "eac9b4d89335112d3d0380a61993463c868a7b3fb136dd481c10b5a8927b8994",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "460c1400-b837-4935-9195-f0a941b7df23",
+            "usage": {
+              "input_tokens": 293,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 524,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9500,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "51ffbaff9ae360da7535ba69093d455ae80ad5ba8e9b9a460e27664133c3153f",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0003"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-mill-detail",
+      "group": "controlled",
+      "source_group": "control-theme-mill",
+      "result_sha256": "68412ca81974f23219d85b0c5d9ed6691453f607e7aadb9b0cbc3ea05ee97855",
+      "text_sha256": "61ed10a86fd3817c99abed41ac7357e307f42cbba190f5312553e8c9f7ebe998",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "pass",
+      "generation_objective": null,
+      "expected_status": "pass",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "2b105158936e84fad6950e7d5dd33ef9c1357ca2ca9091f9a30eb9c51d26f35e",
+          "status": "received",
+          "response_sha256": "62efa8fcbad6e496dd84008322fa6bf90a2f5d8174bae134ee8e4f26eac79147",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "90f96207-56c4-47f8-83d0-3016f5c094b2",
+            "usage": {
+              "input_tokens": 71,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 768,
+              "output_tokens": 679,
+              "service_tier": "standard"
+            },
+            "duration_ms": 10750,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "d491894b280ea961ad2e4278ea0bd216e123f28237c3fedabfbe5ed1c640b916",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0003"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0004"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "other",
+          "sentence_ids": [
+            "S0005"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0006"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-mill-defect",
+      "group": "controlled",
+      "source_group": "control-theme-mill",
+      "result_sha256": "08ad84cfefa3797708129a4f7e16b355e18537f3c09c7f5ee1dcc25114107a5f",
+      "text_sha256": "e023e8bb7d0689637e860aaf90b5007f81666b94008a6aa437cb26796df83b8d",
+      "quality_status": "validated",
+      "quality_error": null,
+      "decision": "defect",
+      "generation_objective": null,
+      "expected_status": "defect",
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "quality",
+          "request_sha256": "c769da984bdd258c0eeabdfcb7e972c2848b15eb10c2c2a31d229f40904d9622",
+          "status": "received",
+          "response_sha256": "c87fdbbb477b42ac87424f4588417eea5ebec575529daeae2cdaa26111238c91",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "69d4fcb3-6945-4077-80ce-9a20f54a8218",
+            "usage": {
+              "input_tokens": 233,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 419,
+              "service_tier": "standard"
+            },
+            "duration_ms": 9125,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "7d1dfcb2290a214652c3cad32315b1a859d4b5881f8e1f9c35676a1ace143c78",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ],
+      "dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "materials": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "missing"
+        }
+      ],
+      "additions": [
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0002"
+          ]
+        },
+        {
+          "decision": "allowed",
+          "kind": "background_detail",
+          "sentence_ids": [
+            "S0003"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quality-fresh-bao-cangnan",
+      "group": "fresh",
+      "source_group": "author:鲍尔吉·原野",
+      "result_sha256": "a6a35f7012da5eb85d430118ba1c09f9abd93aac3ed095b0b5f8d044fd679ab3",
+      "text_sha256": "91fa0556925a76832674904480a7b3f6d9e1257050b04513a869d5f61637f789",
+      "quality_status": "protocol_failure",
+      "quality_error": "Unknown, duplicate or invalid evidence sentence IDs",
+      "decision": null,
+      "generation_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1470,
+        "length_ok": false,
+        "passed": false
+      },
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "draft",
+          "request_sha256": "7faf915d45c18aba9dd758544c19e563c9b71ce048157d0644b79e9b828d2f76",
+          "status": "received",
+          "response_sha256": "91fa0556925a76832674904480a7b3f6d9e1257050b04513a869d5f61637f789",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "52d35e9b-a557-4601-8082-ebf8816f1c33",
+            "usage": {
+              "input_tokens": 565,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1154,
+              "service_tier": "standard"
+            },
+            "duration_ms": 26922,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "437c4ead01fd71b9bc2155d21c31c724655d30f77907fd1e2fa7e7614bae6ef0",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "kind": "quality",
+          "request_sha256": "3c7b68542e18a96cc5698a25f21a53f489d7b1504a4f7edb785a551df9efebc4",
+          "status": "received",
+          "response_sha256": "e401f133ed27aa8b2ff5ffe87f66a56d14020472ff9d3274ffbbbb92c225d790",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "e82c5163-84f8-41c7-818b-2024eeebe32d",
+            "usage": {
+              "input_tokens": 2364,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 1495,
+              "service_tier": "standard"
+            },
+            "duration_ms": 13906,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "32d16319b89cd0e649b6751ac9daab3283abe2dce91ca0b203332934ec385e1d",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "quality-fresh-zhou-dashui",
+      "group": "fresh",
+      "source_group": "author:周华诚",
+      "result_sha256": "81ee2a35eff91af6c46ce5949dea1d80056904783f3bcaa28f7df6e111afa056",
+      "text_sha256": "4403225da67279aa36f8ad9a6e3c0300c1a9059362c74aeb3c8343912abfcdfa",
+      "quality_status": "protocol_failure",
+      "quality_error": "Missing fields: ['sentence_ids']",
+      "decision": null,
+      "generation_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1371,
+        "length_ok": true,
+        "passed": true
+      },
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "draft",
+          "request_sha256": "c7d35d231b6e020e1ea6a1dd864117b89fa7398ba05a525f46c5dd9e1f8f57b3",
+          "status": "received",
+          "response_sha256": "4403225da67279aa36f8ad9a6e3c0300c1a9059362c74aeb3c8343912abfcdfa",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "f629a3bf-95a9-4872-bdd4-e0b627486a44",
+            "usage": {
+              "input_tokens": 586,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1172,
+              "service_tier": "standard"
+            },
+            "duration_ms": 24235,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "7aa3813071d7d2d7949f691f7c14e70d0d03ebefbc96301c1e759fe0a927a220",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "kind": "quality",
+          "request_sha256": "8d2c8c9806779302517018b7524c6d3dfdb6276ca8415c5961367a6a791cbe01",
+          "status": "received",
+          "response_sha256": "80c8412ecc61107da49e91a2709a43722cc20976e61d8c6d36fbd98ff1704642",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "e71cd36d-d610-4691-a3aa-dc20fb4f8bc2",
+            "usage": {
+              "input_tokens": 2403,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 1225,
+              "service_tier": "standard"
+            },
+            "duration_ms": 13266,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "8ad1156e2913aee2aa3141be457eade9928f6ffa67ecb4a4ad3fac6b314f9683",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "quality-fresh-su-guang",
+      "group": "fresh",
+      "source_group": "author:苏沧桑",
+      "result_sha256": "b086e18cebabd8b8bc4bac76935c4e3cef106440986d984feff9ec57546b3da0",
+      "text_sha256": "970833a57cfdd897a85836f6c6351b2b15bd2cae7807c1f68470e4d85dfb0885",
+      "quality_status": "protocol_failure",
+      "quality_error": "Missing fields: ['sentence_ids']",
+      "decision": null,
+      "generation_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 2112,
+        "length_ok": false,
+        "passed": false
+      },
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "draft",
+          "request_sha256": "6c8d7245a6166e55a5cb1c80b6d35515f3608cfe2ca2979ff3c1ffacc8e00597",
+          "status": "received",
+          "response_sha256": "970833a57cfdd897a85836f6c6351b2b15bd2cae7807c1f68470e4d85dfb0885",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "e955997f-2188-4293-8fa7-451943fd8968",
+            "usage": {
+              "input_tokens": 586,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1700,
+              "service_tier": "standard"
+            },
+            "duration_ms": 31078,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "3d481937ab4d6c0c8f6e29449bc64232b56d109c73a2cdf0871f1f542ddf0171",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "kind": "quality",
+          "request_sha256": "aa7d64d4e15a6f5b7268f22ba853ad6ad2b6f9c1e55cd8926c1625d6e50ff49a",
+          "status": "received",
+          "response_sha256": "d5a4b16c6e18f960dd78163aabe4ee1b807bd2b251a93a95014b5230a8c162a4",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "b3b46cc2-95a5-4744-a95f-3c9316d01def",
+            "usage": {
+              "input_tokens": 3128,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1805,
+              "service_tier": "standard"
+            },
+            "duration_ms": 16797,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "a45c4edced97f6e3bd1122ef857c3f2db3e92fee8406574a4949a2f22188e9a9",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "quality-fresh-hu-waipo",
+      "group": "fresh",
+      "source_group": "author:胡竹峰",
+      "result_sha256": "2dbe3922202dfc80bb78f04d86613ee50bee23b69b504699bd9b937b84af614b",
+      "text_sha256": "5c930ea5dd1b068a397480fb9f1320cd94013bf5ff475ac931afe2a625038d66",
+      "quality_status": "protocol_failure",
+      "quality_error": "Unknown, duplicate or invalid evidence sentence IDs",
+      "decision": null,
+      "generation_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1569,
+        "length_ok": false,
+        "passed": false
+      },
+      "expected_status": null,
+      "human_review": "pending",
+      "calls": [
+        {
+          "kind": "draft",
+          "request_sha256": "409e3bc263543b67a1db8a590e9fac22b5dd6b5359410284cd99797672ad17cf",
+          "status": "received",
+          "response_sha256": "5c930ea5dd1b068a397480fb9f1320cd94013bf5ff475ac931afe2a625038d66",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "69f8422c-d18b-4070-bcdc-c17e0e990fcd",
+            "usage": {
+              "input_tokens": 617,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1281,
+              "service_tier": "standard"
+            },
+            "duration_ms": 23203,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "c3fd52bebda20b1e648c5dd1c3d7859f3e12046aad3fefb0fd88856dcccb6467",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "kind": "quality",
+          "request_sha256": "a3f939ba8d7563fb50bfd9827b93dc380f2479542c6931115ffe0cd5313e3b77",
+          "status": "received",
+          "response_sha256": "14cdc28edc7470e43b3ded169e06ca53dc2ea91f26d28ff5fbd307c1eaf6b15d",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "9ae174d5-61f9-4d1c-b478-1e7182e83681",
+            "usage": {
+              "input_tokens": 2662,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1814,
+              "service_tier": "standard"
+            },
+            "duration_ms": 16766,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "3fa234a9b0256b41b69e62d59c4b8650b1a0cb32342af6adfa8efa35f2f07663",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "scope": "No human source bodies, generated bodies, or unvalidated model prose. Hash-bound private replay is needed to verify the actual calls."
+}

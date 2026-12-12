@@ -1,0 +1,39 @@
+---
+name: turingbench-curation
+description: "为 TuringBench 采集可追溯的真人作品，建立时代、篇幅和素材一致的生成任务，检查来源与熟悉度，并导入独立人工审核。用于补充散文或扩展其他领域的真实参考集；不用于模拟人类评审。"
+---
+
+# TuringBench 采集与审核
+
+优先使用会话中已知的 TuringBench checkout；其次检查当前目录、父目录及一层下的 TuringBench 目录，核对 `pyproject.toml` 和 `03_curation/`。找不到再询问仓库位置。所有命令从仓库根运行，不硬编码某台机器盘符。
+
+## 运行
+
+1. 读 `00_methods/essay-sampling-v2.md`、`00_methods/human-works-collection.md` 和本 Skill 的 [schema.md](references/schema.md)。查看已有记录与 Git 改动，保留现有实验与人工回收文件。
+2. 按用户范围收集：中文优先，允许英文；作者有可信创作资历，但避开高辨识度教材名篇。区分“有名作者”和“容易认出的文章”。优先作者/出版社/期刊/可靠文库的具名原文，记录真实出处与发表证据。搜索结果是线索，全文和署名都要核对。
+3. 小批量取得快照，核实全文边界、版本、字数和许可。默认公开链接、元数据和自行编写的任务；来源正文进 `outputs/`。不绕过登录、付费墙或抓取限制。工具不能访问时换可访问来源，保留失败原因。
+4. 反推事实性素材，不复述原句、修辞及结尾。明确叙述年代、回忆年代和未知项。私人经历作为写作设定，不冒充独立史实。史实、科学数据不确定时先核验，或从评分依据中排除并标注；不要要求生成器猜隐藏知识。保存原始 AI 提取与另行修订记录，禁止替 AI 修订记录标上真人。
+5. 按作者/原作分组后运行检查。只有元数据、素材、匿名导出与本地正文校验都通过，才能称为可试生成候选。正式接受仍需真实独立审核。
+
+```powershell
+python -m pip install -e ".[curation]"
+python scripts/essay_corpus.py check --cache outputs/essay-next-001
+python scripts/essay_corpus.py build
+python scripts/essay_corpus.py export essay-next-gongchen-qiaobian outputs/task-input.json
+python scripts/essay_corpus.py fetch essay-next-gongchen-qiaobian outputs/refetched-essays
+python scripts/essay_corpus.py review-form private/curation-reviewer-01.json --reviewer reviewer-01
+python scripts/build_essay_review.py private/curation-reviewer-01.html --cache outputs/essay-next-001 --reviewer reviewer-01
+python scripts/essay_corpus.py review-import private/curation-reviewer-01.json private/curation-intake-01.json --cache outputs/essay-next-001
+```
+
+导出路径不可覆盖。审核网页提供原文与条件、空白选项、草稿导入导出和部分完成提交；含全文，只能放在忽略目录。用户交回网页下载的审核 JSON 后，将它的真实路径传给 `review-import`，不要导入空白表单或草稿。原文引用错误必须反馈修正，不代填人的判断。更正表单保留原件并明确取代关系，不能把一个人的两份导出算成两个人。
+
+用户也可直接在聊天中提供整体审核意见。若覆盖范围不清，先确认具体作品；已有明确确认就不重复询问或要求重填表。把原话与范围确认保存到 `private/`，公开仅保留匿名的定性结论、作品 ID、数据版本和私有回执摘要，放在集合的 `qualitative-reviews/`。只记录用户实际说出的质量、熟悉度或素材公平性；不编造数值评分、逐字引文、时代/篇幅核验或真假判断。`essay_corpus.py build` 分别汇总整体反馈人数和覆盖篇数，不将其转成正式接受或判别器盲测成绩。
+
+## 交付检查
+
+按独立小节采样时记录原刊、作者、段落起止、去标题规则和正文摘要。用 `python scripts/collect_paired_sources.py outputs/essay-source-candidates-003` 复核第三批三份实名发表记录。两侧使用同一素材、时代、视角和计数字段。同题双方的必要背景、特别是叙述者已知或未知的事实须在反推材料里讲清。
+
+当任务同时需要用户判断来源与内容，先给实际生成的 `private/essay-paired-003/index.html`。用户锁定盲读后再显示素材诊断。恢复现有页面用 `python scripts/essay_review_desk.py build`，按 `validate`、`receive` 接收同一评审的部分或完整 JSON。匿名包、答卷和密钥分存，本批唯一评审单位为“版本＋评审代号”。对于真人作品疑似新增事实，单独记录材料应补充、合理细节、素材已支持、偏离和无法判断等选项。
+
+报告来源条数、独立作者数、可试生成数、独立审核数及正式接受数，分别列出。给出离线查阅页、CSV、匿名任务导出和未完成核验项。新领域保留相同来源/版本/隔离协议，再增加该模态的正文或轨迹抽取器；不得将本散文程序声称为 PPT 或视频已验证实现。用户已有持续授权时完成必要采集、文件修改与核验，不额外插入审批流程。

@@ -1,0 +1,14 @@
+{
+  "mill": {
+    "raw_body_utf8_sha256": "e145c4efba977cf14abc79e1a5d63d29b55b3dd5259832776a7bd1581b107336",
+    "presentation_digest": "7888900b03a6c02539895e147452608f7b3ff22ae7a02112fb8151d2578fc9c9"
+  },
+  "exhibit": {
+    "raw_body_utf8_sha256": "c2bbfb82e0aff469d057e539993a46cd326b79a92ef9b5f778de33cd9a920a51",
+    "presentation_digest": "a26f21756363a787b37fe6209fbccb3c7078d311c8314bbb166e5529ec75a9d0"
+  },
+  "path": {
+    "raw_body_utf8_sha256": "9469ee09eb67a7215da8f3f5d1023e1dfab913a19adcf5c8385630f6b271483e",
+    "presentation_digest": "2be23cec8e1a4d4c1f34097610ad1a9a6990cb27714df5f5c1d399f41f90a67f"
+  }
+}

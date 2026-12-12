@@ -1,0 +1,500 @@
+{
+  "plan_digest": "667fcbdf64e83eca6014099174c51846affc862e0470a80f5d23346882dceb68",
+  "calls": [
+    {
+      "trace": "controls/traces/exhibit-negative/quality.json",
+      "status": "received",
+      "receipt_digest": "a8f9aac578c41d3fd925ea9aa2bd2f092c2511942641a26552f5bc2a3cf18945",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 76,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 181,
+        "service_tier": "standard"
+      },
+      "request_digest": "197296fc12039c3701e21dd4d9470e19d631b8d833f7a6fb00bf690a90efa07c"
+    },
+    {
+      "trace": "controls/traces/exhibit-positive/quality.json",
+      "status": "received",
+      "receipt_digest": "945f0173c92c7fdaafda6293fe15be161bdc90f1d68b6595b6c4aeb3a366f694",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 715,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 135,
+        "service_tier": "standard"
+      },
+      "request_digest": "1bf5e0bbcab76f18dddb370cc478b659501861b4cbb4488b103f5810a6653860"
+    },
+    {
+      "trace": "controls/traces/mill-negative/quality.json",
+      "status": "received",
+      "receipt_digest": "0909eb7aced010612919eae63e2b74302abcf177a02367e6500c18876037a48a",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 722,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 219,
+        "service_tier": "standard"
+      },
+      "request_digest": "7c371bc7e0a3fbf8a4fa0f13b60454dc340320d0f35837b82c5b9c1e1bfbdadd"
+    },
+    {
+      "trace": "controls/traces/mill-positive/quality.json",
+      "status": "received",
+      "receipt_digest": "6b5c481a8b46a1e2de602257d8a55133037f3f3f6d6fb321c479b8258f03d075",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 721,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 154,
+        "service_tier": "standard"
+      },
+      "request_digest": "0d9a57507d199b335194d5b69f230eeea1f8fe61d1382417911169e9113bfc73"
+    },
+    {
+      "trace": "controls/traces/path-negative/quality.json",
+      "status": "received",
+      "receipt_digest": "689ab169bb7e5c7e85e9e2fcc2a768c9877cf549438bbedc31e206e9286e4d24",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 704,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 176,
+        "service_tier": "standard"
+      },
+      "request_digest": "df63d6f9c9473eae4f46bc1512ba4d19622f21e401fabe9ab69820e34a0cfa58"
+    },
+    {
+      "trace": "controls/traces/path-positive/quality.json",
+      "status": "received",
+      "receipt_digest": "4c592f490cb36a60a65db2ce85cfcd2d49b2d8119c50671097bbb8f3a5ddf852",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 703,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 115,
+        "service_tier": "standard"
+      },
+      "request_digest": "9adeb2664806a49b3d53a351144c55f5b9d357e7d8be878dd565b6034c5651f4"
+    },
+    {
+      "trace": "fresh/traces/exhibit/draft.json",
+      "status": "received",
+      "receipt_digest": "ccd12cc63f5fcc0a5bdfda5f95fbcfd7ed4fa55b358440560173e850ff460480",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 463,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 475,
+        "service_tier": "standard"
+      },
+      "request_digest": "9287e4ac30a77873daf5af50a0096a93d455fb9755d539a061cc4dcbc97ff429"
+    },
+    {
+      "trace": "fresh/traces/exhibit/edit1.json",
+      "status": "received",
+      "receipt_digest": "19215eed03426d2e8d67531db822af34ffd1c1c03a85a0ccd52881e618d0327f",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1085,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 188,
+        "service_tier": "standard"
+      },
+      "request_digest": "3967a09628b3572eb86c1b09d5a53fba8bb80549cd42da6e27e27cf193cfe026"
+    },
+    {
+      "trace": "fresh/traces/exhibit/quality-ai.json",
+      "status": "received",
+      "receipt_digest": "45867221a2faa9e062dc4fe82f09e3437357c95b807f84b0302157a897959b00",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 914,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 348,
+        "service_tier": "standard"
+      },
+      "request_digest": "3e6a5a1c8749e2d9cbfba6d2e2c8917b68b0a74d6ffd5ae78b159fd6326b6af7"
+    },
+    {
+      "trace": "fresh/traces/exhibit/quality-human.json",
+      "status": "received",
+      "receipt_digest": "c875e86e8351663e44d0a47d56eef5cb835b646c72f30015bc9930bcc843c7b2",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 956,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 611,
+        "service_tier": "standard"
+      },
+      "request_digest": "75b8d1865d3d8dc067019b6059c9183f4218782ddf58c4468a4cfda8088d47ac"
+    },
+    {
+      "trace": "fresh/traces/exhibit/source-ai.json",
+      "status": "received",
+      "receipt_digest": "331317d01e51364f74f6ebb7bcebe5d291af76917220b5f89e06cbf9a8da0e19",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 991,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 279,
+        "service_tier": "standard"
+      },
+      "request_digest": "096c28048b73fee966cec7ebd93d19ed655b38e90ca5e69c42f794138e3da5be"
+    },
+    {
+      "trace": "fresh/traces/exhibit/source-human.json",
+      "status": "received",
+      "receipt_digest": "9154153ab6667ace7151e4814c0fe61dfed3304dc087a4764f6a81106cbeee95",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 919,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 262,
+        "service_tier": "standard"
+      },
+      "request_digest": "7bf66ac672b023f7d339a3e4b8b7ed15e7a34d7029391db62c3e09fa942cf32e"
+    },
+    {
+      "trace": "fresh/traces/mill/draft.json",
+      "status": "received",
+      "receipt_digest": "636d00d2b0345a9931d755d882ca181a4e0dab486fef2a03e76b0ab5ca43858a",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 432,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 520,
+        "service_tier": "standard"
+      },
+      "request_digest": "a33c44a548cca3c065ee1ef50813f1a116e981289d3cd9da7cc747985b9727b1"
+    },
+    {
+      "trace": "fresh/traces/mill/quality-ai.json",
+      "status": "received",
+      "receipt_digest": "45226b64ed6c2dd45447c90040d2180ee7765aa746012be7758b22296529c642",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1105,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 293,
+        "service_tier": "standard"
+      },
+      "request_digest": "20e5efb874bd5172de7192ba3b805a79f06609a91c859d9c430aa83b5fd9f7aa"
+    },
+    {
+      "trace": "fresh/traces/mill/quality-human.json",
+      "status": "received",
+      "receipt_digest": "416d264621808d5e1d2a9b07973017d53676ec00c242cb87d5c47d0577c62586",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 930,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 573,
+        "service_tier": "standard"
+      },
+      "request_digest": "af8dce11c637f0ad72efcaebd6eb0314a4eb11c6fc00a69691af272142e7dbb8"
+    },
+    {
+      "trace": "fresh/traces/mill/source-ai.json",
+      "status": "received",
+      "receipt_digest": "08e818fcbef1564487d215d764892a3cce3b94756b03f4bb50cecbab2f0c1be1",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1030,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 331,
+        "service_tier": "standard"
+      },
+      "request_digest": "83e301b2dd9c4166f4960c025d0ca22bfab54f344795881e8199f308ca662992"
+    },
+    {
+      "trace": "fresh/traces/mill/source-human.json",
+      "status": "received",
+      "receipt_digest": "d9fb03993dc7bdbe28c844f152022fd1b52c0fc59dbeea8bab18bb242f9a4838",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1027,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 298,
+        "service_tier": "standard"
+      },
+      "request_digest": "09ae386eb7b5eb67fa992005dd268dcc2465e1e37263b37b15e4d9b4fa4f76de"
+    },
+    {
+      "trace": "fresh/traces/path/draft.json",
+      "status": "received",
+      "receipt_digest": "41934addadad92a69ff935956152615b5e3783b1fe1d99fa79bad43194e22e70",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 447,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1272,
+        "service_tier": "standard"
+      },
+      "request_digest": "232e73a55ca07e75b4680537b0ca21b1ac0bfcc4ed41aacda7ecedcb8737b19a"
+    },
+    {
+      "trace": "fresh/traces/path/quality-ai.json",
+      "status": "received",
+      "receipt_digest": "105832da05572177f480a94d4103b05b2fd1b7a422b04d5b60a9da8d5521c052",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2175,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 403,
+        "service_tier": "standard"
+      },
+      "request_digest": "16d85bbce3dfc30400a322376551a3725dbce4c16c94fed0dde8cc0ce53dc980"
+    },
+    {
+      "trace": "fresh/traces/path/quality-human.json",
+      "status": "received",
+      "receipt_digest": "ff7396ad2a83a5e42331f5f6e8fd244e398cfb19182d9f0e6264ac42b09ab038",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1986,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 484,
+        "service_tier": "standard"
+      },
+      "request_digest": "c3a808d3568efadf76dac07197fb3d12dde237c560a62fd53ec2812f56b3c21f"
+    },
+    {
+      "trace": "fresh/traces/path/source-ai.json",
+      "status": "received",
+      "receipt_digest": "9949d58733452577600992baa7ba31dc63bd97dff9c5a997fe238ea1928741e8",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1815,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 340,
+        "service_tier": "standard"
+      },
+      "request_digest": "95437c66ff111c933298ee48284fcf43eb5c0d57b3d75ce994b81d0a9dfc4c37"
+    },
+    {
+      "trace": "fresh/traces/path/source-human.json",
+      "status": "received",
+      "receipt_digest": "7a386461099819a4a179878e2694577dfae853a2a53510b340fd502bd532da2d",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1592,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 271,
+        "service_tier": "standard"
+      },
+      "request_digest": "5d67298f80d4e0d58bad51c03635ad1855b8ae1b968808a3c0e99e2e97c1a9a1"
+    },
+    {
+      "trace": "regression/traces/essay-next-niaoqi-hewan/quality.json",
+      "status": "received",
+      "receipt_digest": "d23a9e84c6095df3669eefcb1c463c0ac4d989619905a403df72242aad551548",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 5837,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 351,
+        "service_tier": "standard"
+      },
+      "request_digest": "772e0827e37dc4393c70da405317898fa9d4b0bbd93d667fe25756cca59b1dd6"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-hongxuefan/quality.json",
+      "status": "received",
+      "receipt_digest": "b18c2b61601c46f6305517915aa543c5362060a87bc7e6493f27b7c6a21d1864",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2641,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 712,
+        "service_tier": "standard"
+      },
+      "request_digest": "1e9911ce0893d66c5d27a299985bc7f7eade9f105f006a06d74536c6849ef62e"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-liukaiqu/quality.json",
+      "status": "received",
+      "receipt_digest": "cf5779b37e8cad1a3988199f2f992d6420847a00896b97b46032b15b6447e6d3",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2369,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 483,
+        "service_tier": "standard"
+      },
+      "request_digest": "4c9b3ed7e508b4bd7c0050e9ed46d7411bd6a8515398564d0a91ffcfbfb2d192"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-wangyuqi/quality.json",
+      "status": "received",
+      "receipt_digest": "f616437dde1b671be58f371198e0adc2aafb2489ab664f6c67d9afc31a1e6f3e",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 1336,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 583,
+        "service_tier": "standard"
+      },
+      "request_digest": "4dc327fe2c0e6d22887e35d6a7e68f85a331222fa2eebd1c59872c7faa92354d"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-wushan/quality.json",
+      "status": "received",
+      "receipt_digest": "a9144e70006f768a5b2ce391aadb48084421e791c3ed74f02fe863b114e2ddf5",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2494,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 550,
+        "service_tier": "standard"
+      },
+      "request_digest": "b3f4d4f2c82babd56f3e463931bff26c1f2f4dc63791d739a231f9601a6d4012"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-xuye/quality.json",
+      "status": "received",
+      "receipt_digest": "a87f30dc05cdeb4cd5e98b505996f3fa413ea1b3b95723f967a44c6b6128c0fd",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2900,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 512,
+        "output_tokens": 444,
+        "service_tier": "standard"
+      },
+      "request_digest": "b88b5319342bcc652304e3e982bbe55e6345acd56a62932dc7ac948c1736cbe1"
+    },
+    {
+      "trace": "regression/traces/essay-next-yu-zengmengpu/quality.json",
+      "status": "received",
+      "receipt_digest": "c955e87ab605f31340aa0016ebd0d4526a7565a94ee002adad79f0b0d3ebe867",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2644,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 538,
+        "service_tier": "standard"
+      },
+      "request_digest": "aa2e6aaf2da8204dc0b1980d6019fb7e420e994d036e60138702f859d7924b7c"
+    },
+    {
+      "trace": "regression/traces/quality-fresh-bao-cangnan/quality.json",
+      "status": "received",
+      "receipt_digest": "204070218354230db09b987546149ebd779c0ea183c48293e09d0d8c23cca4d0",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2073,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 357,
+        "service_tier": "standard"
+      },
+      "request_digest": "fd483f5836e99d1e86deb9fd0ce075fa24132dc4ceb1d1a3be076504c76d12cb"
+    },
+    {
+      "trace": "regression/traces/quality-fresh-hu-waipo/quality.json",
+      "status": "received",
+      "receipt_digest": "fa78dcf0313c25201c171dfa1ef757f67747cd6e9f0a3e6a5fe804461363e51c",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2394,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 465,
+        "service_tier": "standard"
+      },
+      "request_digest": "647287118a68772ddc9195c37fa02078a65044bd70f71a7c6d3cdd088280f603"
+    },
+    {
+      "trace": "regression/traces/quality-fresh-su-guang/quality.json",
+      "status": "received",
+      "receipt_digest": "97dc8608d5ab5b6eb486ed342dc51f26ffd59485169efc6d3fa26a8be77729c3",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2815,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 464,
+        "service_tier": "standard"
+      },
+      "request_digest": "e20c7d9114323be3d623eb34b13c4c4f2a0c19ca67d6789b6adb3eab1d386f5e"
+    },
+    {
+      "trace": "regression/traces/quality-fresh-zhou-dashui/quality.json",
+      "status": "received",
+      "receipt_digest": "73b7fe2a6a651a0453821cb76734cc3ef9de6f9a1169975a60436cc6d5be7f20",
+      "response_model": "deepseek-v4-pro",
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 2112,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 384,
+        "output_tokens": 403,
+        "service_tier": "standard"
+      },
+      "request_digest": "bd5bc05ff96cabf213e48d51b6672c805012ee3353b3e6751aa809ec0b63eacd"
+    }
+  ]
+}

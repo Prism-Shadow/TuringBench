@@ -1,0 +1,23 @@
+{
+  "decision": "accept",
+  "ratings": {
+    "clarity": 4,
+    "solvability": 4,
+    "scorability": 4,
+    "preference_relevance": 4,
+    "diversity": 4
+  },
+  "issues": [
+    {
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "reason": "未指定假设的标明格式，叙事文本中容易出现事实与假设混合，影响评分一致性与可检查性。"
+    },
+    {
+      "field": "prompt",
+      "quote": "所有已给数字、限制及隐私边界不被改写",
+      "reason": "题干未明确定义隐私边界，仅给出系统记录范围，评分者可能对是否越界产生不同判断。"
+    }
+  ],
+  "rationale": "题干事实与约束基本一致，虚构场景允许合理假设，交付要求明确；少量标注格式与隐私边界模糊不构成不可解或偏好错位，可接受。"
+}

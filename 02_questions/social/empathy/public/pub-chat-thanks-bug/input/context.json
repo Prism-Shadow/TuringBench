@@ -1,0 +1,32 @@
+[
+  {
+    "line": 1421,
+    "time": "05:39",
+    "speaker": "P039",
+    "text": "P085: where should I report bugs against bugzilla?"
+  },
+  {
+    "line": 1422,
+    "time": "05:39",
+    "speaker": "P085",
+    "text": "P039: In the Websites component."
+  },
+  {
+    "line": 1424,
+    "time": "05:39",
+    "speaker": "P085",
+    "text": "P039: [link]"
+  },
+  {
+    "line": 1425,
+    "time": "05:40",
+    "speaker": "P039",
+    "text": "thanks"
+  },
+  {
+    "line": 1426,
+    "time": "05:40",
+    "speaker": "P085",
+    "text": "s/component/product/... I always forget bugzilla's terminology :)"
+  }
+]

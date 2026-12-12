@@ -1,0 +1,89 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-slides-trade",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "slide-aesthetics",
+  "domain_name": "PPT 审美",
+  "title": "国际贸易模型的假设与问题",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/8d2727df9d3394021435e575cc8d68e0_MIT14_581S13_Lecslides1.pdf",
+    "fetched_at": "2026-12-06T03:03:21.650475+00:00",
+    "sha256": "1a4ed6e217591d87e2119ce40aee47944babd95284fc2bc0f2aaa45cd2d648d4",
+    "bytes": 194276,
+    "github_blob_sha": null,
+    "cache_file": "mit-economics-1-pdf.pdf",
+    "title": "Comparative Advantage and Gains from Trade",
+    "author": "Arnaud Costinot / Dave Donaldson（课程署名，单讲作者未单列）",
+    "publication_date": "2013 春季",
+    "license": "MIT OCW CC BY-NC-SA 4.0；仅收录本次选定、不含标注排除图片的页面。",
+    "license_url": "https://ocw.mit.edu/pages/privacy-and-terms-of-use/",
+    "source_group": "course:mit-14581-2013",
+    "human_evidence": "MIT 历史课程页、教师署名及 PDF 中的日期/课程信息相互对应。",
+    "event_type": "teaching_slides",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "真实授课用幻灯片；已核对所选页的标题层级和内容完整性，适合作为学术课堂基线。",
+    "limitations": [
+      "模板有明显年代特征；属于学术课堂基线，尚未经设计专家评为顶级审美。",
+      "盲测时须对双方统一去除校名、作者、页脚和软件元数据；当前参考 PDF 保留原貌供溯源。",
+      "相同课程的讲义、页面和变体不可跨 split。"
+    ],
+    "inspection": "all_selected_pages_rendered_and_reviewed"
+  },
+  "reference": {
+    "locator": "PDF 物理页 8,9,10,11",
+    "files": [
+      {
+        "path": "02_questions/visual/slide-aesthetics/public/pub-slides-trade/reference.pdf",
+        "sha256": "3a53e0d0acf34594e3f65194baa4162c65c955ba86171d2d441bf5db66f4e2f3",
+        "kind": "pdf"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/slide-aesthetics/public/pub-slides-trade/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "四页覆盖假设与研究问题",
+      "不能将模型假设说成所有现实市场的事实",
+      "没有把收益结论无条件推广到所有人"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/slide-aesthetics/public/pub-slides-trade/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

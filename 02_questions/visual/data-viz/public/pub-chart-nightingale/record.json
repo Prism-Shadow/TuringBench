@@ -1,0 +1,99 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-chart-nightingale",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "data-viz",
+  "domain_name": "数据图表",
+  "title": "两年军队死亡原因的比较",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+    "fetched_at": "2026-12-06T03:11:37.108932+00:00",
+    "sha256": "c65a7a4d00035585692bd1ce803b11deeb86ee084c09aaa14f980feaf655864c",
+    "bytes": 110657,
+    "github_blob_sha": null,
+    "cache_file": "nightingale-page.html",
+    "title": "Diagram of the causes of mortality in the army in the East",
+    "author": "Florence Nightingale",
+    "publication_date": "1858",
+    "license": "Commons 原图标注历史公有领域；输入数值另来自 Rdatasets / HistData 的历史资料转录。",
+    "license_url": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+    "source_group": "work:nightingale1858",
+    "human_evidence": "Commons 说明指向 1858 年报告；HistData 文档说明历史数据及三类死因。",
+    "event_type": "historical_statistical_chart",
+    "evidence_level": "documentary_pending_independent_audit",
+    "input_source": {
+      "url": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/HistData/Nightingale.csv",
+      "fetched_at": "2026-12-06",
+      "sha256": "8cd1d20268a4cb1f4315d5500e0d2ec735ce6ef86b539b9401a88cb0c6a5e4c9",
+      "bytes": 1335,
+      "github_blob_sha": "0e69a3b02360ba23669cfb94a2d53c8521a59a3f",
+      "cache_file": "nightingale-data.csv"
+    },
+    "additional_evidence_urls": [
+      "https://vincentarelbundock.github.io/Rdatasets/doc/HistData/Nightingale.html"
+    ]
+  },
+  "selection": {
+    "reason": "有真实历史统计图及对应 24 行数值，适合同时验证信息准确性与视觉表达。",
+    "limitations": [
+      "数值转录仍待与原始报告逐月双人复核。",
+      "图像下载遭 429 限流，本轮未完成原图视觉核验，先保留候选。",
+      "公开著名图可能已被模型记忆。"
+    ],
+    "inspection": "source_metadata_and_numeric_rows_checked"
+  },
+  "reference": {
+    "locator": "1858 年原图及 24 个月数据",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/data-viz/public/pub-chart-nightingale/prompt.md",
+    "materials": [
+      {
+        "path": "02_questions/visual/data-viz/public/pub-chart-nightingale/input/monthly-mortality.csv",
+        "sha256": "8cd1d20268a4cb1f4315d5500e0d2ec735ce6ef86b539b9401a88cb0c6a5e4c9"
+      }
+    ],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "24 个月均可核对，禁止编造缺失值",
+      "年化每千人率不误标为月百分比",
+      "图例、单位、时间和三类死因清楚"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/data-viz/public/pub-chart-nightingale/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

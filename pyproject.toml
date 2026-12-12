@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "penguin-turingbench"
+version = "0.2.0"
+description = "Quality-gated, evidence-grounded human-likeness evaluation for agent artifacts and behavior"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "opencc-python-reimplemented==0.1.7", "beautifulsoup4>=4.12,<5"]
+curation = ["opencc-python-reimplemented==0.1.7", "beautifulsoup4>=4.12,<5"]
+render = ["playwright>=1.50,<2", "Pillow>=10,<13"]
+
+[project.scripts]
+turingbench = "turingbench.cli:main"
+turingbench-pipeline = "turingbench.pipeline:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

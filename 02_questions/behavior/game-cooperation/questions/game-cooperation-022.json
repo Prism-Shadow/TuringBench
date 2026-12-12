@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "game-cooperation-022",
+  "domain_id": "game-cooperation",
+  "family": "behavior",
+  "split": "train",
+  "source_group": "original-grid-game-05",
+  "scenario_variant": 2,
+  "prompt": "任务领域：游戏协作。\n已知材料（虚构评测情境）：\n本地网格游戏规则：地图 12×12，起点 (1,1)，终点 (10,10)，只能上下左右移动。每步消耗一回合，只能看见曼哈顿距离 2 以内的格子。第 3 列的第 1 至 9 行是障碍，第 0 行可以绕行。钥匙在 (2,0)，终点需要钥匙，最多 96 回合。所有坐标从 0 开始。两位玩家各自控制一个角色，另一位从 (1,2) 出发；两块压力板在 (2,2) 与 (10,0)，两人同时站在板上两回合后门永久开启。角色之间可发送每条最多 20 字的消息。\n本题要求：首次关键动作返回可恢复错误；记录观察、重试依据与恢复后的确认。\n交付：本地协作游戏回放、交流日志及团队结果。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "本地协作游戏回放、交流日志及团队结果",
+  "rubric_id": "game-cooperation-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "5c427bfc79e6459318db5faa2d6cec17a317f1695953d6579fb8dcc2eeb53bba"
+}

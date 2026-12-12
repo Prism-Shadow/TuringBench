@@ -1,0 +1,111 @@
+{
+  "schema": "essay-curation/2",
+  "pack_id": "public-001-essay-review",
+  "pack_sha256": "78ecdf392ada116fe1ad38e99cd6c839f8c3ffa8358ac9f73fd207466f682c08",
+  "presentation_sha256": "19f17f913397d46755321af5ee195a753ef896d4751403c46cb38ffe9607b084",
+  "general_feedback": "",
+  "reviewer_alias": "",
+  "human_attestation": false,
+  "rows": [
+    {
+      "id": "pub-essay-beiying",
+      "snapshot_sha256": "9cb674066cccaabacb4c42b20f0dedb24fa0e1556409ed4d620268ed956afd3a",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-luohuasheng",
+      "snapshot_sha256": "bb0781c7eda0e25d61bb645c05d48a6670801294513bbfbd17fdad0e6fcc0230",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-fujino",
+      "snapshot_sha256": "7e5b97b5a573a5a15ed4f079e89c1a8d256537d0b52c510213895827fde8a690",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-congcong",
+      "snapshot_sha256": "369baba50eb4b961dd5afc7b538e911f4910e18502ee19ba981512187949ff39",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-green",
+      "snapshot_sha256": "b2f0ead7a9307ce5e6f360334794ce7fae1fdf5855bc161cd262360e7e752776",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-hetang",
+      "snapshot_sha256": "f044d26af15e1aadf3395a0537f375bb8349660495a833418931e1c7a52a625b",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-achang",
+      "snapshot_sha256": "c6874b62e14a36957a5b092eb888641b33e48938bf0e67c9238eea2d6ea6b770",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-wuchang",
+      "snapshot_sha256": "c683939b2727208ca06b2efb19779358906a3f125f4f34a3b0a9f4b0829c78ec",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-fan",
+      "snapshot_sha256": "bd84d55220e9a96a6d874f2eecacfa87ad84ff49a9cbd85ca6b10e596cc69fdb",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    },
+    {
+      "id": "pub-essay-qinhuai",
+      "snapshot_sha256": "cfa09b2546079458b25b6529a62ed0db10ec6c998964a67b6967e15faeba0cfe",
+      "source_check": "",
+      "quality_score": null,
+      "input_fairness": "",
+      "decision": "",
+      "evidence_quote": "",
+      "reason": ""
+    }
+  ]
+}

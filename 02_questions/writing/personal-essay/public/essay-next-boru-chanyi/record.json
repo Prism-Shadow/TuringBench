@@ -1,0 +1,100 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-boru-chanyi",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "source": {
+    "title": "薄如蝉翼",
+    "author": "朱以撒",
+    "url": "https://www.chinawriter.com.cn/n1/2022/0308/c419959-32369995.html",
+    "publisher": "《满族文学》2022年第2期；中国作家网转载",
+    "publication_date_on_page": "2022-03-11",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "ef5cd6615408d378659d547fc3598489e010c4287cfa01fa2bbd4f3059077f10",
+    "snapshot_bytes": 38677,
+    "retrieval_file_timestamp": "2026-12-06T17:12:55.992186+08:00",
+    "source_group": "author:朱以撒",
+    "human_evidence": "刊载页有作者与报刊署名、刊期/日期，支持真人作品来源；尚未完成独立身份与创作方式审核。",
+    "public_reference_files": [],
+    "redistribution": "未确认整篇原文再分发许可；公开记录只含链接、元数据与自写任务草稿。"
+  },
+  "reference_scope": {
+    "scope": "article_body_full_on_linked_page",
+    "page_selector": ".end_article",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 3,
+    "paragraph_stop_exclusive": 14,
+    "excluded": "主标题、作者介绍、编辑引语与图片说明；正文中的小标题保留",
+    "body_sha256": "1bc95543a9161f7e07fbcef8676d92e7eab7543c0007aac9942e2c8ce5cea090",
+    "print_edition_completeness_verified": false
+  },
+  "common_conditions": {
+    "period": "2022年刊载以前的当代书画生活，包含更早的师友回忆；原文未明确叙述具体年份，不能强行指定某一年。",
+    "period_evidence_and_uncertainty": "刊期及赠纸、藏纸、书写、拍卖等正文语境支持当代范围；古代人物属于举例，不是故事发生年代。",
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 4675,
+      "minimum": 4208,
+      "maximum": 5142,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-boru-chanyi/prompt.md",
+    "source_reference_access_for_generator": false
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "具名文学期刊作品；具体物性、师友交往与议论结合，需人工核验作品质量。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "query": "\"薄如蝉翼\" \"朱以撒\" 阅读 试题",
+    "result": "本次返回结果未见与该篇明确匹配的教材/试题；存在转载或同题材误匹配。检索覆盖有限。",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test"
+  },
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-boru-chanyi/record.json",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending.",
+  "cache_filename": "boru-chanyi.html",
+  "era_cohort": "contemporary",
+  "presentation_sha256": "f7a4307b2c3150dd254ae800bfb6144a9005f428706ff0834270a9e07ba88a8c",
+  "split": "test",
+  "brief": {
+    "narrative_period": "2022年及以前的当代书写生活，具体年份不详",
+    "recollection_period": "回顾先前数十年的个人经历，具体起止年未明",
+    "point_of_view": "第一人称，有多年书法实践的叙述者",
+    "materials": [
+      "友人阿黄收藏日本纸，本人不练字，常把纸送人；女儿进入大学书法专业后开始使用她的藏纸。",
+      "叙述者倾向把好纸用于写字而非留作展示，买纸时会用触感及纸张抖动的声音判断是否顺手。",
+      "一位文士拒绝用不合手的纸参加现场书写；年轻时愿意迁就，年长后较少出席这种活动。",
+      "南方潮湿使藏纸反复霉变，修复师能去除作品上的污迹，自己却不断老去。",
+      "俞先生临终前赠予花笺，叙述者几年间用小楷写完；此后仍每天使用收藏的纸。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "64251c043a808cb1e881185af3c317f2a47c2aaf4688540823271e0022776cf8",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "abc764706a2e1966c326043c997c2d9d13446b4cbdc709bba4f8feb640f8127b",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "5f4baa30b60a8b5f7e30d76970efaf33c5ba5c1d92b30247ae09f60b9133de28",
+  "generator_input_sha256": "e7034dd11da56798f7d397872293526d18f9a9365eccfbdc6cea9514a730df42"
+}

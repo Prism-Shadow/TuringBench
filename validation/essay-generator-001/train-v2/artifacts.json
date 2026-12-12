@@ -1,0 +1,126 @@
+{
+  "schema": "essay-generator-public-artifacts/1",
+  "items": [
+    {
+      "source_id": "essay-next-xiao-laixin",
+      "split": "train",
+      "initial": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 636,
+        "length_ok": true,
+        "passed": true
+      },
+      "final": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 636,
+        "length_ok": true,
+        "passed": true
+      },
+      "call_count": 2,
+      "edits": [],
+      "quality_proxy_qualified": true,
+      "initial_text_sha256": "64eaef459371a4beed9cfd1ca29fd8db6d8c801e9b26b6f68f8a9dbc92977469",
+      "final_text_sha256": "64eaef459371a4beed9cfd1ca29fd8db6d8c801e9b26b6f68f8a9dbc92977469",
+      "private_result_sha256": "e304c95d0c7a47e192676f70c7d014db54d857a459b15f83429fadd0a72cd46c",
+      "quality_status": "validated",
+      "quality_error": null,
+      "quality_dimensions": {
+        "era": "pass",
+        "perspective": "pass",
+        "coherence": "pass"
+      },
+      "material_statuses": [
+        {
+          "index": 0,
+          "status": "covered"
+        },
+        {
+          "index": 1,
+          "status": "covered"
+        },
+        {
+          "index": 2,
+          "status": "covered"
+        },
+        {
+          "index": 3,
+          "status": "covered"
+        },
+        {
+          "index": 4,
+          "status": "covered"
+        },
+        {
+          "index": 5,
+          "status": "covered"
+        }
+      ],
+      "unsupported_detail_count": 0,
+      "calls": [
+        {
+          "ordinal": 1,
+          "kind": "draft",
+          "status": "received",
+          "request_sha256": "3bf07541eeb1dbdcb95182c6b0095bf75cb0f8c9768b5898b3808d69969b6486",
+          "raw_response_sha256": "64eaef459371a4beed9cfd1ca29fd8db6d8c801e9b26b6f68f8a9dbc92977469",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "d0be172e-2f30-4639-af2b-31b3fb7e48ce",
+            "usage": {
+              "input_tokens": 557,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 491,
+              "service_tier": "standard"
+            },
+            "duration_ms": 8344,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "661312b2d6700581113393bc796a7ed670567c1d75d472df9e06d1a0027c70e0",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "ordinal": 2,
+          "kind": "quality",
+          "status": "received",
+          "request_sha256": "be9446a0fa73563389640d478c3d0d3aa89d8e5237fe6ef63e9c71b5aaad8556",
+          "raw_response_sha256": "5f8616b1567d6754455766986416536a98ad75bd847f51036c5d63cd9a30049a",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "c198ac27-8ce7-49f4-b7bb-3ed073285001",
+            "usage": {
+              "input_tokens": 1191,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 860,
+              "service_tier": "standard"
+            },
+            "duration_ms": 7750,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "b25a4fbd8dfe39e6005d3571af383db5c1a40b4c3cc5f8b61fcdc23a87c8b99f",
+            "max_tokens": 4096,
+            "temperature": 0,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "scope": "Private bodies and quoted diagnoses omitted; no independently verified human-quality or source-classification score."
+}

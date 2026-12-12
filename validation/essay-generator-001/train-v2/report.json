@@ -1,0 +1,24 @@
+{
+  "schema": "essay-generator-report/1",
+  "plan_sha256": "3c265e686f9fc66ec07349222367bc2738865341ea40597a5a36ddfd905e5fd2",
+  "split": "train",
+  "planned_works": 1,
+  "completed_workflows": 1,
+  "pending_or_interrupted": 0,
+  "initial_objective_pass": 1,
+  "final_objective_pass": 1,
+  "quality_proxy_qualified": 1,
+  "rates_all_planned": {
+    "initial_objective_pass": 1.0,
+    "final_objective_pass": 1.0,
+    "quality_proxy_qualified": 1.0
+  },
+  "actual_calls_recorded": 2,
+  "max_calls": 5,
+  "author_groups": 1,
+  "objective_target_met": true,
+  "independent_human_quality_verified": false,
+  "source_discriminator_used": false,
+  "rsi_improvement_claim": false,
+  "interpretation": "Initial draft versus bounded paragraph editing on development data; no human-likeness or RSI claim."
+}

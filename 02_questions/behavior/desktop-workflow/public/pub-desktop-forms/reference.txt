@@ -1,0 +1,77 @@
+{
+  "original_instruction": "Add checkboxes and dropdown options by accessing the form",
+  "actions": [
+    {
+      "action_type": "MOVE_TO",
+      "timestamp": 1.7,
+      "action_params": {
+        "x": 570,
+        "y": 380
+      }
+    },
+    {
+      "action_type": "CLICK",
+      "timestamp": 1.7,
+      "action_params": {
+        "x": 570,
+        "y": 388,
+        "text": "Left",
+        "numClicks": 1
+      }
+    },
+    {
+      "action_type": "MOVE_TO",
+      "timestamp": 7.4,
+      "action_params": {
+        "x": 374,
+        "y": 214
+      }
+    },
+    {
+      "action_type": "CLICK",
+      "timestamp": 7.4,
+      "action_params": {
+        "x": 370,
+        "y": 210,
+        "text": "Left",
+        "numClicks": 1
+      }
+    },
+    {
+      "action_type": "MOVE_TO",
+      "timestamp": 12,
+      "action_params": {
+        "x": 577,
+        "y": 440
+      }
+    },
+    {
+      "action_type": "CLICK",
+      "timestamp": 12,
+      "action_params": {
+        "x": 570,
+        "y": 433,
+        "text": "Left",
+        "numClicks": 1
+      }
+    },
+    {
+      "action_type": "MOVE_TO",
+      "timestamp": 16.3,
+      "action_params": {
+        "x": 290,
+        "y": 210
+      }
+    },
+    {
+      "action_type": "CLICK",
+      "timestamp": 16.3,
+      "action_params": {
+        "x": 283,
+        "y": 206,
+        "text": "Left",
+        "numClicks": 1
+      }
+    }
+  ]
+}

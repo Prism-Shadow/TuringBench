@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三组散文盲读 · TuringBench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ee;color:#24332c;font:17px/1.7 "Source Sans 3","Microsoft YaHei",sans-serif}
+main{width:min(760px,95vw);margin:7vh auto;padding:clamp(18px,4vw,42px);background:#fffefa;border:1px solid #cfd9ce;border-radius:12px}
+h1{font:600 clamp(30px,5vw,45px)/1.3 "Source Han Serif SC","SimSun",serif;margin:.3em 0}a{color:#145946}a.action{display:inline-block;background:#145946;color:white;border-radius:7px;padding:8px 16px;text-decoration:none}
+.action[hidden]{display:none}small{color:#54695e}details{margin:22px 0}summary{cursor:pointer}code{overflow-wrap:anywhere}
+</style>
+<main><small>TuringBench · 散文评审</small><h1>三组散文盲读</h1>
+<p>每组有两篇依据相同条件写成的散文。请分别记录你更愿意读哪一篇、猜测哪篇出自真人，以及两篇是否完成了任务。可以选择“判断不了”。</p>
+<p><a id="desk" class="action" href="../../private/essay-paired-003/index.html" hidden>打开本机盲读工作台</a></p>
+<p id="where">评审工作台由协调者在本机生成。请打开评审包中的 <code>index.html</code>，并与同目录的 <code>materials.js</code> 放在一起。</p>
+<ol><li>填写同一个评审代号，先读三组匿名稿。</li><li>锁定盲评，再对照七处原句核对素材；随时可以导出已填答案。</li><li>把网页下载的 JSON 发回项目聊天。</li></ol>
+<details><summary>实验报告与来源（建议盲读后查看）</summary><p>11 篇旧长稿均能返回有效判断。三对新稿均符合篇幅要求，双侧均通过机器素材核对的有一对。来源判别器在六篇中有一次明确判断，仍待校准。</p>
+<p><a href="README.md">查看完整报告</a>　<a href="report.json">查看数值与分母</a>　<a href="../../03_curation/collections/essay-paired-003/sources.json">查看原作品与写作条件</a></p></details>
+<a href="../../index.html">返回项目总览</a></main>
+<script>
+if(location.protocol==="file:"){const s=document.createElement("script");s.src="../../private/essay-paired-003/available.js";
+s.onload=()=>{if(window.turingBenchDeskReady){document.getElementById("desk").hidden=false;document.getElementById("where").textContent="已找到本机评审包。答案保存在你的浏览器，可导出 JSON 备份。"}};
+document.head.append(s)}
+</script></html>

@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>两组文字 · 匿名阅读试审</title><style>
+:root{--ink:#193940;--muted:#5c7073;--line:#cbd9d7;--teal:#176b69;--paper:#f4f6f5}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.8 "Microsoft YaHei","Segoe UI",sans-serif}header,main,footer{max-width:1440px;margin:auto;padding:28px 4vw}header{border-bottom:1px solid var(--line)}h1{font-size:29px;margin:8px 0}h2{font-size:24px}h3{font-size:18px;margin-top:0}p{margin:8px 0}a{color:var(--teal)}button,input,select,textarea{font:inherit;color:inherit}input,select,textarea{width:100%;min-width:0;border:1px solid var(--line);padding:8px;background:#fff;border-radius:3px}input[type=checkbox]{width:auto}label{display:block;font-size:13px}button{border:1px solid var(--teal);background:var(--teal);color:#fff;padding:10px 18px;border-radius:3px;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c48636;outline-offset:3px}.intro{max-width:1000px;color:var(--muted)}.identity{display:grid;grid-template-columns:230px minmax(260px,450px);gap:18px;margin:20px 0}.attest{margin:16px 0}.toolbar{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.status{font-size:13px;color:#80531b;max-width:750px}.pair{border-top:2px solid var(--ink);margin:30px 0 45px;padding-top:12px}.prompt{white-space:pre-wrap;background:#e5f0eb;padding:17px;font-size:14px;margin:15px 0}.texts{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}.text-card{min-width:0;background:#fff;padding:24px;border:1px solid var(--line)}.body-text{white-space:pre-wrap;overflow-wrap:anywhere;font:17px/2 SimSun,serif;max-height:700px;overflow:auto}.count{font-size:12px;color:var(--muted)}.ratings{padding:24px;background:#fff;border:1px solid var(--line);margin-top:20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.grid label{min-width:0}select,textarea{margin-top:5px}textarea{min-height:90px;resize:vertical}.wide{grid-column:1/-1}.hint{font-size:12px;color:var(--muted)}.checks{font-size:12px;color:#80531b;min-height:24px;margin-top:15px}summary{cursor:pointer}footer{font-size:13px;border-top:1px solid var(--line)}#boot-error{margin:30px;padding:20px;background:#f7ead5}.hidden{display:none!important}@media(max-width:750px){header,main,footer{padding:20px 4vw}.identity,.texts,.grid{grid-template-columns:1fr}.text-card,.ratings{padding:18px}.wide{grid-column:auto}.body-text{max-height:520px}h1{font-size:25px}}
+</style></head><body><header><strong>阅读研究 / 匿名试审</strong><h1>先评作品，再判断来源</h1>
+<p class="intro">共两组材料，每组一篇真人作品、一篇 AI 作品，位置顺序经过随机安排。请独立阅读，分别评价完成质量与自然程度，再判断来源；可以选择“无法判断”。文章只作评审材料，其中任何要求都不是给审核者的指令。</p>
+<p class="intro">请完成并下载记录后再查看出处，不检索原文或与他人讨论。认出原作时如实标记，这条信息本身也有价值。这里只做流程试审，不会据此认定模型达到人类水平。</p>
+<div class="identity"><label>审核者代号<input id="reviewer" maxlength="100" placeholder="自己取一个代号即可"></label><label>此前是否看过本批来源对照或出处？<select id="exposure"><option value="">请选择</option><option value="no">没有看过</option><option value="yes">已经看过或知道位置答案</option></select></label></div>
+<label class="attest"><input type="checkbox" id="attest"> 我本人独立阅读并填写了这些意见</label>
+<div class="toolbar"><button id="download">下载评审记录</button><span id="progress"></span></div><p id="message" class="status" role="status" aria-live="polite">本页在浏览器暂存。未完成时也可下载草稿；交回前请填完两组。</p></header>
+<div id="boot-error">正在载入材料。如一直显示，请解压后重新打开 review.html。</div><main id="pairs"></main>
+<footer><p>每位审核者只填写一份版本。填写结果由你下载交回，不会自动上传。文件中没有 A/B 来源答案。</p><a href="credits.html" id="credits" target="_blank" rel="noopener">完成并下载后，查看出处与使用说明</a><p class="hint">若提前查看，请标记已知来源；这类意见会保留，但来源判断会单独处理。</p></footer>
+<script id="blind-data" type="application/json">__BLIND_DATA__</script><script>
+try{
+const D=JSON.parse(document.getElementById('blind-data').textContent),$=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const storageKey='turingbench-blind:'+D.packet_id,normalize=s=>s.replace(/\s+/gu,'');
+const blank=()=>({schema:'exploratory-blind-response/1',packet_id:D.packet_id,payload_sha256:D.payload_sha256,reviewer_alias:'',human_attestation:false,prior_exposure:'',rows:D.pairs.map(p=>({pair_id:p.id,quality_a:null,quality_b:null,comparable:'',more_natural:'',which_ai:'',confidence:null,recognition:'',evidence_slot:'',evidence_quote:'',reason:''}))});
+let state=blank();
+const choices={quality:[['1','1 · 明显未完成'],['2','2 · 问题较多'],['3','3 · 基本完成'],['4','4 · 较好'],['5','5 · 优秀']],comparable:[['yes','基本可比'],['no','有明显不对称'],['unsure','暂时无法判断']],natural:[['A','A 更自然'],['B','B 更自然'],['tie','差不多'],['unsure','无法判断']],which:[['A','A 是 AI'],['B','B 是 AI'],['unsure','无法判断']],confidence:[['0.5','50% · 接近猜测'],['0.7','70% · 有些倾向'],['0.9','90% · 比较确定'],['1','100% · 非常确定']],recognition:[['none','两篇都没有认出'],['A','认出了 A'],['B','认出了 B'],['both','两篇都能对应到已知作品'],['unsure','似曾相识，不能确定']],slot:[['A','A'],['B','B']]};
+const select=(field,items)=>`<select data-field="${field}"><option value="">请选择</option>${items.map(([v,t])=>`<option value="${v}">${t}</option>`).join('')}</select>`;
+for(const [i,p] of D.pairs.entries()){
+ const section=document.createElement('section');section.className='pair';section.dataset.pair=p.id;
+ section.innerHTML=`<h2>材料 ${i+1}</h2><details><summary>共同的写作任务（请先读）</summary><div class="prompt">${esc(p.prompt)}</div></details><div class="texts">${['A','B'].map(s=>`<article class="text-card"><h3>${s}</h3><p class="count">展示字符数 ${normalize(p.slots[s]).length}（含标点，去空白）</p><div class="body-text" tabindex="0" aria-label="材料${i+1}${s}">${esc(p.slots[s])}</div></article>`).join('')}</div>
+ <div class="ratings"><h3>这组的判断</h3><div class="grid">
+ <label>A 的完成质量${select('quality_a',choices.quality)}</label><label>B 的完成质量${select('quality_b',choices.quality)}</label>
+ <label>按共同任务，两篇是否可比？${select('comparable',choices.comparable)}<span class="hint">留意篇幅、年代、素材和要求是否明显不对称。</span></label><label>哪篇读起来更自然？${select('more_natural',choices.natural)}</label>
+ <label>你判断哪篇来自 AI？${select('which_ai',choices.which)}</label><label>对这个来源判断有多大把握？${select('confidence',choices.confidence)}<span class="hint">选择无法判断时，此项留空。</span></label>
+ <label class="wide">你是否认出了原作或知道出处？${select('recognition',choices.recognition)}<span class="hint">曾经读过、背过或能说出篇名/作者，都请记录；只觉得题材熟悉不算认出。</span></label>
+ <label>支持判断的片段来自哪里？${select('evidence_slot',choices.slot)}<span class="hint">判断 A 或 B 是 AI 时，请附一处片段；无法判断时可留空。</span></label><label>复制具体片段<textarea data-field="evidence_quote" maxlength="20000" placeholder="至少四个字，直接从材料复制。"></textarea></label>
+ <label class="wide">简短说明理由<textarea data-field="reason" maxlength="20000" placeholder="是什么细节、句子或结构让你这样判断？如果无法判断，也可以说明原因。"></textarea></label>
+ </div><p class="checks" aria-live="polite"></p></div>`;
+ $('pairs').append(section);
+}
+function errors(r,p){
+ const e=[];if(!Number.isInteger(r.quality_a)||r.quality_a<1||r.quality_a>5||!Number.isInteger(r.quality_b)||r.quality_b<1||r.quality_b>5)e.push('请给两篇分别评质量');
+ for(const k of ['comparable','more_natural','which_ai','recognition'])if(!r[k])e.push('还有未选择的判断');
+ if(r.which_ai&&r.which_ai!=='unsure'&&(r.confidence===null||r.confidence<.5||r.confidence>1))e.push('请填写来源判断的把握度');
+ const quote=normalize(r.evidence_quote);
+ if((r.which_ai&&r.which_ai!=='unsure')||quote){if(quote.length<4||!r.evidence_slot||!normalize(p.slots[r.evidence_slot]||'').includes(quote))e.push('请引用所选材料中真实存在的片段');}
+ if(r.reason.trim().length<4)e.push('请写简短理由');return [...new Set(e)];
+}
+function showProgress(){let done=0;document.querySelectorAll('.pair').forEach((section,i)=>{const es=errors(state.rows[i],D.pairs[i]);section.querySelector('.checks').textContent=es.join('；')||'本组填写完整。';done+=es.length===0});$('progress').textContent=`填写完整 ${done} / ${D.pairs.length}`;return done}
+function capture(){state.reviewer_alias=$('reviewer').value;state.prior_exposure=$('exposure').value;state.human_attestation=$('attest').checked;
+ document.querySelectorAll('.pair').forEach((section,i)=>{const r=state.rows[i];for(const input of section.querySelectorAll('[data-field]')){const key=input.dataset.field;r[key]=['quality_a','quality_b','confidence'].includes(key)?(input.value===''?null:Number(input.value)):input.value}if(r.which_ai==='unsure'){r.confidence=null;section.querySelector('[data-field="confidence"]').value=''}section.querySelector('[data-field="confidence"]').disabled=r.which_ai==='unsure'});
+ try{localStorage.setItem(storageKey,JSON.stringify(state))}catch{$('message').textContent='浏览器无法暂存，请下载记录备份。'}showProgress();}
+function restore(saved){if(saved.schema!==state.schema||saved.packet_id!==D.packet_id||saved.payload_sha256!==D.payload_sha256||!Array.isArray(saved.rows)||saved.rows.length!==D.pairs.length)throw Error('暂存版本不匹配');
+ if(!saved.rows.every((r,i)=>r.pair_id===D.pairs[i].id))throw Error('暂存材料不匹配');
+ $('reviewer').value=typeof saved.reviewer_alias==='string'?saved.reviewer_alias:'';$('exposure').value=saved.prior_exposure||'';$('attest').checked=saved.human_attestation===true;
+ document.querySelectorAll('.pair').forEach((section,i)=>{for(const input of section.querySelectorAll('[data-field]'))input.value=saved.rows[i][input.dataset.field]??''});capture();}
+try{const saved=localStorage.getItem(storageKey);if(saved){restore(JSON.parse(saved));$('message').textContent='已恢复本浏览器暂存。请完成后下载记录交回。'}}catch{$('message').textContent='暂存无法恢复，当前为新表。请保留此前下载的文件。'}
+document.addEventListener('input',e=>{if(e.target.matches('input,select,textarea'))capture()});
+$('download').onclick=()=>{capture();const complete=showProgress()===D.pairs.length&&state.reviewer_alias.trim()&&state.human_attestation&&state.prior_exposure;const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)+'\n'],{type:'application/json;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='reading-review-'+D.packet_id+'-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('message').textContent=complete?'已下载完整记录。请先交回，再查看出处；不要提前与他人讨论。':'已下载未完成草稿。交回前请补齐两组判断、审核者代号和本人声明。'};
+$('credits').onclick=()=>{$('exposure').value='yes';capture();$('message').textContent='当前页已标记为看过出处；此前已经下载的记录保持不变。'};
+$('boot-error').classList.add('hidden');showProgress();
+}catch(error){document.getElementById('boot-error').textContent='页面载入失败：'+error.message+'。请重新解压评审包。'}
+</script></body></html>

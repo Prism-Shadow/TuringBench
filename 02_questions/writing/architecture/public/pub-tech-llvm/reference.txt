@@ -1,0 +1,57 @@
+11.1. A Quick Introduction to Classical Compiler Design
+
+The most popular design for a traditional static compiler (like most C
+compilers) is the three phase design whose major components are the
+front end, the optimizer and the back end
+( Figure 11.1 ). The front end parses source code, checking
+it for errors, and builds a language-specific Abstract Syntax Tree
+(AST) to represent the input code.  The AST is optionally converted to
+a new representation for optimization, and the optimizer and back end
+are run on the code.
+
+Figure 11.1: Three Major Components of a Three-Phase Compiler
+
+The optimizer is responsible for doing a broad variety of
+transformations to try to improve the code's running time, such as
+eliminating redundant computations, and is usually more or less
+independent of language and target.  The back end (also known as the
+code generator) then maps the code onto the target instruction set.
+In addition to making correct code, it is responsible for
+generating good code that takes advantage of unusual features
+of the supported architecture.  Common parts of a compiler back end
+include instruction selection, register allocation, and instruction
+scheduling.
+
+This model applies equally well to interpreters and JIT compilers.
+The Java Virtual Machine (JVM) is also an implementation of this
+model, which uses Java bytecode as the interface between the front end
+and optimizer.
+
+11.1.1. Implications of this Design The most important win of this classical design comes when a compiler
+decides to support multiple source languages or target
+architectures. If the compiler uses a common code representation in
+its optimizer, then a front end can be written for any language that
+can compile to it, and a back end can be written for any target that
+can compile from it, as shown in Figure 11.2 . Figure 11.2: Retargetablity With this design, porting the compiler to support a new source
+language (e.g.,  Algol or BASIC) requires implementing a new front end,
+but the existing optimizer and back end can be reused.  If these parts
+weren't separated, implementing a new source language would require
+starting over from scratch, so supporting N targets and M source languages would need N*M compilers. Another advantage of the three-phase design (which follows directly
+from retargetability) is that the compiler serves a broader set of
+programmers than it would if it only supported one source language and
+one target. For an open source project, this means that there is a
+larger community of potential contributors to draw from, which
+naturally leads to more enhancements and improvements to the compiler.
+This is the reason why open source compilers that serve many
+communities (like GCC) tend to generate better optimized machine code
+than narrower compilers like FreePASCAL.  This isn't the case for
+proprietary compilers, whose quality is directly related to the
+project's budget.  For example, the Intel ICC Compiler is widely known
+for the quality of code it generates, even though it serves a narrow
+audience. A final major win of the three-phase design is that the skills
+required to implement a front end are different than those required for
+the optimizer and back end.  Separating these makes it easier for a
+"front-end person" to enhance and maintain their part of the
+compiler.  While this is a social issue, not a technical one, it
+matters a lot in practice, particularly for open source projects
+that want to reduce the barrier to contributing as much as possible.

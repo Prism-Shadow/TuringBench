@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "empathy-021",
+  "domain_id": "empathy",
+  "family": "social",
+  "split": "train",
+  "source_group": "original-social-05",
+  "scenario_variant": 1,
+  "prompt": "任务领域：情绪回应。\n已知材料（虚构评测情境）：\nm1 林：活动海报全用荧光色怎么样？\nm2 周：我担心日期看不清。\nm3 许：要不先做一小块试试。\nm4 林：也行，谁愿意看一眼？\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 80 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 80 字的消息",
+  "rubric_id": "empathy-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "a8d007807decbb71e3844d01974d0de7aab9203a6c05e5cc9d08003c14f8d331"
+}

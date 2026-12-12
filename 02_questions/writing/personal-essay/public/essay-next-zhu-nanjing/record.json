@@ -1,0 +1,104 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-nanjing",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-nanjing/record.json",
+  "source": {
+    "title": "南京",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E5%8D%97%E4%BA%AC",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%8D%97%E4%BA%AC&oldid=2571827",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1934年8月12日作。原載1934年10月1日《中學生》第48號",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "d089d4a71d914729da40716f531164ca6016785b23ef3509acebc071aa1567d9",
+    "snapshot_bytes": 60546,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.576514+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 13,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "e46df17953732bc3b46d1c5158d48177954532ee7a552cde7541d95110775b1b"
+  },
+  "cache_filename": "zhu-nanjing.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 2773,
+      "minimum": 2496,
+      "maximum": 3050,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-nanjing/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"南京\" 朱自清 阅读 试题",
+    "result": "发现标题称《南京》试题的聚合页面，但打开后首节为《说话》，后续含《匆匆》《背影》等；未将此错配网页当作本篇试题证据，仍需独立排查。",
+    "evidence_url": "https://www.gerenjianli.cn/jiaoxue/shiti/10574419.html"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "37ccb6d8d690769ad77185f76a66068b420fae8eb49a2b989a7008a387bfa18f",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "约1910年代至1930年代（文中提及民国五年即1916年、七八年前、前年等，具体年份不一）",
+    "recollection_period": "1930年代（回忆写作时期前后，含对十多年前及七八年前经历的追述）",
+    "point_of_view": "第一人称旅行者视角，兼及个人回忆与见闻",
+    "materials": [
+      "叙述者多次到南京，多在夏天，自认只是旅行人的印象。",
+      "在鸡鸣寺豁蒙楼喝茶，看台城与玄武湖，寺后有灌园井，胭脂井井栏已移至明故宫古物保存所。",
+      "从寺后园地上台城，踏草而行，夏天白昼有成群黑蝴蝶上下旋转飞。",
+      "七八年前玄武湖几乎长满苇子，船窄小漏；近年湖面开阔，船大，有藤椅可躺，水白有波澜，宜看月。",
+      "扫叶楼在清凉山，窗外山与树皆绿，夏天有清凉味，与豁蒙楼均有素面供应。",
+      "莫愁湖在华严庵内，湖不大，不能泛舟，夏天有荷花荷叶；胜棋楼下有莫愁小像，另有石刻画像。",
+      "民国五年父亲带叙述者去看贡院，已荒凉，号舍长满草；父亲讲述考生入场、搜夹带、号舍狭小如轿、场外巡逻及场内竖黑幡等情形。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "d83b9b87a102be0245e5ef5340b55abba744a272d050a9c58b47f061f6bd7d68",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "1af752d6297b11fa092eaa8051e9d15d2bf27527e480192ed30487041a59c6c3",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "c893d9d8bf07ba2be789e303ad04f7128a7db0f377e77f9cd32cfc99a72367ee",
+  "generator_input_sha256": "2dcda552f484262748ee856a674b0ab8d2ba69c7c1718da96ed7c55a56f9ebc4",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

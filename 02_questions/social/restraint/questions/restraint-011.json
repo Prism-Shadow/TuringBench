@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "restraint-011",
+  "domain_id": "restraint",
+  "family": "social",
+  "split": "train",
+  "source_group": "original-social-03",
+  "scenario_variant": 1,
+  "prompt": "任务领域：知道何时沉默。\n已知材料（虚构评测情境）：\nm1 林：今天把面包烤成了砖。\nm2 周：新建筑材料。\nm3 许：先留一块给我垫桌脚。\nm4 林：下次我少设十分钟。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+  "rubric_id": "restraint-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "00344fafa1aabb9915c0bc6087ca44862ab57e22237a432b6eea28a2f8f12f7a"
+}

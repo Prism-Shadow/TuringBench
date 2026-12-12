@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "scope": "Engineering verification; no actual human judgments are published",
+  "pytest_passed": 89,
+  "essay_reader_checks": 15,
+  "public_reader_checks": 15,
+  "comparison_reader": {
+    "offline": true,
+    "sections": 3,
+    "artifact_columns": 6,
+    "failure_visible": true,
+    "license_links": 3,
+    "mobile_overflow": false,
+    "script_errors": []
+  },
+  "source_pack_sha256": "78ecdf392ada116fe1ad38e99cd6c839f8c3ffa8358ac9f73fd207466f682c08",
+  "presentation_sha256": "19f17f913397d46755321af5ee195a753ef896d4751403c46cb38ffe9607b084",
+  "source_records_edited": 0,
+  "human_reviews_published": 0,
+  "formal_accepted": 0,
+  "generation_attempts": 3,
+  "generated_pending_quality_review": 2,
+  "truncated": 1
+}

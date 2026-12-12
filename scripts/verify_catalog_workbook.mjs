@@ -1,0 +1,16 @@
+import { Workbook,SpreadsheetFile,FileBlob } from '@oai/artifact-tool';
+import assert from 'node:assert/strict';
+const workbook=await SpreadsheetFile.importXlsx(await FileBlob.load(process.argv[2]));
+const sheet=workbook.worksheets.getItem('领域清单');
+workbook.recalculate();
+assert.equal(sheet.getRange('C5').values[0][0],24);
+assert.equal(sheet.getRange('G5').values[0][0],1200);
+assert.equal(sheet.getRange('G6').values[0][0],0);
+sheet.getRange('G9').values=[[49]];
+workbook.recalculate();
+assert.equal(sheet.getRange('G5').values[0][0],1199);
+assert.equal(sheet.getRange('C5').values[0][0],24);
+sheet.getRange('G9').values=[[0]];
+workbook.recalculate();
+assert.equal(sheet.getRange('G5').values[0][0],1150);
+console.log(JSON.stringify({saved_import:'passed',formula_mutation:'passed',file_modified:false}));

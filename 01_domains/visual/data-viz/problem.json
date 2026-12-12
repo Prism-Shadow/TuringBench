@@ -1,0 +1,9 @@
+{
+  "id": "data-viz",
+  "family": "visual",
+  "name": "数据图表",
+  "gap_hypothesis": "检验图表是否诚实且迅速传达重点，避免装饰压过数据。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

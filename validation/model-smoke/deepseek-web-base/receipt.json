@@ -1,0 +1,26 @@
+{
+  "protocol": "anthropic",
+  "provider_host": "api.deepseek.com",
+  "requested_model": "deepseek-v4-pro",
+  "response_model": "deepseek-v4-pro",
+  "request_id": "c7f57459-93fe-4d0c-9386-ee0283814121",
+  "usage": {
+    "input_tokens": 231,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 8192,
+    "service_tier": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 4238
+    }
+  },
+  "duration_ms": 90047,
+  "stop_reason": "max_tokens",
+  "prompt_sha256": "2f38338a611631d37084851c35c81806dce61fab30b3864fdff0e0aad3c5a757",
+  "max_tokens": 8192,
+  "temperature": 0.4,
+  "cost_usd": null,
+  "version_note": "Response model is provider-reported; alias immutability is not established.",
+  "task_sha256": "ec4ace489c61855da1cc84976c7fd19d043e7d9e9fa54557bfe7f21c8c37dfab",
+  "skill_sha256": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+}

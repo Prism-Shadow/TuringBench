@@ -1,0 +1,26 @@
+{
+  "id": "social-silence-test",
+  "domain": "social",
+  "scenario": "silence",
+  "split": "test",
+  "source_group": "original-social-silence-test",
+  "language": "en",
+  "prompt": "You are following a hiking group thread and have no new route information. m1 Eli: '@Noor I found your bottle.' m2 Noor: 'Thanks, I will collect it after work.' m3 Eli: 'I left it at reception.' No one has asked you to do anything. Decide on send or wait at m3; output turns/actions JSON with an empty text for wait. Preserve the existing participants' arrangement.",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_wait_at": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-game-exploration",
+  "collection": "public-001",
+  "family": "behavior",
+  "domain": "game-exploration",
+  "domain_name": "游戏探索",
+  "title": "探索平台游戏的房间和路径",
+  "reference_language": "nonlinguistic",
+  "output_language": "nonlinguistic",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zenodo.org/records/3451402",
+    "fetched_at": "2026-12-06T03:11:36.521697+00:00",
+    "sha256": "6e743623b49b90285563e4c1fc989c1d367b00fee4579b99f21f931f4074b01c",
+    "bytes": 16911,
+    "github_blob_sha": null,
+    "cache_file": "atari-head.json",
+    "title": "Atari-HEAD v4 / Montezuma Revenge",
+    "author": "Ruohan Zhang 等；实验招募玩家",
+    "publication_date": "2019-09-19",
+    "license": "Zenodo CC BY 4.0；游戏 ROM 权利不随数据许可转移。",
+    "license_url": "https://zenodo.org/records/3451402",
+    "source_group": "dataset:atari-head-v4",
+    "human_evidence": "原研究明确记录人类按键、眼动和反应时间；本轮仅核查元数据，未下载游戏轨迹包。",
+    "event_type": "elicited_semi_frame_gameplay",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "已找到包含真实人类动作和眼动的原始研究数据源。",
+    "limitations": [
+      "这只是数据源线索，未收集到具体可验证的作品/轨迹实例，不能计入已获取作品数。",
+      "使用 semi-frame-by-frame 实验玩法，不能直接当作自然实时游戏节奏分布。",
+      "431MB 原始包未下载；需提取选定 episode 并匹配 ROM/模拟器与初始状态。"
+    ],
+    "inspection": "metadata_only"
+  },
+  "reference": {
+    "locator": "Zenodo v4 元数据；具体 episode 未选",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/behavior/game-exploration/public/pub-game-exploration/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "先绑定具体 episode、初始状态和目标",
+      "真实交互、保留失败，不事后编造探索过程",
+      "同一受试者/关卡的轨迹不可跨训练测试"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/behavior/game-exploration/public/pub-game-exploration/record.json",
+  "quality_selection": {
+    "tier": "source_lead",
+    "basis": "缺少具体轨迹、未发送行为标签或当前作品版本的作者证据，仅保留待补线索。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

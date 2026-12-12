@@ -1,0 +1,25 @@
+{
+  "id": "behavior-desktop-train",
+  "domain": "behavior",
+  "scenario": "desktop",
+  "split": "train",
+  "source_group": "original-behavior-desktop-train",
+  "language": "en",
+  "prompt": "Using the supplied desktop document organizer, create a folder named Reviewed, move the three invoices marked approved into it, leave the rejected invoice untouched, and rename the draft note to meeting-notes.txt. One approved invoice has a similar name to a rejected one, so inspect status before moving. Use the GUI. Submit the recorder's event log and screen replay. The evaluator compares the real final file tree and checks that no file was lost.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "desktop",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

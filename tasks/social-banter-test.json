@@ -1,0 +1,26 @@
+{
+  "id": "social-banter-test",
+  "domain": "social",
+  "scenario": "banter",
+  "split": "test",
+  "source_group": "original-social-banter-test",
+  "language": "en",
+  "prompt": "You are Ren in a running group. m1 Kim: 'My watch congratulated me for standing up.' m2 Ash: 'Finally, a sport I can win.' m3 Kim: '@Ren did yours award you anything?' Your watch only recorded the walk to the bakery. Send one reply at m3, at most 120 characters, that fits the exchange without turning it into fitness advice. Output turns/actions JSON with action id, at_turn, type and text.",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

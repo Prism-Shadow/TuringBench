@@ -1,0 +1,37 @@
+{
+  "original_instruction": "Open Conky in terminal",
+  "actions": [
+    {
+      "action_type": "MOVE_TO",
+      "timestamp": 5.748,
+      "action_params": {
+        "x": 1225,
+        "y": 242
+      }
+    },
+    {
+      "action_type": "CLICK",
+      "timestamp": 5.748,
+      "action_params": {
+        "x": 1231,
+        "y": 246,
+        "text": "Left",
+        "numClicks": 1
+      }
+    },
+    {
+      "action_type": "TYPING",
+      "timestamp": 7.292,
+      "action_params": {
+        "text": "conky"
+      }
+    },
+    {
+      "action_type": "PRESS",
+      "timestamp": 12.93,
+      "action_params": {
+        "text": "enter"
+      }
+    }
+  ]
+}

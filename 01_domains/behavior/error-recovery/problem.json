@@ -1,0 +1,9 @@
+{
+  "id": "error-recovery",
+  "family": "behavior",
+  "name": "操作纠错",
+  "gap_hypothesis": "检验出现无效操作后是否根据反馈修正，而非机械重复。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

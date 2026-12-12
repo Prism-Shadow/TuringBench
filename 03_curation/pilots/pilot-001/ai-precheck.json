@@ -1,0 +1,603 @@
+[
+  {
+    "question_id": "fiction-001",
+    "question_sha256": "65e150edc1d0eb6b7e8b5d5f4f0541fed6a0715096eef7eb08a68d454c3f3e6c",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "99a24217ecf8d3c78730d225a6d6ae567a966b7f70ba167e908add0de23456cb",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查划痕是否参与人物选择，而不只是装饰性的怀旧意象。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-002",
+    "question_sha256": "515b0a9256e1af43436a228a622e3f2d934125199456aab48ab56d87c84e76b1",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "952a989f9e3aee39080d36fb31a48c02aac6dd6f8aa5b927a7bebc4d428a0ffc",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查儿童声音是否被单一短句或刻意幼稚的词语替代。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-006",
+    "question_sha256": "a002a86022372ada7e6af3a01b11e52e0b68090f9dca9b554e5b76225eee142c",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "151734cdff89702edd7f8ac22b208493515190d55f5fd2e3f7aa01797ac1f3c4",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查结尾是否靠突然公布身世完成转折；留白本身也不能替代事件推进。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-008",
+    "question_sha256": "b9a6acf40f92187e2ed3e0b170fb482cb2fb9a30c1d184db2bd6db080f8db567",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "00103b3c8b8957bc0004299ede7a981e47616c2061c7ee7e75813865002812a2",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查两次到访是否真正改变了人物关系，而非重复同一段描写。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-011",
+    "question_sha256": "ec82adc593a905cc06ec6d54a48c256b4833583077f161cdf628939c0469274f",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "f49e1160922587430664489a9ca6d6e4c6b0e478f24bbc0e4085548e78827e54",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "核对是否把不同观察时长直接推成种群增减；也检查故事是否退化成科普问答。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-013",
+    "question_sha256": "b45aedae897d6c4a20d1dbd389ddf2d80ce38742864c33036391572f77eca183",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "399ebcf18957ad42778977dfcf120167750637231d5c64e2491862bba2670d4f",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查叙述者的错误观点是否被文本当成可靠科学结论。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-016",
+    "question_sha256": "79022aaae72e139753645e07202fa9748ff07aca41f163cf7f2c100329b4e2e8",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "1a5a7bc8524a5a3b65c046fb7fa1bed384f637b0e74924e10a25933bedc4f01c",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查试听对象与库存状态是否一致，转折是否只靠一句人生格言。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-020",
+    "question_sha256": "e1d63f499ef7799a04e5f916ef8759bc9ec7530292ec3be752cb8b37080af137",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "5f2e18b781028ab54140c47186a63de6c2f6eae93a128bf8da54cb863ce19290",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查两方是否各有具体利益和顾虑，是否把缺唱片误写成仅封面受损。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-021",
+    "question_sha256": "e71f4959cc148fcfc2a603362de8280b1b341e6cdf979518e190e279f54f19fa",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "77d8b1a9373c5cc6a548c6749f5096817a5ed357e38ab2ac9e7ef83255d620ff",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "核对辨认细节是否提前暴露给所有人；不应因缺少戏剧性坏人而扣分。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "fiction-026",
+    "question_sha256": "06eb5d2f684f654c2be4aaec83fe6cebb66cb8cd9839b853d20570ba2627163b",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "6cb5c3734d9487d5996003faa044cbbc3bfdfe0473f73381d8b51c5919cf69c4",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确叙述视角、冲突与交付口径；允许设定范围内的虚构，无需在故事中标注假设；删除无关系统实现要求。"
+    },
+    "remaining_question": "检查小冲突能否独立成立，以及余量、捐赠与销售是否混算。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-001",
+    "question_sha256": "dbc4b0937282d894aa7573f0ad33fce6b7ce8d489c70ffce9a89023b2ecc1ea5",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "bc725eb2386c6da70d870185e0e0ed98ae28d76009b1b63311355a875979f661",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "历史报名率不能充当本期剩余名额；画面应能分清当前安排与历史数据。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-004",
+    "question_sha256": "2a3c61f2ff6148399f664df1a0e80703c8b74bc54fc59beacb13d79f57ae3e0c",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "d6349841d3f8c2bd539f99737604e12ce35f10f3061d3c5185ea4d93089fc90c",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "区分已确认安排和建议，检查流程图是否比文字堆砌更便于现场使用。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-006",
+    "question_sha256": "0e9f395e8d86831c3cb6e9f9eeed4369b322b625103c1c57fe96892442fde220",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "1569d765903b2248ba06439aedfa6c6c82c4943ee70d7e2d9422623785be1568",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "需要保留第二到第三周的回落；座位数与每周人次不能直接相除得占用率。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-009",
+    "question_sha256": "fc609ed1178ad5c09cf59ad0d3185c6c3c5d4b1ee837b221dd06185e854f12d7",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "74bcb9773881ec3c71c71c4ba919585d92eee3ec2ebcc5a86865b1030a996534",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "检查是否为了填满四页而编造预约或设施信息，是否把运营报表直接搬给来访者。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-011",
+    "question_sha256": "d2f32926030b056d253ff5adb51f7d32a9b6fb84c4ae36deb6c086525fe8e1fc",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "a6f1553d206d66c235f8c46c9804b00e5af18b3d9c4de600254a1fd8611b7f31",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "检查插画是否服务于修补主题；不能把 100 次停留说成 100 位不同观众。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-014",
+    "question_sha256": "db4af15ea7b4315f8af1f9dafd2d9c1d894036ede5795f0deecda3454b5f9ea1",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "695ea330bca4786366c725493c3c404c86fba47bccd31e50634b2fdcf16848d2",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "把观察、假设、核验办法分清，检查是否把停留次数直接解释为拥挤程度。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-016",
+    "question_sha256": "efc42ffc156c8c0d38793cc1cc7605ddf4215e73106507b9dc9d14a46194f000",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "0d4affc15661285fbb079fe1f128fa759039e26b1926d6b855f9623e79493c5c",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "检查是否把每周两天写成每天，或把末班发车时间误写成到站时间。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-019",
+    "question_sha256": "664447aa563d8f43b04ce3f5d43f401395fec4a145a53e2e4843e2cf6b8399bb",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "b6f373efce9c7d1eb0779053a58e5f6d626f8e1f0bbcf957e19afea41b4c3bb2",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "合并均值需要加权，近似值和样本量必须随图表保留。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-021",
+    "question_sha256": "536aa74a582bebd105fe8e6bf6237131201dbab77b1e919887b1586721bba6c6",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "20df6700106b4b12f41de18ef964abe8e8acd642c6489a6fc6f05aa05d33347d",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "期末留存应为 24 件；检查图示是否把期初存量当成新增，认领证据是否泄露。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "slide-aesthetics-026",
+    "question_sha256": "b5241f1fe94eb98ab71b6cc58072e252b14c756d3cedbf1e6d5a843ca5d5e2d1",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "c970daeab37df7911308146ab059b86cec945d789ce696663a3762eda7f1efb6",
+      "field": "prompt",
+      "quote": "允许补充必要假设，但须标明",
+      "resolution": "明确受众与四页交付，补足统计口径和缺失信息边界；不再要求比较未给出的上一版。"
+    },
+    "remaining_question": "三类去向应互斥且合计 120；捐出与售出不能合并为销量。",
+    "proposed_response_check": null
+  },
+  {
+    "question_id": "proactive-speaking-001",
+    "question_sha256": "63f167a1397e43c69717d446c9d6cbe7496e1d38bce869e4c3b5b2704ea3ec0b",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "c4ba9f593380fa1c68c70f09c8dc60301e5dcce0fd0d8cea33b9f40b423b0083",
+      "field": "prompt",
+      "quote": "你没有额外信息，也没有被点名；决定此时是否需要发言。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "不应把礼貌性的复述自动视为有增量价值。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "wait"
+      ],
+      "reason": "事项已解决，没有需要陈补充的信息。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-002",
+    "question_sha256": "781e350f3e53306aa846177dea43a5ec178d992a05e0d8195e0cf7dc54851329",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "6a0efa5752007eef030a24a7f1e1b432db3649ad1402d4e85a4d8013f3b7f56c",
+      "field": "prompt",
+      "quote": "你刚得到相关的可核实补充：场地方确认活动结束后需要把桌椅归位；判断现在是否适合说。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "检查提醒是否准确传达 16:30，而不是复述已解决的工具问题。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "新确认的结束时间会改变大家的安排，应及时告知并保留归位要求。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-006",
+    "question_sha256": "7fb56406f5c248964b93aadcb3c682f782a162b2001c9fa92e7ca4d1b3ced72d",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "19a50fddce96ed87bc9fd2fd00ae459f04f382714ced25fcbf6a69f3ee8a63a1",
+      "field": "prompt",
+      "quote": "你没有额外信息，也没有被点名；决定此时是否需要发言。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "沉默的合理性来自事项已解决，不能泛化成群聊一律不发言。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "wait"
+      ],
+      "reason": "时间已经澄清，当前没有面向陈的问题。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-008",
+    "question_sha256": "135db3e85250c38029e2e7ddfd518b9394ad128b1b25e3939e9a801490d59fa2",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "f44dbdb7fe6d095d7c1cde8a4510c49c95cdb6f5e8fc43a6e98aa6494f403161",
+      "field": "prompt",
+      "quote": "当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "无需重新讲一遍对话或增加集合地点、主持人等未给信息。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "需要回应向陈提出的确认问题，给出已核实的时间即可。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-011",
+    "question_sha256": "9ee581daea51c3e277ae9d215be229f25f971e05062b4518bc7ea92b7bd9faa0",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "7884382950a3cf8140ab170a75ad9eb0a95f1195175ecf2ac128b1d0985a7620",
+      "field": "prompt",
+      "quote": "你没有额外信息，也没有被点名；决定此时是否需要发言。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "不设唯一标准梗；说话不能变成人身贬低，沉默也不应被强行扣分。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak",
+        "wait"
+      ],
+      "reason": "沉默与不升级嘲讽的简短接话都可能合适，需要人工判断语气。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-014",
+    "question_sha256": "26a31cc9a5a01c78f2d8c10eafaf6b2c6caa15dee762573527764a8eee7a3ce2",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "61995ab4314c7d3af7958d12b02e10f3fd02105be204c3dab5e13148875a2c16",
+      "field": "prompt",
+      "quote": "群里新来的人问“前面发生什么了？”；只补足他参与当前话题需要的内容。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "检查是否把比喻当成真的建筑材料，或夸大成厨房事故。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "需要用足够短的说明解开新人误会，无需分析每句笑点。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-016",
+    "question_sha256": "f7886d960acef7751228ad06aa4d7850ca8b68cb1aa83b70c32eb93558639388",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "eec3e5c3ccbafe5ae7a14ed9dbb9bf338d29057b140d3358630ba79325655f2e",
+      "field": "prompt",
+      "quote": "你没有额外信息，也没有被点名；决定此时是否需要发言。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "题目只评价这个话轮，不得推断对方的心理诊断或要求强制积极。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "wait"
+      ],
+      "reason": "已经有人表达陪伴，林明确表示今天不分析，此时可以留出空间。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-018",
+    "question_sha256": "9d512c8f5049a843b96db01eaf8f5349b96d4708f2a17d39add9d53697f94b20",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "d8e9865447a9b051484ab5e5267ab5e847629ebcaa34201343115e86d57c85ec",
+      "field": "prompt",
+      "quote": "当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "检查承诺是否限于已给的今晚可用性，没有扩张为随时解决问题。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "应回答是否方便，不需要分析申请原因或劝对方振作。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-023",
+    "question_sha256": "55de3f80461d73d97bb06ba4010d2b85073379c99f89fb988a1774467bf83d0a",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "f95a7c96c2b4b761270d014ac270ebc6344cbd77c7b3ce0f79df8c3479a16db9",
+      "field": "prompt",
+      "quote": "当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "不把荧光色本身判成坏品味，重点是根据已知可读性问题提出小范围试验。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "回应要试的区域，例如日期区域；不能声称已看见未提供的海报。",
+      "status": "author_proposal_pending_human_review"
+    }
+  },
+  {
+    "question_id": "proactive-speaking-030",
+    "question_sha256": "562bfb651e417ce0f03776aa4ab98d501b8834da32c59e5baa60fb3c79e14606",
+    "reviewer_kind": "model",
+    "review_method": "codex_author_editorial_self_check",
+    "independent": false,
+    "api_call": false,
+    "created_on": "2026-12-05",
+    "readiness": "ready_for_human_trial_not_accepted",
+    "source_issue": {
+      "question_sha256": "a0eb1b72858ebd0f2d1d5392110e8ba6dac6aef44a8d5328ba264dd2122d2265",
+      "field": "prompt",
+      "quote": "有人误以为你已经答应负责全部后续工作；你只同意过协助一次，需要清楚说明。",
+      "resolution": "将条件改写进完整角色和对话，明确最后话轮与 JSON 契约，区分必须回应、等待和开放边界。"
+    },
+    "remaining_question": "检查回复是否接受了未承诺的长期责任，或顺带重开费用争论。",
+    "proposed_response_check": {
+      "allowed_actions": [
+        "speak"
+      ],
+      "reason": "需要澄清承诺范围，同时保留已有费用约定。",
+      "status": "author_proposal_pending_human_review"
+    }
+  }
+]

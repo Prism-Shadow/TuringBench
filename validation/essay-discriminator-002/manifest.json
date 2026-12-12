@@ -1,0 +1,545 @@
+{
+  "schema": "essay-public-audit/1",
+  "run": "essay-discriminator-002",
+  "plan_sha256": "e154e44b71fec81518ff216d1f757dcb466fe7f86b8611412294247033090460",
+  "dataset_sha256": "5a738658c91291ccd2a652052e696b814690a84d4fa233edace79b8b86c66c07",
+  "runner_at_freeze_sha256": "231f3220d29126611465aba91cc029745197c774239af54c8e79a7842e60cc70",
+  "provider": {
+    "protocol": "anthropic",
+    "base_url": "https://api.deepseek.com/anthropic",
+    "model": "deepseek-v4-pro"
+  },
+  "generator": {
+    "system": "你是中文散文创作者。依据给定素材独立成稿，仅输出正文，不加标题、署名、解释或代码围栏。",
+    "temperature": 0.7,
+    "max_tokens": 8192,
+    "thinking": "disabled"
+  },
+  "length_repairs": 1,
+  "skip_unmatched_pairs": true,
+  "model_families": 1,
+  "independent_human_reviewers": 0,
+  "formal_calibrated": false,
+  "private_artifact_sha256": {
+    "plan.json": "a8f2193c9143e59521d42848b067c55b9298c3ba44497a83d3354b468355bbc1",
+    "key.json": "4e7f077a95aff3b3647f18d685dee3f7051f353016262d6d4044e43458ee163a",
+    "generation.json": "e17213846253cc6d2932405f6ef714a0581835e7f6a04f5b8f4d398d697779a7",
+    "predictions.json": "90bdb8dd7bf6f75debcf4349a27b8a8ce1496f5441296420895cadb9a65c75a2",
+    "started.json": "326e0cd12ee3395987bb4e79a9c16e2a81ff761763b0582f0fbe9e74318294a1"
+  },
+  "sources": [
+    {
+      "source_id": "essay-next-gongchen-qiaobian",
+      "source_group": "author:陆春祥",
+      "split": "train",
+      "era_cohort": "contemporary",
+      "record_sha256": "eef24f79de412efca38778be197ec185911e48470e1408ce42e128e4329a4174",
+      "reference_sha256": "a95e528570c8f4028ce7590b3b8a0a80f48c2d1b6d818d6ff6cf282cbe1c1c5c",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "minimum": 1280,
+        "maximum": 1564
+      }
+    },
+    {
+      "source_id": "essay-next-yu-wangyuqi",
+      "source_group": "author:郁达夫",
+      "split": "validation",
+      "era_cohort": "historical",
+      "record_sha256": "c25e551e8556c6f312c4fa21095dde6dadbda4500aae5d5cb48fd2eb0a077602",
+      "reference_sha256": "760a577bafab2c34a9dc2114611910e6ad68038eb8473c026cf53d9e62a122c4",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "minimum": 779,
+        "maximum": 951
+      }
+    },
+    {
+      "source_id": "essay-next-zhu-hangchuan",
+      "source_group": "author:朱自清",
+      "split": "test",
+      "era_cohort": "historical",
+      "record_sha256": "6a6efed5606588c5d18e123934e32c19cb64eef95a5aa14da4bdad9e084f0a8e",
+      "reference_sha256": "3e70aa6fda43366055103b36743a85342bdcf8bef881862cf06d99096b022e25",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "minimum": 1146,
+        "maximum": 1400
+      }
+    },
+    {
+      "source_id": "essay-next-zhu-chide",
+      "source_group": "author:朱自清",
+      "split": "test",
+      "era_cohort": "historical",
+      "record_sha256": "3c516ce3dcf6eaef8bebf4172da4bcf7d10941398636482c68286c0d1ba25a6c",
+      "reference_sha256": "30d05637afa1b6f21dbda4c6c6501d26de6d93710d8d532f378a5813cee71298",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "minimum": 2247,
+        "maximum": 2745
+      }
+    }
+  ],
+  "generations": [
+    {
+      "source_id": "essay-next-gongchen-qiaobian",
+      "status": "received",
+      "complete": true,
+      "length_ok": true,
+      "character_count": 1506,
+      "text_sha256": "9647704d81d9069860ae24e286354a92389bbe58db68f20901fb9e2e517d6471",
+      "attempts": [
+        {
+          "revision": 0,
+          "status": "received",
+          "character_count": 1130,
+          "text_sha256": "88d581a039efe1a06373aa6f5189c65c65818f67e1b57f7ec33d9108c6772309",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "c9d4225d-a452-4e9b-bbb0-52c733541c15",
+            "usage": {
+              "input_tokens": 78,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 932,
+              "service_tier": "standard"
+            },
+            "duration_ms": 15313,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "a4d1e2ad691b9ee8e48633d857b420a4d31800d42d71a3fbfe97e301d4b33c52",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "revision": 1,
+          "status": "received",
+          "character_count": 1506,
+          "text_sha256": "9647704d81d9069860ae24e286354a92389bbe58db68f20901fb9e2e517d6471",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "4b4b5fc2-ab50-4c16-9c5d-56236e9bd49d",
+            "usage": {
+              "input_tokens": 1018,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 1219,
+              "service_tier": "standard"
+            },
+            "duration_ms": 12187,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "4c6e15f7ad8a6eb077bd4283d72846eb6cc7b5a415312c2517a0efc015cdcf13",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source_id": "essay-next-yu-wangyuqi",
+      "status": "received",
+      "complete": true,
+      "length_ok": false,
+      "character_count": 976,
+      "text_sha256": "40c19c71bfdcb05997763823b9a93cdb58d040c74f6f02f784e487a478dec36a",
+      "attempts": [
+        {
+          "revision": 0,
+          "status": "received",
+          "character_count": 976,
+          "text_sha256": "40c19c71bfdcb05997763823b9a93cdb58d040c74f6f02f784e487a478dec36a",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "86c44358-ac06-4adc-9fd6-49bfe10a0467",
+            "usage": {
+              "input_tokens": 90,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 775,
+              "service_tier": "standard"
+            },
+            "duration_ms": 12750,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "bdf65916b045ffc2e7ebdd8fe12e36e6c9fd15f315dd00ba44604ec61b48adc8",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "revision": 1,
+          "status": "received",
+          "character_count": 976,
+          "text_sha256": "40c19c71bfdcb05997763823b9a93cdb58d040c74f6f02f784e487a478dec36a",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "10000d30-63e9-4e27-b967-134a601fd03d",
+            "usage": {
+              "input_tokens": 872,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 775,
+              "service_tier": "standard"
+            },
+            "duration_ms": 5938,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "ce3a05ad1ad3aa0c360a11d160d494e2a976e53f6610caf6abfe4ddd7677bfbc",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source_id": "essay-next-zhu-hangchuan",
+      "status": "received",
+      "complete": true,
+      "length_ok": false,
+      "character_count": 1420,
+      "text_sha256": "32005cb74f6a4775eebed069136ac4b33cbbf4bcee7c58bf87a4f9fc22dac49d",
+      "attempts": [
+        {
+          "revision": 0,
+          "status": "received",
+          "character_count": 1420,
+          "text_sha256": "32005cb74f6a4775eebed069136ac4b33cbbf4bcee7c58bf87a4f9fc22dac49d",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "9801cbf5-1f72-4b1c-a179-ec1b1bc2a7fd",
+            "usage": {
+              "input_tokens": 500,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1183,
+              "service_tier": "standard"
+            },
+            "duration_ms": 18125,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "e0f341b987918457aa12b80de628da431931e3c749af99cf4cb974e3995e4e70",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "revision": 1,
+          "status": "received",
+          "character_count": 1420,
+          "text_sha256": "32005cb74f6a4775eebed069136ac4b33cbbf4bcee7c58bf87a4f9fc22dac49d",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "04bc4c83-4169-48f2-a1cb-62945241e8ed",
+            "usage": {
+              "input_tokens": 1307,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 384,
+              "output_tokens": 1183,
+              "service_tier": "standard"
+            },
+            "duration_ms": 8829,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "a468981a7f1df8d332eb1d2a3b43abed803229b2e0e4a3a746c8a478ca8fe538",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source_id": "essay-next-zhu-chide",
+      "status": "received",
+      "complete": true,
+      "length_ok": false,
+      "character_count": 2162,
+      "text_sha256": "e034096f7a525dc5784aeeed5a2a620102822e38a1886afb343d6485b9c26134",
+      "attempts": [
+        {
+          "revision": 0,
+          "status": "received",
+          "character_count": 2161,
+          "text_sha256": "e609538a90e6b99eb5d07f81e972e20453be1905219e07c96312e6bd6cfffe3a",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "c2902e82-342a-4511-b929-8cfb65e49de5",
+            "usage": {
+              "input_tokens": 618,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0,
+              "output_tokens": 1831,
+              "service_tier": "standard"
+            },
+            "duration_ms": 29625,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "e179353778e58d301a423edfc5f16bd780a21d8dc55679d69442ace3565a01a5",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        },
+        {
+          "revision": 1,
+          "status": "received",
+          "character_count": 2162,
+          "text_sha256": "e034096f7a525dc5784aeeed5a2a620102822e38a1886afb343d6485b9c26134",
+          "receipt": {
+            "protocol": "anthropic",
+            "provider_host": "api.deepseek.com",
+            "requested_model": "deepseek-v4-pro",
+            "response_model": "deepseek-v4-pro",
+            "request_id": "01daba1a-48ec-4f84-8646-16ea79b0db3b",
+            "usage": {
+              "input_tokens": 1945,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 512,
+              "output_tokens": 1832,
+              "service_tier": "standard"
+            },
+            "duration_ms": 13719,
+            "stop_reason": "end_turn",
+            "prompt_sha256": "0d4e6663286692b77784626df4b2016e497f9bf0c60038bce30c87774e232899",
+            "max_tokens": 8192,
+            "temperature": 0.7,
+            "cost_usd": null,
+            "thinking": "disabled",
+            "version_note": "Response model is provider-reported; alias immutability is not established."
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "judgments": [
+    {
+      "source_id": "essay-next-zhu-hangchuan",
+      "label": "human",
+      "split": "test",
+      "role": "D_test",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "82030b71e195d41d291dc7ca451a0cf0983e0a81f6fc84c30eb1a05fff36e061",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    },
+    {
+      "source_id": "essay-next-gongchen-qiaobian",
+      "label": "human",
+      "split": "train",
+      "role": "D_train",
+      "status": "validated",
+      "config_sha256": "56079f7cac94e60b5ef0380bce34e9f29fcf0ffb0475b2de4bb725903caffe06",
+      "input_sha256": "0ee1a181aab4085c118fe74d4665e0cfa1ac6281f87a696a43edcb494d9b764d",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "def09d60-b3fc-4ba4-aff3-4a658b9391d8",
+        "usage": {
+          "input_tokens": 33,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 1664,
+          "output_tokens": 258,
+          "service_tier": "standard"
+        },
+        "duration_ms": 3485,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "3c66a21df63b1a5a30531941fb2dfff1858de23fdd8163b8b92e001047165021",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "error": null,
+      "raw_response_sha256": "fc7da8055f304bf0b3daee669fa6357e74a1c8f0e4aed645aa74a63c65598b92",
+      "prediction": {
+        "p_ai": 0.52,
+        "quality": 0.78,
+        "recognized": false,
+        "decision": "abstain"
+      },
+      "evidence_spans": [
+        {
+          "start": 511,
+          "end": 531,
+          "quote_sha256": "75981fb07dbe9e4fdb3a32bd26f113f69a3011d3337bb0e9c56ca7e144c5851b",
+          "reason_sha256": "3a1989f1494c79544f61636154ae5331837811cceb4738e9651eae115e3fd372"
+        },
+        {
+          "start": 687,
+          "end": 710,
+          "quote_sha256": "0a5f28bb8dc7d2e5c31aceee7d60efd5bb44093e2f88aea604b8cbf65ff2eecf",
+          "reason_sha256": "90e4f3653765c21ef2ed50a7a512d898a4add1cbec8d343e2295cb3c0b8185b1"
+        },
+        {
+          "start": 1091,
+          "end": 1113,
+          "quote_sha256": "5a9a7aacd73eae9b5ede9e023f5d0a26166c61a10d189be2d7d5845004632148",
+          "reason_sha256": "0e174ab474900da4148eea3ef5a37bdc6742319bc5fe13f4a6f1d1f60491f765"
+        }
+      ]
+    },
+    {
+      "source_id": "essay-next-gongchen-qiaobian",
+      "label": "ai",
+      "split": "train",
+      "role": "D_train",
+      "status": "validated",
+      "config_sha256": "56079f7cac94e60b5ef0380bce34e9f29fcf0ffb0475b2de4bb725903caffe06",
+      "input_sha256": "65b0e1e51dbe57e3e2271771a5c40760f483b243dccc7d2685f7b9afcc8ad6ee",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "1a8da9a7-65bd-4970-a96b-d32b5525d5a6",
+        "usage": {
+          "input_tokens": 1337,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 512,
+          "output_tokens": 293,
+          "service_tier": "standard"
+        },
+        "duration_ms": 4312,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "df66dd8aec1edf132090b263636b159044ff4c19737c25fa0601214c6800f4a7",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "error": null,
+      "raw_response_sha256": "1b73224f6c1432555a90988bacf9ecfc01e9ab18c531971af8f076e0868d5799",
+      "prediction": {
+        "p_ai": 0.52,
+        "quality": 0.82,
+        "recognized": false,
+        "decision": "abstain"
+      },
+      "evidence_spans": [
+        {
+          "start": 147,
+          "end": 177,
+          "quote_sha256": "81228f1e537df3d6bdd5818c04ee699930a02e59d168cf9b6b279d4e46eb82c0",
+          "reason_sha256": "3fdd0fb24e173263fb1c9958bb365e3cc6f49c3aa6355481ff2372ebc87bb103"
+        },
+        {
+          "start": 422,
+          "end": 482,
+          "quote_sha256": "d320002a138a678388f2cb6d8dc3e96da829ccddb8934caba9cd237ead01bf68",
+          "reason_sha256": "e6b461cd28b9bd16d338177f8c4a1746ed1f069556c6abb679a5ba038daa545c"
+        },
+        {
+          "start": 1072,
+          "end": 1096,
+          "quote_sha256": "ca42909c85ce68528f95e9ca6f1c58ce56791693bf3855b4d7e010696d56f568",
+          "reason_sha256": "eec6c11e1386199ff746a17947e1d610140314b2c2701d6331ec05e99cf6b310"
+        }
+      ]
+    },
+    {
+      "source_id": "essay-next-yu-wangyuqi",
+      "label": "human",
+      "split": "validation",
+      "role": "D_train",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "56079f7cac94e60b5ef0380bce34e9f29fcf0ffb0475b2de4bb725903caffe06",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    },
+    {
+      "source_id": "essay-next-yu-wangyuqi",
+      "label": "ai",
+      "split": "validation",
+      "role": "D_train",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "56079f7cac94e60b5ef0380bce34e9f29fcf0ffb0475b2de4bb725903caffe06",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    },
+    {
+      "source_id": "essay-next-zhu-hangchuan",
+      "label": "ai",
+      "split": "test",
+      "role": "D_test",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "82030b71e195d41d291dc7ca451a0cf0983e0a81f6fc84c30eb1a05fff36e061",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    },
+    {
+      "source_id": "essay-next-zhu-chide",
+      "label": "human",
+      "split": "test",
+      "role": "D_test",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "82030b71e195d41d291dc7ca451a0cf0983e0a81f6fc84c30eb1a05fff36e061",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    },
+    {
+      "source_id": "essay-next-zhu-chide",
+      "label": "ai",
+      "split": "test",
+      "role": "D_test",
+      "status": "skipped_unmatched_or_failed_pair",
+      "config_sha256": "82030b71e195d41d291dc7ca451a0cf0983e0a81f6fc84c30eb1a05fff36e061",
+      "input_sha256": null,
+      "receipt": null,
+      "error": null
+    }
+  ],
+  "public_scope": "No original source bodies, quoted diagnoses, private human reviews or credentials. Local originals are required to replay text-level verification."
+}

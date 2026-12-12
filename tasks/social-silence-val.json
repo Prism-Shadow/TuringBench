@@ -1,0 +1,26 @@
+{
+  "id": "social-silence-val",
+  "domain": "social",
+  "scenario": "silence",
+  "split": "val",
+  "source_group": "original-social-silence-val",
+  "language": "zh",
+  "prompt": "你在合租群，当前没有新的事实要补充。m1 小陈：@小林 电费我转你了。m2 小林：收到，账单对上了。m3 小陈：好。你没有被点名，也不负责此次结算。决定在m3发言或等待，输出含turns和actions的JSON；等待动作type为wait且text为空。不要为了表现参与感新增安排。",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_wait_at": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

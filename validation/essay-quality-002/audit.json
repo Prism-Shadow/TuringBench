@@ -1,0 +1,85 @@
+{
+  "schema": "essay-quality-audit/2",
+  "verified": true,
+  "version_sha256": "60bccafad11c0813ae3b4c397b9d9052d38a0f2c182c04e364e7dd17c28021ae",
+  "actual_calls": 27,
+  "max_calls": 27,
+  "protocol_valid": 15,
+  "protocol_denominator": 23,
+  "engineering_checks": {
+    "protocol_all_23": false,
+    "controlled_at_least_11_of_12": true,
+    "all_4_control_defects_detected": true
+  },
+  "engineering_gate_passed": false,
+  "groups": {
+    "regression": {
+      "schema": "essay-quality-report/2",
+      "group": "regression",
+      "plan_sha256": "6df7aef2ab59fda3a5c7db5aa4f8d41d2cd08afd06140d9a52d3f544159441db",
+      "planned_items": 7,
+      "completed_items": 7,
+      "protocol_valid": 3,
+      "actual_calls": 7,
+      "max_calls": 7,
+      "independent_groups": 2,
+      "decisions": {
+        "pass": 3,
+        "defect": 0,
+        "uncertain": 0
+      },
+      "human_quality_accuracy": null,
+      "source_discriminator_accuracy": null,
+      "rsi_claim": false
+    },
+    "controlled": {
+      "schema": "essay-quality-report/2",
+      "group": "controlled",
+      "plan_sha256": "745fdb5214f43aecf76fdf5332030d5340793133149563cfbe6fa1a1b40ce41a",
+      "planned_items": 12,
+      "completed_items": 12,
+      "protocol_valid": 12,
+      "actual_calls": 12,
+      "max_calls": 12,
+      "independent_groups": 4,
+      "decisions": {
+        "pass": 8,
+        "defect": 4,
+        "uncertain": 0
+      },
+      "human_quality_accuracy": null,
+      "source_discriminator_accuracy": null,
+      "rsi_claim": false,
+      "assistant_labeled_controls": {
+        "correct": 12,
+        "denominator": 12,
+        "defects_detected": 4,
+        "defect_denominator": 4,
+        "acceptable_flagged": 0,
+        "acceptable_denominator": 8
+      }
+    },
+    "fresh": {
+      "schema": "essay-quality-report/2",
+      "group": "fresh",
+      "plan_sha256": "080f81237a8f6f71c0fef7bcc2eb9ea62208f894f4d90e5a1af55d2bbb219783",
+      "planned_items": 4,
+      "completed_items": 4,
+      "protocol_valid": 0,
+      "actual_calls": 8,
+      "max_calls": 8,
+      "independent_groups": 4,
+      "decisions": {
+        "pass": 0,
+        "defect": 0,
+        "uncertain": 0
+      },
+      "human_quality_accuracy": null,
+      "source_discriminator_accuracy": null,
+      "rsi_claim": false,
+      "generation_objective_pass": 1
+    }
+  },
+  "validator_sha256": "281bf10522b065b04401680d51f3d533329cdfe9c32e2c491642979eb5dc8443",
+  "scope": "Request/response/body/evidence/budget replay. Controlled labels are assistant-authored; this is not human-validated semantic accuracy, source classification or RSI evidence."
+}

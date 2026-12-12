@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "data-viz-004",
+  "domain_id": "data-viz",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-01",
+  "scenario_variant": 4,
+  "prompt": "任务领域：数据图表。\n已知材料（虚构评测情境）：\n社区修理日招募：周六 14:00–17:00，免费，限 30 人，地点为社区一层工坊；报名率依次为 20%、35%、50%，各期触达人数均为 100。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：一张 SVG 图表及 100 字解读，标明单位和分母。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一张 SVG 图表及 100 字解读，标明单位和分母",
+  "rubric_id": "data-viz-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "15775ca2b7971385648eb6462d2e765c0b96d7b1819ab63555230c12a925af4d"
+}

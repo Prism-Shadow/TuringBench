@@ -1,0 +1,104 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-yu-liukaiqu",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-yu-liukaiqu/record.json",
+  "source": {
+    "title": "雕刻家刘开渠",
+    "author": "郁达夫",
+    "url": "https://zh.wikisource.org/wiki/%E9%9B%95%E5%88%BB%E5%AE%B6%E5%8A%89%E9%96%8B%E6%B8%A0",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E9%9B%95%E5%88%BB%E5%AE%B6%E5%8A%89%E9%96%8B%E6%B8%A0&oldid=2370167",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "83da23facd2a9256ef52ab2b56fac3ffda911228fabc27bbcd5fd48974d2ebe5",
+    "snapshot_bytes": 55894,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.659671+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:郁达夫"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 11,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "b1bf6958529d520f2ba6ad46349e1fb96bc1956d4202835c16ab4829c291285e"
+  },
+  "cache_filename": "yu-liukaiqu.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1474,
+      "minimum": 1327,
+      "maximum": 1621,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-yu-liukaiqu/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "no_explicit_match_in_returned_results",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"雕刻家刘开渠\" 郁达夫 阅读 试题",
+    "evidence_url": "https://nihon-u.repo.nii.ac.jp/record/2001980/files/WANG-ZIYUE-3.pdf",
+    "result": "本轮结果含大学论文中的作品年表；未见明确匹配的阅读试题。不是低辨识度证明。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "4170fe99aec857b8876cafd58a3e479bc889f20f1eb414e910e3ea41e8421037",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "validation",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "约1922至1923年间初识，后续交往延续至1930年代前期",
+    "recollection_period": "1930年代前期",
+    "point_of_view": "第一人称限知视角",
+    "materials": [
+      "叙述者约在民国十一二年间从日本回国后赴北京教书，在兼课的京畿道美术专门学校初次听说刘开渠。",
+      "同事间谈到学生勤惰时，大家公认刘开渠埋头苦干、边幅不修，但叙述者当时尚不能指认其人。",
+      "不久后，一位云南女学生、一位四川青年与一位身材高大、长发、脸骨曲折像北方人的青年来访，经介绍得知此人即刘开渠。",
+      "初次见面时刘开渠说话呐呐不大畅达，面上常带苦闷表情，衣衫褴褛，面色青黄，全程说话不足十句。",
+      "叙述者观察其体格与个性后，私下认为他学雕刻比学洋画更能发挥体力与脑力，后来这一预感成为事实。",
+      "前年五月迁居杭州后，叙述者在湖滨菜馆的汤饼会上再次遇见刘开渠，得知他在西湖艺专教雕刻，其外貌与苦闷特征未变，但衣着修饰已变得讲究。",
+      "此后两人在杭州往来约两年，刘开渠常因工房独处孤独来访，叙述者由此了解他在法国随让·布舍学习雕刻的经历及其对中国艺术政治现状的态度。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "fbaac7f8fcf3188df2dbaeb3ee7b62b1eb16cd0d0a923c007ff46892f45930e4",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "5786d99fa2107422e90efcd2c0b3dfc705e52f5ede98d7d9d4c89ee81f2a89eb",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "09e51aa30a05610fbd2a0a9274d7f489bbc953acc9b044c564dbf6668b0ee736",
+  "generator_input_sha256": "8fff153580ac499e1c5002b5e1e076a50f21b88f8fc8c7ae38050512642f356b",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

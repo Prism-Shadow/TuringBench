@@ -1,0 +1,32 @@
+{
+  "synthetic_inputs_only": true,
+  "checks": [
+    "offline load; ten cards; no prefilled human decisions",
+    "invented quote stays incomplete",
+    "keep requires quality gate; valid quote restores completion",
+    "per-card values and local progress survive navigation and reload",
+    "download validates in Python; partial draft never accepts data",
+    "stale import is rejected without overwriting edits",
+    "duplicate rows rejected in browser",
+    "independent blank context; valid same-version import",
+    "cancelled replacement preserves current review",
+    "390px mobile layout has no horizontal overflow",
+    "collection reader links to working worksheet",
+    "root reader links to working worksheet",
+    "no browser script errors"
+  ],
+  "passed": 13,
+  "page_errors": [],
+  "offline": true,
+  "formal_human_reviews": 0,
+  "date": "2026-12-06",
+  "pytest": {
+    "passed": 83,
+    "command": "python -m pytest -q"
+  },
+  "public_reader_checks": 14,
+  "scope": "Engineering checks with synthetic input; no actual human judgments or generator outputs",
+  "source_works_added": 0,
+  "essays": 10,
+  "author_groups": 3
+}

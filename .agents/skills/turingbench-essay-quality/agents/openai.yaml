@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuringBench 散文内容检查"
+  short_description: "复算散文素材忠实性检查、定位协议失败并制作可部分导出的人工复核页"
+  default_prompt: "使用 $turingbench-essay-quality 复算当前散文内容检查，并整理需要人工核对的素材疑点。"

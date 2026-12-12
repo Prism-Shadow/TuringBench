@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TuringBench · 散文来源与任务审核</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f3f6f4;color:#203b38;font:16px/1.7 system-ui}header,main{max-width:1200px;margin:auto;padding:24px}header{border-bottom:1px solid #cbd7d0}h1{font-size:28px}h2{font-size:21px}button,input,select,textarea{font:inherit}button{cursor:pointer;padding:8px 14px;border:1px solid #8daaa1;background:white;color:#1c5146;border-radius:4px}button.primary{background:#225f52;color:white}input,select,textarea{border:1px solid #a5b8af;border-radius:4px;padding:8px;background:white}input[type=text],textarea{width:100%}textarea{min-height:80px}label{display:block;margin:12px 0}nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}nav select{flex:1;min-width:250px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.panel{background:white;padding:24px;border:1px solid #d4dfda;min-width:0}.body{white-space:pre-wrap;line-height:2}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.7 system-ui}.notice{padding:12px;background:#e3eee8}.muted{font-size:14px;color:#536c61}.toolbar{display:flex;gap:10px;flex-wrap:wrap}#message{white-space:pre-wrap;min-height:28px}a{color:#216a58}details{margin:16px 0}@media(max-width:800px){.grid{grid-template-columns:1fr}header,main{padding:16px}}
+</style></head><body>
+<header><h1>散文来源与任务审核</h1>
+<p>先读真人原文，再检查共同写作条件是否公平。本页显示作者和出处，用于选样审核，不能用于人机来源盲测。</p>
+<p class="notice">20 篇均为候选，表单默认空白。请由实际阅读者填写；单份意见不会自动升级为正式接受。原文保存在本地，本页不要公开上传。</p>
+<div class="toolbar"><button id="save">保存草稿</button><button id="load">导入草稿</button><button id="export" class="primary">下载已完成的审核</button><input hidden type="file" id="file" accept=".json,application/json"></div>
+<p id="message" role="status" aria-live="polite"></p>
+<label>评审代号 <input type="text" id="alias" maxlength="80"></label>
+<nav><button id="previous">上一篇</button><select id="works" aria-label="选择作品"></select><button id="next">下一篇</button></nav>
+</header><main><div class="grid"><section class="panel"><h2 id="title"></h2><p id="state" class="notice"></p><a id="source" target="_blank" rel="noopener">核对原始出处</a><p class="muted">正文统一简体展示，去标题、署名和编辑说明。篇幅计数不包含标点与空白。</p><div id="body" class="body"></div></section>
+<section class="panel"><h2>共同写作条件</h2><pre id="brief"></pre><h2>你的审核意见</h2><p class="muted">熟悉度请回想打开本项目材料以前是否读过或认得此文。每项都需作答。可只完成部分文章后提交。</p>
+<form id="review" autocomplete="off">
+<label>作品质量 <select name="quality"><option value="">请选择</option><option value="1">1 · 不合格</option><option value="2">2 · 较弱</option><option value="3">3 · 可作为候选</option><option value="4">4 · 好</option><option value="5">5 · 很好</option></select></label>
+<div id="checks"></div>
+<label>建议 <select name="decision"><option value="">请选择</option><option value="keep">保留为候选</option><option value="revise">修改后再审</option><option value="exclude">排除</option></select></label>
+<label>支撑意见的逐字引文（8—60 字符，从左侧简体正文复制）<textarea name="quote" maxlength="60"></textarea></label>
+<label>具体理由（至少 10 字符，说明哪里好或哪里需要改）<textarea name="reason"></textarea></label>
+</form><p class="muted">草稿只在当前浏览器页面内保留；关闭前请下载草稿。正式审核下载仅含填写完整且引文可核对的条目。</p></section></div></main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+'use strict';
+const data=JSON.parse(document.querySelector('#data').textContent), $=s=>document.querySelector(s);
+const labels={recognized_before_reading:'此前是否读过或认出这篇作品？',era_comparable:'真人原文与生成任务的时代背景是否一致？',length_comparable:'篇幅范围是否合适且使用了相同计数口径？',materials_sufficient:'素材是否充分、公平，没有要求复现原文措辞？',source_verified:'是否核对了具名出处与正文？'};
+const drafts=new Map(),fields=['quality',...Object.keys(labels),'decision','quote','reason'];let current=0;
+for(const [name,text] of Object.entries(labels)){const label=document.createElement('label');label.textContent=text+' ';const select=document.createElement('select');select.name=name;for(const [v,t] of [['','请选择'],['true','是'],['false','否']]){const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}label.append(select);$('#checks').append(label)}
+data.items.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${i+1}. ${x.title} · ${x.author}`;$('#works').append(o)});$('#alias').value=data.reviewer_alias;
+function values(){const r={};for(const k of fields)r[k]=$('#review').elements[k].value;return r}
+function stash(){drafts.set(data.items[current].source_id,values())}
+function show(i){current=Math.max(0,Math.min(data.items.length-1,i));const x=data.items[current];$('#works').value=current;$('#title').textContent=x.title+' · '+x.author;$('#state').textContent=x.generation_ready?'可试生成，仍待独立人工审核':'暂缓：检索到阅读试题，需重点检查熟悉度';$('#source').href=x.url;$('#body').textContent=x.text;$('#brief').textContent=JSON.stringify(x.brief,null,2);const d=drafts.get(x.source_id)||{};for(const k of fields)$('#review').elements[k].value=d[k]??'';$('#previous').disabled=current===0;$('#next').disabled=current===data.items.length-1}
+$('#review').addEventListener('input',stash);$('#review').addEventListener('change',stash);
+$('#works').onchange=e=>{stash();show(Number(e.target.value))};$('#previous').onclick=()=>{stash();show(current-1)};$('#next').onclick=()=>{stash();show(current+1)};
+function download(value,name){const url=URL.createObjectURL(new Blob([JSON.stringify(value,null,2)],{type:'application/json;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function envelope(schema){return {schema,corpus_sha256:data.corpus_sha256,reviewer_alias:$('#alias').value.trim()}}
+$('#save').onclick=()=>{stash();download({...envelope('essay-curation-draft/1'),drafts:Object.fromEntries(drafts)},'essay-curation-draft-'+Date.now()+'.json');$('#message').textContent='草稿已导出；这不是正式审核记录。'};
+$('#load').onclick=()=>$('#file').click();$('#file').onchange=async e=>{try{const file=e.target.files[0];if(!file)return;const value=JSON.parse(await file.text());if(value.schema!=='essay-curation-draft/1'||value.corpus_sha256!==data.corpus_sha256||typeof value.drafts!=='object'||value.drafts===null)throw Error('草稿格式或数据版本不一致');const pending=new Map();for(const [id,d] of Object.entries(value.drafts)){if(!data.items.some(x=>x.source_id===id)||!d||typeof d!=='object'||fields.some(k=>d[k]!==undefined&&typeof d[k]!=='string'))throw Error('草稿条目无效');pending.set(id,d)}drafts.clear();for(const [id,d] of pending)drafts.set(id,d);$('#alias').value=value.reviewer_alias||'';show(current);$('#message').textContent='已导入草稿。'}catch(err){$('#message').textContent=err.message}finally{e.target.value=''}};
+$('#export').onclick=()=>{stash();try{const result={...envelope('essay-curation-review/1'),reviewer_type:'human',items:[]};if(!result.reviewer_alias)throw Error('请填写评审代号');let incomplete=0;for(const x of data.items){const v=drafts.get(x.source_id);if(!v||fields.every(k=>!v[k]))continue;if(fields.some(k=>!v[k])){incomplete++;continue}if(!['1','2','3','4','5'].includes(v.quality)||!['keep','revise','exclude'].includes(v.decision)||Object.keys(labels).some(k=>!['true','false'].includes(v[k])))throw Error(x.title+'：选项无效');if([...v.quote].length<8||[...v.quote].length>60||!x.text.includes(v.quote))throw Error(x.title+'：引文须为正文中连续的 8—60 字符');if([...v.reason.trim()].length<10)throw Error(x.title+'：请补充具体理由');const item={source_id:x.source_id,quality:Number(v.quality),decision:v.decision,quote:v.quote,reason:v.reason};for(const k of Object.keys(labels))item[k]=v[k]==='true';result.items.push(item)}if(!result.items.length)throw Error('还没有填写完整的条目，请补齐后再下载');download(result,'essay-curation-review-'+Date.now()+'.json');$('#message').textContent=`已导出 ${result.items.length} 篇；另有 ${incomplete} 篇未完成，未纳入正式记录，请另存草稿。`}catch(err){$('#message').textContent=err.message}};
+show(0);
+</script></body></html>

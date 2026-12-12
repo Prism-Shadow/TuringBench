@@ -1,0 +1,82 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-slides-cedric",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "slide-aesthetics",
+  "domain_name": "PPT 审美",
+  "title": "数据可视化分享的开场段落",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://github.com/z3tt/bespokeDS",
+    "fetched_at": "2026-12-06T03:13:41.277809+00:00",
+    "sha256": "1046bbc0cafc7fe1591522e0dcdbfc8866b818710d14c9f5306e8bd43bbb1a4a",
+    "bytes": 40328101,
+    "github_blob_sha": null,
+    "cache_file": "cedric-slides.pdf",
+    "title": "Effective Data Visualization",
+    "author": "Cédric Scherer",
+    "publication_date": "2020-09-28",
+    "license": "作者公开提供 PDF 和源文件；仓库未找到独立 LICENSE，尚未确认整套幻灯片再分发许可。",
+    "license_url": "https://github.com/z3tt/bespokeDS",
+    "source_group": "talk:cedric-bespoke2020",
+    "human_evidence": "作者仓库 README 写明讲者、日期并链接录播、PDF 和 R Markdown 源文件。",
+    "event_type": "conference_slides",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "专业可视化作者的真实报告，可继续申请作为设计质量较高的参照。",
+    "limitations": [
+      "目前只核对开头部分，提示词仍需与选定页逐项对齐；不宜立即成对计分。",
+      "整套含他人图表和照片，未核清权利，公开库只保存出处和哈希。"
+    ],
+    "inspection": "opening_contact_sheet_reviewed"
+  },
+  "reference": {
+    "locator": "PDF 开场段；页码仍需确认",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/slide-aesthetics/public/pub-slides-cedric/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "不捏造实验、统计数字和研究出处",
+      "目标、受众与接下来的内容一致",
+      "示意图与真实数据案例明确区分"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/slide-aesthetics/public/pub-slides-cedric/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "专业数据可视化设计师的具名报告和作品展示，已查看开头设计；再分发权利与完整内容仍待核查。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-translation-nature",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "localization",
+  "domain_name": "翻译与本地化",
+  "title": "短诗翻译：自然意象",
+  "reference_language": "zh",
+  "output_language": "zh",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zh.wikisource.org/wiki/飛鳥集",
+    "fetched_at": "2026-12-06T03:02:40.017230+00:00",
+    "sha256": "5673d1fbdb20c7285e1abb6ceba67e21510f218b5b459ec9bee623509290c79a",
+    "bytes": 109844,
+    "github_blob_sha": null,
+    "cache_file": "wiki-飛鳥集.html",
+    "title": "飞鸟集·郑振铎译选",
+    "author": "Rabindranath Tagore；译者郑振铎",
+    "publication_date": "原作 1916；中译 1922",
+    "license": "原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。",
+    "license_url": "https://zh.wikisource.org/wiki/飛鳥集",
+    "source_group": "translation:郑振铎:飞鸟集",
+    "human_evidence": "页面明确原作者、译者及原作/译文分别的版权状态。",
+    "event_type": "literary_translation",
+    "evidence_level": "documentary_pending_independent_audit",
+    "revision_id": 2264148,
+    "version_url": "https://zh.wikisource.org/w/index.php?oldid=2264148"
+  },
+  "selection": {
+    "reason": "同一原文与具名译者版本成对，可检查语义和汉语节奏。",
+    "limitations": [
+      "名篇记忆风险高，仅校准。",
+      "来源页仅录入前 54 首，不能宣称收集全书。",
+      "人类译文保留历史措辞，须由双语审核者比较可接受变体。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "诗号 1,2,3,4,5",
+    "files": [
+      {
+        "path": "02_questions/writing/localization/public/pub-translation-nature/reference.txt",
+        "sha256": "30c6fba93eacfe10e826264f622a19c4fbd0baab68d7f3fd3b5ea2cb05759155",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/localization/public/pub-translation-nature/prompt.md",
+    "materials": [
+      {
+        "path": "02_questions/writing/localization/public/pub-translation-nature/input/source.txt",
+        "sha256": "e83acad1dd612037b63e976f1ffd238cd7631f8c59636ff58271fe8e2a767e04"
+      }
+    ],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "逐项核对五段，不漏译、不添角色",
+      "意象、否定、主客体关系准确",
+      "不以与参考措辞一致作为唯一正确标准"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/localization/public/pub-translation-nature/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名作家或译者的历史代表作品；保留明确篇名、署名和原作版本，不用随机互联网文章凑数。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

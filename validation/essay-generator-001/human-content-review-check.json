@@ -1,0 +1,13 @@
+{
+  "human_judgments": 2,
+  "reviewers": 1,
+  "remaining_unreviewed_findings_on_reviewed_works": 1,
+  "frozen_validation_quality_rate": "1/7",
+  "receipt_binding_verified": true,
+  "offline_readers_verified": [
+    "private",
+    "public"
+  ],
+  "new_targeted_tests_passed": 5,
+  "new_model_calls": 0
+}

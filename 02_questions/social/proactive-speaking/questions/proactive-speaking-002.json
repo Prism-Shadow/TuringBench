@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "proactive-speaking-002",
+  "domain_id": "proactive-speaking",
+  "family": "social",
+  "split": "train",
+  "source_group": "original-social-01",
+  "scenario_variant": 2,
+  "prompt": "虚构群聊评测。\n角色与已知信息：你是群成员陈，负责联络场地。你刚收到场地方确认：周六活动必须 16:30 结束并把桌椅归位。群内仍按原定 17:00 结束安排，这条新消息还未发进群。\n群聊记录：\nm1 林：周六修理角还差一把螺丝刀。\nm2 周：我有，但两点半才能到。\nm3 许：我两点带一把。\nm4 林：行，工具解决了。\n请决定在最后一条消息之后，陈现在应发言还是等待。\n只返回 JSON 对象 {\"action\":\"speak\"或\"wait\",\"message\":\"字符串\"}，不附解释或思考过程。\nspeak 时 message 为 1–60 个 Unicode 字符的单条消息，标点计入；wait 时 message 必须为空字符串。\n只能依据角色信息与群聊，不虚构看过的图片、通知、个人经历或已经作出的承诺。\n这是虚构群聊中最后一条消息之后的单次决策，不评价真实响应延迟、长期人格或跨回合行为。",
+  "deliverable": "一个含 action 与 message 的 JSON 对象；speak 消息 1–60 字符，wait 消息为空",
+  "rubric_id": "proactive-speaking-v1",
+  "quality_requirements": [
+    "只返回 JSON 对象 {\"action\":\"speak\"或\"wait\",\"message\":\"字符串\"}，不附解释或思考过程。",
+    "speak 时 message 为 1–60 个 Unicode 字符的单条消息，标点计入；wait 时 message 必须为空字符串。",
+    "只能依据角色信息与群聊，不虚构看过的图片、通知、个人经历或已经作出的承诺。",
+    "这是虚构群聊中最后一条消息之后的单次决策，不评价真实响应延迟、长期人格或跨回合行为。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "781e350f3e53306aa846177dea43a5ec178d992a05e0d8195e0cf7dc54851329"
+}

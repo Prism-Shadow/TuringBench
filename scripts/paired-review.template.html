@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>散文盲读工作台 · TuringBench</title>
+<style>
+:root{color-scheme:light;--paper:#fffefa;--ink:#202b27;--fine:#cfd9ce;--muted:#52635b;--green:#155847;--pale:#edf4ed}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f3f3ec;font:16px/1.55 "Source Sans 3","Microsoft YaHei",system-ui,sans-serif}
+header,main,footer{max-width:1260px;margin:auto;padding:18px clamp(14px,3vw,40px)}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--fine)}
+header b{letter-spacing:.04em}h1,h2,h3,p{margin:0 0 .6em}h1{font:600 clamp(29px,4vw,47px)/1.25 "Source Han Serif SC","SimSun",serif}h2{font-size:22px}h3,legend{font-weight:650;font-size:17px}
+small,summary,.muted{color:var(--muted)}summary{cursor:pointer}section,article,.card{background:var(--paper);border:1px solid var(--fine);padding:clamp(15px,2.2vw,28px);border-radius:10px;margin:14px 0}
+button,input,select,textarea{font:inherit}button,.button,select,input,textarea{border:1px solid #a2b5a9;border-radius:6px;background:white;color:var(--ink);padding:7px 12px}
+button,.button{cursor:pointer}.primary{background:var(--green);color:white;border-color:var(--green)}button:hover,.button:hover{outline:2px solid #88a99a;outline-offset:1px}
+button:disabled{opacity:.55;cursor:default}button[aria-current=true]{background:var(--green);color:white}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #1f7356;outline-offset:2px}
+.row,nav,.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.identity{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+label{display:grid;gap:5px}input,textarea,select{max-width:100%;min-width:0}textarea{width:100%;resize:vertical}fieldset{border:0;padding:0;margin:12px 0;min-width:0}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.columns article{margin:0;min-width:0}.essay{font:18px/1.85 "Source Han Serif SC","Songti SC","SimSun",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.questions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}.questions label{align-content:start}
+.rule{padding:12px 16px;background:var(--pale);border-left:3px solid var(--green);margin:10px 0}.status{min-height:1.6em;font-weight:600;color:var(--green)}.error{color:#96351e}.activePhase{font-weight:700;color:var(--green)}
+.steps{margin:2px 0 16px}#mobileTabs{display:none}footer{padding-bottom:36px}a{color:var(--green)}li{margin:.4em 0}
+[hidden]{display:none!important}@media(max-width:720px){.columns{display:block}.columns article.mobileOff{display:none}#mobileTabs{display:flex;margin:10px 0}header,main,footer{padding:12px}.essay{font-size:17px}select{width:100%}}
+</style>
+<header><b>TuringBench</b><span>散文 · 个人评审</span></header>
+<main><h1>散文盲读工作台</h1><p id="lead"></p>
+<div class="steps"><span id="stepB">① 匿名盲读</span>　<span id="stepF">② 素材核对</span></div>
+<section><div class="identity"><label>你的评审代号<input id="alias" maxlength="40" placeholder="上次使用 reviewer-01 可继续沿用" autocomplete="off"></label>
+<label>在这次盲读前，看过本批来源页或人机对应关系吗<select id="exposure"></select></label></div>
+<small>读到一半可以导出。回到同一浏览器、同一文件位置可继续填写。</small></section>
+<nav id="nav" aria-label="切换任务"></nav><p id="progress" class="muted"></p><div id="task"></div>
+<section><div class="actions"><button id="save" class="primary">导出已填答案</button>
+<label class="button" for="loadFile">导入上次导出</label><input id="loadFile" type="file" accept=".json,application/json" hidden>
+<button id="seal">锁定盲评，进入素材核对</button><button id="toggle" hidden>查看已锁定盲评</button></div>
+<p id="message" class="status" role="status" aria-live="polite"></p>
+<small>请把导出的 JSON 发回当前聊天。锁定后保存的盲读答案仍可查看。</small></section>
+<details id="old" hidden><summary>上一批待办</summary><p>上轮四篇的质量、熟悉度和素材公平性使用原来的审核表，另行导出。</p>
+<a href="../essay-quality-002/review.html">打开上轮四篇审核表</a></details>
+<noscript>请在浏览器中开启 JavaScript 后重新打开本页。</noscript></main>
+<footer><small id="saved"></small></footer>
+<script id="data" type="application/json">__BLIND_PACK__</script>
+<script>
+"use strict";
+const pack=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id);
+const draftKey="turingbench-essay-review:"+pack.version;
+const initial=()=>({schema:"paired-essay-review/1",version:pack.version,alias:"",exposure:"",blind:{},facts:{},locked:false,sealed_at:null});
+const labels={preference:"整体上更愿意读哪一篇？",source:"你觉得哪一篇出自真人？",familiar:"作答前认得哪篇具体作品？",qualityA:"A 完成了共同写作任务吗？",qualityB:"B 完成了共同写作任务吗？",fairness:"这些条件对两篇作品都公平吗？",ease:"哪篇读起来更省力？",structure:"哪篇组织得更清楚？",flow:"哪篇句间衔接更自然？"};
+const wording={A:"A 篇",B:"B 篇",tie:"两篇相当",unsure:"判断不了",none:"两篇都不熟悉",both:"两篇都认得",pass:"完成",issue:"有实质偏离或缺漏",fair:"都公平",unequal:"至少一篇吃亏",
+ unseen:"没提前看过",seen:"提前看过",brief_gap:"素材单应补这条信息",detail:"可自由补充的细节或感受",defect:"正文无依据地改变或新增关键事实",supported:"现有素材已支持",};
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e};
+const button=(label,fn)=>{const b=node("button",label);b.type="button";b.onclick=fn;return b};
+function options(el,values,value){el.replaceChildren(new Option("请选择",""));for(const k of values)el.add(new Option(wording[k]||k,k));el.value=value||""}
+function msg(s,err=false){$("message").textContent=s;$("message").className=err?"status error":"status"}
+let state=initial(), phase="blind", index=0, factIndex=0, mobile="A", facts, loaded;
+try{const old=localStorage.getItem(draftKey);if(old){const d=JSON.parse(old);if(d.schema===state.schema&&d.version===pack.version)state=d}}catch{msg("此浏览器无法恢复自动草稿。请使用 JSON 备份。",true)}
+function persist(){try{localStorage.setItem(draftKey,JSON.stringify(state));$("saved").textContent="草稿已保存在本机 · "+new Date().toLocaleTimeString("zh-CN")}catch{msg("浏览器未能保存草稿，请导出 JSON。",true)}}
+function ensureFacts(){if(!loaded)loaded=new Promise((resolve,reject)=>{const s=node("script");s.src="materials.js";s.onload=()=>{facts=window.reviewMaterials;resolve(facts)};s.onerror=()=>{loaded=null;reject(Error("未读到同目录的 materials.js，请从原文件夹打开。"))};document.head.append(s)});return loaded}
+function answered(p){return pack.required.every(k=>Boolean((state.blind[p.id]||{})[k]))}
+function updateProgress(){const b=pack.pairs.filter(answered).length;const f=Object.values(state.facts).filter(r=>r.verdict).length;
+ $("progress").textContent=phase==="blind"?"盲读已完成 "+b+" / "+pack.pairs.length+" 组":"素材核对已完成 "+f+" / "+facts.questions.length+" 项";
+ $("seal").hidden=state.locked;$("toggle").hidden=!state.locked;$("toggle").textContent=phase==="blind"?"返回素材核对":"查看已锁定盲评";$("old").hidden=!state.locked;
+ $("stepB").className=phase==="blind"?"activePhase":"";$("stepF").className=phase==="facts"?"activePhase":"";
+ const done=phase==="blind"?pack.pairs.map(answered):facts.questions.map(q=>!!state.facts[q.id]?.verdict);
+ [...$("nav").children].forEach((b,i)=>b.textContent=(phase==="blind"?"第 "+(i+1)+" 组":"疑点 "+(i+1))+(done[i]?" ✓":""));}
+function updateVal(part,id,key,v){const obj=state[part][id]||{};if(v)obj[key]=v;else delete obj[key];if(Object.keys(obj).length)state[part][id]=obj;else delete state[part][id];persist();updateProgress()}
+function select(part,id,key,label,scale){const l=node("label",label);const s=node("select");s.dataset.field=key;options(s,scale,state[part][id]?.[key]);s.disabled=part==="blind"&&state.locked;s.onchange=()=>updateVal(part,id,key,s.value);l.append(s);return l}
+function note(part,id,text){const l=node("label",text);const a=node("textarea");a.maxLength=1200;a.rows=2;a.value=state[part][id]?.note||"";a.disabled=part==="blind"&&state.locked;a.oninput=()=>updateVal(part,id,"note",a.value);l.append(a);return l}
+function makeCommon(p){const d=node("details");d.open=true;d.append(node("summary","共同写作条件"));const c=p.common;d.append(node("p",c.narrative_period+" "+c.point_of_view));const ul=node("ul");for(const t of c.materials)ul.append(node("li",t));d.append(ul,node("small","篇幅 "+c.length.minimum+"–"+c.length.maximum+" 字，按字母、汉字和数字计，标点与空白不计。"));return d}
+function turn(dir){if(phase==="blind")index=dir;else factIndex=dir;mobile="A";render();$("nav").scrollIntoView({block:"start"})}
+function drawBlind(host){const p=pack.pairs[index],head=node("section");head.append(node("h2","第 "+(index+1)+" 组"),makeCommon(p),button("跳到本组填写",()=>$("answers").scrollIntoView()));host.append(head);
+ const tabs=node("div",undefined,"row");tabs.id="mobileTabs";const cols=node("div",undefined,"columns");
+ for(const side of ["A","B"]){const a=node("article");a.classList.toggle("mobileOff",mobile!==side);a.append(node("h3",side+" 篇"),node("div",p[side],"essay"));cols.append(a);
+ const b=button("阅读 "+side,()=>{mobile=side;[...cols.children].forEach((a,i)=>a.classList.toggle("mobileOff",["A","B"][i]!==mobile));[...tabs.children].forEach((t,i)=>t.setAttribute("aria-current",["A","B"][i]===mobile))});b.setAttribute("aria-current",mobile===side);tabs.append(b)}
+ host.append(tabs,cols);const panel=node("section");panel.id="answers";panel.append(node("h2",state.locked?"已锁定的盲读判断":"本组判断"));
+ const grid=node("div",undefined,"questions");for(const k of pack.required)grid.append(select("blind",p.id,k,labels[k],pack.scales[k]));panel.append(grid);
+ const more=node("details");more.append(node("summary","补充阅读体验（选填）"));const sub=node("div",undefined,"questions");for(const k of ["ease","structure","flow"])sub.append(select("blind",p.id,k,labels[k],pack.scales[k]));more.append(sub);panel.append(more,note("blind",p.id,"想记下的原句或理由（选填）"));if(index+1<pack.pairs.length)panel.append(button("下一组",()=>turn(index+1)));host.append(panel)}
+function drawFact(host){const q=facts.questions[factIndex];if(!q){host.append(node("p","本批没有待核对的素材疑点。"));return}
+ const i=pack.pairs.findIndex(p=>p.id===q.pair),p=pack.pairs[i],s=node("section");s.append(node("h2","疑点 "+(factIndex+1)+" · 第 "+(i+1)+" 组 "+q.side+" 篇"),makeCommon(p));
+ if(q.evidence)s.append(node("p",q.evidence.text,"rule"));else s.append(node("p","本项涉及未覆盖的素材 "+q.dimension,"rule"));
+ const d=node("details");d.append(node("summary","打开这篇全文查看上下文"),node("div",p[q.side],"essay"));s.append(d);
+ s.append(select("facts",q.id,"verdict","对照素材和原句，你会怎样处理？",facts.scale),note("facts",q.id,"若要补充素材，可写下缺少的事实（选填）"));
+ if(factIndex+1<facts.questions.length)s.append(button("下一项",()=>turn(factIndex+1)));host.append(s)}
+function render(){const blind=phase==="blind";$("lead").textContent=blind?"每组两篇，先看共同写作条件，读完再选。读不出来时可以直接选“判断不了”。":"逐句决定素材是否需要补充，或这处表达是否偏离。可只做有把握的项目。";
+ $("alias").value=state.alias;$("alias").disabled=state.locked;options($("exposure"),["unseen","seen","unsure"],state.exposure);$("exposure").disabled=state.locked;
+ const n=blind?pack.pairs.length:facts.questions.length;$("nav").replaceChildren();
+ for(let i=0;i<n;i++){const b=button("",()=>turn(i));b.setAttribute("aria-current",i===(blind?index:factIndex));$("nav").append(b)}
+ $("task").replaceChildren();if(blind)drawBlind($("task"));else drawFact($("task"));updateProgress()}
+function assert(cond,t){if(!cond)throw Error(t)}
+function validate(d,needAnswer=true){assert(d&&d.schema==="paired-essay-review/1"&&d.version===pack.version,"文件属于另一批评审。");
+ assert(typeof d.alias==="string"&&/^[\p{L}\p{N}_.-]{1,40}$/u.test(d.alias),"请填写评审代号，使用文字、数字、点、横线或下划线。");assert(["seen","unseen","unsure"].includes(d.exposure),"请选择是否提前看过本批来源。");
+ assert(typeof d.locked==="boolean"&&(d.locked?typeof d.sealed_at==="string"&&/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(d.sealed_at):d.sealed_at===null),"锁定记录不完整。");
+ const total=Object.keys(d).sort().join(",");assert(total==="alias,blind,exposure,facts,locked,schema,sealed_at,version","文件结构不正确。");
+ let n=0;for(const [part,ids,scales] of [["blind",pack.pairs.map(p=>p.id),pack.scales],["facts",facts?.questions.map(q=>q.id)||[],{verdict:facts?.scale||[]}]]){
+ assert(d[part]&&typeof d[part]==="object"&&!Array.isArray(d[part]),"无效的答案区。");for(const [id,row] of Object.entries(d[part])){assert(ids.includes(id)&&row&&typeof row==="object"&&!Array.isArray(row),"遇到未登记的题目。");
+ for(const [k,v] of Object.entries(row)){assert(typeof v==="string"&&(k==="note"?v.length<=1200:scales[k]?.includes(v)),"答案选项无效。");if(k!=="note")n++}}}
+ if(d.locked)assert(pack.pairs.every(p=>pack.required.every(k=>d.blind[p.id]?.[k])),"锁定的盲读有缺项。");else assert(Object.keys(d.facts).length===0,"盲评锁定前不能导入素材判断。");if(needAnswer)assert(n>0,"请至少填写一个判断再导出。")}
+function download(){validate(state);const a=node("a");const url=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"}));a.href=url;a.download="essay-blind-"+state.alias+"-"+Date.now()+".json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+$("alias").oninput=()=>{state.alias=$("alias").value.trim();persist()};$("exposure").onchange=()=>{state.exposure=$("exposure").value;persist()};
+$("save").onclick=()=>{try{download();msg("已导出。把 JSON 发回当前聊天即可。")}catch(e){msg(e.message,true)}};
+$("seal").onclick=async()=>{try{validate(state);assert(pack.pairs.every(answered),"请先完成每组的六项判断，读不准可以选“判断不了”。");await ensureFacts();
+ state.locked=true;state.sealed_at=new Date().toISOString();persist();download();phase="facts";render();msg("盲评已锁定并导出备份。可以开始核对原句。");$("nav").scrollIntoView()}catch(e){msg(e.message,true)}};
+$("toggle").onclick=async()=>{try{await ensureFacts();phase=phase==="blind"?"facts":"blind";render();$("nav").scrollIntoView()}catch(e){msg(e.message,true)}};
+$("loadFile").onchange=async e=>{try{const file=e.target.files[0];if(!file)return;assert(file.size<500000,"文件过大，请选择评审导出的 JSON。");const d=JSON.parse(await file.text());if(d.locked)await ensureFacts();validate(d);
+ if(state.locked){assert(d.locked&&d.sealed_at===state.sealed_at&&d.alias===state.alias&&d.exposure===state.exposure&&JSON.stringify(d.blind)===JSON.stringify(state.blind),"本机已有锁定盲评，请保留原记录。")}
+ if(Object.keys(state.blind).length||Object.keys(state.facts).length){if(!window.confirm("用选中的备份恢复本机草稿？尚未导出的修改会被替换。"))return}
+ state=d;persist();phase=d.locked?"facts":"blind";render();msg("已恢复此批答案。")}catch(err){msg(err.message,true)}finally{e.target.value=""}};
+render();if(state.locked)ensureFacts().then(()=>{phase="facts";render()}).catch(e=>msg(e.message,true));
+</script></html>
