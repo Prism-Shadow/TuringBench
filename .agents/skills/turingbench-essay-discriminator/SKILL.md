@@ -5,6 +5,10 @@ description: "运行 TuringBench 散文来源判别器：按作者隔离数据�
 
 # TuringBench 散文判别器
 
+已取得三对新作者、同条件、篇幅匹配的初步诊断样本。六篇中一次明确判断、四次弃权、一次证据格式失败，双侧内容代理通过的一对中清晰判定为 0/2。先读 [配对试验](../../../validation/essay-paired-003/README.md)。报告计划对数、篇幅匹配对数和双侧 Q 通过对数。机器有拒判时，人的阅读偏好、来源猜测、未决数和机器的强制二分成绩应各自给出分母。
+
+使用本机 `private/essay-paired-003/index.html` 让真人先独立盲读。用 `python scripts/essay_review_desk.py score <锁定答卷>` 读出本人的配对猜测与偏好。答案键仅由协调者保管，冻结裁判的诊断只用于留存和独立审计。开展下一轮校准时增加未见生成模型家族，保留正式样本量、作者数和独立评审门槛。
+
 定位含 `pyproject.toml` 与 `03_curation/` 的仓库，从根目录运行。先读 `00_methods/essay-discriminator.md`。当前实现为候选判别器，不因脚本运行成功就宣称分类有效。
 
 ## 冻结前

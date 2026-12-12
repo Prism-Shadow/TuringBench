@@ -8,7 +8,9 @@
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
 
-最新 [内容检查 Q v2 验证页](validation/essay-quality-002/index.html)：27 次调用全部完成，12 个助手编写控制样例均符合预期，但旧稿与新稿仍有 8 / 23 次输出协议失败，整体工程门槛未通过。新增 4 位作者的来源任务及可部分导出的本机人工复核页；新稿仅 1 / 4 满足篇幅要求，来源与素材公平性待人审。[完整报告](validation/essay-quality-002/README.md) 保留失败及局限，未宣称来源判别或 RSI 提升。
+散文现有三对新作者盲读样本。Q v3 在 11 篇旧长稿上都能定位证据；6 个新语义控制只答对 1 个。三对均符合篇幅要求，两侧均通过机器内容检查的有 1 对，来源判别器尚待校准。评审请在本机打开 `private/essay-paired-003/index.html`。[工作台入口说明](validation/essay-paired-003/index.html) · [配对实验报告](validation/essay-paired-003/README.md)
+
+历史内容检查 Q v2 用完 27 次预算。12 个助手编写的控制样例均符合预期，旧稿与新稿仍有 8 / 23 次输出协议失败。四篇来源样本与审核表保留在原批次。[Q v2 验证页](validation/essay-quality-002/index.html)
 
 最新 [生成实验与查阅页](validation/essay-generator-001/index.html)：只用训练/验证组，局部修订使 7 篇验证稿的客观达标数从 5 篇增至 7 篇。本轮 29 次真实调用；内容代理检查仅 1/7 通过，另有 4 次检查协议失败、2 篇内容疑点，待人工核验。这是生成工作流验证，尚无判别器校准或 RSI 增益。
 

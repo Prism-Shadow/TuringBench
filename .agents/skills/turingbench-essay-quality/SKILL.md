@@ -5,7 +5,11 @@ description: "核验 TuringBench 散文对共同素材、时代与篇幅的忠�
 
 # TuringBench 散文内容检查
 
-在会话中的 TuringBench checkout 根目录工作。先读 `00_methods/essay-quality-v2.md` 与 `validation/essay-quality-002/README.md`。Q v2 已完成一次有上限的验证，但没有达到协议门槛；它不是可直接放行作品的可靠裁判。
+当前版本先读 [Q v3 配对实测](../../../validation/essay-paired-003/README.md)。运行 `python scripts/report_essay_paired.py --compare validation/essay-paired-003/report.json` 可离线核对原始记录。11/11 篇旧长稿返回有效证据；六个新语义控制只答对一个，四个协议失败。这个版本适合给人定位疑点，真实作品放行仍需要独立判断。
+
+每条素材只返回一个主要证据句编号，其他维度单列。对新增状态变化、否定、推测和类举核对整篇上下文；额外检查“仍未知”被写成“已经证实”的情形。某个句子判定正确，须同时核对位置与实际断言。“补充的细节可接受”与“素材明确给出”保留不同标签。对配对的两侧采用相同规则，真人作品也被报错时，先让评审分辨题目漏写事实、合理细节和文本偏离。
+
+在会话中的 TuringBench checkout 根目录工作。复核历史 Q v2 时参见 `00_methods/essay-quality-v2.md` 与 `validation/essay-quality-002/README.md`。
 
 ## 复算与审核
 

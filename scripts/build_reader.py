@@ -46,6 +46,8 @@ DOC_FILES = (
     "validation/essay-quality-002/README.md",
     "03_curation/collections/essay-quality-002/README.md",
     ".agents/skills/turingbench-essay-quality/SKILL.md",
+    "validation/essay-paired-003/README.md",
+    "03_curation/collections/essay-paired-003/README.md",
 )
 
 

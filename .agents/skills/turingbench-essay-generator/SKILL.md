@@ -26,6 +26,8 @@ python scripts/verify_essay_generator.py export outputs/generator-train-NEW vali
 
 ## 核验与交接
 
+在盲读迭代中保留共同条件、初稿和局部替换稿。改写前后对照人物、数量、否定、时间先后与未知事项。写得更顺却把传闻写实、把未知动机断言成交易，都属于语义改变。使用新的训练反馈时，另设同模型、同素材、同调用或 token 预算的独立多次采样择优组。按预先选定的质量门槛及独立盲评比较两组，记录失败尝试和全部成本。[三组配对及后续对照](../../../validation/essay-paired-003/README.md)
+
 核验器重建每次提示词、编辑和质量检查；检查正文、角色、回执及预算。导出器保存公开元数据和代码快照，全文与诊断引文留在忽略目录。旧版本复算可加 `--code-root validation/某运行/code`，该目录必须是本项目记录的代码快照。
 
 用 `python scripts/build_generator_reader.py --runs outputs/某次已完成运行 --output private/generator-reading-NEW.html` 生成全文查阅页，显示来源、共同要求、初稿、末稿与检查意见。它用于质量核对，不是独立盲测；检查协议失败与文章内容缺陷必须分开解释。

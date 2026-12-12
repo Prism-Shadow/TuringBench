@@ -32,4 +32,8 @@ python scripts/essay_corpus.py review-import private/curation-reviewer-01.json p
 
 ## 交付检查
 
+按独立小节采样时记录原刊、作者、段落起止、去标题规则和正文摘要。用 `python scripts/collect_paired_sources.py outputs/essay-source-candidates-003` 复核第三批三份实名发表记录。两侧使用同一素材、时代、视角和计数字段。同题双方的必要背景、特别是叙述者已知或未知的事实须在反推材料里讲清。
+
+当任务同时需要用户判断来源与内容，先给实际生成的 `private/essay-paired-003/index.html`。用户锁定盲读后再显示素材诊断。恢复现有页面用 `python scripts/essay_review_desk.py build`，按 `validate`、`receive` 接收同一评审的部分或完整 JSON。匿名包、答卷和密钥分存，本批唯一评审单位为“版本＋评审代号”。对于真人作品疑似新增事实，单独记录材料应补充、合理细节、素材已支持、偏离和无法判断等选项。
+
 报告来源条数、独立作者数、可试生成数、独立审核数及正式接受数，分别列出。给出离线查阅页、CSV、匿名任务导出和未完成核验项。新领域保留相同来源/版本/隔离协议，再增加该模态的正文或轨迹抽取器；不得将本散文程序声称为 PPT 或视频已验证实现。用户已有持续授权时完成必要采集、文件修改与核验，不额外插入审批流程。
