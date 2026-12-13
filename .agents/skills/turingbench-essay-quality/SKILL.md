@@ -1,6 +1,6 @@
 ---
 name: turingbench-essay-quality
-description: "核验 TuringBench 散文对共同素材、时代与篇幅的忠实性，复算内容检查运行，制作并校验人工复核页。用于检查器协议调试与质量审核；真人/AI 来源分类由 discriminator Skill 负责。"
+description: "核验 TuringBench 散文是否符合共同写作条件，逐条核对素材，复算内容检查运行，制作并校验人工复核页。用于检查器协议调试与质量审核。真人/AI 来源分类由 discriminator Skill 负责。"
 ---
 
 # TuringBench 散文内容检查

@@ -22,6 +22,13 @@ with TemporaryDirectory() as scratch, sync_playwright() as pw:
     assert not any("materials.js" in x for x in network)
     assert page.locator(".essay").count()==2 and min(map(len,page.locator(".essay").all_text_contents()))>100
     assert all(v=="" for v in page.locator("select").evaluate_all("(xs)=>xs.map(x=>x.value)"))
+    def check_common(pair):
+        common=page.locator("details.common")
+        assert common.locator("summary").inner_text()=="共同写作条件"
+        assert common.locator("dt").all_text_contents()==["时代背景","叙述视角","篇幅","素材"]
+        assert common.locator("ol li").all_text_contents()==pair["common"]["materials"]
+    check_common(pack["blind"]["pairs"][0])
+    assert page.get_by_label("共同写作条件对 A 篇和 B 篇都公平吗？",exact=True).is_visible()
     page.locator("#save").click()
     assert "代号" in page.locator("#message").inner_text()
     page.locator("#alias").fill("synthetic-ui-fixture")
@@ -58,6 +65,18 @@ with TemporaryDirectory() as scratch, sync_playwright() as pw:
     assert tallies["source_identification"]["decided_accuracy"] is None
     assert score({**sealed,"exposure":"seen"},pack,key)["source_identification"]["eligible_pairs"]==0
     page.wait_for_selector('select[data-field="verdict"]')
+    for idx,q in enumerate(pack["facts"]["questions"]):
+        page.locator("#nav button").nth(idx).click()
+        pair=next(p for p in pack["blind"]["pairs"] if p["id"]==q["pair"])
+        check_common(pair)
+        if q["evidence"]:
+            assert page.locator("figcaption strong").inner_text()=="原句"
+            assert page.locator("blockquote").text_content()==q["evidence"]["text"]
+            assert q["evidence"]["text"] in pair[q["side"]]
+        else:
+            assert page.locator("blockquote").count()==0
+    page.locator("#nav button").first.click()
+    assert page.locator('option[value="brief_gap"]').text_content()=="素材应补这条信息"
     assert all(v.startswith("file:") or v.startswith("blob:") for v in network)
     choose("verdict","unsure")
     complete,final=download("#save","with-fact.json")

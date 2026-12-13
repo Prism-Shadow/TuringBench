@@ -20,10 +20,28 @@ function question(parent,q){const box=node('div',undefined,'question'),sel=node(
 function renderCase(c){const out=$('detail');out.replaceChildren();out.append(node('h2',c.source?.title||c.id),node('p',c.id,'muted'));
  if(c.group==='controlled')out.append(node('p',`助手编写控制样例，预期：${c.expected_status}。不是真人作品或人类金标准。`,'notice'));
  const status=c.quality.status==='validated'?c.quality.prediction.status:'协议未通过';out.append(node('p',`内容检查：${status}；${c.objective?`字数 ${c.objective.character_count}，客观要求${c.objective.passed?'通过':'未通过'}`:'未运行生成或修订'}`,'notice'));
- const cond=node('div');cond.append(node('p',c.conditions.narrative_period||''),node('p',c.conditions.recollection_period||''));const ul=node('ol');for(const m of c.conditions.materials)ul.append(node('li',m));cond.append(ul,node('p',`第一人称；篇幅 ${c.conditions.length.minimum}–${c.conditions.length.maximum}（字母数字及汉字计数，不计标点）`));details(out,'共同素材与时代、篇幅要求',cond).open=true;
+ const cond=node('div'), common=c.conditions;
+ cond.append(node('h3','时代背景'),node('p',common.narrative_period||''),node('p',common.recollection_period||''),
+             node('h3','叙述视角'),node('p',common.point_of_view),
+             node('h3','篇幅'),node('p',`${common.length.minimum}–${common.length.maximum} 字，按字母、汉字和数字计，标点与空白不计。`),
+             node('h3','素材'),node('small','题目逐条给出的已知信息。'));
+ const materials=node('ol');
+ for(const material of common.materials)materials.append(node('li',material));
+ cond.append(materials);
+ details(out,'共同写作条件',cond).open=true;
  if(c.previous_human_judgments.length){const old=node('div');for(const h of c.previous_human_judgments)old.append(node('p',h.issue_summary+'：'+h.verdict+'。'+h.comment));details(out,'已有人工裁定（只读，未改旧分数）',old).open=true}
- if(c.quality.status==='protocol_failure'){out.append(node('p','自动内容复核未完成。本篇需按共同素材人工核对；这不等于文章有缺陷。输出格式问题由程序维护者处理。','notice error'));details(out,'技术记录（未核验，不作为内容结论）',node('pre',c.quality.error+'\n\n'+(c.unvalidated_response||'')))}
- for(const f of c.findings){const box=node('section',undefined,'finding');box.append(node('h3',f.key+' · '+(f.decision||f.status)),node('p',f.reason));for(const e of f.evidence||[])box.append(node('blockquote',e.id+'  '+e.text));if(!(f.evidence||[]).length)box.append(node('p','此项报告素材缺失，没有可引用的正文句子。','muted'));const q=c.questions.find(q=>q.id===c.id+'/finding-'+f.key);if(q)question(box,q);out.append(box)}
+ if(c.quality.status==='protocol_failure'){out.append(node('p','自动内容复核未完成。请用素材核对正文。输出格式问题由程序维护者处理。','notice error'));details(out,'技术记录（未核验，不作为内容结论）',node('pre',c.quality.error+'\n\n'+(c.unvalidated_response||'')))}
+ for(const f of c.findings){
+   const box=node('section',undefined,'finding');
+   box.append(node('h3',f.key+' · '+(f.decision||f.status)),node('p',f.reason));
+   for(const e of f.evidence||[]){
+     box.append(node('p','原句 · '+e.id,'muted'),node('blockquote',e.text));
+   }
+   if(!(f.evidence||[]).length)box.append(node('p','请对照全文，判断是否遗漏了这条素材。','muted'));
+   const q=c.questions.find(q=>q.id===c.id+'/finding-'+f.key);
+   if(q)question(box,q);
+   out.append(box);
+ }
  details(out,c.group==='controlled'?'合成控制文本':'生成正文（完整上下文）',node('div',c.text,'prose')).open=true;
  const overall=c.questions.find(q=>q.id===c.id+'/content');if(overall)question(out,overall);
  if(c.source){const ref=node('div');ref.append(node('p',`${c.source.author} · ${c.source.publication} · ${c.source.publication_date}`));const a=node('a','查看公开来源');if(/^https:\/\/www\.chinawriter\.com\.cn\//.test(c.source.url)){a.href=c.source.url;a.target='_blank';a.rel='noopener noreferrer';ref.append(a)}ref.append(node('p',c.source.scope,'muted'),node('div',c.reference_text,'prose'));for(const q of c.questions.filter(q=>['source_quality','familiarity','fairness'].includes(q.id.split('/').pop())))question(ref,q);details(out,'真人参照与新材料审核（尚无人审，非盲）',ref)}
