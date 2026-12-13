@@ -1,0 +1,108 @@
+{
+  "schema": "paired-essay-human-report/1",
+  "pack_digest": "f51827e767b390e98c6191d7287df09d6c235663eafa48d6303dae9f3481deeb",
+  "exports_received": 5,
+  "complete_reviewers": 2,
+  "self_reported_unseen": 2,
+  "works": 3,
+  "shared_pack": true,
+  "distinct_sides_used_for_human": 1,
+  "source_identification": {
+    "eligible_pairs": 6,
+    "decided": 6,
+    "correct": 2,
+    "undecided": 0
+  },
+  "reading_preference": {
+    "human": 1,
+    "ai": 3,
+    "tie": 2,
+    "unsure": 0
+  },
+  "quality_by_source": {
+    "human": {
+      "pass": 6
+    },
+    "ai": {
+      "pass": 4,
+      "issue": 2
+    }
+  },
+  "fairness": {
+    "fair": 3,
+    "unequal": 2,
+    "unsure": 1
+  },
+  "pairs_eligible_for_all_reviewers": 3,
+  "pairs_all_approved_both_works_and_fairness": 0,
+  "pairs_same_decided_source": 1,
+  "pairs_same_preference_choice": 0,
+  "material_sentences": 7,
+  "material_judgments": 14,
+  "material_agreement": {
+    "same_verdict": 4,
+    "includes_unsure": 2,
+    "different_substantive_verdicts": 1
+  },
+  "material_by_sentence": [
+    {
+      "work": "exhibit",
+      "sentence": "S0014",
+      "votes": {
+        "brief_gap": 2
+      },
+      "agreement": "same_verdict"
+    },
+    {
+      "work": "exhibit",
+      "sentence": "S0008",
+      "votes": {
+        "supported": 2
+      },
+      "agreement": "same_verdict"
+    },
+    {
+      "work": "exhibit",
+      "sentence": "S0010",
+      "votes": {
+        "brief_gap": 1,
+        "unsure": 1
+      },
+      "agreement": "includes_unsure"
+    },
+    {
+      "work": "mill",
+      "sentence": "S0007",
+      "votes": {
+        "detail": 2
+      },
+      "agreement": "same_verdict"
+    },
+    {
+      "work": "exhibit",
+      "sentence": "S0017",
+      "votes": {
+        "detail": 1,
+        "unsure": 1
+      },
+      "agreement": "includes_unsure"
+    },
+    {
+      "work": "mill",
+      "sentence": "S0009",
+      "votes": {
+        "detail": 1,
+        "brief_gap": 1
+      },
+      "agreement": "different_substantive_verdicts"
+    },
+    {
+      "work": "mill",
+      "sentence": "S0008",
+      "votes": {
+        "defect": 2
+      },
+      "agreement": "same_verdict"
+    }
+  ]
+}

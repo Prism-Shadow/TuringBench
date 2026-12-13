@@ -49,13 +49,15 @@ def receive(review,pack,base):
     summary = validate(review,pack)
     # Hash the alias for a portable directory. Every snapshot remains immutable.
     folder = base/pack["version"]/digest(summary["reviewer"])
+    target = folder/(summary["review_digest"]+".json")
+    if target.exists():
+        frozen(target,summary["review_digest"])
+        return {**summary,"registered":"already_received"}
     for f in folder.glob("*.json"):
         old = frozen(f)
-        if old == review:
-            return {**summary,"registered":"already_received"}
         if old["locked"] and (not review["locked"] or any(old[k]!=review[k] for k in ("blind","exposure","sealed_at"))):
             raise Invalid("This alias already has locked blind judgments for this pack")
-    immutable(folder/(digest(review)+".json"),review)
+    immutable(target,review)
     return {**summary,"registered":"snapshot_saved","reviewer_unit":"one alias per pack"}
 
 

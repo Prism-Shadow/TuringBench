@@ -8,7 +8,7 @@
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
 
-散文现有三对新作者盲读样本。Q v3 在 11 篇旧长稿上都能定位证据；6 个新语义控制只答对 1 个。三对均符合篇幅要求，两侧均通过机器内容检查的有 1 对，来源判别器尚待校准。评审请在本机打开 `private/essay-paired-003/index.html`。[工作台入口说明](validation/essay-paired-003/index.html) · [配对实验报告](validation/essay-paired-003/README.md)
+两位评审已读完三对新作者散文，在六次来源判断中猜对两次，对七处原句的素材核对有四处选项一致。三组的真人作品都排在同一侧，两位评审看到同一版面。来源判别器尚待校准。协调者可离线打开 `private/essay-paired-003/human-review-001.html` 逐项查阅。[两位评审的结果](validation/essay-paired-003/README.md#两位评审的结果) · [盲评工作台说明](validation/essay-paired-003/index.html)
 
 历史内容检查 Q v2 用完 27 次预算。12 个助手编写的控制样例均符合预期，旧稿与新稿仍有 8 / 23 次输出协议失败。四篇来源样本与审核表保留在原批次。[Q v2 验证页](validation/essay-quality-002/index.html)
 
