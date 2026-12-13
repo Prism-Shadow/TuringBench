@@ -13,7 +13,7 @@ from turingbench.io import Invalid
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=("receive", "validate-revision", "receive-revision", "validate-next"))
+    p.add_argument("action", choices=("receive", "validate-revision", "receive-revision", "validate-next", "receive-next"))
     p.add_argument("input", type=Path)
     a = p.parse_args()
     if a.action == "receive":
@@ -22,6 +22,8 @@ def main():
         result = expansion_followup.build(ROOT, expansion_followup.receive(ROOT, a.input))
     elif a.action == "validate-next":
         result = {"valid": True, "works": len(validate_revision(ROOT, a.input, expansion_followup.NEXT)["items"])}
+    elif a.action == "receive-next":
+        result = expansion_followup.confirm_next(ROOT, a.input)
     else:
         result = {"valid": True, "works": len(validate_revision(ROOT, a.input)["items"])}
     print(json.dumps(result, ensure_ascii=False, indent=2))

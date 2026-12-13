@@ -1,0 +1,221 @@
+{
+  "schema": "essay-expansion-current-set/1",
+  "review_report_sha256": [
+    "312c66e336752d4af9fc44692d9103f9bf5c8ebfcb75a31baad5630cdc853772",
+    "d3739cee1ca2ee3c0a7df6cc0609e729395334d94de4dbed00be81031e0ba961",
+    "d7dbc7571cf48402ce6b5d5708565eb933ecbb91f4059eda93abb74266566d3b"
+  ],
+  "catalog_sha256": "5d7bbabc4940cece784e5baa4a83e847a8dc2c8f362b8cecc9eab6c10f85ac33",
+  "unique_source_works": 5,
+  "source_reviewers": 1,
+  "conditions_confirmed": 5,
+  "conditions_pending": 0,
+  "current_generations": 10,
+  "regenerated_drafts": 4,
+  "formal_accepted": 0,
+  "source_blind_trials": 0,
+  "human_content_review_status": "pending",
+  "discriminator_status": "not_calibrated",
+  "rows": [
+    {
+      "source_id": "essay-004-waiting-dog",
+      "author": "张炜",
+      "title": "松浦居随笔·遗弃与忠诚",
+      "version": "original",
+      "conditions_sha256": "a3cceca86a9962c73ca97bbe3edc3e4f7d39ef92948d07eb6041c2633fe80a77",
+      "reference_sha256": "c51da126b9acd5bb79e60743386a07f11409969521efaf270292e323fce522b1",
+      "conditions_status": "confirmed_for_generation",
+      "review_report": "human-review-001.json",
+      "models": {
+        "deepseek": {
+          "run": "essay-paired-004",
+          "text_sha256": "7462d1b450c879aee8a16bb3678ea77359afead735428d25735bfbb1d9d012eb",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 600,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "run": "essay-paired-004-claude-cli-001",
+          "text_sha256": "83713e7f11b372354e9155f36789e88636357b9164c5c2a9c10982edc3645e64",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 553,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-city-memory",
+      "author": "王安忆",
+      "title": "南陌复东阡",
+      "version": "conditions-003",
+      "conditions_sha256": "c869b5afd0526672b95fb4177ae01843a6b93d40f3ff0326c0ada4652de6992c",
+      "reference_sha256": "bd90d459a27bdba5058049e231ace0fdca0c5a408d41383571e1a6f6140c64da",
+      "conditions_status": "confirmed_for_generation",
+      "review_report": "human-review-003.json",
+      "models": {
+        "deepseek": {
+          "run": "essay-paired-004-conditions-003-run-001",
+          "text_sha256": "a4b290421f5544d21109f7837e1d25b4782f871eadbc2b93d73d25af3a58817c",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 2173,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "run": "essay-paired-004-conditions-003-run-001",
+          "text_sha256": "a64b6da71cf7798a064096d39c9fcc2b2d59fd33ab60f11d3270d4394b56bb62",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 2224,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-writing-temperature",
+      "author": "周晓枫",
+      "title": "安静的风暴·温度",
+      "version": "original",
+      "conditions_sha256": "2a218bbe21474700fbb1cebd301c1f30e1a2122979e8e27da5431dbdd525121c",
+      "reference_sha256": "a6a9d9831f2ce517cd003568006ceb5c910233968e34705ebd2df086d76b2c40",
+      "conditions_status": "confirmed_for_generation",
+      "review_report": "human-review-001.json",
+      "models": {
+        "deepseek": {
+          "run": "essay-paired-004",
+          "text_sha256": "e2448d312cf1187337e66eaed895a7e93bd44643947bfd3981371bd4abe30189",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 538,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "run": "essay-paired-004-claude-cli-001",
+          "text_sha256": "5f84849e413cefe0cacaaa12a0a6d5b09da48d52a0351f764297186b6440a57e",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 513,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-cooking-research",
+      "author": "乔叶",
+      "title": "果酱与面包片（创作谈末段）",
+      "version": "original",
+      "conditions_sha256": "ef63150155c9e860a1ee5d32ac8848dfa879df969c39d81c372f16252a3afe44",
+      "reference_sha256": "40c7cfd69216aa0b169ddc1a436f3c492674d3a1f2b3012a54cc677bd7e24432",
+      "conditions_status": "confirmed_for_generation",
+      "review_report": "human-review-001.json",
+      "models": {
+        "deepseek": {
+          "run": "essay-paired-004",
+          "text_sha256": "168a5d74a311072c4be8647f4c938503adcac290c66c468d911dd758915f6230",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 627,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "run": "essay-paired-004-claude-cli-001",
+          "text_sha256": "32be49124987ed2b7289838f7279d457880bed940fef1fcba95f99838e920658",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 606,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "author": "黑陶",
+      "title": "在江南凝视·过大庾岭（首日行程）",
+      "version": "conditions-002",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "reference_sha256": "c279193f5e9415acbf369d8c5f0f4b001baaa6efca76e361bf9e742c8dfc76ca",
+      "conditions_status": "confirmed_for_generation",
+      "review_report": "human-review-002.json",
+      "models": {
+        "deepseek": {
+          "run": "essay-paired-004-conditions-002-run-001",
+          "text_sha256": "cebf734d2e721126d31c4ffe737b3344b6144cab55dfee8690f2dba95ddb1585",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 1199,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "run": "essay-paired-004-conditions-002-run-001",
+          "text_sha256": "db657a85de06a60fe26d4cc1dac4b4802e5118bfd97d6d315289522cc16d0c5a",
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 1223,
+            "length_ok": true,
+            "passed": true
+          },
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        }
+      }
+    }
+  ]
+}

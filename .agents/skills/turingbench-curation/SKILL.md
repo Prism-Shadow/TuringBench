@@ -54,4 +54,4 @@ python scripts/essay_corpus.py review-import private/curation-reviewer-01.json p
 
 同时阅读选项与备注。选了“公平”但备注要求调整素材时，保留原始选项，另记修改事项；不覆盖成新的真人投票。素材可保留与经历相关的明确情绪要求，不必把情绪一律移出；允许含蓄表达，不逐字强制情绪标签。写作要求仍放在对应说明中。抒情意象不强制转换成客观事件，明确经历仍须保留。
 
-修改另存新条件版本，标为助手修订待复核。范围意见尚不明确时，展示具体方案与前后对照，复核页只列受影响条目。逐篇接收实际选择：本批 `receive_expansion_review.py receive-revision <实际文件>` 登记 conditions-002 复核；已认可的黑陶篇先按 `run_essay_revision.py` 独立重新生成两家模型稿件，王安忆篇保留为 conditions-003 待确认。一个人的连续复核不增加独立评审人数；旧十篇稿件与旧成绩保留，不在原稿上悄悄换条件。其他反馈须单独分析，不套用绑定本次答卷的修订方案。
+修改另存新条件版本，标为助手修订待复核。范围意见尚不明确时，展示具体方案与前后对照，复核页只列受影响条目。逐篇接收实际选择：本批 `receive_expansion_review.py receive-revision <实际文件>` 登记 conditions-002 复核，`receive-next <实际文件>` 登记 conditions-003 确认。两篇现均已认可，重生成完成后转入 `regeneration_review.py build` 的新稿集中核对，不再要求重复确认同一条件。一个人的连续复核不增加独立评审人数；旧十篇稿件与旧成绩保留。其他反馈须单独分析，不套用绑定本次答卷的修订方案。

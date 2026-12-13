@@ -119,3 +119,62 @@ def test_partial_draft_is_not_a_complete_work(case):
         return {"status": "returned", "text": "没写完。", "receipt": {"stop_reason": "max_tokens"}}
     result = r.generation_result(proposal["records"][1], "deepseek", {"generation": {"max_length_edits": 2}}, fake)
     assert result["status"] == "invalid" and not result["objective"]["passed"]
+
+
+def next_approval(case):
+    root, path, _ = case
+    f.build(root, f.receive(root, path))
+    proposal = read(root / f.NEXT)
+    next_path = root / "synthetic-next.json"
+    write(next_path, {"schema": "essay-expansion-revision-review/1", "proposal_sha256": digest(proposal),
+                     "kind": "final", "reviewer": "SYNTHETIC_TEST_REVIEWER",
+                     "items": {"essay-004-city-memory": {"decision": "approve", "note": ""}}})
+    return root, next_path, proposal
+
+
+def test_confirm_last_work_preserves_proposal_and_reader_count(case):
+    root, path, proposal = next_approval(case)
+    old = sha256(root / f.NEXT)
+    result = f.confirm_next(root, path)
+    assert result["approved_conditions"] == 1 and result["pending_conditions"] == result["new_reviewers"] == 0
+    assert f.confirm_next(root, path) == result
+    report = read(root / f.PUBLIC / "human-review-003.json")
+    assert report["review_id"] == "expansion-004-revision-002"
+    assert report["rows"][0]["conditions_and_scope_approved"]
+    assert sha256(root / f.NEXT) == old and not proposal["records"][0]["human_approved"]
+
+
+def test_generalized_regeneration_binds_actual_vote_and_conditions(case):
+    from turingbench import approved_regeneration as a
+    root, path, _ = next_approval(case)
+    f.confirm_next(root, path)
+    report_path = root / f.PUBLIC / "human-review-003.json"
+    _, report, records = a.approved_input(root, root / f.NEXT, report_path)
+    assert [row["source_id"] for row in records] == ["essay-004-city-memory"]
+    report["rows"][0]["conditions_sha256"] = "changed"
+    write(report_path, report)
+    with pytest.raises(Invalid, match="content hash"):
+        a.approved_input(root, root / f.NEXT, report_path)
+
+
+def test_comment_on_approval_is_received_without_automatic_generation(case):
+    from turingbench import approved_regeneration as a
+    root, path, _ = next_approval(case)
+    vote = read(path)
+    vote["items"]["essay-004-city-memory"]["note"] = "Synthetic: change the final material first."
+    write(path, vote)
+    result = f.confirm_next(root, path)
+    assert result["pending_conditions"] == 1
+    with pytest.raises(Invalid, match="No unqualified approvals"):
+        a.approved_input(root, root / f.NEXT, root / f.PUBLIC / "human-review-003.json")
+
+
+def test_explicit_budget_must_match_released_set(case, monkeypatch):
+    from turingbench import approved_regeneration as a
+    root, path, _ = next_approval(case)
+    f.confirm_next(root, path)
+    monkeypatch.setattr(a.e, "opened", lambda root: (None, {}, None))
+    output = root / "outputs/synthetic-run"
+    with pytest.raises(Invalid, match="ceiling must be 8"):
+        a.prepare(root, output, root / f.NEXT, root / f.PUBLIC / "human-review-003.json", root / "unused-executable", 9)
+    assert not output.exists()

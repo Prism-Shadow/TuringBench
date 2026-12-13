@@ -40,7 +40,7 @@ def receive(root, path, proposal_path=REVISION):
     return receipt
 
 
-def summary(root, receipt, proposal_path=REVISION):
+def summary(root, receipt, proposal_path=REVISION, *, review_id="expansion-004-revision-001"):
     original = root / RECEIPTS / receipt["original_sha256"] / "original.json"
     if sha256(original) != receipt["original_sha256"]:
         raise Invalid("Revision receipt no longer matches the original bytes")
@@ -62,7 +62,7 @@ def summary(root, receipt, proposal_path=REVISION):
     same_reviewer = parent_receipt["reviewer"] == receipt["reviewer"]
     if not same_reviewer:
         raise Invalid("This followup summary is for the same source reviewer; triage another reviewer separately")
-    return {"schema": "essay-expansion-revision-report/1", "review_id": "expansion-004-revision-001",
+    return {"schema": "essay-expansion-revision-report/1", "review_id": review_id,
             "proposal_sha256": digest(proposal), "private_original_sha256": receipt["original_sha256"],
             "method": "unblinded_conditions_reconfirmation", "reviewers_in_this_submission": 1,
             "new_reviewers_added_to_collection": 0, "reviewed_works": len(rows),
@@ -72,6 +72,15 @@ def summary(root, receipt, proposal_path=REVISION):
             "notes": ["保留实际选项；有修改备注的认可仍需处理，不自动放行。",
                       "同一位来源评审的后续复核，不增加独立评审人数。",
                       "认可共同写作条件与正文范围，不等于认可尚未生成的稿件或校准判别器。"]}
+
+
+def confirm_next(root, path):
+    receipt = receive(root, path, NEXT)
+    report = summary(root, receipt, NEXT, review_id="expansion-004-revision-002")
+    write_once_or_same(root / PUBLIC / "human-review-003.json", report)
+    return {"reviewed_works": report["reviewed_works"], "approved_conditions": report["approved_conditions"],
+            "pending_conditions": report["pending_conditions"], "new_reviewers": 0,
+            "report": str(root / PUBLIC / "human-review-003.json")}
 
 
 def propose(root, report):

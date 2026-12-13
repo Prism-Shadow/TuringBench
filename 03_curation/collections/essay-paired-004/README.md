@@ -1,8 +1,8 @@
 # 五位新作者的散文扩充候选
 
-本批按原作反推共同写作条件，增加五个与先前记录不重叠的作者组。已收到一位评审覆盖五篇的来源审核及同一人的后续条件复核：三篇维持现有条件，黑陶篇修订已认可，王安忆篇进一步修改待确认。仍为开发样本，不属于新的冻结考试集。
+本批按原作反推共同写作条件，增加五个与先前记录不重叠的作者组。已收到一位评审覆盖五篇的来源审核及同一人的后续条件复核：三篇维持现有条件，黑陶篇和王安忆篇的修订条件均已认可，并完成两家模型重新生成。仍为开发样本，不属于新的冻结考试集。
 
-当前操作入口是 [王安忆篇条件确认页](../../../validation/essay-paired-004/review-002.html)。[原始选项汇总](../../../validation/essay-paired-004/human-review-001.json) 与 [两篇复核结果](../../../validation/essay-paired-004/human-review-002.json) 分开保留实际选择。黑陶篇按 [conditions-002](revisions/conditions-002.json) 新生成两份稿件；王安忆篇的 [conditions-003](revisions/conditions-003.json) 把明确情绪补回素材第1、2条，全文范围仍待确认。原始 `catalog.json`、旧条件和旧实验保持冻结时的内容。
+当前进度见 [五篇状态页](../../../validation/essay-paired-004/status.html)。[原始选项汇总](../../../validation/essay-paired-004/human-review-001.json)、[两篇复核结果](../../../validation/essay-paired-004/human-review-002.json) 与 [王安忆篇确认](../../../validation/essay-paired-004/human-review-003.json) 分开保留实际选择。黑陶篇采用 [conditions-002](revisions/conditions-002.json)，王安忆篇采用 [conditions-003](revisions/conditions-003.json)，保留全文并把明确情绪补回素材第1、2条。原始 `catalog.json`、旧条件草案和旧实验保持冻结时的内容；当前生效版本见 [current-set-001](../../../validation/essay-paired-004/current-set-001.json)。
 
 | 作者 | 作品与范围 | 取样形态 |
 | --- | --- | --- |
