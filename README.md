@@ -8,7 +8,7 @@
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
 
-新增 [五篇散文审核网页](validation/essay-paired-004/index.html)：五位新作者的原作候选与匿名共同写作条件，已生成 DeepSeek Pro、Claude Sonnet 5.5 各五篇稿件，均达到篇幅要求。需要审核作品质量、熟悉度、条件公平性及节选范围。内容检查仍有结构错误与拟人化描写误报，正式接受数为 0；[本轮结果与复现说明](validation/essay-paired-004/README.md)。
+五篇散文扩充已收到一位评审的完整来源审核：五篇质量均好、此前均不熟悉，三篇维持原条件，两篇修订待复核。当前请看 [两篇修订复核页](validation/essay-paired-004/review-001.html)。原条件下的 DeepSeek Pro、Claude Sonnet 5.5 各五篇稿件均保留；新条件确认后重生成受影响的四篇。内容检查仍需校准，正式接受数为 0；[本轮结果与复现说明](validation/essay-paired-004/README.md)。
 
 两位评审已读完三对新作者散文，在六次来源判断中猜对两次，对七处原句的素材核对有四处选项一致。三组的真人作品都排在同一侧，两位评审看到同一版面。来源判别器尚待校准。协调者可离线打开 `private/essay-paired-003/human-review-001.html` 逐项查阅。[两位评审的结果](validation/essay-paired-003/README.md#两位评审的结果) · [盲评工作台说明](validation/essay-paired-003/index.html)
 
