@@ -163,9 +163,9 @@ def build(root: Path, receipt: dict):
             "proposal_sha256": digest(proposal), "page": str(root / "private/essay-paired-004/review-001.html")}
 
 
-def validate_revision(root: Path, path: Path):
+def validate_revision(root: Path, path: Path, proposal_path: Path = REVISION):
     data = read(path)
-    proposal = read(root / REVISION)
+    proposal = read(root / proposal_path)
     fields(data, {"schema", "proposal_sha256", "kind", "reviewer", "items"}, {"exported_at"})
     if data["schema"] != "essay-expansion-revision-review/1" or data["proposal_sha256"] != digest(proposal) or data["kind"] != "final":
         raise Invalid("Expected final revision review for this exact proposal")

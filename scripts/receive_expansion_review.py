@@ -7,16 +7,21 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from turingbench.expansion_intake import receive, build, validate_revision
+from turingbench import expansion_followup
 from turingbench.io import Invalid
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("action", choices=("receive", "validate-revision"))
+    p.add_argument("action", choices=("receive", "validate-revision", "receive-revision", "validate-next"))
     p.add_argument("input", type=Path)
     a = p.parse_args()
     if a.action == "receive":
         result = build(ROOT, receive(ROOT, a.input))
+    elif a.action == "receive-revision":
+        result = expansion_followup.build(ROOT, expansion_followup.receive(ROOT, a.input))
+    elif a.action == "validate-next":
+        result = {"valid": True, "works": len(validate_revision(ROOT, a.input, expansion_followup.NEXT)["items"])}
     else:
         result = {"valid": True, "works": len(validate_revision(ROOT, a.input)["items"])}
     print(json.dumps(result, ensure_ascii=False, indent=2))
