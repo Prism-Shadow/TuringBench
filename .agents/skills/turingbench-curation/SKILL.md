@@ -39,3 +39,11 @@ python scripts/essay_corpus.py review-import private/curation-reviewer-01.json p
 当任务同时需要用户判断来源与内容，先给实际生成的 `private/essay-paired-003/index.html`。用户锁定盲评后进入素材核对。恢复现有页面用 `python scripts/essay_review_desk.py build`，按 `validate`、`receive` 接收同一评审的部分或完整 JSON。匿名包、答卷和密钥分存，本批唯一评审单位为“版本＋评审代号”。登记素材核对结果时，沿用评审在页面上选定的选项。
 
 报告来源条数、独立作者数、可试生成数、独立审核数及正式接受数，分别列出。给出离线查阅页、CSV、匿名任务导出和未完成核验项。新领域保留相同来源/版本/隔离协议，再增加该模态的正文或轨迹抽取器；不得将本散文程序声称为 PPT 或视频已验证实现。用户已有持续授权时完成必要采集、文件修改与核验，不额外插入审批流程。
+
+## 五篇扩充候选 004
+
+新增小批次参考 `03_curation/collections/essay-paired-004/README.md` 与 `validation/essay-paired-004/README.md`。`run_essay_expansion.py build` 将原文段落依据、实测篇幅和匿名条件写成可核对目录；`review` 生成离线审核网页，`validate-review --review <文件>` 检查真实导出的版本和完整性，不代填人的意见。
+
+必须说明取样是整篇、独立小节还是连续片段。片段承接依赖也属于公平性审核范围。推测、未知与拟人化心理不能在抽取中升级成已证实事实。旧审核意见可以形成开发对照句；助手重写的句子及预期标签必须标为助手开发数据，不冒充新增真人投票或独立考试标签。
+
+中转站要求官方 CLI 时，按其支持的接口运行，不伪造客户端身份。切换传输建立新的冻结运行并保留旧失败。来源隔离的纯文本生成关闭工具、技能、MCP、自动发现上下文和会话复用；明确模型身份由中转站报告及参数差异。`run_essay_cli_pilot.py` 展示此流程，凭据只从用户指定文件读取到本机进程环境。
