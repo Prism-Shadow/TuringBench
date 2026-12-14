@@ -3,11 +3,12 @@ from __future__ import annotations
 
 from pathlib import Path
 from .io import Invalid, fields, local_file, read, unit
+from .direct_expression import CATEGORIES
 
 TAGS = {"formulaic_transition", "redundant_summary", "unsupported_claim", "voice_mismatch",
         "repetitive_structure", "visual_hierarchy", "clutter", "typography", "contrast",
         "narrative_pacing", "continuity", "unnecessary_reply", "missed_context",
-        "turn_timing", "repeated_action", "unproductive_exploration", "recovery", "other"}
+        "turn_timing", "repeated_action", "unproductive_exploration", "recovery", "other"} | set(CATEGORIES)
 
 
 def validate(item: dict, pair: dict, root: Path) -> None:

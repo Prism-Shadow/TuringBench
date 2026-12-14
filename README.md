@@ -4,6 +4,9 @@
 
 已推送至 [work/three-stage-pipeline 工作分支](https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline)，[PR #1](https://github.com/Prism-Shadow/TuringBench/pull/1) 为待合并草稿。首次远端核验与 CI 结果保存在 [交付回执](validation/pipeline-delivery.json)；后续提交与检查状态以 PR 为准。
 
+已加入“直接表述”规则：识别正文中的防御性措辞、自证说明、验证记录和多余来源引用，同时保留必要的事实限定与引用。[查阅规则和 16 条对照](validation/direct-expression-001/index.html)，[配置与使用方法](00_methods/direct-expression-v1.md)。Q/D 为新增候选配置，尚未实测证明准确率提升。
+
+
 ## 直接查阅
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。

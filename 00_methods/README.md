@@ -2,6 +2,7 @@
 
 这一辅助目录保存可复查的方法，实际数据仍按三个阶段组织。所有生成器和裁判版本都应随 Git 提交保存；不要把未核验的聊天经验写成基线结论。
 
+- [direct-expression-v1.md](direct-expression-v1.md)：直接表述的四类诊断、Q/D 候选配置、采集与生成润色规则，以及保留必要限定和引用的开发对照。
 - `domain-discovery.md`：生成阶段一问题定义的提示词。
 - `question-authoring.md`：候选题的编写与迁移要求。
 - `curation.md`：人机审核约定。实际 AI 预审消息由 `src/turingbench/pipeline.py:ai_review` 构造，原始调用回执保存在 validation。
