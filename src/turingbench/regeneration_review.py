@@ -6,6 +6,7 @@ from . import expansion_intake as intake, expansion_followup as followup
 from .essay_discriminator import frozen, immutable, stamp
 from .essay_generator import objective
 from .io import Invalid, digest, fields, read, sha256
+from collections import Counter
 
 COLLECTION = intake.COLLECTION
 PUBLIC = intake.PUBLIC
@@ -213,3 +214,39 @@ def receive(root, path, supersedes=None):
               "supersedes": parent, "explicit_correction": supersedes is not None, "method": bundle["method"], **result})
     return {**result, "original_sha256": raw_sha, "duplicate": False, "source_blind_trials": 0,
             "whole_draft_acceptance_inferred": False}
+
+
+def received_summary(root, original_sha256):
+    """Summarize actual selected-case judgments without disclosing aliases or comments."""
+    folder = root / RECEIPTS / original_sha256
+    receipt = frozen(folder / "receipt.json")
+    if sha256(folder / "original.json") != original_sha256 or receipt["original_sha256"] != original_sha256:
+        raise Invalid("Review receipt and original bytes disagree")
+    bundle, review = read(root / BUNDLE), read(folder / "original.json")
+    validate(bundle, review)
+    if receipt["bundle_sha256"] != digest(bundle):
+        raise Invalid("Receipt belongs to another review bundle")
+    rows = []
+    actions = {"deviation": "repair_semantics", "awkward": "repair_expression", "detail": "keep_detail",
+               "acceptable": "keep_expression", "brief_gap": "review_conditions", "uncertain": "needs_adjudication", "": "unanswered"}
+    for draft in bundle["drafts"]:
+        for issue in draft["issues"]:
+            answer = review["items"][issue["id"]]
+            rows.append({"issue_id": issue["id"], "source_id": draft["source_id"], "family": draft["family"],
+                         "kind": issue["kind"], "conditions_sha256": draft["conditions_sha256"],
+                         "text_sha256": draft["text_sha256"], "submitted_decision": answer["decision"],
+                         "has_note": bool(answer["note"].strip()), "curator_action": actions[answer["decision"]],
+                         "prior_quality_protocol": draft["quality"]["status"],
+                         "prior_quality_verdict": draft["quality"].get("prediction", {}).get("status")})
+    return {"schema": "essay-generated-content-human-report/1", "bundle_sha256": digest(bundle),
+            "private_original_sha256": original_sha256, "reviewers_in_this_submission": 1,
+            "review_scope": "five_targeted_issues_not_random_sample_or_full_draft_acceptance",
+            "kind": review["kind"], "decision_counts": dict(Counter(row["submitted_decision"] for row in rows)),
+            "confirmed_deviations_with_prior_q_pass": sum(r["submitted_decision"] == "deviation"
+                and r["prior_quality_protocol"] == "valid" and r["prior_quality_verdict"] == "pass" for r in rows),
+            "affected_drafts_needing_repair": len({(r["source_id"], r["family"]) for r in rows if r["curator_action"].startswith("repair_")}),
+            "rows": rows, "source_blind_trials": 0, "formal_accepted": 0,
+            "whole_draft_acceptance_inferred": False, "machine_scores_changed": False,
+            "notes": ["两处素材偏离是本次定点核对发现的漏检案例，不能估算整体漏检率。",
+                      "新增时间细节按本次实际人审结论保留，不从时间词本身自动推出关键事实编造。",
+                      "表达生硬与素材偏离分别登记，原始代号和备注只保存在本机。"]}

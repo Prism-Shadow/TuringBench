@@ -8,7 +8,7 @@
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
 
-五篇散文扩充的共同写作条件均已确认：三篇沿用原条件，黑陶篇、王安忆篇已按认可的修订条件各生成两份新稿。当前有五篇任务、十份当前版本 AI 稿件；四份新稿的篇幅与机器初筛均通过，另有五处内容／表达待核点。请看 [当前状态与下一步](validation/essay-paired-004/status.html)，本机集中核对页是 `private/essay-paired-004/content-review-001.html`。正式接受数仍为 0；[本轮结果与复现说明](validation/essay-paired-004/README.md)。
+五篇散文扩充的共同写作条件均已确认，五处稿件审核也已接收：两处素材偏离、一处合理细节、两处表达生硬。已对三份稿件完成四处局部修改；人物关系仍有一处错误，相关改稿暂不采用。请看 [当前状态](validation/essay-paired-004/status.html) 与 [修改结果及复现说明](validation/essay-paired-004/repair-001/README.md)，本机只读对照页是 `private/essay-paired-004/repair-001.html`。独立来源仍为五篇；机器检查通过不代表新稿人工验收，正式接受数仍为 0。
 
 两位评审已读完三对新作者散文，在六次来源判断中猜对两次，对七处原句的素材核对有四处选项一致。三组的真人作品都排在同一侧，两位评审看到同一版面。来源判别器尚待校准。协调者可离线打开 `private/essay-paired-003/human-review-001.html` 逐项查阅。[两位评审的结果](validation/essay-paired-003/README.md#两位评审的结果) · [盲评工作台说明](validation/essay-paired-003/index.html)
 

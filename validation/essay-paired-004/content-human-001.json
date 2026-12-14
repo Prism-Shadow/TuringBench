@@ -1,0 +1,91 @@
+{
+  "schema": "essay-generated-content-human-report/1",
+  "bundle_sha256": "2b2e1a045b7cde47b05c1268542d48e49b88c6db4b986c03c4f807ad8743ebc8",
+  "private_original_sha256": "9e63ebbde9ac0682d3e3c31eaa41836ba10f12d3206aed40b30b27b0db9feda6",
+  "reviewers_in_this_submission": 1,
+  "review_scope": "five_targeted_issues_not_random_sample_or_full_draft_acceptance",
+  "kind": "final",
+  "decision_counts": {
+    "deviation": 2,
+    "detail": 1,
+    "awkward": 2
+  },
+  "confirmed_deviations_with_prior_q_pass": 2,
+  "affected_drafts_needing_repair": 3,
+  "rows": [
+    {
+      "issue_id": "essay-004-city-memory--claude--subject",
+      "source_id": "essay-004-city-memory",
+      "family": "claude",
+      "kind": "material",
+      "conditions_sha256": "c869b5afd0526672b95fb4177ae01843a6b93d40f3ff0326c0ada4652de6992c",
+      "text_sha256": "a64b6da71cf7798a064096d39c9fcc2b2d59fd33ab60f11d3270d4394b56bb62",
+      "submitted_decision": "deviation",
+      "has_note": true,
+      "curator_action": "repair_semantics",
+      "prior_quality_protocol": "valid",
+      "prior_quality_verdict": "pass"
+    },
+    {
+      "issue_id": "essay-004-city-memory--claude--relationship",
+      "source_id": "essay-004-city-memory",
+      "family": "claude",
+      "kind": "material",
+      "conditions_sha256": "c869b5afd0526672b95fb4177ae01843a6b93d40f3ff0326c0ada4652de6992c",
+      "text_sha256": "a64b6da71cf7798a064096d39c9fcc2b2d59fd33ab60f11d3270d4394b56bb62",
+      "submitted_decision": "deviation",
+      "has_note": true,
+      "curator_action": "repair_semantics",
+      "prior_quality_protocol": "valid",
+      "prior_quality_verdict": "pass"
+    },
+    {
+      "issue_id": "essay-004-nanxiong-day--deepseek--prior-1",
+      "source_id": "essay-004-nanxiong-day",
+      "family": "deepseek",
+      "kind": "material",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "text_sha256": "cebf734d2e721126d31c4ffe737b3344b6144cab55dfee8690f2dba95ddb1585",
+      "submitted_decision": "detail",
+      "has_note": false,
+      "curator_action": "keep_detail",
+      "prior_quality_protocol": "valid",
+      "prior_quality_verdict": "pass"
+    },
+    {
+      "issue_id": "essay-004-nanxiong-day--deepseek--prior-2",
+      "source_id": "essay-004-nanxiong-day",
+      "family": "deepseek",
+      "kind": "expression",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "text_sha256": "cebf734d2e721126d31c4ffe737b3344b6144cab55dfee8690f2dba95ddb1585",
+      "submitted_decision": "awkward",
+      "has_note": false,
+      "curator_action": "repair_expression",
+      "prior_quality_protocol": "valid",
+      "prior_quality_verdict": "pass"
+    },
+    {
+      "issue_id": "essay-004-nanxiong-day--claude--prior-3",
+      "source_id": "essay-004-nanxiong-day",
+      "family": "claude",
+      "kind": "expression",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "text_sha256": "db657a85de06a60fe26d4cc1dac4b4802e5118bfd97d6d315289522cc16d0c5a",
+      "submitted_decision": "awkward",
+      "has_note": false,
+      "curator_action": "repair_expression",
+      "prior_quality_protocol": "valid",
+      "prior_quality_verdict": "pass"
+    }
+  ],
+  "source_blind_trials": 0,
+  "formal_accepted": 0,
+  "whole_draft_acceptance_inferred": false,
+  "machine_scores_changed": false,
+  "notes": [
+    "两处素材偏离是本次定点核对发现的漏检案例，不能估算整体漏检率。",
+    "新增时间细节按本次实际人审结论保留，不从时间词本身自动推出关键事实编造。",
+    "表达生硬与素材偏离分别登记，原始代号和备注只保存在本机。"
+  ]
+}
