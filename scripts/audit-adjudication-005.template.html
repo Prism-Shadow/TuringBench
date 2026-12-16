@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>散文审核校准 005 · 三人审核与 Astra 对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#213a33;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1110px;margin:auto;padding:32px 24px 72px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #cad4c9;padding-bottom:15px;margin-bottom:24px;font-size:14px;color:#486258}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(25px,3vw,36px);line-height:1.4}h2{font-size:20px}h3{font-size:16px}
+.muted{color:#546960;font-size:14px}.warning{color:#87461f;background:#f8e9d5;border-radius:6px;padding:4px 10px}
+.stats,.columns,.reviewers{display:grid;gap:14px;grid-template-columns:repeat(4,1fr);margin:20px 0}.columns{grid-template-columns:1.04fr 1fr}.reviewers{grid-template-columns:repeat(3,1fr);margin:8px 0}
+.panel,.record{border:1px solid #d7dfd6;background:white;border-radius:12px}.panel{padding:20px}.panel p:last-child{margin-bottom:0}
+.stat{display:block;font:600 30px/1.4 system-ui;color:#205a47;letter-spacing:-1px;font-variant-numeric:tabular-nums}.bad{color:#974620}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-bottom:10px}th,td{font-weight:400;border-bottom:1px solid #e0e6df;text-align:right;padding:8px 5px;font-variant-numeric:tabular-nums}th{font-weight:600}th:first-child,td:first-child{text-align:left}
+blockquote{margin:8px 0 13px;border-left:3px solid #92b09b;background:#f3f7f3;padding:10px 12px}blockquote b{color:#42604e;font:600 13px monospace;margin-right:8px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}button{border-radius:22px;background:#fff;border:1px solid #9daea4;padding:7px 14px;font:inherit;font-size:14px;color:#29523f;cursor:pointer}button[aria-pressed=true]{background:#19543f;color:#fff;border-color:#19543f}
+summary{cursor:pointer;color:#17543d;font-weight:600;overflow-wrap:anywhere}button:focus-visible,summary:focus-visible{outline:3px solid #a55c29;outline-offset:2px}
+.record{margin:10px 0}.record>summary{padding:15px 18px}.line{display:inline-flex;align-items:center;justify-content:space-between;flex-wrap:wrap;width:calc(100% - 28px);gap:6px}.indicator{font-size:14px;background:#eef4ef;border-radius:5px;padding:3px 8px}.indicator.bad{background:#fff1e3}
+.body{padding:15px 20px;border-top:1px solid #dfe5de;overflow-wrap:anywhere}.body details{padding:10px 0}.reviewers>div{padding:13px;background:#f4f6f2;border-radius:8px;min-width:0}.reviewers p{white-space:pre-line;font-size:14px}
+.info{background:#fff7eb;padding:10px 14px;border-left:3px solid #b98446;margin-bottom:14px}.para{margin:24px 0 6px}.bar{display:flex;border-radius:4px;overflow:hidden;height:10px;margin:12px 0}.bar span{display:block;background:#417d64}.bar span+span{background:#c4824b}footer{margin-top:28px;border-top:1px solid #cad4c9;padding-top:16px}
+@media(max-width:760px){main{padding:18px 13px 42px}.columns,.reviewers{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.panel,.body,.record>summary{padding:13px}.stat{font-size:26px}header{gap:6px;font-size:13px;flex-wrap:wrap}.line{vertical-align:top}.stats .panel{font-size:14px}th,td{padding:8px 3px;font-size:14px}}
+</style></head>
+<body><main>
+<header><span>TuringBench　/　散文内容审核　005</span><span class="warning">开发试点 · 自动放行未启用</span></header>
+<h1>15 篇已完成人工审核，当前模型仍需人工把关</h1>
+<p>两位评审分别读完 15 篇，第三位只看有分歧或不确定的 9 篇。按预先确定的规则，前两位对各项判断和程度都一致时保留原结论，其余稿件采用第三人的明确裁决。</p>
+<div id="stats" class="stats"></div>
+<div class="columns">
+<section class="panel"><h2>人工结果与模型对照</h2>
+<table><thead><tr><th>最终人工标签</th><th>Astra 通过</th><th>Astra 报错</th><th>合计</th></tr></thead><tbody id="matrix"></tbody></table>
+<p id="match"></p><p class="muted">模型只接受匿名共同写作条件与正文。表中统计每篇的整体结论，双方都指出问题时，具体理由仍可能不同。</p></section>
+<section class="panel"><h2>裁决规则影响了哪些判断</h2>
+<p id="decision"></p><p id="alternate"></p>
+<p class="muted">多数意见仅用于比较。按“至少两人判断相同”统计是否存在问题，不确定的意见不投票，不推断问题程度。正式标签仍采用预先确定的裁决规则。</p></section>
+</div>
+<div class="panel"><h2>为什么还不能替代人工</h2><p id="limits"></p><p id="risks"></p>
+<p>正文中可直接定位的格式残留和旧版逐句审核意见已单独标出。建议先对齐这些具体证据，再决定哪些轻微问题只需提示。此前的逐句意见不增加本次评审人数。</p></div>
+<h2 class="para">逐篇查阅</h2><p class="muted">A、B、C 后面的数字是各自审核表的原篇号。C 为第三位评审。展开后可对照匿名正文、三人的原始意见与模型引用的原句。</p>
+<nav id="filters" aria-label="筛选稿件"></nav><p id="count" role="status" class="muted"></p><div id="records"></div>
+<footer class="muted">本机协调者报告，含正文和评审备注。冻结运行只进行离线复算。评审独立性依据本人声明。15 篇来自 5 个作者组，同一原作的多个版本存在关联，本页不推断其他作者的误报率。</footer>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+'use strict';
+const {summary:s,rows}=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+function add(to,tag,text='',cls=''){let x=document.createElement(tag);x.className=cls;x.textContent=text;to.append(x);return x}
+function pct(v){return (100*v).toFixed(1)+'%'}
+const m=s.frozen_rule_matrix, alt=s.post_hoc_majority_sensitivity.matrix,n=m.total,
+      pass=m.normal_pass+m.problem_pass,normal=m.normal_pass+m.normal_flagged;
+const levels={none:'无问题',minor:'轻微',major:'严重',critical:'关键',uncertain:'不确定'};
+const topics={coverage:'素材覆盖',factuality:'事实与认知边界',expression:'表达与写作要求'};
+const origin={reference:'原作',deepseek:'DeepSeek 稿',claude:'Claude 稿'};
+const tags={pass:'通过',defect:'有问题',uncertain:'不确定',partial:'部分覆盖',contradicted:'矛盾',missing:'缺失',fail:'未通过'};
+const types={structure:'表达与结构',number:'数量',actor:'人物关系或主语',unsupported:'依据不足',omission:'遗漏',certainty:'确定性',causality:'因果',brief_gap:'素材缺口',negation:'否定',scope:'范围'};
+const checks={era:'时代',pov:'视角',coherence:'连贯性'};
+function stat(title,value,detail,bad=false){
+ let p=add($('stats'),'div','','panel');add(p,'div',title);add(p,'b',value,bad?'stat bad':'stat');add(p,'span',detail,'muted')
+}
+stat('完成篇数',n+' / '+n,s.initial_pair_agreements+' 篇一致，'+s.adjudicated+' 篇裁决');
+stat('正常稿误报',pct(m.normal_false_alarm_rate),m.normal_flagged+' / '+normal+' 篇，目标 ≤ 5%',true);
+stat('建议自动通过',pct(pass/n),pass+' / '+n+' 篇，目标 ≥ 70%',true);
+stat('严重问题漏放率','无法估计','人工未确认严重问题样本');
+for(const r of [['正常',m.normal_pass,m.normal_flagged,normal],['轻微问题',m.problem_pass,m.problem_flagged,n-normal],['共计',pass,n-pass,n]]){
+ const tr=add($('matrix'),'tr');for(const cell of r)add(tr,'td',String(cell))
+}
+$('match').textContent='模型与本批最终人工标签有 '+m.same_overall_decision+' / '+n+' 篇一致。唯一一篇轻微问题稿被模型标出。';
+$('decision').textContent='第三位将所见 '+s.adjudicated+' 篇全部判为符合。其中 '+s.same_direction_pair_overruled+' 篇前两人都指出了问题，但对类型或程度意见不同。';
+$('alternate').textContent='按多数意见试算，正常稿误报为 '+alt.normal_flagged+'/'+(alt.normal_pass+alt.normal_flagged)+'，另有 '+alt.problem_pass+' 篇有问题的稿件被模型判为通过。两种口径下均未达标。';
+const sev=s.model_flag_severity_on_adjudicated_normal;
+$('limits').textContent='按本批人工标签统计的 '+m.normal_flagged+' 篇误报中，模型列出的问题有 '+sev.minor_only+' 篇只有轻微项，'+sev.includes_major_or_critical+' 篇含严重项，另有 '+sev.other_or_uncertain+' 篇同时有轻微项和不确定项。';
+$('risks').textContent='模型建议通过的 '+pass+' 篇来自 '+s.model_pass_source_groups+' 个作者组。人工裁决未标出严重问题，样本量和独立性不足以证明严重错误风险低于 1%。本轮也没有测量人工耗时。';
+const two=r=>r.both_flagged_c_pass, flagged=r=>r.label==='pass'&&r.model.status==='defect';
+const evidence=r=>r.trailing_parameter_tag||r.prior.some(x=>x.decision!=='detail'&&r.label==='pass');
+const groups=[['全部',()=>true],['第三人裁决',r=>r.method==='third_human_adjudication'],['两人报错，第三人通过',two],['按人工标签计误报',flagged],['需核对的证据',evidence],['模型通过',r=>r.model.status==='pass']];
+function quotes(el,items){for(const item of items){const q=add(el,'blockquote');add(q,'b',item.id);q.append(document.createTextNode(item.text))}}
+function details(el,label){const d=add(el,'details');add(d,'summary',label);return d}
+function build(r){
+ const d=add($('records'),'details','','record'),head=add(d,'summary'),line=add(head,'span','','line');
+ const refs=['reviewer-a','reviewer-b','adjudicator'].map((s,i)=>r.votes[s]?'ABC'[i]+r.votes[s].position:'').filter(Boolean);
+ add(line,'span',String(r.number).padStart(2,'0')+'　'+origin[r.origin]+'　'+refs.join(' · '));
+ add(line,'span','人工 '+levels[r.severity]+'　/　Astra '+tags[r.model.status],r.label!==r.model.status?'indicator bad':'indicator');
+ const body=add(d,'div','','body');
+ if(two(r))add(body,'p','A 和 B 都指出了问题。按本轮规程采纳了 C 的通过判断。','info');
+ if(r.trailing_parameter_tag)add(body,'p','原稿末尾确实有 </parameter>。这是可直接定位的格式残留，本次人工标签仍按裁决记为通过。','info');
+ add(body,'h3',r.method==='third_human_adjudication'?'结论来自第三人裁决':'结论来自 A、B 一致意见');
+ const people=add(body,'div','','reviewers');
+ for(const [i,k] of ['reviewer-a','reviewer-b','adjudicator'].entries()){
+  const v=r.votes[k],part=add(people,'div');add(part,'h3','ABC'[i]+(v?' 第 '+v.position+' 篇 · '+levels[v.severity]:' · 未分配'));
+  if(!v){add(part,'p','前两位已达成一致。');continue}
+  if(!v.findings.length)add(part,'p','三项均符合。');
+  for(const f of v.findings){add(part,'b',topics[f.axis]);add(part,'p',f.note);add(part,'small',[...f.source_ids,...f.target_ids].join(' · '),'muted')}
+ }
+ if(r.prior.length){
+  const prev=add(body,'section','','info');add(prev,'h3','同一稿件的历史逐句审核');
+  for(const p of r.prior)add(prev,'p',({detail:'合理细节',awkward:'表达生硬',deviation:'素材偏离'})[p.decision]+'　'+p.quote);
+  add(prev,'p','已核对稿件和共同写作条件的摘要。逐句结论只作旁证，未合并为额外整篇投票。','muted')
+ }
+ add(body,'h3','Astra · '+tags[r.model.status]);
+ const issues=r.model.issues.filter(x=>x.severity!=='none');
+ if(issues.length===0)add(body,'p','模型未标出内容缺陷。');
+ for(const i of issues){
+  add(body,'p',levels[i.severity]+' · '+(types[i.kind]||i.kind)+'　'+i.reason);
+  quotes(body,i.target_quotes)
+ }
+ const overview=details(body,'查看模型逐项判断');
+ for(const item of r.model.materials)add(overview,'p',item.id+'　'+(tags[item.status]||'覆盖')+'　'+item.reason);
+ for(const [k,v] of Object.entries(r.model.dimensions))add(overview,'p',checks[k]+'　'+tags[v.status]+'　'+v.reason);
+ const context=details(body,'展开共同写作条件与正文');
+ for(const k of ['instruction','narrative_period','recalled_period','point_of_view','material_scope'])if(r.conditions[k])add(context,'p',r.conditions[k]);
+ add(context,'h3','素材');r.conditions.materials.forEach((t,n)=>add(context,'p','M'+(n+1)+'　'+t));
+ add(context,'h3','原句');for(const item of r.sentences)add(context,'p',item.id+'　'+item.text);
+ return d;
+}
+const cards=rows.map(build);
+for(const [idx,[name,test]] of groups.entries()){
+ const btn=add($('filters'),'button',name+' '+rows.filter(test).length);
+ btn.onclick=()=>{
+  for(const el of $('filters').children)el.setAttribute('aria-pressed',String(el===btn));
+  cards.forEach((card,i)=>{card.hidden=!test(rows[i])});
+  $('count').textContent='显示 '+rows.filter(test).length+' / '+n+' 篇';
+ };
+ btn.setAttribute('aria-pressed','false');if(idx===0)btn.click();
+}
+</script></body></html>
