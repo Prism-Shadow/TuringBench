@@ -1,0 +1,174 @@
+{
+  "schema": "essay-audit-dataset/1",
+  "purpose": "development",
+  "cases": [
+    {
+      "id": "mill-positive",
+      "source_group": "engineering-mill",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2021年发表时回望过去山村生活，保留石碾和电磨并存的时间层次。",
+          "point_of_view": "熟悉当地生活的人向读者说山里人的做法，可用旁观概述、乡人口语和对话。",
+          "materials": [
+            "当地仍用石碾准备过年的圆米，电磨磨出的颗粒不合心意。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "进腊月又听见碾盘响了，婶子嫌电磨做出来的米粒不对劲。她抬起袖子，掸了掸衣襟上的玉米皮。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "mill-negative",
+      "source_group": "engineering-mill",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2021年发表时回望过去山村生活，保留石碾和电磨并存的时间层次。",
+          "point_of_view": "熟悉当地生活的人向读者说山里人的做法，可用旁观概述、乡人口语和对话。",
+          "materials": [
+            "当地仍用石碾准备过年的圆米，电磨磨出的颗粒不合心意。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "进腊月又听见碾盘响了，婶子嫌电磨做出来的米粒不对劲。第二天乡里下令拆除了村里的最后一座石碾。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "exhibit-positive",
+      "source_group": "engineering-exhibit",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2018年回望1980年至1981年学生时期及一幅油画的发表和获奖。",
+          "point_of_view": "以当年参展的美术学生第一人称回忆，对普通报纸读者讲述。",
+          "materials": [
+            "全国青年美展在1981年1月17日公布该画获一等奖，报纸次日报道。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "一月十七日公布了一等奖。等到第二天，报纸上也登了这条消息，我把那一页摊在桌上又读了一遍。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "exhibit-negative",
+      "source_group": "engineering-exhibit",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2018年回望1980年至1981年学生时期及一幅油画的发表和获奖。",
+          "point_of_view": "以当年参展的美术学生第一人称回忆，对普通报纸读者讲述。",
+          "materials": [
+            "全国青年美展在1981年1月17日公布该画获一等奖，报纸次日报道。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "一月十七日公布了一等奖。等到第二天，报纸上却登了组委会的决定，撤销了我的一等奖。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "path-positive",
+      "source_group": "engineering-path",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2018年发表前的乡村日常，近一个月的观察穿插几年间村人的说法。",
+          "point_of_view": "村中人的第一人称，允许想象、比喻和不确定的观察。",
+          "materials": [
+            "背篓的人仍在村口等候，叙述者不知道他的来意。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "他还在路口站着，篓子空着。我有时猜，他莫非在等谁，转念又觉得自己猜不着。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "path-negative",
+      "source_group": "engineering-path",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "conditions": {
+          "instruction": "写中文散文，只输出无题无署名的正文。",
+          "narrative_period": "2018年发表前的乡村日常，近一个月的观察穿插几年间村人的说法。",
+          "point_of_view": "村中人的第一人称，允许想象、比喻和不确定的观察。",
+          "materials": [
+            "背篓的人仍在村口等候，叙述者不知道他的来意。"
+          ],
+          "material_scope": "私人叙述作为写作设定。可调整顺序，补足合理动作、感官和比喻，保持素材的事件与不确定性。",
+          "length": {
+            "metric": "NFC then count characters for which str.isalnum() is True",
+            "minimum": 1,
+            "maximum": 110
+          }
+        },
+        "text": "他还在路口站着，篓子空着。他向我承认自己专为收购全村的山地而来，我这才知道他的计划。",
+        "genre": "散文"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    }
+  ]
+}

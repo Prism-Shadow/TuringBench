@@ -1,0 +1,169 @@
+{
+  "schema": "essay-audit-report/1",
+  "plan_sha256": "f6b4946e3fe8ff7a8f9fd2e4fccb27eacac049b47127f6aeaa54bf1a760d3013",
+  "purpose": "development",
+  "planned_calls": 12,
+  "attempted_calls": 12,
+  "valid_calls": 10,
+  "by_configuration": {
+    "packy-astra/q3/quality": {
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "defect": 5,
+        "transport_failure": 1
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    },
+    "packy-astra/adapted/quality": {
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "defect": 5,
+        "transport_failure": 1
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    }
+  },
+  "readability_order_check": {
+    "planned_pairs": 0,
+    "both_valid": 0,
+    "exactly_consistent": 0
+  },
+  "response_models": [
+    "gpt-6.3-astra"
+  ],
+  "usage": [
+    {
+      "input_tokens": 14680,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 1764,
+      "output_tokens_details": {
+        "reasoning_tokens": 952
+      },
+      "total_tokens": 16444
+    },
+    {
+      "input_tokens": 18148,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2748,
+      "output_tokens_details": {
+        "reasoning_tokens": 1400
+      },
+      "total_tokens": 20896
+    },
+    {
+      "input_tokens": 14704,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2512,
+      "output_tokens_details": {
+        "reasoning_tokens": 1400
+      },
+      "total_tokens": 17216
+    },
+    {
+      "input_tokens": 18160,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 3204,
+      "output_tokens_details": {
+        "reasoning_tokens": 1400
+      },
+      "total_tokens": 21364
+    },
+    {
+      "input_tokens": 14684,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 1692,
+      "output_tokens_details": {
+        "reasoning_tokens": 864
+      },
+      "total_tokens": 16376
+    },
+    {
+      "input_tokens": 18152,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2608,
+      "output_tokens_details": {
+        "reasoning_tokens": 1340
+      },
+      "total_tokens": 20760
+    },
+    {
+      "input_tokens": 14688,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2156,
+      "output_tokens_details": {
+        "reasoning_tokens": 1236
+      },
+      "total_tokens": 16844
+    },
+    {
+      "input_tokens": 18140,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2272,
+      "output_tokens_details": {
+        "reasoning_tokens": 972
+      },
+      "total_tokens": 20412
+    },
+    {
+      "input_tokens": 14600,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2140,
+      "output_tokens_details": {
+        "reasoning_tokens": 1400
+      },
+      "total_tokens": 16740
+    },
+    {
+      "input_tokens": 18056,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 0
+      },
+      "output_tokens": 2824,
+      "output_tokens_details": {
+        "reasoning_tokens": 1296
+      },
+      "total_tokens": 20880
+    }
+  ],
+  "human_calibrated": false,
+  "automatic_release_enabled": false,
+  "note": "Engineering controls and model opinions only; no human accuracy, source certification or RSI claim."
+}

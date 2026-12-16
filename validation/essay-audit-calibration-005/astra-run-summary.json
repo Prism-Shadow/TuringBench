@@ -1,0 +1,105 @@
+{
+  "schema": "essay-audit-calibration-model-run/1",
+  "date": "2026-12-14",
+  "access_restored": {
+    "checked_at": "2026-12-14T00:57:09.489729+00:00",
+    "operation": "GET /v1/models",
+    "inference_calls": 0,
+    "http_status": 200,
+    "target_listed": true,
+    "catalog_count": 9
+  },
+  "controls": {
+    "plan_sha256": "dc74735a7040fbe055c112d774bba13097fc0aaaabd51440364816b4ac9cb1ca",
+    "planned": 40,
+    "attempted": 40,
+    "valid": 40,
+    "engineering_expected": 40,
+    "engineering_matched": 40,
+    "label_origin": "assistant_authored_development_controls"
+  },
+  "real_pilot": {
+    "plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+    "planned": 15,
+    "attempted": 15,
+    "valid": 15,
+    "source_groups": 5,
+    "independent_human_labels": 0,
+    "per_case_model_verdicts": "kept_in_private_coordinator_artifacts_pending_independent_review"
+  },
+  "total_inference_calls": 55,
+  "response_models_self_reported": [
+    "gpt-6.3-astra"
+  ],
+  "provider_reported_usage_totals": {
+    "input_tokens": 1097967,
+    "output_tokens": 152690,
+    "total_tokens": 1250657
+  },
+  "usage_accounting_observations": [
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00001",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 5092
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00002",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 5764
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00003",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 5256
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00009",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 5556
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00010",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 7112
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00011",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 6284
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00012",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 5220
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00013",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 8372
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00014",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 7476
+    },
+    {
+      "run": "essay-audit-calibration-005-pilot-astra",
+      "job_id": "job-00015",
+      "requested_max_output_tokens": 4096,
+      "provider_reported_output_tokens": 7568
+    }
+  ],
+  "usage_note": "Relay-reported counts are not independently metered. Some output counts exceed the requested per-call cap; cause and actual monetary cost are not established. Do not reinterpret these as normalized compute or billing proof.",
+  "review_pages_unchanged": true,
+  "automatic_release_enabled": false,
+  "human_replacement_validated": false
+}

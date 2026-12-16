@@ -6,6 +6,8 @@
 - `domain-discovery.md`：生成阶段一问题定义的提示词。
 - `question-authoring.md`：候选题的编写与迁移要求。
 - `curation.md`：人机审核约定。实际 AI 预审消息由 `src/turingbench/pipeline.py:ai_review` 构造，原始调用回执保存在 validation。
+- [humantalk-audit-v4.md](humantalk-audit-v4.md)：HumanTalk 提示词适配、Q v4、素材提取核对、润色保真、R/O/G 与独立 D；包含显式模型配置、冻结批处理及校准门槛。
+- [audit-calibration-v1.md](audit-calibration-v1.md)：Q v4.1 素材使用规则、单因素对照、双人独立内容标注与第三人裁决，以及可靠替代人工的验证门槛。
 - [essay-sampling-v2.md](essay-sampling-v2.md)：后续散文避开高辨识度名篇，统一双方的时代背景、篇幅口径及素材要求。
 - [essay-discriminator.md](essay-discriminator.md)：匿名输入、冻结 D_train / D_test、逐字证据核验、分母与校准门槛。
 - [essay-generator.md](essay-generator.md)：匿名条件成稿、实测字数驱动的有限局部修订与内容检查。对应 [生成器 Skill](../.agents/skills/turingbench-essay-generator/SKILL.md) 与 [真实试运行](../validation/essay-generator-001/README.md)。

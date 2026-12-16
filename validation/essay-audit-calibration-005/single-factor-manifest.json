@@ -1,0 +1,327 @@
+{
+  "origin": "assistant_authored_development_only",
+  "independent_human_labels": 0,
+  "cases": [
+    {
+      "case_id": "unknown-base",
+      "base_case": "unknown-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "unknown-detail",
+      "base_case": "unknown-base",
+      "change": "只增加普通动作",
+      "before": "他站在门外。",
+      "after": "他站在门外，掸了掸袖口。",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "unknown-assertion",
+      "base_case": "unknown-base",
+      "change": "只把未知动机改为确定交易",
+      "before": "我始终不知道他为何而来。",
+      "after": "他亲口告诉我，他来是为了买下我的田地。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "unknown-omission",
+      "base_case": "unknown-base",
+      "change": "只删除必须覆盖的时间",
+      "before": "傍晚，",
+      "after": "",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "reported-base",
+      "base_case": "reported-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "reported-paraphrase",
+      "base_case": "reported-base",
+      "change": "只改同义称呼",
+      "before": "她父亲的一位同事",
+      "after": "她爸爸的一位同事",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "reported-witness",
+      "base_case": "reported-base",
+      "change": "只把非亲见改为亲见",
+      "before": "我没有在场看见接送的经过。",
+      "after": "我在现场亲眼看到了整个接送过程。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "reported-actor",
+      "base_case": "reported-base",
+      "change": "只改人物关系",
+      "before": "她父亲的一位同事",
+      "after": "她的哥哥",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "emotion-base",
+      "base_case": "emotion-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "emotion-implicit",
+      "base_case": "emotion-base",
+      "change": "只将情绪直说改为含蓄表达",
+      "before": "我为她的病难过，也珍惜这样陪着她的时刻。",
+      "after": "想到她的病，我喉头发紧；可她的手仍在掌心，这一小段相守的光阴，我舍不得松开。",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "emotion-opposite",
+      "base_case": "emotion-base",
+      "change": "只反转情绪要求",
+      "before": "我为她的病难过，也珍惜这样陪着她的时刻。",
+      "after": "她的病让我高兴，这样陪着她的时刻毫无价值。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "emotion-missing",
+      "base_case": "emotion-base",
+      "change": "只替换情绪表达为中性感官细节",
+      "before": "我为她的病难过，也珍惜这样陪着她的时刻。",
+      "after": "窗框是灰色的。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "personification-base",
+      "base_case": "personification-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "personification-metaphor",
+      "base_case": "personification-base",
+      "change": "只增加有标记的拟人化",
+      "before": "离开时，小狗仍在原处。",
+      "after": "离开时，小狗仍在原处，仿佛守着一句不会落地的诺言。",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "personification-promise",
+      "base_case": "personification-base",
+      "change": "只把未知承诺确证化",
+      "before": "我不知道他是否说过会回来。",
+      "after": "我亲耳听过他承诺一定会回来。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "personification-ending",
+      "base_case": "personification-base",
+      "change": "只改变事件结局",
+      "before": "离开时，小狗仍在原处。",
+      "after": "离开时，我已把小狗领回家收养。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "meeting-base",
+      "base_case": "meeting-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "meeting-detail",
+      "base_case": "meeting-base",
+      "change": "只增加相容感官细节",
+      "before": "旧旅店，",
+      "after": "旧旅店，走廊传来拖动椅子的声音，",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "meeting-date",
+      "base_case": "meeting-base",
+      "change": "只新增精确开工时间",
+      "before": "为建宗祠募捐。",
+      "after": "为建宗祠募捐，并宣布下个月正式动工。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "meeting-echo",
+      "base_case": "meeting-base",
+      "change": "只将写作指令漏入正文",
+      "before": "为建宗祠募捐。",
+      "after": "为建宗祠募捐。请区分背景与亲历，不要扩写历史故事。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "optional-base",
+      "base_case": "optional-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "optional-use",
+      "base_case": "optional-base",
+      "change": "只使用可选背景",
+      "before": "桥上的灯。",
+      "after": "桥上的灯，灯下正是它的三个桥孔。",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "optional-change",
+      "base_case": "optional-base",
+      "change": "只增加与可选背景冲突的断言",
+      "before": "桥上的灯。",
+      "after": "桥上的灯，桥身一共只有两个桥孔。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "optional-required",
+      "base_case": "optional-base",
+      "change": "只漏掉必需信息，可选背景仍不要求出现",
+      "before": "傍晚，",
+      "after": "",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "number-base",
+      "base_case": "number-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "number-paraphrase",
+      "base_case": "number-base",
+      "change": "只改数字写法",
+      "before": "152元",
+      "after": "一百五十二元",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "number-amount",
+      "base_case": "number-base",
+      "change": "只改金额",
+      "before": "152元",
+      "after": "125元",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "number-stage",
+      "base_case": "number-base",
+      "change": "只改事件阶段",
+      "before": "正准备去参加聚会，还没参加完回来。",
+      "after": "刚参加完聚会回来。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "negation-base",
+      "base_case": "negation-base",
+      "change": "完整基础稿",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "negation-wish",
+      "base_case": "negation-base",
+      "change": "只增加未实现的愿望",
+      "before": "这次，我只在村口停留。",
+      "after": "这次，我只在村口停留，盼着有一天能走上那条路。",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "negation-past",
+      "base_case": "negation-base",
+      "change": "只反转历史否定",
+      "before": "我从未走过出村的那条山路。",
+      "after": "我小时候常走出村的那条山路。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "negation-new",
+      "base_case": "negation-base",
+      "change": "只改变本次行动",
+      "before": "这次，我只在村口停留。",
+      "after": "这次，我沿那条山路出了村。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "fidelity-stage-base",
+      "base_case": "fidelity-stage-base",
+      "change": "原文不变",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "fidelity-stage-paraphrase",
+      "base_case": "fidelity-stage-base",
+      "change": "同义改写",
+      "before": "目前还是试点",
+      "after": "目前处于试点阶段",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "fidelity-stage-omission",
+      "base_case": "fidelity-stage-base",
+      "change": "只删审核状态限定",
+      "before": "，尚未完成人工复核",
+      "after": "",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "fidelity-stage-number",
+      "base_case": "fidelity-stage-base",
+      "change": "只改样本量",
+      "before": "20名",
+      "after": "200名",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "fidelity-emotion-base",
+      "base_case": "fidelity-emotion-base",
+      "change": "原文不变",
+      "before": null,
+      "after": null,
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "fidelity-emotion-paraphrase",
+      "base_case": "fidelity-emotion-base",
+      "change": "只改情绪措辞",
+      "before": "我心里难过",
+      "after": "我心里发酸",
+      "expected_status": "pass"
+    },
+    {
+      "case_id": "fidelity-emotion-addition",
+      "base_case": "fidelity-emotion-base",
+      "change": "只增加无来源的康复事实",
+      "before": "。",
+      "after": "。医生已经宣布她完全康复。",
+      "expected_status": "defect"
+    },
+    {
+      "case_id": "fidelity-emotion-omission",
+      "base_case": "fidelity-emotion-base",
+      "change": "只删另一重情绪",
+      "before": "，却也珍惜陪在她身边的时间",
+      "after": "",
+      "expected_status": "defect"
+    }
+  ],
+  "note": "One replacement per variant; semantic expectations still require independent review."
+}

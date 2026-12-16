@@ -1,0 +1,71 @@
+{
+  "schema": "essay-audit-model-first-pilot/1",
+  "source": "retrospective_on_existing_development_cases",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "model_plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+  "previous_report_sha256": "465fb42fa211fe6c35fb51912c9f5e5549645c4ba2ead52908a11d0c4308945a",
+  "notice_sha256": "a17fbc308eef7f03c3a0d2b1aaaca8c45519a8f580e5c29a4bbdcf47dbf7db7a",
+  "disputed_receipt_sha256": "2d581e376a0eda9994d94138858524f997f47fb84bb633da9321fe0f8ce0ec38",
+  "disputed_answers_set_aside": 9,
+  "reason": "Review reported in error; scope not specified. No inferred replacements.",
+  "historical_results_preserved": true,
+  "new_model_calls": 0,
+  "human_replacement_validated": false,
+  "human_labels": {
+    "eligible_reviewers": 2,
+    "source_groups": 5,
+    "strict_labels": 6,
+    "strict_unresolved": 9,
+    "serious_defects_confirmed": 0,
+    "serious_escape_rate": null,
+    "unresolved_overall": 7
+  },
+  "strict_comparison": {
+    "normal_pass": 2,
+    "normal_flagged": 3,
+    "problem_pass": 0,
+    "problem_flagged": 1,
+    "same_overall_decision": 3,
+    "total": 6,
+    "normal_false_alarm_rate": 0.6
+  },
+  "overall_agreement_diagnostic_only": {
+    "normal_pass": 2,
+    "normal_flagged": 3,
+    "problem_pass": 1,
+    "problem_flagged": 2,
+    "same_overall_decision": 4,
+    "total": 8,
+    "normal_false_alarm_rate": 0.6
+  },
+  "original_model_pass_candidates": 5,
+  "triage": {
+    "policy": "essay-q-priority-pilot/1",
+    "sample_seed": "turingbench-q-triage-001",
+    "sample_denominator": 5,
+    "stage": "retrospective_simulation",
+    "automatic_release_enabled": false,
+    "total": 15,
+    "category_counts": {
+      "pass_candidate": 5,
+      "advice": 5,
+      "priority": 5
+    },
+    "sampled": 2,
+    "review": 7,
+    "plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+    "code_sha256": "78d584713fdf7549db7c1776d60fb17833c277b8a649e88753305ab6e1905e5a",
+    "priority_with_both_raising_issues": 2,
+    "review_queue_with_both_raising_issues": 3,
+    "both_raising_issues_total": 3,
+    "possible_one_per_pool_draws": 25,
+    "draws_covering_all_joint_concerns": 5,
+    "not_selected": 8,
+    "actual_human_time_saving": null
+  },
+  "caveats": [
+    "Selection rule designed after reviewing this pilot. No prospective test.",
+    "A/B agreement on existence does not establish shared evidence or severity.",
+    "No release, production accuracy or labor saving inferred from the queue."
+  ]
+}

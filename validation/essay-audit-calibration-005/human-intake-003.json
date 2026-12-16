@@ -1,0 +1,127 @@
+{
+  "schema": "essay-audit-adjudicated-pilot/1",
+  "stage": "development_pilot",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "model_plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+  "pair_report_sha256": "4359ba6b1e096e52a1529f5cd142b5d4ccb6b4f0cf524477fbf33bed604da068",
+  "third_original_sha256": "2d581e376a0eda9994d94138858524f997f47fb84bb633da9321fe0f8ce0ec38",
+  "third_packet_sha256": "ccc5b8cfe0eef4ddfe3fee67ca356a61e2d9c0e70b609d2fe628f5780f4c4c90",
+  "third_declarations": {
+    "independent": true,
+    "unassisted": true,
+    "seen_model_verdicts": false
+  },
+  "reviewers": 3,
+  "independence": "self_attested_not_identity_verified",
+  "current_article_reviews": 39,
+  "article_count": 15,
+  "source_groups": 5,
+  "initial_pair_agreements": 6,
+  "adjudicated": 9,
+  "third_decisions": {
+    "pass": 9
+  },
+  "unresolved": 0,
+  "final_severity": {
+    "none": 14,
+    "minor": 1
+  },
+  "frozen_rule_matrix": {
+    "normal_pass": 5,
+    "normal_flagged": 9,
+    "problem_pass": 0,
+    "problem_flagged": 1,
+    "same_overall_decision": 6,
+    "total": 15,
+    "normal_false_alarm_rate": 0.6428571428571429
+  },
+  "model_flag_severity_on_adjudicated_normal": {
+    "minor_only": 6,
+    "includes_major_or_critical": 2,
+    "other_or_uncertain": 1
+  },
+  "same_direction_pair_overruled": 2,
+  "post_hoc_majority_sensitivity": {
+    "applied_to_official_labels": false,
+    "rule": "Two matching overall votes; uncertain abstains. No severity inferred.",
+    "changed_labels": 2,
+    "matrix": {
+      "normal_pass": 4,
+      "normal_flagged": 8,
+      "problem_pass": 1,
+      "problem_flagged": 2,
+      "same_overall_decision": 6,
+      "total": 15,
+      "normal_false_alarm_rate": 0.6666666666666666
+    }
+  },
+  "normal_by_frozen_rule_with_visible_trailing_tag": 1,
+  "normal_by_frozen_rule_with_prior_targeted_deviation": 1,
+  "model_pass_source_groups": 3,
+  "metrics": {
+    "serious_errors_among_auto_candidates": {
+      "errors": 0,
+      "total": 5,
+      "labelled": 5,
+      "rate": 0.0,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "serious_defect_escape": {
+      "errors": 0,
+      "total": 0,
+      "labelled": 0,
+      "rate": null,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "normal_false_alarm": {
+      "errors": 9,
+      "total": 14,
+      "labelled": 14,
+      "rate": 0.6428571428571429,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "automation_coverage": 0.3333333333333333,
+    "failed_or_missing_cases": 0,
+    "human_time_saving": null
+  },
+  "gate_checks": {
+    "approved_serious_error_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "serious_defect_escape_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "normal_false_alarm_point_rate": {
+      "value": 0.6428571428571429,
+      "limit": 0.05,
+      "status": "not_met"
+    },
+    "automation_coverage": {
+      "value": 0.3333333333333333,
+      "minimum": 0.7,
+      "status": "not_met"
+    },
+    "human_time_saving": {
+      "value": null,
+      "minimum": 0.5,
+      "status": "pending"
+    },
+    "held_out_test": {
+      "status": "pending",
+      "reason": "This package is explicitly development data"
+    },
+    "complete_independent_labels": {
+      "status": "met_in_pilot_only"
+    }
+  },
+  "new_model_calls": 0,
+  "automatic_release_enabled": false,
+  "human_replacement_validated": false
+}

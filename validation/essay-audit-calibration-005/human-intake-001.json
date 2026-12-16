@@ -1,0 +1,69 @@
+{
+  "schema": "essay-audit-calibration-intake-snapshot/1",
+  "stage": "initial_files_pending_confirmation",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "model_plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+  "distinct_reviewer_codes": 2,
+  "files": [
+    {
+      "slot": "reviewer-a",
+      "original_sha256": "d1c296b9b4fea6d74dee378cfe4176c097f6cd80cf858bf235022ee9b1f74bd8",
+      "submitted_status": "final",
+      "packet_verified": true,
+      "answers_present": 15,
+      "answer_checks_passed": 15,
+      "items_requiring_correction": [],
+      "declarations_as_received": {
+        "independent": true,
+        "unassisted": false,
+        "seen_model_verdicts": false
+      },
+      "entered_final_intake": true
+    },
+    {
+      "slot": "reviewer-b",
+      "original_sha256": "c3a03d1e130a556d4aecbeb35c1d47f2c7efefcc42d80325d3a4ab73b626d571",
+      "submitted_status": "draft",
+      "packet_verified": true,
+      "answers_present": 15,
+      "answer_checks_passed": 12,
+      "items_requiring_correction": [
+        {
+          "position": 2,
+          "validation_error": "Severity does not match the selected axes"
+        },
+        {
+          "position": 13,
+          "validation_error": "Findings need a material or sentence anchor"
+        },
+        {
+          "position": 14,
+          "validation_error": "Missing, unknown or duplicate evidence IDs"
+        }
+      ],
+      "declarations_as_received": {
+        "independent": true,
+        "unassisted": false,
+        "seen_model_verdicts": false
+      },
+      "entered_final_intake": false
+    }
+  ],
+  "provisional_comparison": {
+    "common_valid_items": 12,
+    "both_pass": 5,
+    "both_flag": 2,
+    "same_overall_status": 7,
+    "same_axes_and_severity": 6,
+    "same_decision_per_axis": {
+      "coverage": 11,
+      "factuality": 10,
+      "expression": 10
+    },
+    "method": "Only original, structurally valid pairs, matched by frozen manuscript ID. Includes an unsubmitted draft. No gold labels or model accuracy inferred."
+  },
+  "independent_human_labels": 0,
+  "automatic_release_enabled": false,
+  "new_inference_calls": 0,
+  "note": "Both originals retained unchanged. The original negative wording of the AI assistance question needs clarification. Only a validated final export enters formal intake. A replacement must reference the previous receipt."
+}

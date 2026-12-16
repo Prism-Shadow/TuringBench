@@ -1,0 +1,135 @@
+{
+  "schema": "essay-audit-report/1",
+  "plan_sha256": "5a05d81e71bc81c8a5abfa2b165c99303e190d554903223cff9fc089fa7b76c0",
+  "purpose": "development",
+  "planned_calls": 12,
+  "attempted_calls": 12,
+  "valid_calls": 7,
+  "by_configuration": {
+    "current/q3/quality": {
+      "planned": 6,
+      "attempted": 6,
+      "valid": 2,
+      "statuses": {
+        "pass": 2,
+        "protocol_failure": 4
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    },
+    "current/adapted/quality": {
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "pass": 1,
+        "protocol_failure": 1,
+        "uncertain": 2,
+        "defect": 2
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 3,
+      "cases": 6
+    }
+  },
+  "readability_order_check": {
+    "planned_pairs": 0,
+    "both_valid": 0,
+    "exactly_consistent": 0
+  },
+  "response_models": [
+    "deepseek-v4-pro"
+  ],
+  "usage": [
+    {
+      "input_tokens": 81,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 165,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1503,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 361,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 82,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 278,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1500,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 531,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 75,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 199,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1496,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 436,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 76,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 320,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 852,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 345,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 63,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 104,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 842,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 353,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 64,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 151,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 843,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 640,
+      "output_tokens": 502,
+      "service_tier": "standard"
+    }
+  ],
+  "human_calibrated": false,
+  "automatic_release_enabled": false,
+  "note": "Engineering controls and model opinions only; no human accuracy, source certification or RSI claim."
+}

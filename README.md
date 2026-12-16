@@ -11,6 +11,10 @@
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。
 
+新增 [HumanTalk 提示词适配与批量审核 v4](00_methods/humantalk-audit-v4.md)，支持六种独立任务、证据校验、模型与提示词对照以及离线复算。四类 Skill 已接入新入口。[首轮对照](validation/essay-audit-004/README.md) 保留两次鉴权失败及开发样例的覆盖问题。
+
+[散文内容校准 005](validation/essay-audit-calibration-005/README.md#暂缓采信第三份答卷后的复算) 已完成 40 条开发对照和 15 篇真实稿件的 Astra 初审。第三份答卷被反馈有误，暂时单列。前两位评审对 6 篇的各项判断和程度完全一致，另 9 篇待定。模型分流试算选出 5 篇优先复核、2 篇抽检。现有数据不足以验证严重错误漏放率，自动放行未启用。
+
 五篇散文扩充的共同写作条件均已确认，五处稿件审核也已接收：两处素材偏离、一处合理细节、两处表达生硬。已对三份稿件完成四处局部修改；人物关系仍有一处错误，相关改稿暂不采用。请看 [当前状态](validation/essay-paired-004/status.html) 与 [修改结果及复现说明](validation/essay-paired-004/repair-001/README.md)，本机只读对照页是 `private/essay-paired-004/repair-001.html`。独立来源仍为五篇；机器检查通过不代表新稿人工验收，正式接受数仍为 0。
 
 两位评审已读完三对新作者散文，在六次来源判断中猜对两次，对七处原句的素材核对有四处选项一致。三组的真人作品都排在同一侧，两位评审看到同一版面。来源判别器尚待校准。协调者可离线打开 `private/essay-paired-003/human-review-001.html` 逐项查阅。[两位评审的结果](validation/essay-paired-003/README.md#两位评审的结果) · [盲评工作台说明](validation/essay-paired-003/index.html)
