@@ -1,0 +1,27 @@
+{
+  "basic": {
+    "cells": 58,
+    "counts": {
+      "14": 15,
+      "18": 260,
+      "22": 15
+    },
+    "empty": 8845,
+    "file": "2f4ca1b25cf59d664d8668cb87c35eb242259a848a86280e5412ee49dfc874a3",
+    "invalid_accuracy": 1,
+    "observations": 5220
+  },
+  "points": {
+    "cells": 120,
+    "clocks": {
+      "below_half_second": 5231,
+      "over_60s": 665
+    },
+    "file": "e5e06cf298b92dd18cbf92728b2ff533e0dc779ed5de2770871c1e5c009a09f6",
+    "observations": 184320,
+    "stimuli": 2304,
+    "strata": 96,
+    "users": 1920
+  },
+  "version": "reader-choice-1"
+}

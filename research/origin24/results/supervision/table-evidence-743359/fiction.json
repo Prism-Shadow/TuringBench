@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "fiction",
+  "run": "table-evidence-743359",
+  "sha256": "85a05a6ed624932a78c290965c746db866cb9749fb138dd410056de2c43a857b",
+  "source": "51571e5be07f89c09d6644d27c314f1a193edf129319945ebe4bae7651c49311",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

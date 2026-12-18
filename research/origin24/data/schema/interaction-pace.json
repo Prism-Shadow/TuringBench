@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "step_auto": "相邻对数间隔相关",
+    "step_cv": "按键间隔变异系数",
+    "step_fast": "不足 40 毫秒的间隔占比",
+    "step_long": "超过中位数两倍的间隔占比"
+  },
+  "columns": [
+    "edit_ratio",
+    "n_events",
+    "pause_ratio",
+    "slowdown",
+    "step_auto",
+    "step_auto2",
+    "step_change",
+    "step_cv",
+    "step_fast",
+    "step_floor",
+    "step_long",
+    "step_med",
+    "step_peak",
+    "step_q",
+    "step_turn",
+    "step_unique"
+  ],
+  "counts": {
+    "cal": 1303,
+    "dev": 883,
+    "test": 1323,
+    "train": 5206
+  },
+  "description": {
+    "edit_ratio": "退格与普通键间隔中位数之比",
+    "n_events": "记录步数",
+    "pause_ratio": "分隔符与普通键间隔中位数之比",
+    "slowdown": "后半程与前半程间隔中位数之比",
+    "step_auto": "相邻对数间隔相关",
+    "step_auto2": "隔次对数间隔相关",
+    "step_change": "相邻对数间隔绝对变化均值",
+    "step_cv": "按键间隔变异系数",
+    "step_fast": "不足 40 毫秒的间隔占比",
+    "step_floor": "最短按键间隔（毫秒）",
+    "step_long": "超过中位数两倍的间隔占比",
+    "step_med": "按键间隔中位数（毫秒）",
+    "step_peak": "最长按键间隔（毫秒）",
+    "step_q": "按键间隔九十分位与中位之比",
+    "step_turn": "速度变化反向比例",
+    "step_unique": "不同毫秒间隔占比"
+  },
+  "domain": "interaction-pace",
+  "family": "behavior",
+  "groups": {
+    "cal": 1303,
+    "dev": 883,
+    "test": 1323,
+    "train": 5206
+  },
+  "label": "交互节奏",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "fa5fc2b38e7be7c90539b613798a0648737e1e117fe450c97ba7d0fe4312f0e3"
+}

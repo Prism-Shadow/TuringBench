@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "copywriting",
+  "run": "table-evidence-117731",
+  "sha256": "ef414124c08a69dafe817bbc31e1ff0bf7b280ea497a3d80d925631aff780cfe",
+  "source": "0b71b960340781d620f7dd69c3d92f68bf7305a8ff435b8e038e5a385871ae2b",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

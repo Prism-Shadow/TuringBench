@@ -1,0 +1,75 @@
+{
+  "aligned": 62,
+  "descriptive": 36,
+  "endpoints": 131,
+  "holm": 13,
+  "persists": 12,
+  "sizes": {
+    "abstract": {
+      "retained": 191,
+      "test": 191,
+      "unknown_primary_cap": true
+    },
+    "architecture": {
+      "retained": 441,
+      "test": 478,
+      "unknown_primary_cap": false
+    },
+    "banter": {
+      "retained": 701,
+      "test": 701,
+      "unknown_primary_cap": false
+    },
+    "context-recall": {
+      "retained": 441,
+      "test": 441,
+      "unknown_primary_cap": false
+    },
+    "copywriting": {
+      "retained": 366,
+      "test": 518,
+      "unknown_primary_cap": false
+    },
+    "disagreement": {
+      "retained": 709,
+      "test": 715,
+      "unknown_primary_cap": false
+    },
+    "empathy": {
+      "retained": 830,
+      "test": 831,
+      "unknown_primary_cap": false
+    },
+    "fiction": {
+      "retained": 808,
+      "test": 906,
+      "unknown_primary_cap": false
+    },
+    "localization": {
+      "retained": 621,
+      "test": 623,
+      "unknown_primary_cap": false
+    },
+    "open-qa": {
+      "retained": 701,
+      "test": 1089,
+      "unknown_primary_cap": true
+    },
+    "personal-essay": {
+      "retained": 402,
+      "test": 430,
+      "unknown_primary_cap": false
+    },
+    "python": {
+      "retained": 142,
+      "test": 146,
+      "unknown_primary_cap": false
+    },
+    "technical-blog": {
+      "retained": 240,
+      "test": 412,
+      "unknown_primary_cap": false
+    }
+  },
+  "supported": 13
+}

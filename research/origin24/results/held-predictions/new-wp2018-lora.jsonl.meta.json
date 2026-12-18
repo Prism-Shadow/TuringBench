@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "fiction",
+    "records": "fa53a830ad6558b43783b14b",
+    "study": "51571e5be07f89c09d6644d27c314f1a193edf129319945ebe4bae7651c49311"
+  },
+  "sha256": "42ce45533e36498d2d99fa3b4212acf737f7a7a40760defe811c298f44fa56e5"
+}

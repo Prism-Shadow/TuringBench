@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "panels": {
+        "copywriting": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701"
+      },
+      "reader": "direct-fragments-v1",
+      "replay": null,
+      "version": "ending-1"
+    },
+    "inputs": "e0b37d95a705390325a422fabb120ac9e6c652b950eb1d1d63aff6abb6527180",
+    "queries": 9184,
+    "samples": 518,
+    "tasks": "f8457a0f3f80f0da0a0d58e7b475447ea3c7e9f8204bc71260095b3ce84da635"
+  },
+  "sha256": "634368fb977c65a8d735f34325ac84831cf4b0042efb15bf81c89bba3d0751bc"
+}

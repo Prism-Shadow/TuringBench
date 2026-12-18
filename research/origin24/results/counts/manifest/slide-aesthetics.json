@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 130,
+    "dev": 74,
+    "test": 116
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "38d936b99a12f8869cdf59bed7b83e582cf2bfa330b8cb0c276b173344035582",
+    "domain": "slide-aesthetics",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "097823e8442c8da744d5841dd23997e3338a044674d25d6b0deb815c838009b8",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "e269057289365ddaac5fa2d4e3490f031be6b82f4af52d259a10d1d86ccb7161",
+  "totals": {
+    "free": 24,
+    "items": 320,
+    "prompts": 552,
+    "tokens": 29182
+  }
+}

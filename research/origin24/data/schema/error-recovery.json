@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "delete_run": "连续退格最长步数",
+    "repaired_fast": "两步内消除错配",
+    "unfixed": "窗口末仍存在错配",
+    "wrong_after": "再次错配次数"
+  },
+  "columns": [
+    "action_entropy",
+    "backtrack",
+    "delete",
+    "delete_run",
+    "first_delete",
+    "fix_delay",
+    "lag2",
+    "more_wrong",
+    "n_events",
+    "pending",
+    "repaired_fast",
+    "repeat_wrong",
+    "same_run",
+    "switch",
+    "unfixed",
+    "wrong_after"
+  ],
+  "counts": {
+    "cal": 1312,
+    "dev": 890,
+    "test": 1326,
+    "train": 5243
+  },
+  "description": {
+    "action_entropy": "动作分布熵（比特）",
+    "backtrack": "回删到原错配前的步数",
+    "delete": "退格比例",
+    "delete_run": "连续退格最长步数",
+    "first_delete": "首次退格前的步数",
+    "fix_delay": "首次消除错配所需步数（超窗加一）",
+    "lag2": "隔一步回到相同行为的比例",
+    "more_wrong": "后续错配输入占比",
+    "n_events": "记录步数",
+    "pending": "剩余错配字符数",
+    "repaired_fast": "两步内消除错配",
+    "repeat_wrong": "连续错配的最长步数",
+    "same_run": "最长相同行为占比",
+    "switch": "相邻行为变化率",
+    "unfixed": "窗口末仍存在错配",
+    "wrong_after": "再次错配次数"
+  },
+  "domain": "error-recovery",
+  "family": "behavior",
+  "groups": {
+    "cal": 1312,
+    "dev": 890,
+    "test": 1326,
+    "train": 5243
+  },
+  "label": "操作纠错",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "719b5603bad6e74bd13c4706be0232eb7a31d75f38123aa5c823e2f497e71298"
+}

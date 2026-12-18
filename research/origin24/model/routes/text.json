@@ -1,0 +1,34 @@
+{
+  "confidence": 0.6,
+  "dev_balanced_accuracy": 0.8699216183691441,
+  "domains": [
+    "abstract",
+    "architecture",
+    "banter",
+    "context-recall",
+    "copywriting",
+    "disagreement",
+    "empathy",
+    "fiction",
+    "localization",
+    "open-qa",
+    "personal-essay",
+    "technical-blog"
+  ],
+  "intercept": [
+    -5.89311408996582,
+    -6.352565765380859,
+    -0.2491387575864792,
+    -1.0089325904846191,
+    -5.416168689727783,
+    -1.3462333679199219,
+    -1.5299911499023438,
+    -6.556949615478516,
+    -1.660262942314148,
+    -7.71319580078125,
+    -10.852618217468262,
+    -7.329360008239746
+  ],
+  "kind": "text",
+  "scale": 0.8347590846725863
+}

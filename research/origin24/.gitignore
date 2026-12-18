@@ -1,0 +1,5 @@
+*.tmp
+*.part
+raw/
+work/
+logs/

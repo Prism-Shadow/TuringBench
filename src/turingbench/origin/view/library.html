@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>同题材料库 · Origin24</title>
+  <link rel="icon" href="data:,">
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+  <header>
+    <div class="wrap mast"><span class="brand"><i></i> ORIGIN <b>24</b></span><span class="private"><em></em> 仅供本机研究</span></div>
+  </header>
+  <main class="wrap">
+    <section class="welcome">
+      <div><span class="eyebrow">THE STUDY COLLECTION</span><h1>同题材料库</h1>
+        <p>并排读一份历史对照和一份模型产物。先看内容，再查来源和测量记录。</p></div>
+      <div class="size"><strong id="total">—</strong><span>对材料 · <span id="domains"></span> 个领域</span></div>
+    </section>
+    <section aria-label="选择材料" class="panel">
+      <div id="groups" aria-label="筛选领域"></div>
+      <div class="controls">
+        <label>研究领域<select id="domain"></select></label>
+        <label>数据分区<select id="split"></select></label>
+        <label>分区内序号<div class="number"><input type="number" id="ordinal" min="1" step="1" inputmode="numeric" value="1"><span id="of"></span></div></label>
+        <button id="random" class="outline" title="随机选择一对并打开">随机抽一对</button>
+        <button id="open" class="solid">打开材料 <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="brief">
+        <div id="task"></div>
+        <details class="jump" id="jump"><summary>按样本编号查找</summary>
+          <label>先选所属领域，再输入同一对的 case 编号。<input type="text" id="case" autocomplete="off" maxlength="24" spellcheck="false" placeholder="24 位编号"></label>
+          <button id="find" class="outline">查找</button>
+        </details>
+      </div>
+    </section>
+    <p id="status" role="status"></p>
+    <section id="paper" hidden aria-label="并排阅读">
+      <div class="sectionhead">
+        <h2 id="heading"></h2>
+        <div class="pages">
+          <button id="prev" class="outline">← 上一对</button>
+          <button id="next" class="outline">下一对 →</button>
+        </div>
+      </div>
+      <details id="prompt" hidden><summary>查看这对材料的上下文</summary><div class="text" id="context"></div></details>
+      <div id="sides" class="duo"></div>
+      <div id="ballot"><div><strong>哪一份是历史对照？</strong><small>练习结果不会保存，也不计入评审。</small></div>
+        <div class="choices"><button data-side="0" class="outline">材料 A</button><button data-side="1" class="outline">材料 B</button><button data-side="2" class="solid">直接揭晓</button></div>
+      </div>
+      <section id="result" hidden aria-live="polite"></section>
+    </section>
+    <section id="guide">
+      <div><b>01</b><h3>从留出集开始</h3><p>训练、开发、校准、留出测试和外部资料沿用原分区。序号从 1 开始。测试对可以对照保存的模型输出。</p></div>
+      <div><b>02</b><h3>留意配对条件</h3><p>正文和回复可直接读。图表、版面和镜头沿用研究中的呈现方式。音频和微型图像按条件配对，两侧可能讲不同的内容。</p></div>
+      <div><b>03</b><h3>保护私人资料</h3><p>本机材料可能包括未经编辑的历史文字、个人活动和声音。请仅在有权使用的环境查阅，勿转发、截图公开或据此判断个人身份。</p></div>
+    </section>
+    <footer><span>Origin24　/　TuringBench</span><span>只读查阅 · 关闭服务请按 Ctrl+C</span></footer>
+  </main>
+  <dialog id="zoom"><button id="close" class="solid">关闭 ×</button><img alt="所选图片原始预览" id="big"></dialog>
+  <script>const library = /*__INFO__*/;/*__APP__*/</script>
+</body>
+</html>

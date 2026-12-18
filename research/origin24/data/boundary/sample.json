@@ -1,0 +1,33 @@
+{
+  "counts": {
+    "before": 20043,
+    "duplicates": 131,
+    "incomplete": 228,
+    "kept": 19684,
+    "reasons_without_stop": 10,
+    "rows": 27614
+  },
+  "data": "efdc9284da2285e9a9def2b233b2b4bb92e01d426431ecf43d0ef669e795552e",
+  "displays": 6526,
+  "first": "2021-08-31",
+  "incomplete": {
+    "baseline": 104,
+    "davinci": 40,
+    "human": 84
+  },
+  "last": "2021-12-07",
+  "options": [
+    "irrelevant",
+    "common_sense",
+    "contradicts_sentence",
+    "contradicts_knowledge",
+    "grammar",
+    "repetition",
+    "coreference",
+    "generic",
+    "other"
+  ],
+  "prompts": 6335,
+  "readers": 241,
+  "source": "3cd04530195c3223435a726eee3019968f1028bd268f2172d567c9be104d82dd"
+}

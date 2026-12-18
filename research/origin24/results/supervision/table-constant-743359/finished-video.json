@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "finished-video",
+  "run": "table-constant-743359",
+  "sha256": "d87a0c5a5d8c9edda44c27f3891d27f6a9fbcf98a1737aaa55261ace2d42f82c",
+  "source": "fe1b17e3aa6fcd400bd987fdc38a702af39603e37e79076f699eded4ebc7b646",
+  "weights": "dbb4cab3b8f996b5d9e2ca13d6c1cb7626fb230bf1e344bcd81b542ec025c73c"
+}

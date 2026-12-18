@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "interaction-pace",
+  "run": "table-evidence-743359",
+  "sha256": "d8b881def820c6ee4d13cd1d26184b4ea5cd9d1f6892bd9820573f1ee7349b19",
+  "source": "608de9ca4b38b8c6d45dad28e97cb005d014f86fcda69c777b3ecad02d5dc671",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

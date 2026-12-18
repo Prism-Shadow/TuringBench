@@ -1,0 +1,18 @@
+{
+  "deps": {
+    "adapter": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+    "domain": "open-qa",
+    "reference": "c4967b017685477a6175f0f72ce888cd132eaaff68446dfe24185c67b8fa4132",
+    "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10"
+  },
+  "direct": {
+    "blockers": [],
+    "calibration_fpr": 0.049393414211438474,
+    "calibration_tpr": 0.9939341421143848,
+    "dev_auc": 0.9999144924779556,
+    "high": 0.05373709390085462,
+    "low": 0.9694975489722246,
+    "offset": -0.5321506457754819,
+    "slope": 0.778755424462071
+  }
+}

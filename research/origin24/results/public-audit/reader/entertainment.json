@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "name": "entertainment",
+      "reader": "direct-fragments-v1",
+      "route": "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e",
+      "settings": "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+      "source": "c2c5d5850ddb88d311af688a9f0861b54ff34c03f6afcb5b25ffe20541d1637a",
+      "task": "public-audit-v1"
+    },
+    "inputs": "28d6ff786c5661aa30a9ccdbf2a82c3ab973926d030fc5a35789c5cb9bbb1310",
+    "queries": 75553,
+    "samples": 5427,
+    "tasks": "2f4e89b79e59258f871c19d97b9c21b182eb95eb4c9d2632a05060cb60fb350d"
+  },
+  "sha256": "fbb63f3241d8533ef98b18a37505b51eae378c488218024f646743562aa83e31"
+}

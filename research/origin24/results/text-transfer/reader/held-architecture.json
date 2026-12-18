@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "architecture",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+          "novel_phrases": 268,
+          "pairs": 478,
+          "sha256": "403b3d544e73ec95036836698153c0170401c8f90f780f365255751de3f34d8b"
+        },
+        "ref": "1e31da3c3861a21c7104db3d13e0b7fe739eeb32d461e7f1bce49d28303b276d"
+      },
+      "domain": "architecture",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "c8f3348c82c155934683ff67437945a87147f08ed6a362bdf3540aeffe8e67e3",
+    "queries": 11986,
+    "samples": 2390,
+    "tasks": "1b46ce61a3d556c76ec43009056ea01f21566d73a57955dbfd4b4fc4aee52657"
+  },
+  "sha256": "a44b18928777212fa6cf2eefe54b9a5cb3dacc57b71cecfeb91ff0a1f9c7e240"
+}

@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "browser-exploration",
+    "records": "7f96f8436c131e3553739a44",
+    "study": "28c7f10f4a5ce8f1f660d0b0e1630e648084f8b76c3dcfd01a162c59035682eb"
+  },
+  "sha256": "4b4dbfd7e42a076676960f9e0dedb1d6eb3ce558fa2c0dec738692675f6e0e0b"
+}

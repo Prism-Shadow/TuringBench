@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+      "domain": "localization",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12"
+    },
+    "inputs": "826fddfb524541ddc3815f9208efc02bfacc7ef8bf932a2de16a2e2b292e8a3e",
+    "queries": 16268,
+    "samples": 5099,
+    "tasks": "655f41b9b2e5a2279cf07f0a413ffb5838cb97481e984ddf834daaf24c765305"
+  },
+  "sha256": "7491db43985b9928c90e48e3e827bc9796853a0718337b4ed5782342a44039dd"
+}

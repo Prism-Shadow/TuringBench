@@ -1,0 +1,56 @@
+{
+  "domains": {
+    "all-slides": {
+      "authors": 29,
+      "files": 35,
+      "original_year": {
+        "2010": 18,
+        "2011": 75,
+        "2012": 783,
+        "2014": 73,
+        "2015": 410
+      },
+      "sha256": "f85aa1abdef9fbdc97d596876e546125391d05be7afdc3d21504159ca262e72f",
+      "statuses": {
+        "no_eligible_page": 4,
+        "used": 35
+      },
+      "tasks": 1359
+    },
+    "poster": {
+      "authors": 13,
+      "files": 16,
+      "original_year": {
+        "2010": 1,
+        "2013": 1,
+        "2014": 3,
+        "2015": 11
+      },
+      "sha256": "46b42cd1fe6296260a68e2f52cf691f39a390bd9833ec92e39089103c4069947",
+      "statuses": {
+        "no_eligible_page": 1,
+        "used": 16
+      },
+      "tasks": 16
+    },
+    "slide-aesthetics": {
+      "authors": 29,
+      "files": 35,
+      "original_year": {
+        "2010": 6,
+        "2011": 9,
+        "2012": 18,
+        "2014": 6,
+        "2015": 66
+      },
+      "sha256": "8fe3074d55558eb7638be459a48e1d3fc2ab1a5e89fb657c9bcada8e8d72fb33",
+      "statuses": {
+        "no_eligible_page": 4,
+        "used": 35
+      },
+      "tasks": 105
+    }
+  },
+  "listing": "6aef843ed3fa97186d94d6c72d8c87ace3d1c3a7914aa8bc9cb4c422cda113b3",
+  "revision": "072440a085d6f80b402585f1fa9f6f2b9f980d80"
+}

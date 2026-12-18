@@ -1,0 +1,3615 @@
+{
+  "drift": {
+    "hh2019": {
+      "changed": 0,
+      "max_abs": 0.012627005568813132,
+      "mean_abs": 0.0020755901068952093,
+      "n": 200
+    },
+    "mixed_test_max400": {
+      "changed": 0,
+      "max_abs": 0.010704621704503148,
+      "mean_abs": 0.00205367635572652,
+      "n": 64
+    }
+  },
+  "readings": [
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 200,
+          "estimate": 0.405,
+          "groups": 20,
+          "interval": [
+            0.315,
+            0.485
+          ],
+          "numerator": 81
+        },
+        "groups": 20,
+        "groups_positive": 19,
+        "n": 200,
+        "opposite": {
+          "denominator": 200,
+          "estimate": 0.405,
+          "groups": 20,
+          "interval": [
+            0.315,
+            0.485
+          ],
+          "numerator": 81
+        },
+        "views": {
+          "3": 34,
+          "4": 166
+        }
+      },
+      "cohort": "hh2019",
+      "complete": {
+        "ever_positive": {
+          "denominator": 166,
+          "estimate": 0.4879518072289157,
+          "groups": 19,
+          "interval": [
+            0.40447238391769325,
+            0.5833333333333334
+          ],
+          "numerator": 81
+        },
+        "groups": 19,
+        "groups_positive": 19,
+        "n": 166,
+        "opposite": {
+          "denominator": 166,
+          "estimate": 0.4879518072289157,
+          "groups": 19,
+          "interval": [
+            0.40447238391769325,
+            0.5833333333333334
+          ],
+          "numerator": 81
+        },
+        "views": {
+          "4": 166
+        }
+      },
+      "engine": "lora",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.4879518072289157,
+            "groups": 19,
+            "interval": [
+              0.40447238391769325,
+              0.5833333333333334
+            ],
+            "numerator": 81
+          },
+          "by_seat": [
+            {
+              "model": 34,
+              "uncertain": 49
+            },
+            {
+              "model": 47,
+              "uncertain": 36
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 19,
+          "mean": 0.7812120783948273,
+          "n": 166,
+          "notes": {
+            "border": 85
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.5120481927710844,
+            "groups": 19,
+            "interval": [
+              0.4166666666666667,
+              0.5955276160823068
+            ],
+            "numerator": 85
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.9939759036144579,
+            "groups": 19,
+            "interval": [
+              0.98125,
+              1.0
+            ],
+            "numerator": 165
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 83
+            },
+            {
+              "human": 82,
+              "uncertain": 1
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.05399093595228223,
+          "n": 166,
+          "notes": {
+            "outlier": 1
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.006024096385542169,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.01875
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 1.0,
+            "groups": 19,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 166
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 83
+            },
+            {
+              "human": 83
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.049731144995315626,
+          "n": 166,
+          "notes": {},
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 1.0,
+            "groups": 19,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 166
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 83
+            },
+            {
+              "human": 83
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.05278048657217923,
+          "n": 166,
+          "notes": {},
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.4879518072289157,
+            "groups": 19,
+            "interval": [
+              0.40447238391769325,
+              0.5833333333333334
+            ],
+            "numerator": 81
+          },
+          "by_seat": [
+            {
+              "model": 34,
+              "uncertain": 49
+            },
+            {
+              "model": 47,
+              "uncertain": 36
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 19,
+          "mean": 0.7812120783948273,
+          "n": 166,
+          "notes": {
+            "border": 85
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.5120481927710844,
+            "groups": 19,
+            "interval": [
+              0.4166666666666667,
+              0.5955276160823068
+            ],
+            "numerator": 85
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 0.995,
+            "groups": 20,
+            "interval": [
+              0.985,
+              1.0
+            ],
+            "numerator": 199
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 100
+            },
+            {
+              "human": 99,
+              "uncertain": 1
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.06094616904639793,
+          "n": 200,
+          "notes": {
+            "outlier": 1
+          },
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.005,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.015
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 1.0,
+            "groups": 20,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 200
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 100
+            },
+            {
+              "human": 100
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.06122507605939395,
+          "n": 200,
+          "notes": {},
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 1.0,
+            "groups": 20,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 200
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 100
+            },
+            {
+              "human": 100
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.0646219071999169,
+          "n": 200,
+          "notes": {},
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 574,
+          "estimate": 0.5017421602787456,
+          "groups": 43,
+          "interval": [
+            0.45089097618248913,
+            0.5505467753318314
+          ],
+          "numerator": 288
+        },
+        "groups": 43,
+        "groups_positive": 40,
+        "n": 574,
+        "opposite": {
+          "denominator": 574,
+          "estimate": 0.5017421602787456,
+          "groups": 43,
+          "interval": [
+            0.45089097618248913,
+            0.5505467753318314
+          ],
+          "numerator": 288
+        },
+        "views": {
+          "2": 2,
+          "3": 26,
+          "4": 546
+        }
+      },
+      "cohort": "hh2020",
+      "complete": {
+        "ever_positive": {
+          "denominator": 546,
+          "estimate": 0.5274725274725275,
+          "groups": 41,
+          "interval": [
+            0.47589898139401154,
+            0.5790464319720694
+          ],
+          "numerator": 288
+        },
+        "groups": 41,
+        "groups_positive": 40,
+        "n": 546,
+        "opposite": {
+          "denominator": 546,
+          "estimate": 0.5274725274725275,
+          "groups": 41,
+          "interval": [
+            0.47589898139401154,
+            0.5790464319720694
+          ],
+          "numerator": 288
+        },
+        "views": {
+          "4": 546
+        }
+      },
+      "engine": "lora",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.5274725274725275,
+            "groups": 41,
+            "interval": [
+              0.47589898139401154,
+              0.5790464319720694
+            ],
+            "numerator": 288
+          },
+          "by_seat": [
+            {
+              "model": 134,
+              "uncertain": 139
+            },
+            {
+              "model": 154,
+              "uncertain": 119
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 40,
+          "mean": 0.7994216374879553,
+          "n": 546,
+          "notes": {
+            "border": 258
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.4725274725274725,
+            "groups": 41,
+            "interval": [
+              0.4209535680279306,
+              0.5241010186059883
+            ],
+            "numerator": 258
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.9981684981684982,
+            "groups": 41,
+            "interval": [
+              0.9941622796978714,
+              1.0
+            ],
+            "numerator": 545
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 272,
+              "uncertain": 1
+            },
+            {
+              "human": 273
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 0,
+          "mean": 0.0629751026646382,
+          "n": 546,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.0018315018315018315,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.005837720302128632
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.9945054945054945,
+            "groups": 41,
+            "interval": [
+              0.9870358323007022,
+              1.0
+            ],
+            "numerator": 543
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0018315018315018315,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.005660377358490566
+            ],
+            "numerator": 1
+          },
+          "by_seat": [
+            {
+              "human": 272,
+              "uncertain": 1
+            },
+            {
+              "human": 271,
+              "model": 1,
+              "uncertain": 1
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 1,
+          "mean": 0.05796107652330044,
+          "n": 546,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.003663003663003663,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.009881422924901186
+            ],
+            "numerator": 2
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 1.0,
+            "groups": 41,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 546
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 273
+            },
+            {
+              "human": 273
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 0,
+          "mean": 0.06575553237900024,
+          "n": 546,
+          "notes": {},
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.5274725274725275,
+            "groups": 41,
+            "interval": [
+              0.47589898139401154,
+              0.5790464319720694
+            ],
+            "numerator": 288
+          },
+          "by_seat": [
+            {
+              "model": 134,
+              "uncertain": 139
+            },
+            {
+              "model": 154,
+              "uncertain": 119
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 40,
+          "mean": 0.7994216374879553,
+          "n": 546,
+          "notes": {
+            "border": 258
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.4725274725274725,
+            "groups": 41,
+            "interval": [
+              0.4209535680279306,
+              0.5241010186059883
+            ],
+            "numerator": 258
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 572,
+            "estimate": 0.9982517482517482,
+            "groups": 43,
+            "interval": [
+              0.9944439281288724,
+              1.0
+            ],
+            "numerator": 571
+          },
+          "as_model": {
+            "denominator": 572,
+            "estimate": 0.0,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 285,
+              "uncertain": 1
+            },
+            {
+              "human": 286
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 0,
+          "mean": 0.06368087724400644,
+          "n": 572,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 286,
+          "uncertain": {
+            "denominator": 572,
+            "estimate": 0.0017482517482517483,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.005556071871127633
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 574,
+            "estimate": 0.9947735191637631,
+            "groups": 43,
+            "interval": [
+              0.9877622377622378,
+              1.0
+            ],
+            "numerator": 571
+          },
+          "as_model": {
+            "denominator": 574,
+            "estimate": 0.0017421602787456446,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0055147058823529415
+            ],
+            "numerator": 1
+          },
+          "by_seat": [
+            {
+              "human": 286,
+              "uncertain": 1
+            },
+            {
+              "human": 285,
+              "model": 1,
+              "uncertain": 1
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 1,
+          "mean": 0.059779482177509176,
+          "n": 574,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 287,
+          "uncertain": {
+            "denominator": 574,
+            "estimate": 0.003484320557491289,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.008928571428571428
+            ],
+            "numerator": 2
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 574,
+            "estimate": 1.0,
+            "groups": 43,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 574
+          },
+          "as_model": {
+            "denominator": 574,
+            "estimate": 0.0,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 287
+            },
+            {
+              "human": 287
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 0,
+          "mean": 0.06767610108933807,
+          "n": 574,
+          "notes": {},
+          "sessions": 287,
+          "uncertain": {
+            "denominator": 574,
+            "estimate": 0.0,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 0.8,
+          "groups": 8,
+          "interval": [
+            0.65,
+            0.95
+          ],
+          "numerator": 32
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.8,
+          "groups": 8,
+          "interval": [
+            0.65,
+            0.95
+          ],
+          "numerator": 32
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "cohort": "mixed",
+      "complete": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 0.8,
+          "groups": 8,
+          "interval": [
+            0.65,
+            0.95
+          ],
+          "numerator": 32
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.8,
+          "groups": 8,
+          "interval": [
+            0.65,
+            0.95
+          ],
+          "numerator": 32
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "engine": "lora",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.8,
+            "groups": 8,
+            "interval": [
+              0.65,
+              0.95
+            ],
+            "numerator": 32
+          },
+          "by_seat": [
+            {
+              "model": 32,
+              "uncertain": 8
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.8575519376740932,
+          "n": 40,
+          "notes": {
+            "border": 6,
+            "outlier": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.05,
+              0.35
+            ],
+            "numerator": 8
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.925,
+            "groups": 8,
+            "interval": [
+              0.775,
+              1.0
+            ],
+            "numerator": 37
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 37,
+              "model": 2,
+              "uncertain": 1
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.10230313834261881,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.9,
+            "groups": 8,
+            "interval": [
+              0.75,
+              1.0
+            ],
+            "numerator": 36
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 36,
+              "model": 2,
+              "uncertain": 2
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.10889579720521447,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.10062499999999944
+            ],
+            "numerator": 2
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 40
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 0,
+          "mean": 0.059483066212682366,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.8,
+            "groups": 8,
+            "interval": [
+              0.65,
+              0.95
+            ],
+            "numerator": 32
+          },
+          "by_seat": [
+            {
+              "model": 32,
+              "uncertain": 8
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.8575519376740932,
+          "n": 40,
+          "notes": {
+            "border": 6,
+            "outlier": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.05,
+              0.35
+            ],
+            "numerator": 8
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.925,
+            "groups": 8,
+            "interval": [
+              0.775,
+              1.0
+            ],
+            "numerator": 37
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 37,
+              "model": 2,
+              "uncertain": 1
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.10230313834261881,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.9,
+            "groups": 8,
+            "interval": [
+              0.75,
+              1.0
+            ],
+            "numerator": 36
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 36,
+              "model": 2,
+              "uncertain": 2
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.10889579720521447,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.10062499999999944
+            ],
+            "numerator": 2
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 40
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 0,
+          "mean": 0.059483066212682366,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 1.0,
+          "groups": 8,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "numerator": 40
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.6,
+          "groups": 8,
+          "interval": [
+            0.475,
+            0.75
+          ],
+          "numerator": 24
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "cohort": "mixed",
+      "complete": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 1.0,
+          "groups": 8,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "numerator": 40
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.6,
+          "groups": 8,
+          "interval": [
+            0.475,
+            0.75
+          ],
+          "numerator": 24
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "engine": "lora",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9055937739426486,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9135428885019264,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 40
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9404012555909528,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.6,
+            "groups": 8,
+            "interval": [
+              0.475,
+              0.75
+            ],
+            "numerator": 24
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.07437500000000004,
+              0.35
+            ],
+            "numerator": 8
+          },
+          "by_seat": [
+            {},
+            {
+              "human": 24,
+              "model": 8,
+              "uncertain": 8
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 4,
+          "mean": 0.31853342722694994,
+          "n": 40,
+          "notes": {
+            "border": 8
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.1,
+              0.3
+            ],
+            "numerator": 8
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9055937739426486,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9135428885019264,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 40
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9404012555909528,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.6,
+            "groups": 8,
+            "interval": [
+              0.475,
+              0.75
+            ],
+            "numerator": 24
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.07437500000000004,
+              0.35
+            ],
+            "numerator": 8
+          },
+          "by_seat": [
+            {},
+            {
+              "human": 24,
+              "model": 8,
+              "uncertain": 8
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 4,
+          "mean": 0.31853342722694994,
+          "n": 40,
+          "notes": {
+            "border": 8
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.1,
+              0.3
+            ],
+            "numerator": 8
+          }
+        }
+      },
+      "y": 1
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 200,
+          "estimate": 0.53,
+          "groups": 20,
+          "interval": [
+            0.429875,
+            0.61
+          ],
+          "numerator": 106
+        },
+        "groups": 20,
+        "groups_positive": 19,
+        "n": 200,
+        "opposite": {
+          "denominator": 200,
+          "estimate": 0.53,
+          "groups": 20,
+          "interval": [
+            0.429875,
+            0.61
+          ],
+          "numerator": 106
+        },
+        "views": {
+          "3": 34,
+          "4": 166
+        }
+      },
+      "cohort": "hh2019",
+      "complete": {
+        "ever_positive": {
+          "denominator": 166,
+          "estimate": 0.6385542168674698,
+          "groups": 19,
+          "interval": [
+            0.5662567853832915,
+            0.7200059523809523
+          ],
+          "numerator": 106
+        },
+        "groups": 19,
+        "groups_positive": 19,
+        "n": 166,
+        "opposite": {
+          "denominator": 166,
+          "estimate": 0.6385542168674698,
+          "groups": 19,
+          "interval": [
+            0.5662567853832915,
+            0.7200059523809523
+          ],
+          "numerator": 106
+        },
+        "views": {
+          "4": 166
+        }
+      },
+      "engine": "reference",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.6385542168674698,
+            "groups": 19,
+            "interval": [
+              0.5662567853832915,
+              0.7200059523809523
+            ],
+            "numerator": 106
+          },
+          "by_seat": [
+            {
+              "model": 44,
+              "uncertain": 39
+            },
+            {
+              "model": 62,
+              "uncertain": 21
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 19,
+          "mean": 0.8124269271421551,
+          "n": 166,
+          "notes": {
+            "border": 60
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.3614457831325301,
+            "groups": 19,
+            "interval": [
+              0.27999404761904767,
+              0.4337432146167086
+            ],
+            "numerator": 60
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.9939759036144579,
+            "groups": 19,
+            "interval": [
+              0.98125,
+              1.0
+            ],
+            "numerator": 165
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 83
+            },
+            {
+              "human": 82,
+              "uncertain": 1
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.06331683890935487,
+          "n": 166,
+          "notes": {
+            "outlier": 1
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.006024096385542169,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.01875
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 1.0,
+            "groups": 19,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 166
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 83
+            },
+            {
+              "human": 83
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.05642368583127127,
+          "n": 166,
+          "notes": {},
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.9939759036144579,
+            "groups": 19,
+            "interval": [
+              0.9797297297297297,
+              1.0
+            ],
+            "numerator": 165
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 82,
+              "uncertain": 1
+            },
+            {
+              "human": 83
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 0,
+          "mean": 0.07212980592643956,
+          "n": 166,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.006024096385542169,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.02027027027027027
+            ],
+            "numerator": 1
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 166,
+            "estimate": 0.0,
+            "groups": 19,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 166,
+            "estimate": 0.6385542168674698,
+            "groups": 19,
+            "interval": [
+              0.5662567853832915,
+              0.7200059523809523
+            ],
+            "numerator": 106
+          },
+          "by_seat": [
+            {
+              "model": 44,
+              "uncertain": 39
+            },
+            {
+              "model": 62,
+              "uncertain": 21
+            }
+          ],
+          "groups": 19,
+          "groups_positive": 19,
+          "mean": 0.8124269271421551,
+          "n": 166,
+          "notes": {
+            "border": 60
+          },
+          "sessions": 83,
+          "uncertain": {
+            "denominator": 166,
+            "estimate": 0.3614457831325301,
+            "groups": 19,
+            "interval": [
+              0.27999404761904767,
+              0.4337432146167086
+            ],
+            "numerator": 60
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 0.995,
+            "groups": 20,
+            "interval": [
+              0.985,
+              1.0
+            ],
+            "numerator": 199
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 100
+            },
+            {
+              "human": 99,
+              "uncertain": 1
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.07352607287644114,
+          "n": 200,
+          "notes": {
+            "outlier": 1
+          },
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.005,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.015
+            ],
+            "numerator": 1
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 0.99,
+            "groups": 20,
+            "interval": [
+              0.975,
+              1.0
+            ],
+            "numerator": 198
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 98,
+              "uncertain": 2
+            },
+            {
+              "human": 100
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.07318075368803616,
+          "n": 200,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.01,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.025
+            ],
+            "numerator": 2
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 200,
+            "estimate": 0.98,
+            "groups": 20,
+            "interval": [
+              0.955,
+              1.0
+            ],
+            "numerator": 196
+          },
+          "as_model": {
+            "denominator": 200,
+            "estimate": 0.0,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 97,
+              "uncertain": 3
+            },
+            {
+              "human": 99,
+              "uncertain": 1
+            }
+          ],
+          "groups": 20,
+          "groups_positive": 0,
+          "mean": 0.08827050213256252,
+          "n": 200,
+          "notes": {
+            "border": 4
+          },
+          "sessions": 100,
+          "uncertain": {
+            "denominator": 200,
+            "estimate": 0.02,
+            "groups": 20,
+            "interval": [
+              0.0,
+              0.045
+            ],
+            "numerator": 4
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 574,
+          "estimate": 0.6689895470383276,
+          "groups": 43,
+          "interval": [
+            0.6127861661598686,
+            0.7203423194981983
+          ],
+          "numerator": 384
+        },
+        "groups": 43,
+        "groups_positive": 41,
+        "n": 574,
+        "opposite": {
+          "denominator": 574,
+          "estimate": 0.6689895470383276,
+          "groups": 43,
+          "interval": [
+            0.6127861661598686,
+            0.7203423194981983
+          ],
+          "numerator": 384
+        },
+        "views": {
+          "2": 2,
+          "3": 26,
+          "4": 546
+        }
+      },
+      "cohort": "hh2020",
+      "complete": {
+        "ever_positive": {
+          "denominator": 546,
+          "estimate": 0.7032967032967034,
+          "groups": 41,
+          "interval": [
+            0.6489669256640644,
+            0.7530293395805444
+          ],
+          "numerator": 384
+        },
+        "groups": 41,
+        "groups_positive": 41,
+        "n": 546,
+        "opposite": {
+          "denominator": 546,
+          "estimate": 0.7032967032967034,
+          "groups": 41,
+          "interval": [
+            0.6489669256640644,
+            0.7530293395805444
+          ],
+          "numerator": 384
+        },
+        "views": {
+          "4": 546
+        }
+      },
+      "engine": "reference",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.7032967032967034,
+            "groups": 41,
+            "interval": [
+              0.6489669256640644,
+              0.7530293395805444
+            ],
+            "numerator": 384
+          },
+          "by_seat": [
+            {
+              "model": 182,
+              "uncertain": 91
+            },
+            {
+              "model": 202,
+              "uncertain": 71
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 41,
+          "mean": 0.8251731386756882,
+          "n": 546,
+          "notes": {
+            "border": 162
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.2967032967032967,
+            "groups": 41,
+            "interval": [
+              0.2469706604194556,
+              0.3510330743359356
+            ],
+            "numerator": 162
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.989010989010989,
+            "groups": 41,
+            "interval": [
+              0.9761092150170648,
+              0.9982335255098878
+            ],
+            "numerator": 540
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 268,
+              "uncertain": 5
+            },
+            {
+              "human": 272,
+              "uncertain": 1
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 0,
+          "mean": 0.07882257676632362,
+          "n": 546,
+          "notes": {
+            "border": 6
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.01098901098901099,
+            "groups": 41,
+            "interval": [
+              0.0017664744901122063,
+              0.023890784982935155
+            ],
+            "numerator": 6
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.9871794871794872,
+            "groups": 41,
+            "interval": [
+              0.9758996808128035,
+              0.996183568919978
+            ],
+            "numerator": 539
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0018315018315018315,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.005660377358490566
+            ],
+            "numerator": 1
+          },
+          "by_seat": [
+            {
+              "human": 270,
+              "uncertain": 3
+            },
+            {
+              "human": 269,
+              "model": 1,
+              "uncertain": 3
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 1,
+          "mean": 0.07965906958612566,
+          "n": 546,
+          "notes": {
+            "border": 6
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.01098901098901099,
+            "groups": 41,
+            "interval": [
+              0.0019837364079490064,
+              0.022474022133986648
+            ],
+            "numerator": 6
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.9871794871794872,
+            "groups": 41,
+            "interval": [
+              0.9777698087431693,
+              0.9948280305723427
+            ],
+            "numerator": 539
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 270,
+              "uncertain": 3
+            },
+            {
+              "human": 269,
+              "uncertain": 4
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 0,
+          "mean": 0.09916289667372989,
+          "n": 546,
+          "notes": {
+            "border": 7
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.01282051282051282,
+            "groups": 41,
+            "interval": [
+              0.005171969427657306,
+              0.022230191256830595
+            ],
+            "numerator": 7
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 546,
+            "estimate": 0.0,
+            "groups": 41,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 546,
+            "estimate": 0.7032967032967034,
+            "groups": 41,
+            "interval": [
+              0.6489669256640644,
+              0.7530293395805444
+            ],
+            "numerator": 384
+          },
+          "by_seat": [
+            {
+              "model": 182,
+              "uncertain": 91
+            },
+            {
+              "model": 202,
+              "uncertain": 71
+            }
+          ],
+          "groups": 41,
+          "groups_positive": 41,
+          "mean": 0.8251731386756882,
+          "n": 546,
+          "notes": {
+            "border": 162
+          },
+          "sessions": 273,
+          "uncertain": {
+            "denominator": 546,
+            "estimate": 0.2967032967032967,
+            "groups": 41,
+            "interval": [
+              0.2469706604194556,
+              0.3510330743359356
+            ],
+            "numerator": 162
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 572,
+            "estimate": 0.9895104895104895,
+            "groups": 43,
+            "interval": [
+              0.9766179531291356,
+              0.9982935153583617
+            ],
+            "numerator": 566
+          },
+          "as_model": {
+            "denominator": 572,
+            "estimate": 0.0,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 281,
+              "uncertain": 5
+            },
+            {
+              "human": 285,
+              "uncertain": 1
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 0,
+          "mean": 0.07963973685639768,
+          "n": 572,
+          "notes": {
+            "border": 6
+          },
+          "sessions": 286,
+          "uncertain": {
+            "denominator": 572,
+            "estimate": 0.01048951048951049,
+            "groups": 43,
+            "interval": [
+              0.0017064846416382253,
+              0.023382046870864513
+            ],
+            "numerator": 6
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 574,
+            "estimate": 0.9843205574912892,
+            "groups": 43,
+            "interval": [
+              0.972691554367076,
+              0.9936320802105728
+            ],
+            "numerator": 565
+          },
+          "as_model": {
+            "denominator": 574,
+            "estimate": 0.0017421602787456446,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0055147058823529415
+            ],
+            "numerator": 1
+          },
+          "by_seat": [
+            {
+              "human": 283,
+              "uncertain": 4
+            },
+            {
+              "human": 282,
+              "model": 1,
+              "uncertain": 4
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 1,
+          "mean": 0.08199583553677639,
+          "n": 574,
+          "notes": {
+            "border": 8
+          },
+          "sessions": 287,
+          "uncertain": {
+            "denominator": 574,
+            "estimate": 0.013937282229965157,
+            "groups": 43,
+            "interval": [
+              0.005154197853410535,
+              0.02508393486654356
+            ],
+            "numerator": 8
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 574,
+            "estimate": 0.9825783972125436,
+            "groups": 43,
+            "interval": [
+              0.9721084379603002,
+              0.9915554711590785
+            ],
+            "numerator": 564
+          },
+          "as_model": {
+            "denominator": 574,
+            "estimate": 0.0,
+            "groups": 43,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 282,
+              "uncertain": 5
+            },
+            {
+              "human": 282,
+              "uncertain": 5
+            }
+          ],
+          "groups": 43,
+          "groups_positive": 0,
+          "mean": 0.10125303773312724,
+          "n": 574,
+          "notes": {
+            "border": 10
+          },
+          "sessions": 287,
+          "uncertain": {
+            "denominator": 574,
+            "estimate": 0.017421602787456445,
+            "groups": 43,
+            "interval": [
+              0.008444528840921459,
+              0.027891562039699787
+            ],
+            "numerator": 10
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 0.875,
+          "groups": 8,
+          "interval": [
+            0.775,
+            0.95
+          ],
+          "numerator": 35
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.875,
+          "groups": 8,
+          "interval": [
+            0.775,
+            0.95
+          ],
+          "numerator": 35
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "cohort": "mixed",
+      "complete": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 0.875,
+          "groups": 8,
+          "interval": [
+            0.775,
+            0.95
+          ],
+          "numerator": 35
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.875,
+          "groups": 8,
+          "interval": [
+            0.775,
+            0.95
+          ],
+          "numerator": 35
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "engine": "reference",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.875,
+            "groups": 8,
+            "interval": [
+              0.775,
+              0.95
+            ],
+            "numerator": 35
+          },
+          "by_seat": [
+            {
+              "model": 35,
+              "uncertain": 5
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.8844451168462092,
+          "n": 40,
+          "notes": {
+            "border": 3,
+            "outlier": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.125,
+            "groups": 8,
+            "interval": [
+              0.05,
+              0.225
+            ],
+            "numerator": 5
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.85,
+            "groups": 8,
+            "interval": [
+              0.65,
+              0.975
+            ],
+            "numerator": 34
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 34,
+              "model": 2,
+              "uncertain": 4
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.1168562655642853,
+          "n": 40,
+          "notes": {
+            "border": 4
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.1,
+            "groups": 8,
+            "interval": [
+              0.025,
+              0.2
+            ],
+            "numerator": 4
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.85,
+            "groups": 8,
+            "interval": [
+              0.65,
+              1.0
+            ],
+            "numerator": 34
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 34,
+              "model": 2,
+              "uncertain": 4
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.1311707553108846,
+          "n": 40,
+          "notes": {
+            "border": 4
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.1,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.20124999999999887
+            ],
+            "numerator": 4
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.975,
+            "groups": 8,
+            "interval": [
+              0.925,
+              1.0
+            ],
+            "numerator": 39
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 39,
+              "uncertain": 1
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 0,
+          "mean": 0.08310822850976123,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.875,
+            "groups": 8,
+            "interval": [
+              0.775,
+              0.95
+            ],
+            "numerator": 35
+          },
+          "by_seat": [
+            {
+              "model": 35,
+              "uncertain": 5
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.8844451168462092,
+          "n": 40,
+          "notes": {
+            "border": 3,
+            "outlier": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.125,
+            "groups": 8,
+            "interval": [
+              0.05,
+              0.225
+            ],
+            "numerator": 5
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.85,
+            "groups": 8,
+            "interval": [
+              0.65,
+              0.975
+            ],
+            "numerator": 34
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 34,
+              "model": 2,
+              "uncertain": 4
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.1168562655642853,
+          "n": 40,
+          "notes": {
+            "border": 4
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.1,
+            "groups": 8,
+            "interval": [
+              0.025,
+              0.2
+            ],
+            "numerator": 4
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.85,
+            "groups": 8,
+            "interval": [
+              0.65,
+              1.0
+            ],
+            "numerator": 34
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          },
+          "by_seat": [
+            {
+              "human": 34,
+              "model": 2,
+              "uncertain": 4
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 1,
+          "mean": 0.1311707553108846,
+          "n": 40,
+          "notes": {
+            "border": 4
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.1,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.20124999999999887
+            ],
+            "numerator": 4
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.975,
+            "groups": 8,
+            "interval": [
+              0.925,
+              1.0
+            ],
+            "numerator": 39
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "by_seat": [
+            {
+              "human": 39,
+              "uncertain": 1
+            },
+            {}
+          ],
+          "groups": 8,
+          "groups_positive": 0,
+          "mean": 0.08310822850976123,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        }
+      },
+      "y": 0
+    },
+    {
+      "any_available": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 1.0,
+          "groups": 8,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "numerator": 40
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.35,
+          "groups": 8,
+          "interval": [
+            0.25,
+            0.475
+          ],
+          "numerator": 14
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "cohort": "mixed",
+      "complete": {
+        "ever_positive": {
+          "denominator": 40,
+          "estimate": 1.0,
+          "groups": 8,
+          "interval": [
+            1.0,
+            1.0
+          ],
+          "numerator": 40
+        },
+        "groups": 8,
+        "groups_positive": 8,
+        "n": 40,
+        "opposite": {
+          "denominator": 40,
+          "estimate": 0.35,
+          "groups": 8,
+          "interval": [
+            0.25,
+            0.475
+          ],
+          "numerator": 14
+        },
+        "views": {
+          "4": 40
+        }
+      },
+      "engine": "reference",
+      "matched": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.975,
+            "groups": 8,
+            "interval": [
+              0.925,
+              1.0
+            ],
+            "numerator": 39
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 39,
+              "uncertain": 1
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9139503446523086,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.919661439293656,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 40
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9427081449161087,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.35,
+            "groups": 8,
+            "interval": [
+              0.25,
+              0.475
+            ],
+            "numerator": 14
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.07437500000000004,
+              0.35
+            ],
+            "numerator": 8
+          },
+          "by_seat": [
+            {},
+            {
+              "human": 14,
+              "model": 8,
+              "uncertain": 18
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 4,
+          "mean": 0.37168747634411076,
+          "n": 40,
+          "notes": {
+            "border": 18
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.45,
+            "groups": 8,
+            "interval": [
+              0.35,
+              0.575
+            ],
+            "numerator": 18
+          }
+        }
+      },
+      "views": {
+        "active": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.975,
+            "groups": 8,
+            "interval": [
+              0.925,
+              1.0
+            ],
+            "numerator": 39
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 39,
+              "uncertain": 1
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9139503446523086,
+          "n": 40,
+          "notes": {
+            "border": 1
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.025,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.075
+            ],
+            "numerator": 1
+          }
+        },
+        "early": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.95,
+            "groups": 8,
+            "interval": [
+              0.85,
+              1.0
+            ],
+            "numerator": 38
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 38,
+              "uncertain": 2
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.919661439293656,
+          "n": 40,
+          "notes": {
+            "border": 2
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.05,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.15
+            ],
+            "numerator": 2
+          }
+        },
+        "full": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 1.0,
+            "groups": 8,
+            "interval": [
+              1.0,
+              1.0
+            ],
+            "numerator": 40
+          },
+          "by_seat": [
+            {},
+            {
+              "model": 40
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 8,
+          "mean": 0.9427081449161087,
+          "n": 40,
+          "notes": {},
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.0,
+            "groups": 8,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0
+          }
+        },
+        "no_op": {
+          "as_human": {
+            "denominator": 40,
+            "estimate": 0.35,
+            "groups": 8,
+            "interval": [
+              0.25,
+              0.475
+            ],
+            "numerator": 14
+          },
+          "as_model": {
+            "denominator": 40,
+            "estimate": 0.2,
+            "groups": 8,
+            "interval": [
+              0.07437500000000004,
+              0.35
+            ],
+            "numerator": 8
+          },
+          "by_seat": [
+            {},
+            {
+              "human": 14,
+              "model": 8,
+              "uncertain": 18
+            }
+          ],
+          "groups": 8,
+          "groups_positive": 4,
+          "mean": 0.37168747634411076,
+          "n": 40,
+          "notes": {
+            "border": 18
+          },
+          "sessions": 40,
+          "uncertain": {
+            "denominator": 40,
+            "estimate": 0.45,
+            "groups": 8,
+            "interval": [
+              0.35,
+              0.575
+            ],
+            "numerator": 18
+          }
+        }
+      },
+      "y": 1
+    }
+  ],
+  "record": "077dd30dfc3db1676f4eea71daea17fb3cf52b6b7de54498c53911317fdbf7d9"
+}

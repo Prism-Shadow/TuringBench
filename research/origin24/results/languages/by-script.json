@@ -1,0 +1,5080 @@
+{
+  "abstract": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 159,
+              "uncertain": 34
+            },
+            "effective_groups": 164.09251101321587,
+            "flagged_groups": 0,
+            "groups": 178,
+            "max_group": 3,
+            "n": 193,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 160,
+              "uncertain": 18
+            },
+            "effective_groups": 155.30275229357798,
+            "flagged_groups": 148,
+            "groups": 169,
+            "max_group": 3,
+            "n": 184,
+            "wrong_domain": 0
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 160,
+              "uncertain": 31
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 0,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 166,
+              "uncertain": 19
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 154,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 103,
+              "model": 3,
+              "uncertain": 87
+            },
+            "effective_groups": 164.09251101321587,
+            "flagged_groups": 3,
+            "groups": 178,
+            "max_group": 3,
+            "n": 193,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 118,
+              "uncertain": 59
+            },
+            "effective_groups": 155.30275229357798,
+            "flagged_groups": 111,
+            "groups": 169,
+            "max_group": 3,
+            "n": 184,
+            "wrong_domain": 0
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 103,
+              "model": 3,
+              "uncertain": 85
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 3,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 8,
+              "model": 125,
+              "uncertain": 58
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 118,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 110,
+              "model": 3,
+              "uncertain": 80
+            },
+            "effective_groups": 164.09251101321587,
+            "flagged_groups": 3,
+            "groups": 178,
+            "max_group": 3,
+            "n": 193,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 8,
+              "model": 118,
+              "uncertain": 58
+            },
+            "effective_groups": 155.30275229357798,
+            "flagged_groups": 111,
+            "groups": 169,
+            "max_group": 3,
+            "n": 184,
+            "wrong_domain": 0
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 110,
+              "model": 3,
+              "uncertain": 78
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 3,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 125,
+              "uncertain": 57
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 118,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 117,
+              "uncertain": 76
+            },
+            "effective_groups": 164.09251101321587,
+            "flagged_groups": 0,
+            "groups": 178,
+            "max_group": 3,
+            "n": 193,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 149,
+              "uncertain": 34
+            },
+            "effective_groups": 155.30275229357798,
+            "flagged_groups": 139,
+            "groups": 169,
+            "max_group": 3,
+            "n": 184,
+            "wrong_domain": 0
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 117,
+              "uncertain": 74
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 0,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 154,
+              "uncertain": 36
+            },
+            "effective_groups": 162.13777777777779,
+            "flagged_groups": 144,
+            "groups": 176,
+            "max_group": 3,
+            "n": 191,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "architecture": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 409,
+              "uncertain": 42
+            },
+            "effective_groups": 45.595382201300154,
+            "flagged_groups": 0,
+            "groups": 125,
+            "max_group": 38,
+            "n": 451,
+            "wrong_domain": 48
+          },
+          "model": {
+            "decisions": {
+              "model": 442,
+              "uncertain": 38
+            },
+            "effective_groups": 49.48453608247423,
+            "flagged_groups": 118,
+            "groups": 129,
+            "max_group": 36,
+            "n": 480,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 30,
+              "uncertain": 6
+            },
+            "effective_groups": 12.705882352941176,
+            "flagged_groups": 0,
+            "groups": 15,
+            "max_group": 4,
+            "n": 36,
+            "wrong_domain": 3
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 27,
+              "uncertain": 8
+            },
+            "effective_groups": 13.164179104477611,
+            "flagged_groups": 15,
+            "groups": 16,
+            "max_group": 4,
+            "n": 42,
+            "wrong_domain": 3
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 429,
+              "uncertain": 8
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 0,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 429,
+              "uncertain": 8
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 109,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 41
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 0,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 29,
+              "uncertain": 5
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 14,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 349,
+              "model": 2,
+              "uncertain": 100
+            },
+            "effective_groups": 45.595382201300154,
+            "flagged_groups": 2,
+            "groups": 125,
+            "max_group": 38,
+            "n": 451,
+            "wrong_domain": 48
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 377,
+              "uncertain": 83
+            },
+            "effective_groups": 49.48453608247423,
+            "flagged_groups": 115,
+            "groups": 129,
+            "max_group": 36,
+            "n": 480,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 12,
+              "model": 2,
+              "uncertain": 22
+            },
+            "effective_groups": 12.705882352941176,
+            "flagged_groups": 2,
+            "groups": 15,
+            "max_group": 4,
+            "n": 36,
+            "wrong_domain": 3
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 19,
+              "uncertain": 22
+            },
+            "effective_groups": 13.164179104477611,
+            "flagged_groups": 11,
+            "groups": 16,
+            "max_group": 4,
+            "n": 42,
+            "wrong_domain": 3
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 371,
+              "model": 4,
+              "uncertain": 62
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 4,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 18,
+              "model": 369,
+              "uncertain": 50
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 106,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 17,
+              "model": 2,
+              "uncertain": 22
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 2,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 18,
+              "uncertain": 21
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 9,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 344,
+              "model": 2,
+              "uncertain": 105
+            },
+            "effective_groups": 45.595382201300154,
+            "flagged_groups": 2,
+            "groups": 125,
+            "max_group": 38,
+            "n": 451,
+            "wrong_domain": 48
+          },
+          "model": {
+            "decisions": {
+              "human": 24,
+              "model": 374,
+              "uncertain": 82
+            },
+            "effective_groups": 49.48453608247423,
+            "flagged_groups": 115,
+            "groups": 129,
+            "max_group": 36,
+            "n": 480,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 11,
+              "model": 2,
+              "uncertain": 23
+            },
+            "effective_groups": 12.705882352941176,
+            "flagged_groups": 2,
+            "groups": 15,
+            "max_group": 4,
+            "n": 36,
+            "wrong_domain": 3
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 18,
+              "uncertain": 22
+            },
+            "effective_groups": 13.164179104477611,
+            "flagged_groups": 11,
+            "groups": 16,
+            "max_group": 4,
+            "n": 42,
+            "wrong_domain": 3
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 364,
+              "model": 4,
+              "uncertain": 69
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 4,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 366,
+              "uncertain": 51
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 106,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 17,
+              "model": 2,
+              "uncertain": 22
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 2,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 17,
+              "uncertain": 20
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 9,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 408,
+              "uncertain": 43
+            },
+            "effective_groups": 45.595382201300154,
+            "flagged_groups": 0,
+            "groups": 125,
+            "max_group": 38,
+            "n": 451,
+            "wrong_domain": 48
+          },
+          "model": {
+            "decisions": {
+              "model": 442,
+              "uncertain": 38
+            },
+            "effective_groups": 49.48453608247423,
+            "flagged_groups": 118,
+            "groups": 129,
+            "max_group": 36,
+            "n": 480,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 24,
+              "uncertain": 12
+            },
+            "effective_groups": 12.705882352941176,
+            "flagged_groups": 0,
+            "groups": 15,
+            "max_group": 4,
+            "n": 36,
+            "wrong_domain": 3
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 21,
+              "uncertain": 18
+            },
+            "effective_groups": 13.164179104477611,
+            "flagged_groups": 12,
+            "groups": 16,
+            "max_group": 4,
+            "n": 42,
+            "wrong_domain": 3
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 427,
+              "uncertain": 10
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 0,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 429,
+              "uncertain": 8
+            },
+            "effective_groups": 41.344230352890236,
+            "flagged_groups": 109,
+            "groups": 109,
+            "max_group": 38,
+            "n": 437,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 32,
+              "uncertain": 9
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 0,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 24,
+              "uncertain": 14
+            },
+            "effective_groups": 12.27007299270073,
+            "flagged_groups": 13,
+            "groups": 14,
+            "max_group": 4,
+            "n": 41,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "banter": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 62,
+              "model": 1,
+              "uncertain": 297
+            },
+            "effective_groups": 30.20979020979021,
+            "flagged_groups": 1,
+            "groups": 69,
+            "max_group": 23,
+            "n": 360,
+            "wrong_domain": 54
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 78,
+              "uncertain": 286
+            },
+            "effective_groups": 31.192929056427065,
+            "flagged_groups": 35,
+            "groups": 70,
+            "max_group": 21,
+            "n": 365,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 92,
+              "model": 5,
+              "uncertain": 232
+            },
+            "effective_groups": 327.012084592145,
+            "flagged_groups": 5,
+            "groups": 328,
+            "max_group": 2,
+            "n": 329,
+            "wrong_domain": 198
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 186,
+              "uncertain": 91
+            },
+            "effective_groups": 278.0,
+            "flagged_groups": 186,
+            "groups": 278,
+            "max_group": 1,
+            "n": 278,
+            "wrong_domain": 49
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 106,
+              "model": 6,
+              "uncertain": 315
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 5,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 95,
+              "uncertain": 329
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 28,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 165,
+              "model": 6,
+              "uncertain": 103
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 6,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 232,
+              "uncertain": 41
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 232,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 68,
+              "model": 11,
+              "uncertain": 281
+            },
+            "effective_groups": 30.20979020979021,
+            "flagged_groups": 9,
+            "groups": 69,
+            "max_group": 23,
+            "n": 360,
+            "wrong_domain": 54
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 107,
+              "uncertain": 249
+            },
+            "effective_groups": 31.192929056427065,
+            "flagged_groups": 32,
+            "groups": 70,
+            "max_group": 21,
+            "n": 365,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 132,
+              "model": 9,
+              "uncertain": 188
+            },
+            "effective_groups": 327.012084592145,
+            "flagged_groups": 9,
+            "groups": 328,
+            "max_group": 2,
+            "n": 329,
+            "wrong_domain": 198
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 172,
+              "uncertain": 100
+            },
+            "effective_groups": 278.0,
+            "flagged_groups": 172,
+            "groups": 278,
+            "max_group": 1,
+            "n": 278,
+            "wrong_domain": 49
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 91,
+              "model": 18,
+              "uncertain": 318
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 14,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 139,
+              "uncertain": 278
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 29,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 220,
+              "model": 13,
+              "uncertain": 41
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 13,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 214,
+              "uncertain": 54
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 214,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 66,
+              "model": 13,
+              "uncertain": 281
+            },
+            "effective_groups": 30.20979020979021,
+            "flagged_groups": 10,
+            "groups": 69,
+            "max_group": 23,
+            "n": 360,
+            "wrong_domain": 54
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 110,
+              "uncertain": 246
+            },
+            "effective_groups": 31.192929056427065,
+            "flagged_groups": 32,
+            "groups": 70,
+            "max_group": 21,
+            "n": 365,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 124,
+              "model": 11,
+              "uncertain": 194
+            },
+            "effective_groups": 327.012084592145,
+            "flagged_groups": 11,
+            "groups": 328,
+            "max_group": 2,
+            "n": 329,
+            "wrong_domain": 198
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 183,
+              "uncertain": 92
+            },
+            "effective_groups": 278.0,
+            "flagged_groups": 183,
+            "groups": 278,
+            "max_group": 1,
+            "n": 278,
+            "wrong_domain": 49
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 91,
+              "model": 23,
+              "uncertain": 313
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 16,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 14,
+              "model": 141,
+              "uncertain": 272
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 30,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 208,
+              "model": 15,
+              "uncertain": 51
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 15,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 229,
+              "uncertain": 42
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 229,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 50,
+              "model": 1,
+              "uncertain": 309
+            },
+            "effective_groups": 30.20979020979021,
+            "flagged_groups": 1,
+            "groups": 69,
+            "max_group": 23,
+            "n": 360,
+            "wrong_domain": 54
+          },
+          "model": {
+            "decisions": {
+              "model": 77,
+              "uncertain": 288
+            },
+            "effective_groups": 31.192929056427065,
+            "flagged_groups": 35,
+            "groups": 70,
+            "max_group": 21,
+            "n": 365,
+            "wrong_domain": 56
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 41,
+              "model": 4,
+              "uncertain": 284
+            },
+            "effective_groups": 327.012084592145,
+            "flagged_groups": 4,
+            "groups": 328,
+            "max_group": 2,
+            "n": 329,
+            "wrong_domain": 198
+          },
+          "model": {
+            "decisions": {
+              "model": 184,
+              "uncertain": 94
+            },
+            "effective_groups": 278.0,
+            "flagged_groups": 184,
+            "groups": 278,
+            "max_group": 1,
+            "n": 278,
+            "wrong_domain": 49
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 88,
+              "model": 5,
+              "uncertain": 334
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 5,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 93,
+              "uncertain": 334
+            },
+            "effective_groups": 23.42657073108056,
+            "flagged_groups": 28,
+            "groups": 32,
+            "max_group": 30,
+            "n": 427,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 73,
+              "model": 6,
+              "uncertain": 195
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 6,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 225,
+              "uncertain": 49
+            },
+            "effective_groups": 274.0,
+            "flagged_groups": 225,
+            "groups": 274,
+            "max_group": 1,
+            "n": 274,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "context-recall": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 3
+            },
+            "effective_groups": 3.0,
+            "flagged_groups": 0,
+            "groups": 3,
+            "max_group": 1,
+            "n": 3,
+            "wrong_domain": 1
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 262,
+              "model": 5,
+              "uncertain": 210
+            },
+            "effective_groups": 216.90085795996185,
+            "flagged_groups": 5,
+            "groups": 278,
+            "max_group": 7,
+            "n": 477,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 17,
+              "model": 208,
+              "uncertain": 233
+            },
+            "effective_groups": 196.0411214953271,
+            "flagged_groups": 151,
+            "groups": 249,
+            "max_group": 7,
+            "n": 458,
+            "wrong_domain": 48
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 2
+            },
+            "effective_groups": 2.0,
+            "flagged_groups": 0,
+            "groups": 2,
+            "max_group": 1,
+            "n": 2,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 266,
+              "model": 6,
+              "uncertain": 166
+            },
+            "effective_groups": 178.62569832402235,
+            "flagged_groups": 6,
+            "groups": 219,
+            "max_group": 7,
+            "n": 438,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 14,
+              "model": 229,
+              "uncertain": 198
+            },
+            "effective_groups": 178.58677685950414,
+            "flagged_groups": 161,
+            "groups": 219,
+            "max_group": 7,
+            "n": 441,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 3
+            },
+            "effective_groups": 3.0,
+            "flagged_groups": 0,
+            "groups": 3,
+            "max_group": 1,
+            "n": 3,
+            "wrong_domain": 1
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 147,
+              "model": 15,
+              "uncertain": 315
+            },
+            "effective_groups": 216.90085795996185,
+            "flagged_groups": 15,
+            "groups": 278,
+            "max_group": 7,
+            "n": 477,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 24,
+              "model": 69,
+              "uncertain": 365
+            },
+            "effective_groups": 196.0411214953271,
+            "flagged_groups": 56,
+            "groups": 249,
+            "max_group": 7,
+            "n": 458,
+            "wrong_domain": 48
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 2
+            },
+            "effective_groups": 2.0,
+            "flagged_groups": 0,
+            "groups": 2,
+            "max_group": 1,
+            "n": 2,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 148,
+              "model": 15,
+              "uncertain": 275
+            },
+            "effective_groups": 178.62569832402235,
+            "flagged_groups": 15,
+            "groups": 219,
+            "max_group": 7,
+            "n": 438,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 26,
+              "model": 78,
+              "uncertain": 337
+            },
+            "effective_groups": 178.58677685950414,
+            "flagged_groups": 63,
+            "groups": 219,
+            "max_group": 7,
+            "n": 441,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 3
+            },
+            "effective_groups": 3.0,
+            "flagged_groups": 0,
+            "groups": 3,
+            "max_group": 1,
+            "n": 3,
+            "wrong_domain": 1
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 141,
+              "model": 15,
+              "uncertain": 321
+            },
+            "effective_groups": 216.90085795996185,
+            "flagged_groups": 15,
+            "groups": 278,
+            "max_group": 7,
+            "n": 477,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 70,
+              "uncertain": 368
+            },
+            "effective_groups": 196.0411214953271,
+            "flagged_groups": 57,
+            "groups": 249,
+            "max_group": 7,
+            "n": 458,
+            "wrong_domain": 48
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 2
+            },
+            "effective_groups": 2.0,
+            "flagged_groups": 0,
+            "groups": 2,
+            "max_group": 1,
+            "n": 2,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 144,
+              "model": 16,
+              "uncertain": 278
+            },
+            "effective_groups": 178.62569832402235,
+            "flagged_groups": 16,
+            "groups": 219,
+            "max_group": 7,
+            "n": 438,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 21,
+              "model": 80,
+              "uncertain": 340
+            },
+            "effective_groups": 178.58677685950414,
+            "flagged_groups": 65,
+            "groups": 219,
+            "max_group": 7,
+            "n": 441,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 3
+            },
+            "effective_groups": 3.0,
+            "flagged_groups": 0,
+            "groups": 3,
+            "max_group": 1,
+            "n": 3,
+            "wrong_domain": 1
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 233,
+              "model": 4,
+              "uncertain": 240
+            },
+            "effective_groups": 216.90085795996185,
+            "flagged_groups": 4,
+            "groups": 278,
+            "max_group": 7,
+            "n": 477,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 177,
+              "uncertain": 274
+            },
+            "effective_groups": 196.0411214953271,
+            "flagged_groups": 134,
+            "groups": 249,
+            "max_group": 7,
+            "n": 458,
+            "wrong_domain": 48
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "uncertain": 2
+            },
+            "effective_groups": 2.0,
+            "flagged_groups": 0,
+            "groups": 2,
+            "max_group": 1,
+            "n": 2,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "unknown": {
+          "human": {
+            "decisions": {
+              "uncertain": 1
+            },
+            "effective_groups": 1.0,
+            "flagged_groups": 0,
+            "groups": 1,
+            "max_group": 1,
+            "n": 1,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {},
+            "effective_groups": 0.0,
+            "flagged_groups": 0,
+            "groups": 0,
+            "max_group": 0,
+            "n": 0,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 242,
+              "model": 6,
+              "uncertain": 190
+            },
+            "effective_groups": 178.62569832402235,
+            "flagged_groups": 6,
+            "groups": 219,
+            "max_group": 7,
+            "n": 438,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 196,
+              "uncertain": 239
+            },
+            "effective_groups": 178.58677685950414,
+            "flagged_groups": 144,
+            "groups": 219,
+            "max_group": 7,
+            "n": 441,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "copywriting": {
+    "direct": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 516,
+              "uncertain": 4
+            },
+            "effective_groups": 520.0,
+            "flagged_groups": 0,
+            "groups": 520,
+            "max_group": 1,
+            "n": 520,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 515,
+              "uncertain": 3
+            },
+            "effective_groups": 519.0,
+            "flagged_groups": 515,
+            "groups": 519,
+            "max_group": 1,
+            "n": 519,
+            "wrong_domain": 1
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 516,
+              "uncertain": 2
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 0,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 515,
+              "uncertain": 2
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 515,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 478,
+              "model": 1,
+              "uncertain": 41
+            },
+            "effective_groups": 520.0,
+            "flagged_groups": 1,
+            "groups": 520,
+            "max_group": 1,
+            "n": 520,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 470,
+              "uncertain": 45
+            },
+            "effective_groups": 519.0,
+            "flagged_groups": 470,
+            "groups": 519,
+            "max_group": 1,
+            "n": 519,
+            "wrong_domain": 1
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 478,
+              "model": 1,
+              "uncertain": 39
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 1,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 470,
+              "uncertain": 45
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 470,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 477,
+              "uncertain": 43
+            },
+            "effective_groups": 520.0,
+            "flagged_groups": 0,
+            "groups": 520,
+            "max_group": 1,
+            "n": 520,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 469,
+              "uncertain": 48
+            },
+            "effective_groups": 519.0,
+            "flagged_groups": 469,
+            "groups": 519,
+            "max_group": 1,
+            "n": 519,
+            "wrong_domain": 1
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 477,
+              "uncertain": 41
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 0,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 469,
+              "uncertain": 47
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 469,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 512,
+              "uncertain": 8
+            },
+            "effective_groups": 520.0,
+            "flagged_groups": 0,
+            "groups": 520,
+            "max_group": 1,
+            "n": 520,
+            "wrong_domain": 2
+          },
+          "model": {
+            "decisions": {
+              "model": 517,
+              "uncertain": 2
+            },
+            "effective_groups": 519.0,
+            "flagged_groups": 517,
+            "groups": 519,
+            "max_group": 1,
+            "n": 519,
+            "wrong_domain": 1
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 512,
+              "uncertain": 6
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 0,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 516,
+              "uncertain": 2
+            },
+            "effective_groups": 518.0,
+            "flagged_groups": 516,
+            "groups": 518,
+            "max_group": 1,
+            "n": 518,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "disagreement": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 201,
+              "model": 2,
+              "uncertain": 297
+            },
+            "effective_groups": 388.19875776397515,
+            "flagged_groups": 2,
+            "groups": 467,
+            "max_group": 8,
+            "n": 500,
+            "wrong_domain": 79
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 151,
+              "uncertain": 333
+            },
+            "effective_groups": 368.81487101669194,
+            "flagged_groups": 149,
+            "groups": 447,
+            "max_group": 6,
+            "n": 493,
+            "wrong_domain": 105
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 39,
+              "model": 1,
+              "uncertain": 159
+            },
+            "effective_groups": 199.0,
+            "flagged_groups": 1,
+            "groups": 199,
+            "max_group": 1,
+            "n": 199,
+            "wrong_domain": 134
+          },
+          "model": {
+            "decisions": {
+              "model": 127,
+              "uncertain": 107
+            },
+            "effective_groups": 230.0672268907563,
+            "flagged_groups": 127,
+            "groups": 232,
+            "max_group": 2,
+            "n": 234,
+            "wrong_domain": 59
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 231,
+              "model": 1,
+              "uncertain": 223
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 1,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 190,
+              "uncertain": 255
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 190,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 164,
+              "model": 2,
+              "uncertain": 94
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 2,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 216,
+              "uncertain": 44
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 215,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 124,
+              "model": 14,
+              "uncertain": 362
+            },
+            "effective_groups": 388.19875776397515,
+            "flagged_groups": 14,
+            "groups": 467,
+            "max_group": 8,
+            "n": 500,
+            "wrong_domain": 79
+          },
+          "model": {
+            "decisions": {
+              "human": 15,
+              "model": 123,
+              "uncertain": 355
+            },
+            "effective_groups": 368.81487101669194,
+            "flagged_groups": 120,
+            "groups": 447,
+            "max_group": 6,
+            "n": 493,
+            "wrong_domain": 105
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 54,
+              "model": 4,
+              "uncertain": 141
+            },
+            "effective_groups": 199.0,
+            "flagged_groups": 4,
+            "groups": 199,
+            "max_group": 1,
+            "n": 199,
+            "wrong_domain": 134
+          },
+          "model": {
+            "decisions": {
+              "model": 138,
+              "uncertain": 96
+            },
+            "effective_groups": 230.0672268907563,
+            "flagged_groups": 138,
+            "groups": 232,
+            "max_group": 2,
+            "n": 234,
+            "wrong_domain": 59
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 139,
+              "model": 11,
+              "uncertain": 305
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 11,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 16,
+              "model": 145,
+              "uncertain": 294
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 145,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 228,
+              "model": 13,
+              "uncertain": 19
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 13,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 232,
+              "uncertain": 27
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 232,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 142,
+              "model": 16,
+              "uncertain": 342
+            },
+            "effective_groups": 388.19875776397515,
+            "flagged_groups": 16,
+            "groups": 467,
+            "max_group": 8,
+            "n": 500,
+            "wrong_domain": 79
+          },
+          "model": {
+            "decisions": {
+              "human": 18,
+              "model": 131,
+              "uncertain": 344
+            },
+            "effective_groups": 368.81487101669194,
+            "flagged_groups": 128,
+            "groups": 447,
+            "max_group": 6,
+            "n": 493,
+            "wrong_domain": 105
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 54,
+              "model": 4,
+              "uncertain": 141
+            },
+            "effective_groups": 199.0,
+            "flagged_groups": 4,
+            "groups": 199,
+            "max_group": 1,
+            "n": 199,
+            "wrong_domain": 134
+          },
+          "model": {
+            "decisions": {
+              "model": 133,
+              "uncertain": 101
+            },
+            "effective_groups": 230.0672268907563,
+            "flagged_groups": 133,
+            "groups": 232,
+            "max_group": 2,
+            "n": 234,
+            "wrong_domain": 59
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 153,
+              "model": 13,
+              "uncertain": 289
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 13,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 19,
+              "model": 153,
+              "uncertain": 283
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 153,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 226,
+              "model": 9,
+              "uncertain": 25
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 9,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 224,
+              "uncertain": 36
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 224,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 178,
+              "model": 2,
+              "uncertain": 320
+            },
+            "effective_groups": 388.19875776397515,
+            "flagged_groups": 2,
+            "groups": 467,
+            "max_group": 8,
+            "n": 500,
+            "wrong_domain": 79
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 148,
+              "uncertain": 339
+            },
+            "effective_groups": 368.81487101669194,
+            "flagged_groups": 146,
+            "groups": 447,
+            "max_group": 6,
+            "n": 493,
+            "wrong_domain": 105
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 25,
+              "model": 1,
+              "uncertain": 173
+            },
+            "effective_groups": 199.0,
+            "flagged_groups": 1,
+            "groups": 199,
+            "max_group": 1,
+            "n": 199,
+            "wrong_domain": 134
+          },
+          "model": {
+            "decisions": {
+              "model": 126,
+              "uncertain": 108
+            },
+            "effective_groups": 230.0672268907563,
+            "flagged_groups": 126,
+            "groups": 232,
+            "max_group": 2,
+            "n": 234,
+            "wrong_domain": 59
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 204,
+              "model": 1,
+              "uncertain": 250
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 1,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 188,
+              "uncertain": 261
+            },
+            "effective_groups": 455.0,
+            "flagged_groups": 188,
+            "groups": 455,
+            "max_group": 1,
+            "n": 455,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 83,
+              "model": 2,
+              "uncertain": 175
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 2,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 212,
+              "uncertain": 48
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 211,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "empathy": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 183,
+              "model": 8,
+              "uncertain": 406
+            },
+            "effective_groups": 25.350949569670675,
+            "flagged_groups": 8,
+            "groups": 113,
+            "max_group": 60,
+            "n": 597,
+            "wrong_domain": 98
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 170,
+              "uncertain": 416
+            },
+            "effective_groups": 24.98002812939522,
+            "flagged_groups": 62,
+            "groups": 129,
+            "max_group": 64,
+            "n": 596,
+            "wrong_domain": 101
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 61,
+              "model": 5,
+              "uncertain": 164
+            },
+            "effective_groups": 228.01724137931035,
+            "flagged_groups": 5,
+            "groups": 229,
+            "max_group": 2,
+            "n": 230,
+            "wrong_domain": 126
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 180,
+              "uncertain": 97
+            },
+            "effective_groups": 275.0565371024735,
+            "flagged_groups": 180,
+            "groups": 277,
+            "max_group": 2,
+            "n": 279,
+            "wrong_domain": 75
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 197,
+              "model": 6,
+              "uncertain": 368
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 6,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 185,
+              "uncertain": 380
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 50,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 174,
+              "model": 4,
+              "uncertain": 82
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 4,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 204,
+              "uncertain": 54
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 204,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 276,
+              "model": 27,
+              "uncertain": 294
+            },
+            "effective_groups": 25.350949569670675,
+            "flagged_groups": 16,
+            "groups": 113,
+            "max_group": 60,
+            "n": 597,
+            "wrong_domain": 98
+          },
+          "model": {
+            "decisions": {
+              "human": 31,
+              "model": 240,
+              "uncertain": 325
+            },
+            "effective_groups": 24.98002812939522,
+            "flagged_groups": 56,
+            "groups": 129,
+            "max_group": 64,
+            "n": 596,
+            "wrong_domain": 101
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 75,
+              "model": 8,
+              "uncertain": 147
+            },
+            "effective_groups": 228.01724137931035,
+            "flagged_groups": 8,
+            "groups": 229,
+            "max_group": 2,
+            "n": 230,
+            "wrong_domain": 126
+          },
+          "model": {
+            "decisions": {
+              "human": 5,
+              "model": 176,
+              "uncertain": 98
+            },
+            "effective_groups": 275.0565371024735,
+            "flagged_groups": 175,
+            "groups": 277,
+            "max_group": 2,
+            "n": 279,
+            "wrong_domain": 75
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 298,
+              "model": 28,
+              "uncertain": 245
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 13,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 23,
+              "model": 268,
+              "uncertain": 280
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 46,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 221,
+              "model": 11,
+              "uncertain": 28
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 11,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 8,
+              "model": 204,
+              "uncertain": 48
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 203,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 272,
+              "model": 24,
+              "uncertain": 301
+            },
+            "effective_groups": 25.350949569670675,
+            "flagged_groups": 15,
+            "groups": 113,
+            "max_group": 60,
+            "n": 597,
+            "wrong_domain": 98
+          },
+          "model": {
+            "decisions": {
+              "human": 33,
+              "model": 257,
+              "uncertain": 306
+            },
+            "effective_groups": 24.98002812939522,
+            "flagged_groups": 57,
+            "groups": 129,
+            "max_group": 64,
+            "n": 596,
+            "wrong_domain": 101
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 72,
+              "model": 5,
+              "uncertain": 153
+            },
+            "effective_groups": 228.01724137931035,
+            "flagged_groups": 5,
+            "groups": 229,
+            "max_group": 2,
+            "n": 230,
+            "wrong_domain": 126
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 174,
+              "uncertain": 102
+            },
+            "effective_groups": 275.0565371024735,
+            "flagged_groups": 173,
+            "groups": 277,
+            "max_group": 2,
+            "n": 279,
+            "wrong_domain": 75
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 295,
+              "model": 29,
+              "uncertain": 247
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 15,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 23,
+              "model": 285,
+              "uncertain": 263
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 47,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 214,
+              "model": 10,
+              "uncertain": 36
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 10,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 5,
+              "model": 202,
+              "uncertain": 53
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 201,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 155,
+              "model": 8,
+              "uncertain": 434
+            },
+            "effective_groups": 25.350949569670675,
+            "flagged_groups": 8,
+            "groups": 113,
+            "max_group": 60,
+            "n": 597,
+            "wrong_domain": 98
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 169,
+              "uncertain": 424
+            },
+            "effective_groups": 24.98002812939522,
+            "flagged_groups": 62,
+            "groups": 129,
+            "max_group": 64,
+            "n": 596,
+            "wrong_domain": 101
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 27,
+              "model": 6,
+              "uncertain": 197
+            },
+            "effective_groups": 228.01724137931035,
+            "flagged_groups": 6,
+            "groups": 229,
+            "max_group": 2,
+            "n": 230,
+            "wrong_domain": 126
+          },
+          "model": {
+            "decisions": {
+              "model": 180,
+              "uncertain": 99
+            },
+            "effective_groups": 275.0565371024735,
+            "flagged_groups": 180,
+            "groups": 277,
+            "max_group": 2,
+            "n": 279,
+            "wrong_domain": 75
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 171,
+              "model": 6,
+              "uncertain": 394
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 6,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 184,
+              "uncertain": 386
+            },
+            "effective_groups": 17.672556778145157,
+            "flagged_groups": 50,
+            "groups": 67,
+            "max_group": 72,
+            "n": 571,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 89,
+              "model": 6,
+              "uncertain": 165
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 6,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 205,
+              "uncertain": 55
+            },
+            "effective_groups": 258.01526717557255,
+            "flagged_groups": 205,
+            "groups": 259,
+            "max_group": 2,
+            "n": 260,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "fiction": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 641,
+              "model": 2,
+              "uncertain": 71
+            },
+            "effective_groups": 4.6913166709610925,
+            "flagged_groups": 2,
+            "groups": 78,
+            "max_group": 323,
+            "n": 714,
+            "wrong_domain": 37
+          },
+          "model": {
+            "decisions": {
+              "human": 24,
+              "model": 620,
+              "uncertain": 60
+            },
+            "effective_groups": 4.606096654275093,
+            "flagged_groups": 64,
+            "groups": 77,
+            "max_group": 322,
+            "n": 704,
+            "wrong_domain": 36
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 95,
+              "uncertain": 80
+            },
+            "effective_groups": 15.335503254882324,
+            "flagged_groups": 0,
+            "groups": 44,
+            "max_group": 21,
+            "n": 175,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 138,
+              "uncertain": 32
+            },
+            "effective_groups": 15.277692700357326,
+            "flagged_groups": 26,
+            "groups": 33,
+            "max_group": 21,
+            "n": 173,
+            "wrong_domain": 13
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 676,
+              "model": 2,
+              "uncertain": 35
+            },
+            "effective_groups": 4.1833839418701295,
+            "flagged_groups": 2,
+            "groups": 41,
+            "max_group": 342,
+            "n": 713,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 31,
+              "model": 645,
+              "uncertain": 36
+            },
+            "effective_groups": 4.172103894393785,
+            "flagged_groups": 41,
+            "groups": 41,
+            "max_group": 342,
+            "n": 712,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 173,
+              "uncertain": 20
+            },
+            "effective_groups": 15.086674767112191,
+            "flagged_groups": 0,
+            "groups": 21,
+            "max_group": 21,
+            "n": 193,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 6,
+              "model": 178,
+              "uncertain": 10
+            },
+            "effective_groups": 15.237246963562754,
+            "flagged_groups": 22,
+            "groups": 22,
+            "max_group": 21,
+            "n": 194,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 474,
+              "model": 14,
+              "uncertain": 226
+            },
+            "effective_groups": 4.6913166709610925,
+            "flagged_groups": 11,
+            "groups": 78,
+            "max_group": 323,
+            "n": 714,
+            "wrong_domain": 37
+          },
+          "model": {
+            "decisions": {
+              "human": 28,
+              "model": 496,
+              "uncertain": 180
+            },
+            "effective_groups": 4.606096654275093,
+            "flagged_groups": 58,
+            "groups": 77,
+            "max_group": 322,
+            "n": 704,
+            "wrong_domain": 36
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 31,
+              "model": 6,
+              "uncertain": 138
+            },
+            "effective_groups": 15.335503254882324,
+            "flagged_groups": 6,
+            "groups": 44,
+            "max_group": 21,
+            "n": 175,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 80,
+              "uncertain": 89
+            },
+            "effective_groups": 15.277692700357326,
+            "flagged_groups": 23,
+            "groups": 33,
+            "max_group": 21,
+            "n": 173,
+            "wrong_domain": 13
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 507,
+              "model": 11,
+              "uncertain": 195
+            },
+            "effective_groups": 4.1833839418701295,
+            "flagged_groups": 8,
+            "groups": 41,
+            "max_group": 342,
+            "n": 713,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 33,
+              "model": 524,
+              "uncertain": 155
+            },
+            "effective_groups": 4.172103894393785,
+            "flagged_groups": 41,
+            "groups": 41,
+            "max_group": 342,
+            "n": 712,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 56,
+              "model": 2,
+              "uncertain": 135
+            },
+            "effective_groups": 15.086674767112191,
+            "flagged_groups": 2,
+            "groups": 21,
+            "max_group": 21,
+            "n": 193,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 8,
+              "model": 108,
+              "uncertain": 78
+            },
+            "effective_groups": 15.237246963562754,
+            "flagged_groups": 21,
+            "groups": 22,
+            "max_group": 21,
+            "n": 194,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 460,
+              "model": 18,
+              "uncertain": 236
+            },
+            "effective_groups": 4.6913166709610925,
+            "flagged_groups": 10,
+            "groups": 78,
+            "max_group": 323,
+            "n": 714,
+            "wrong_domain": 37
+          },
+          "model": {
+            "decisions": {
+              "human": 28,
+              "model": 501,
+              "uncertain": 175
+            },
+            "effective_groups": 4.606096654275093,
+            "flagged_groups": 58,
+            "groups": 77,
+            "max_group": 322,
+            "n": 704,
+            "wrong_domain": 36
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 31,
+              "model": 4,
+              "uncertain": 140
+            },
+            "effective_groups": 15.335503254882324,
+            "flagged_groups": 4,
+            "groups": 44,
+            "max_group": 21,
+            "n": 175,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 77,
+              "uncertain": 92
+            },
+            "effective_groups": 15.277692700357326,
+            "flagged_groups": 22,
+            "groups": 33,
+            "max_group": 21,
+            "n": 173,
+            "wrong_domain": 13
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 491,
+              "model": 15,
+              "uncertain": 207
+            },
+            "effective_groups": 4.1833839418701295,
+            "flagged_groups": 7,
+            "groups": 41,
+            "max_group": 342,
+            "n": 713,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 33,
+              "model": 529,
+              "uncertain": 150
+            },
+            "effective_groups": 4.172103894393785,
+            "flagged_groups": 41,
+            "groups": 41,
+            "max_group": 342,
+            "n": 712,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 64,
+              "uncertain": 129
+            },
+            "effective_groups": 15.086674767112191,
+            "flagged_groups": 0,
+            "groups": 21,
+            "max_group": 21,
+            "n": 193,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 103,
+              "uncertain": 82
+            },
+            "effective_groups": 15.237246963562754,
+            "flagged_groups": 22,
+            "groups": 22,
+            "max_group": 21,
+            "n": 194,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 540,
+              "model": 2,
+              "uncertain": 172
+            },
+            "effective_groups": 4.6913166709610925,
+            "flagged_groups": 2,
+            "groups": 78,
+            "max_group": 323,
+            "n": 714,
+            "wrong_domain": 37
+          },
+          "model": {
+            "decisions": {
+              "human": 18,
+              "model": 615,
+              "uncertain": 71
+            },
+            "effective_groups": 4.606096654275093,
+            "flagged_groups": 64,
+            "groups": 77,
+            "max_group": 322,
+            "n": 704,
+            "wrong_domain": 36
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 30,
+              "uncertain": 145
+            },
+            "effective_groups": 15.335503254882324,
+            "flagged_groups": 0,
+            "groups": 44,
+            "max_group": 21,
+            "n": 175,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 134,
+              "uncertain": 38
+            },
+            "effective_groups": 15.277692700357326,
+            "flagged_groups": 26,
+            "groups": 33,
+            "max_group": 21,
+            "n": 173,
+            "wrong_domain": 13
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 570,
+              "model": 2,
+              "uncertain": 141
+            },
+            "effective_groups": 4.1833839418701295,
+            "flagged_groups": 2,
+            "groups": 41,
+            "max_group": 342,
+            "n": 713,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 23,
+              "model": 639,
+              "uncertain": 50
+            },
+            "effective_groups": 4.172103894393785,
+            "flagged_groups": 41,
+            "groups": 41,
+            "max_group": 342,
+            "n": 712,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 86,
+              "uncertain": 107
+            },
+            "effective_groups": 15.086674767112191,
+            "flagged_groups": 0,
+            "groups": 21,
+            "max_group": 21,
+            "n": 193,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 174,
+              "uncertain": 17
+            },
+            "effective_groups": 15.237246963562754,
+            "flagged_groups": 22,
+            "groups": 22,
+            "max_group": 21,
+            "n": 194,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "localization": {
+    "direct": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 219,
+              "model": 22,
+              "uncertain": 417
+            },
+            "effective_groups": 41.97014346645987,
+            "flagged_groups": 16,
+            "groups": 117,
+            "max_group": 44,
+            "n": 658,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 14,
+              "model": 88,
+              "uncertain": 508
+            },
+            "effective_groups": 38.1797660578699,
+            "flagged_groups": 41,
+            "groups": 78,
+            "max_group": 41,
+            "n": 610,
+            "wrong_domain": 28
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 239,
+              "model": 26,
+              "uncertain": 358
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 18,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 16,
+              "model": 92,
+              "uncertain": 515
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 36,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 96,
+              "model": 3,
+              "uncertain": 559
+            },
+            "effective_groups": 41.97014346645987,
+            "flagged_groups": 3,
+            "groups": 117,
+            "max_group": 44,
+            "n": 658,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 21,
+              "model": 28,
+              "uncertain": 561
+            },
+            "effective_groups": 38.1797660578699,
+            "flagged_groups": 16,
+            "groups": 78,
+            "max_group": 41,
+            "n": 610,
+            "wrong_domain": 28
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 115,
+              "model": 3,
+              "uncertain": 505
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 3,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 28,
+              "model": 33,
+              "uncertain": 562
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 18,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 75,
+              "model": 8,
+              "uncertain": 575
+            },
+            "effective_groups": 41.97014346645987,
+            "flagged_groups": 8,
+            "groups": 117,
+            "max_group": 44,
+            "n": 658,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 14,
+              "model": 50,
+              "uncertain": 546
+            },
+            "effective_groups": 38.1797660578699,
+            "flagged_groups": 30,
+            "groups": 78,
+            "max_group": 41,
+            "n": 610,
+            "wrong_domain": 28
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 95,
+              "model": 8,
+              "uncertain": 520
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 8,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 56,
+              "uncertain": 547
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 29,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 156,
+              "model": 17,
+              "uncertain": 485
+            },
+            "effective_groups": 41.97014346645987,
+            "flagged_groups": 12,
+            "groups": 117,
+            "max_group": 44,
+            "n": 658,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 62,
+              "uncertain": 545
+            },
+            "effective_groups": 38.1797660578699,
+            "flagged_groups": 36,
+            "groups": 78,
+            "max_group": 41,
+            "n": 610,
+            "wrong_domain": 28
+          }
+        }
+      },
+      "known": {
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 171,
+              "model": 17,
+              "uncertain": 435
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 12,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 65,
+              "uncertain": 556
+            },
+            "effective_groups": 32.76732798649219,
+            "flagged_groups": 32,
+            "groups": 52,
+            "max_group": 49,
+            "n": 623,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "open-qa": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 444,
+              "uncertain": 185
+            },
+            "effective_groups": 605.8820826952527,
+            "flagged_groups": 0,
+            "groups": 623,
+            "max_group": 5,
+            "n": 629,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 672,
+              "uncertain": 26
+            },
+            "effective_groups": 693.0902679830748,
+            "flagged_groups": 672,
+            "groups": 698,
+            "max_group": 3,
+            "n": 701,
+            "wrong_domain": 21
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 267,
+              "model": 1,
+              "uncertain": 142
+            },
+            "effective_groups": 373.55555555555554,
+            "flagged_groups": 1,
+            "groups": 394,
+            "max_group": 3,
+            "n": 410,
+            "wrong_domain": 59
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 384,
+              "uncertain": 24
+            },
+            "effective_groups": 411.0,
+            "flagged_groups": 384,
+            "groups": 411,
+            "max_group": 1,
+            "n": 411,
+            "wrong_domain": 14
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 540,
+              "uncertain": 126
+            },
+            "effective_groups": 666.0,
+            "flagged_groups": 0,
+            "groups": 666,
+            "max_group": 1,
+            "n": 666,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 670,
+              "uncertain": 9
+            },
+            "effective_groups": 680.0,
+            "flagged_groups": 670,
+            "groups": 680,
+            "max_group": 1,
+            "n": 680,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 376,
+              "model": 1,
+              "uncertain": 46
+            },
+            "effective_groups": 423.0,
+            "flagged_groups": 1,
+            "groups": 423,
+            "max_group": 1,
+            "n": 423,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 399,
+              "uncertain": 8
+            },
+            "effective_groups": 409.0,
+            "flagged_groups": 399,
+            "groups": 409,
+            "max_group": 1,
+            "n": 409,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 477,
+              "model": 13,
+              "uncertain": 139
+            },
+            "effective_groups": 605.8820826952527,
+            "flagged_groups": 13,
+            "groups": 623,
+            "max_group": 5,
+            "n": 629,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 598,
+              "uncertain": 83
+            },
+            "effective_groups": 693.0902679830748,
+            "flagged_groups": 598,
+            "groups": 698,
+            "max_group": 3,
+            "n": 701,
+            "wrong_domain": 21
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 276,
+              "model": 7,
+              "uncertain": 127
+            },
+            "effective_groups": 373.55555555555554,
+            "flagged_groups": 7,
+            "groups": 394,
+            "max_group": 3,
+            "n": 410,
+            "wrong_domain": 59
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 337,
+              "uncertain": 64
+            },
+            "effective_groups": 411.0,
+            "flagged_groups": 337,
+            "groups": 411,
+            "max_group": 1,
+            "n": 411,
+            "wrong_domain": 14
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 589,
+              "model": 13,
+              "uncertain": 64
+            },
+            "effective_groups": 666.0,
+            "flagged_groups": 13,
+            "groups": 666,
+            "max_group": 1,
+            "n": 666,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 16,
+              "model": 598,
+              "uncertain": 66
+            },
+            "effective_groups": 680.0,
+            "flagged_groups": 598,
+            "groups": 680,
+            "max_group": 1,
+            "n": 680,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 383,
+              "model": 7,
+              "uncertain": 33
+            },
+            "effective_groups": 423.0,
+            "flagged_groups": 7,
+            "groups": 423,
+            "max_group": 1,
+            "n": 423,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 352,
+              "uncertain": 48
+            },
+            "effective_groups": 409.0,
+            "flagged_groups": 352,
+            "groups": 409,
+            "max_group": 1,
+            "n": 409,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 475,
+              "model": 10,
+              "uncertain": 144
+            },
+            "effective_groups": 605.8820826952527,
+            "flagged_groups": 10,
+            "groups": 623,
+            "max_group": 5,
+            "n": 629,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 20,
+              "model": 585,
+              "uncertain": 96
+            },
+            "effective_groups": 693.0902679830748,
+            "flagged_groups": 585,
+            "groups": 698,
+            "max_group": 3,
+            "n": 701,
+            "wrong_domain": 21
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 270,
+              "model": 4,
+              "uncertain": 136
+            },
+            "effective_groups": 373.55555555555554,
+            "flagged_groups": 4,
+            "groups": 394,
+            "max_group": 3,
+            "n": 410,
+            "wrong_domain": 59
+          },
+          "model": {
+            "decisions": {
+              "human": 9,
+              "model": 341,
+              "uncertain": 61
+            },
+            "effective_groups": 411.0,
+            "flagged_groups": 341,
+            "groups": 411,
+            "max_group": 1,
+            "n": 411,
+            "wrong_domain": 14
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 586,
+              "model": 10,
+              "uncertain": 70
+            },
+            "effective_groups": 666.0,
+            "flagged_groups": 10,
+            "groups": 666,
+            "max_group": 1,
+            "n": 666,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 16,
+              "model": 585,
+              "uncertain": 79
+            },
+            "effective_groups": 680.0,
+            "flagged_groups": 585,
+            "groups": 680,
+            "max_group": 1,
+            "n": 680,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 372,
+              "model": 5,
+              "uncertain": 46
+            },
+            "effective_groups": 423.0,
+            "flagged_groups": 5,
+            "groups": 423,
+            "max_group": 1,
+            "n": 423,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 8,
+              "model": 357,
+              "uncertain": 44
+            },
+            "effective_groups": 409.0,
+            "flagged_groups": 357,
+            "groups": 409,
+            "max_group": 1,
+            "n": 409,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 430,
+              "uncertain": 199
+            },
+            "effective_groups": 605.8820826952527,
+            "flagged_groups": 0,
+            "groups": 623,
+            "max_group": 5,
+            "n": 629,
+            "wrong_domain": 72
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 672,
+              "uncertain": 28
+            },
+            "effective_groups": 693.0902679830748,
+            "flagged_groups": 672,
+            "groups": 698,
+            "max_group": 3,
+            "n": 701,
+            "wrong_domain": 21
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 251,
+              "uncertain": 159
+            },
+            "effective_groups": 373.55555555555554,
+            "flagged_groups": 0,
+            "groups": 394,
+            "max_group": 3,
+            "n": 410,
+            "wrong_domain": 59
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 384,
+              "uncertain": 26
+            },
+            "effective_groups": 411.0,
+            "flagged_groups": 384,
+            "groups": 411,
+            "max_group": 1,
+            "n": 411,
+            "wrong_domain": 14
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 519,
+              "uncertain": 147
+            },
+            "effective_groups": 666.0,
+            "flagged_groups": 0,
+            "groups": 666,
+            "max_group": 1,
+            "n": 666,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "model": 671,
+              "uncertain": 9
+            },
+            "effective_groups": 680.0,
+            "flagged_groups": 671,
+            "groups": 680,
+            "max_group": 1,
+            "n": 680,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 322,
+              "uncertain": 101
+            },
+            "effective_groups": 423.0,
+            "flagged_groups": 0,
+            "groups": 423,
+            "max_group": 1,
+            "n": 423,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 398,
+              "uncertain": 10
+            },
+            "effective_groups": 409.0,
+            "flagged_groups": 398,
+            "groups": 409,
+            "max_group": 1,
+            "n": 409,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "personal-essay": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 338,
+              "model": 2,
+              "uncertain": 84
+            },
+            "effective_groups": 253.92090395480227,
+            "flagged_groups": 2,
+            "groups": 403,
+            "max_group": 17,
+            "n": 424,
+            "wrong_domain": 104
+          },
+          "model": {
+            "decisions": {
+              "human": 21,
+              "model": 280,
+              "uncertain": 73
+            },
+            "effective_groups": 271.07751937984494,
+            "flagged_groups": 275,
+            "groups": 354,
+            "max_group": 11,
+            "n": 374,
+            "wrong_domain": 53
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 16,
+              "uncertain": 32
+            },
+            "effective_groups": 25.043478260869566,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 4,
+            "n": 48,
+            "wrong_domain": 29
+          },
+          "model": {
+            "decisions": {
+              "model": 25,
+              "uncertain": 23
+            },
+            "effective_groups": 15.157894736842104,
+            "flagged_groups": 11,
+            "groups": 19,
+            "max_group": 5,
+            "n": 48,
+            "wrong_domain": 16
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 359,
+              "model": 1,
+              "uncertain": 27
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 1,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 22,
+              "model": 346,
+              "uncertain": 19
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 346,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 39,
+              "uncertain": 4
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 0,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 38,
+              "uncertain": 3
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 9,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 219,
+              "model": 23,
+              "uncertain": 182
+            },
+            "effective_groups": 253.92090395480227,
+            "flagged_groups": 23,
+            "groups": 403,
+            "max_group": 17,
+            "n": 424,
+            "wrong_domain": 104
+          },
+          "model": {
+            "decisions": {
+              "human": 25,
+              "model": 187,
+              "uncertain": 162
+            },
+            "effective_groups": 271.07751937984494,
+            "flagged_groups": 182,
+            "groups": 354,
+            "max_group": 11,
+            "n": 374,
+            "wrong_domain": 53
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 6,
+              "uncertain": 42
+            },
+            "effective_groups": 25.043478260869566,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 4,
+            "n": 48,
+            "wrong_domain": 29
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 9,
+              "uncertain": 36
+            },
+            "effective_groups": 15.157894736842104,
+            "flagged_groups": 7,
+            "groups": 19,
+            "max_group": 5,
+            "n": 48,
+            "wrong_domain": 16
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 253,
+              "model": 5,
+              "uncertain": 129
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 5,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 28,
+              "model": 238,
+              "uncertain": 121
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 238,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 15,
+              "model": 1,
+              "uncertain": 27
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 1,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 18,
+              "uncertain": 22
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 9,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 221,
+              "model": 18,
+              "uncertain": 185
+            },
+            "effective_groups": 253.92090395480227,
+            "flagged_groups": 18,
+            "groups": 403,
+            "max_group": 17,
+            "n": 424,
+            "wrong_domain": 104
+          },
+          "model": {
+            "decisions": {
+              "human": 27,
+              "model": 187,
+              "uncertain": 160
+            },
+            "effective_groups": 271.07751937984494,
+            "flagged_groups": 183,
+            "groups": 354,
+            "max_group": 11,
+            "n": 374,
+            "wrong_domain": 53
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 7,
+              "uncertain": 41
+            },
+            "effective_groups": 25.043478260869566,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 4,
+            "n": 48,
+            "wrong_domain": 29
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 9,
+              "uncertain": 36
+            },
+            "effective_groups": 15.157894736842104,
+            "flagged_groups": 8,
+            "groups": 19,
+            "max_group": 5,
+            "n": 48,
+            "wrong_domain": 16
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 252,
+              "model": 5,
+              "uncertain": 130
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 5,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 29,
+              "model": 238,
+              "uncertain": 120
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 238,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 17,
+              "model": 1,
+              "uncertain": 25
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 1,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 16,
+              "uncertain": 24
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 8,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 234,
+              "model": 1,
+              "uncertain": 189
+            },
+            "effective_groups": 253.92090395480227,
+            "flagged_groups": 1,
+            "groups": 403,
+            "max_group": 17,
+            "n": 424,
+            "wrong_domain": 104
+          },
+          "model": {
+            "decisions": {
+              "human": 11,
+              "model": 279,
+              "uncertain": 84
+            },
+            "effective_groups": 271.07751937984494,
+            "flagged_groups": 274,
+            "groups": 354,
+            "max_group": 11,
+            "n": 374,
+            "wrong_domain": 53
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 3,
+              "uncertain": 45
+            },
+            "effective_groups": 25.043478260869566,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 4,
+            "n": 48,
+            "wrong_domain": 29
+          },
+          "model": {
+            "decisions": {
+              "model": 23,
+              "uncertain": 25
+            },
+            "effective_groups": 15.157894736842104,
+            "flagged_groups": 11,
+            "groups": 19,
+            "max_group": 5,
+            "n": 48,
+            "wrong_domain": 16
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 266,
+              "model": 1,
+              "uncertain": 120
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 1,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 345,
+              "uncertain": 32
+            },
+            "effective_groups": 387.0,
+            "flagged_groups": 345,
+            "groups": 387,
+            "max_group": 1,
+            "n": 387,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 4,
+              "uncertain": 39
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 0,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 36,
+              "uncertain": 6
+            },
+            "effective_groups": 8.68075117370892,
+            "flagged_groups": 9,
+            "groups": 9,
+            "max_group": 7,
+            "n": 43,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  },
+  "technical-blog": {
+    "direct": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 101,
+              "uncertain": 41
+            },
+            "effective_groups": 12.370552147239264,
+            "flagged_groups": 0,
+            "groups": 42,
+            "max_group": 27,
+            "n": 142,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 109,
+              "uncertain": 16
+            },
+            "effective_groups": 9.51451800232288,
+            "flagged_groups": 21,
+            "groups": 29,
+            "max_group": 24,
+            "n": 128,
+            "wrong_domain": 17
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 207,
+              "uncertain": 32
+            },
+            "effective_groups": 27.986771190592847,
+            "flagged_groups": 0,
+            "groups": 44,
+            "max_group": 23,
+            "n": 239,
+            "wrong_domain": 12
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 222,
+              "uncertain": 34
+            },
+            "effective_groups": 25.92056074766355,
+            "flagged_groups": 36,
+            "groups": 43,
+            "max_group": 29,
+            "n": 258,
+            "wrong_domain": 12
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 157,
+              "uncertain": 7
+            },
+            "effective_groups": 7.818604651162791,
+            "flagged_groups": 0,
+            "groups": 14,
+            "max_group": 31,
+            "n": 164,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 3,
+              "model": 156,
+              "uncertain": 6
+            },
+            "effective_groups": 7.911944202266783,
+            "flagged_groups": 14,
+            "groups": 15,
+            "max_group": 31,
+            "n": 165,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 239,
+              "uncertain": 9
+            },
+            "effective_groups": 23.332321699544764,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 30,
+            "n": 248,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 2,
+              "model": 227,
+              "uncertain": 18
+            },
+            "effective_groups": 23.34825870646766,
+            "flagged_groups": 32,
+            "groups": 32,
+            "max_group": 30,
+            "n": 247,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "lora": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 79,
+              "model": 3,
+              "uncertain": 60
+            },
+            "effective_groups": 12.370552147239264,
+            "flagged_groups": 2,
+            "groups": 42,
+            "max_group": 27,
+            "n": 142,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 88,
+              "uncertain": 36
+            },
+            "effective_groups": 9.51451800232288,
+            "flagged_groups": 19,
+            "groups": 29,
+            "max_group": 24,
+            "n": 128,
+            "wrong_domain": 17
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 100,
+              "model": 9,
+              "uncertain": 130
+            },
+            "effective_groups": 27.986771190592847,
+            "flagged_groups": 8,
+            "groups": 44,
+            "max_group": 23,
+            "n": 239,
+            "wrong_domain": 12
+          },
+          "model": {
+            "decisions": {
+              "human": 13,
+              "model": 144,
+              "uncertain": 101
+            },
+            "effective_groups": 25.92056074766355,
+            "flagged_groups": 33,
+            "groups": 43,
+            "max_group": 29,
+            "n": 258,
+            "wrong_domain": 12
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 126,
+              "model": 2,
+              "uncertain": 36
+            },
+            "effective_groups": 7.818604651162791,
+            "flagged_groups": 1,
+            "groups": 14,
+            "max_group": 31,
+            "n": 164,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 116,
+              "uncertain": 42
+            },
+            "effective_groups": 7.911944202266783,
+            "flagged_groups": 14,
+            "groups": 15,
+            "max_group": 31,
+            "n": 165,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 128,
+              "model": 6,
+              "uncertain": 114
+            },
+            "effective_groups": 23.332321699544764,
+            "flagged_groups": 5,
+            "groups": 32,
+            "max_group": 30,
+            "n": 248,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 13,
+              "model": 148,
+              "uncertain": 86
+            },
+            "effective_groups": 23.34825870646766,
+            "flagged_groups": 32,
+            "groups": 32,
+            "max_group": 30,
+            "n": 247,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "reference": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 77,
+              "model": 3,
+              "uncertain": 62
+            },
+            "effective_groups": 12.370552147239264,
+            "flagged_groups": 2,
+            "groups": 42,
+            "max_group": 27,
+            "n": 142,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 4,
+              "model": 87,
+              "uncertain": 37
+            },
+            "effective_groups": 9.51451800232288,
+            "flagged_groups": 19,
+            "groups": 29,
+            "max_group": 24,
+            "n": 128,
+            "wrong_domain": 17
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 97,
+              "model": 7,
+              "uncertain": 135
+            },
+            "effective_groups": 27.986771190592847,
+            "flagged_groups": 6,
+            "groups": 44,
+            "max_group": 23,
+            "n": 239,
+            "wrong_domain": 12
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 136,
+              "uncertain": 112
+            },
+            "effective_groups": 25.92056074766355,
+            "flagged_groups": 31,
+            "groups": 43,
+            "max_group": 29,
+            "n": 258,
+            "wrong_domain": 12
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 120,
+              "model": 2,
+              "uncertain": 42
+            },
+            "effective_groups": 7.818604651162791,
+            "flagged_groups": 1,
+            "groups": 14,
+            "max_group": 31,
+            "n": 164,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 7,
+              "model": 115,
+              "uncertain": 43
+            },
+            "effective_groups": 7.911944202266783,
+            "flagged_groups": 14,
+            "groups": 15,
+            "max_group": 31,
+            "n": 165,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 121,
+              "model": 5,
+              "uncertain": 122
+            },
+            "effective_groups": 23.332321699544764,
+            "flagged_groups": 4,
+            "groups": 32,
+            "max_group": 30,
+            "n": 248,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 10,
+              "model": 140,
+              "uncertain": 97
+            },
+            "effective_groups": 23.34825870646766,
+            "flagged_groups": 30,
+            "groups": 32,
+            "max_group": 30,
+            "n": 247,
+            "wrong_domain": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "auto": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 96,
+              "uncertain": 46
+            },
+            "effective_groups": 12.370552147239264,
+            "flagged_groups": 0,
+            "groups": 42,
+            "max_group": 27,
+            "n": 142,
+            "wrong_domain": 31
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 108,
+              "uncertain": 19
+            },
+            "effective_groups": 9.51451800232288,
+            "flagged_groups": 21,
+            "groups": 29,
+            "max_group": 24,
+            "n": 128,
+            "wrong_domain": 17
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 182,
+              "uncertain": 57
+            },
+            "effective_groups": 27.986771190592847,
+            "flagged_groups": 0,
+            "groups": 44,
+            "max_group": 23,
+            "n": 239,
+            "wrong_domain": 12
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 221,
+              "uncertain": 36
+            },
+            "effective_groups": 25.92056074766355,
+            "flagged_groups": 36,
+            "groups": 43,
+            "max_group": 29,
+            "n": 258,
+            "wrong_domain": 12
+          }
+        }
+      },
+      "known": {
+        "en": {
+          "human": {
+            "decisions": {
+              "human": 152,
+              "uncertain": 12
+            },
+            "effective_groups": 7.818604651162791,
+            "flagged_groups": 0,
+            "groups": 14,
+            "max_group": 31,
+            "n": 164,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 154,
+              "uncertain": 10
+            },
+            "effective_groups": 7.911944202266783,
+            "flagged_groups": 14,
+            "groups": 15,
+            "max_group": 31,
+            "n": 165,
+            "wrong_domain": 0
+          }
+        },
+        "zh": {
+          "human": {
+            "decisions": {
+              "human": 210,
+              "uncertain": 38
+            },
+            "effective_groups": 23.332321699544764,
+            "flagged_groups": 0,
+            "groups": 32,
+            "max_group": 30,
+            "n": 248,
+            "wrong_domain": 0
+          },
+          "model": {
+            "decisions": {
+              "human": 1,
+              "model": 226,
+              "uncertain": 20
+            },
+            "effective_groups": 23.34825870646766,
+            "flagged_groups": 32,
+            "groups": 32,
+            "max_group": 30,
+            "n": 247,
+            "wrong_domain": 0
+          }
+        }
+      }
+    }
+  }
+}

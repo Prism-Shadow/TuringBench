@@ -1,0 +1,30 @@
+# Direct requirements for rebuilding the research run from the pinned sources.
+# Install PyTorch 2.10.0 and torchvision 0.25.0 for the target accelerator first.
+# The recorded run used cu128. See REPRODUCE.md for the smaller inference environment.
+numpy==2.3.5
+scipy==1.17.1
+scikit-learn==1.7.2
+threadpoolctl==3.8.0
+transformers==5.3.0
+peft==0.18.1
+accelerate==1.13.0
+tokenizers==0.22.2
+safetensors==0.7.0
+huggingface-hub==1.7.2
+sentencepiece==0.2.1
+protobuf==7.37.0
+Pillow==12.0.0
+opencv-python==4.13.0.92
+imageio-ffmpeg==0.8.2
+soundfile==0.14.0
+beautifulsoup4==4.14.3
+opencc-python-reimplemented==0.1.7
+wasmtime==51.0.0
+pyarrow==22.0.0
+python-calamine==0.7.0
+PyMuPDF==2.2
+vl-convert-python==1.8.0
+playwright==1.66.0
+datasketch==1.7.0
+rapidfuzz==3.14.3
+requests==2.32.5

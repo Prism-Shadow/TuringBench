@@ -1,0 +1,818 @@
+{
+  "scores": [
+    {
+      "auc": 0.607803,
+      "brier": 0.3600887314991011,
+      "ece": 0.3304824089675408,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.039,
+      "fpr50": 0.13,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.584625337336815,
+          0.631573410441508
+        ],
+        "brier": [
+          0.3494852841204258,
+          0.3705246666626489
+        ],
+        "fpr": [
+          0.02786758776517178,
+          0.05112205448821794
+        ],
+        "tpr": [
+          0.039038063063063067,
+          0.06815099322150275
+        ]
+      },
+      "mean_human": 0.1873064298236959,
+      "mean_model": 0.2424534143517415,
+      "model": "cogview2",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.053,
+      "tpr50": 0.153,
+      "variant": "native"
+    },
+    {
+      "auc": 0.970641,
+      "brier": 0.06700704667637174,
+      "ece": 0.04507876227627219,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.039,
+      "fpr50": 0.13,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9643171933953067,
+          0.977175498524582
+        ],
+        "brier": [
+          0.060432828361442086,
+          0.07360795546168918
+        ],
+        "fpr": [
+          0.02786758776517178,
+          0.05112205448821794
+        ],
+        "tpr": [
+          0.837,
+          0.8797595190380761
+        ]
+      },
+      "mean_human": 0.1873064298236959,
+      "mean_model": 0.8865145489457134,
+      "model": "glide",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.858,
+      "tpr50": 0.947,
+      "variant": "native"
+    },
+    {
+      "auc": 0.956725,
+      "brier": 0.08177784430525974,
+      "ece": 0.035247909014036856,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.039,
+      "fpr50": 0.13,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9493457005380005,
+          0.9638309983713912
+        ],
+        "brier": [
+          0.0754005404346089,
+          0.08824927295678177
+        ],
+        "fpr": [
+          0.02786758776517178,
+          0.05112205448821794
+        ],
+        "tpr": [
+          0.6962961038961039,
+          0.7502622752622753
+        ]
+      },
+      "mean_human": 0.1873064298236959,
+      "mean_model": 0.8195327563868625,
+      "model": "lafite",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.723,
+      "tpr50": 0.904,
+      "variant": "native"
+    },
+    {
+      "auc": 0.943044,
+      "brier": 0.09431909381727896,
+      "ece": 0.020044404212671944,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.039,
+      "fpr50": 0.13,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9335873411425651,
+          0.9522124684350666
+        ],
+        "brier": [
+          0.08643045784240148,
+          0.10238558162351237
+        ],
+        "fpr": [
+          0.02786758776517178,
+          0.05112205448821794
+        ],
+        "tpr": [
+          0.675675001348654,
+          0.7327460827460828
+        ]
+      },
+      "mean_human": 0.1873064298236959,
+      "mean_model": 0.7964054472463363,
+      "model": "stable_diffusion",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.704,
+      "tpr50": 0.861,
+      "variant": "native"
+    },
+    {
+      "auc": 0.805294,
+      "brier": 0.3205901787462992,
+      "ece": 0.3514154144631857,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.624,
+      "fpr50": 0.845,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.7853163003725889,
+          0.8239363725148505
+        ],
+        "brier": [
+          0.31136033177765865,
+          0.32935874656479325
+        ],
+        "fpr": [
+          0.5919908366533865,
+          0.6546632882882883
+        ],
+        "tpr": [
+          0.9340659340659341,
+          0.9619619619619619
+        ]
+      },
+      "mean_human": 0.7593164109027402,
+      "mean_model": 0.9403663810838164,
+      "model": "cogview2",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.948,
+      "tpr50": 0.989,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.838422,
+      "brier": 0.3198626491408132,
+      "ece": 0.3550092877547194,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.624,
+      "fpr50": 0.845,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.8212900249999999,
+          0.8558915211392181
+        ],
+        "brier": [
+          0.3103704296089143,
+          0.32898827836002686
+        ],
+        "fpr": [
+          0.5919908366533865,
+          0.6546632882882883
+        ],
+        "tpr": [
+          0.9429429429429429,
+          0.968031968031968
+        ]
+      },
+      "mean_human": 0.7593164109027402,
+      "mean_model": 0.9495602912756844,
+      "model": "glide",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.956,
+      "tpr50": 0.988,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.630796,
+      "brier": 0.34598446516963727,
+      "ece": 0.3100137422432509,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.624,
+      "fpr50": 0.845,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.6112773718706824,
+          0.6530657255033205
+        ],
+        "brier": [
+          0.33684426332920125,
+          0.3551838447908145
+        ],
+        "fpr": [
+          0.5919908366533865,
+          0.6546632882882883
+        ],
+        "tpr": [
+          0.7212787212787213,
+          0.7755623246492986
+        ]
+      },
+      "mean_human": 0.7593164109027402,
+      "mean_model": 0.8391270946508306,
+      "model": "lafite",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.748,
+      "tpr50": 0.915,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.672626,
+      "brier": 0.3335527365513236,
+      "ece": 0.31779970081474324,
+      "engine": "reference",
+      "exclude_near": false,
+      "fpr": 0.624,
+      "fpr50": 0.845,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.6502121071648018,
+          0.6946389416560849
+        ],
+        "brier": [
+          0.32361382902593117,
+          0.3435408003711121
+        ],
+        "fpr": [
+          0.5919908366533865,
+          0.6546632882882883
+        ],
+        "tpr": [
+          0.8031918831168832,
+          0.8511525649998705
+        ]
+      },
+      "mean_human": 0.7593164109027402,
+      "mean_model": 0.8750872068298948,
+      "model": "stable_diffusion",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.827,
+      "tpr50": 0.959,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.7068395,
+      "brier": 0.30679561114606496,
+      "ece": 0.27979620924385046,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.045,
+      "fpr50": 0.123,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.6853783605455749,
+          0.7290435904054611
+        ],
+        "brier": [
+          0.2963046664528088,
+          0.3182754407475844
+        ],
+        "fpr": [
+          0.03288036691528621,
+          0.057942057942057944
+        ],
+        "tpr": [
+          0.05005005005005005,
+          0.08
+        ]
+      },
+      "mean_human": 0.18626863599863275,
+      "mean_model": 0.3231325385216313,
+      "model": "cogview2",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.065,
+      "tpr50": 0.257,
+      "variant": "native"
+    },
+    {
+      "auc": 0.967166,
+      "brier": 0.06752507772007973,
+      "ece": 0.05033550456896998,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.045,
+      "fpr50": 0.123,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9601041766905173,
+          0.9741444992679742
+        ],
+        "brier": [
+          0.060618304768980245,
+          0.0740876827576991
+        ],
+        "fpr": [
+          0.03288036691528621,
+          0.057942057942057944
+        ],
+        "tpr": [
+          0.7762181818181818,
+          0.8240162324649298
+        ]
+      },
+      "mean_human": 0.18626863599863275,
+      "mean_model": 0.8635954616039713,
+      "model": "glide",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.799,
+      "tpr50": 0.956,
+      "variant": "native"
+    },
+    {
+      "auc": 0.95651,
+      "brier": 0.07984088875855425,
+      "ece": 0.039564890480680286,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.045,
+      "fpr50": 0.123,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9486040513470692,
+          0.9641713836886942
+        ],
+        "brier": [
+          0.07296843752203283,
+          0.08645872071315451
+        ],
+        "fpr": [
+          0.03288036691528621,
+          0.057942057942057944
+        ],
+        "tpr": [
+          0.6833008333008332,
+          0.7402597402597403
+        ]
+      },
+      "mean_human": 0.18626863599863275,
+      "mean_model": 0.8221874842309846,
+      "model": "lafite",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.711,
+      "tpr50": 0.92,
+      "variant": "native"
+    },
+    {
+      "auc": 0.9358825,
+      "brier": 0.10144485580732542,
+      "ece": 0.025113054021457453,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.045,
+      "fpr50": 0.123,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.9261679581727212,
+          0.9451906816368751
+        ],
+        "brier": [
+          0.09314366875456027,
+          0.11008844077021919
+        ],
+        "fpr": [
+          0.03288036691528621,
+          0.057942057942057944
+        ],
+        "tpr": [
+          0.619748574421733,
+          0.6786786786786787
+        ]
+      },
+      "mean_human": 0.18626863599863275,
+      "mean_model": 0.7830197162749781,
+      "model": "stable_diffusion",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.649,
+      "tpr50": 0.845,
+      "variant": "native"
+    },
+    {
+      "auc": 0.7810845,
+      "brier": 0.32276058114913286,
+      "ece": 0.3475661597553495,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.591,
+      "fpr50": 0.855,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.7610182544723887,
+          0.8010980847508575
+        ],
+        "brier": [
+          0.3142627203613716,
+          0.3314881191597525
+        ],
+        "fpr": [
+          0.5591182364729459,
+          0.6206206206206206
+        ],
+        "tpr": [
+          0.9121690552828278,
+          0.9452904396934247
+        ]
+      },
+      "mean_human": 0.7634149472304116,
+      "mean_model": 0.9285377115496097,
+      "model": "cogview2",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.929,
+      "tpr50": 0.991,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.793613,
+      "brier": 0.32266416892126903,
+      "ece": 0.347413699440346,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.591,
+      "fpr50": 0.855,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.7745148458509649,
+          0.8129489311135227
+        ],
+        "brier": [
+          0.31408892193229526,
+          0.3314310094122851
+        ],
+        "fpr": [
+          0.5591182364729459,
+          0.6206206206206206
+        ],
+        "tpr": [
+          0.9150827922077922,
+          0.9479479479479479
+        ]
+      },
+      "mean_human": 0.7634149472304116,
+      "mean_model": 0.93141245165028,
+      "model": "glide",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.931,
+      "tpr50": 0.989,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.624273,
+      "brier": 0.34587280512994106,
+      "ece": 0.31179500687206574,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.591,
+      "fpr50": 0.855,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.6032280016070217,
+          0.6455785423872017
+        ],
+        "brier": [
+          0.3367895279594619,
+          0.35519424700246416
+        ],
+        "fpr": [
+          0.5591182364729459,
+          0.6206206206206206
+        ],
+        "tpr": [
+          0.72,
+          0.7732267732267732
+        ]
+      },
+      "mean_human": 0.7634149472304116,
+      "mean_model": 0.8389617973777744,
+      "model": "lafite",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.746,
+      "tpr50": 0.922,
+      "variant": "normalized"
+    },
+    {
+      "auc": 0.6713495,
+      "brier": 0.3348468893515188,
+      "ece": 0.31855610760338754,
+      "engine": "lora",
+      "exclude_near": false,
+      "fpr": 0.591,
+      "fpr50": 0.855,
+      "groups": 998,
+      "interval": {
+        "auc": [
+          0.6496670207489212,
+          0.6925346
+        ],
+        "brier": [
+          0.3257672258519603,
+          0.34430913247814265
+        ],
+        "fpr": [
+          0.5591182364729459,
+          0.6206206206206206
+        ],
+        "tpr": [
+          0.7792207792207793,
+          0.828
+        ]
+      },
+      "mean_human": 0.7634149472304116,
+      "mean_model": 0.8724263294571738,
+      "model": "stable_diffusion",
+      "n": 2000,
+      "real": 1000,
+      "synthetic": 1000,
+      "tpr": 0.804,
+      "tpr50": 0.956,
+      "variant": "normalized"
+    }
+  ],
+  "systems": [
+    {
+      "engine": "reference",
+      "flagged": 0.039,
+      "mean_probability": 0.1873064298236959,
+      "model": "coco_val2017",
+      "spearman": {
+        "alignment": 0.03543037990338791,
+        "realism": -0.02024908193715481
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.053,
+      "mean_probability": 0.2424534143517415,
+      "model": "cogview2",
+      "spearman": {
+        "alignment": -0.001784880188753011,
+        "realism": 0.03550134204036066
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.858,
+      "mean_probability": 0.8865145489457134,
+      "model": "glide",
+      "spearman": {
+        "alignment": 0.001895864853583843,
+        "realism": 0.027002687352460534
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.723,
+      "mean_probability": 0.8195327563868625,
+      "model": "lafite",
+      "spearman": {
+        "alignment": -0.04584574714424453,
+        "realism": -0.011918337146217206
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.704,
+      "mean_probability": 0.7964054472463363,
+      "model": "stable_diffusion",
+      "spearman": {
+        "alignment": 0.04659736403778321,
+        "realism": 0.06450508768501784
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.624,
+      "mean_probability": 0.7593164109027402,
+      "model": "coco_val2017",
+      "spearman": {
+        "alignment": -0.026111106439090516,
+        "realism": -0.0372141549655922
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.948,
+      "mean_probability": 0.9403663810838165,
+      "model": "cogview2",
+      "spearman": {
+        "alignment": 0.004891380751943039,
+        "realism": 0.07347081485927873
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.956,
+      "mean_probability": 0.9495602912756845,
+      "model": "glide",
+      "spearman": {
+        "alignment": -0.04748888880630018,
+        "realism": 0.01377676427474647
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.748,
+      "mean_probability": 0.8391270946508306,
+      "model": "lafite",
+      "spearman": {
+        "alignment": -0.047926240829787435,
+        "realism": -0.0003594476734414568
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "reference",
+      "flagged": 0.827,
+      "mean_probability": 0.8750872068298948,
+      "model": "stable_diffusion",
+      "spearman": {
+        "alignment": -0.009636748479601468,
+        "realism": 0.0405303428149866
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.045,
+      "mean_probability": 0.18626863599863275,
+      "model": "coco_val2017",
+      "spearman": {
+        "alignment": 0.024456605318655098,
+        "realism": -0.034011370278734174
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.065,
+      "mean_probability": 0.3231325385216314,
+      "model": "cogview2",
+      "spearman": {
+        "alignment": -0.005913266328692422,
+        "realism": 0.05140185834129032
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.799,
+      "mean_probability": 0.8635954616039713,
+      "model": "glide",
+      "spearman": {
+        "alignment": 0.030873142155636066,
+        "realism": 0.007709094143980232
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.711,
+      "mean_probability": 0.8221874842309846,
+      "model": "lafite",
+      "spearman": {
+        "alignment": -0.05394161863087494,
+        "realism": -0.03211833065816477
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.649,
+      "mean_probability": 0.7830197162749781,
+      "model": "stable_diffusion",
+      "spearman": {
+        "alignment": 0.04427390722967217,
+        "realism": 0.062498039652098526
+      },
+      "variant": "native"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.591,
+      "mean_probability": 0.7634149472304116,
+      "model": "coco_val2017",
+      "spearman": {
+        "alignment": -0.011385607764788865,
+        "realism": -0.01895206412610431
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.929,
+      "mean_probability": 0.9285377115496097,
+      "model": "cogview2",
+      "spearman": {
+        "alignment": -0.0018874924973373145,
+        "realism": 0.05722580646706888
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.931,
+      "mean_probability": 0.9314124516502801,
+      "model": "glide",
+      "spearman": {
+        "alignment": 0.005219812952881887,
+        "realism": 0.022459424342708766
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.746,
+      "mean_probability": 0.8389617973777745,
+      "model": "lafite",
+      "spearman": {
+        "alignment": -0.049665892344069346,
+        "realism": -0.018074245801076756
+      },
+      "variant": "normalized"
+    },
+    {
+      "engine": "lora",
+      "flagged": 0.804,
+      "mean_probability": 0.8724263294571738,
+      "model": "stable_diffusion",
+      "spearman": {
+        "alignment": -0.003780828777321333,
+        "realism": 0.04895065474950069
+      },
+      "variant": "normalized"
+    }
+  ]
+}

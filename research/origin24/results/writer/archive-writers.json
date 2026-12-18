@@ -1,0 +1,16 @@
+{
+  "info": {
+    "deps": {
+      "answers": "03f66a1266023b9eb199c045651b650e656b6eaa2068895d7bcf72e3c492d7c7",
+      "inputs": "3931ea04fbd24167041018366b54cacdae90e58e53a11eb8a27b85257f35fc12",
+      "measurements": "40b4c2e0b76ba40c821a021b41b640816c0644634e2bcf3f6a7a33302bcf4b9d",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1"
+    },
+    "inputs": "61904bef16e62b323085dcea54372cf4a1f3d1be193b882ad98f44c0526244f1",
+    "queries": 23845,
+    "samples": 1996,
+    "tasks": "0c43bde6b1ff616b535e4af285a96d840edf93d63ea68e23933ea9a3a3e16031"
+  },
+  "sha256": "de75a5d54a78e1712e85af303227c2c4726147b84c0207511cd7652519de15ff"
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "banter",
+  "run": "table-evidence-117731",
+  "sha256": "6ce0514f601848dc7e75abd459ece32760bddfb131ded2dd39a63fab7ce23074",
+  "source": "3f8353e437125c937899840e1000dcdd76f5ebecba4dc37421360a07df8df31f",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

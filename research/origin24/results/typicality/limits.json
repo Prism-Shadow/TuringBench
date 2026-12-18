@@ -1,0 +1,837 @@
+{
+  "measurements": "47e84eeeaee832320f37b642ec5aeee1a479ddc52f4eb16226a2e502c7ad74cd",
+  "original": {
+    "glm9": {
+      "far": {
+        "all": 23,
+        "ending": 21,
+        "markup": 16
+      },
+      "largest": {
+        "human": {
+          "affect": 1,
+          "digits": 1,
+          "ending": 4,
+          "long_words": 1,
+          "markup": 8,
+          "modal_zh": 2,
+          "tech_terms": 1,
+          "word_len": 5
+        },
+        "model": {
+          "affect": 1,
+          "digits": 1,
+          "ending": 3,
+          "first": 1,
+          "long_words": 1,
+          "markup": 7,
+          "modal_zh": 2,
+          "quote": 2,
+          "tech_terms": 1,
+          "word_len": 4
+        }
+      },
+      "n": 330,
+      "without_end": 4
+    },
+    "human": {
+      "far": {
+        "all": 39,
+        "ending": 39,
+        "markup": 36
+      },
+      "largest": {
+        "human": {
+          "digits": 5,
+          "first": 1,
+          "long_words": 5,
+          "modal_zh": 1,
+          "query": 1,
+          "quote": 5,
+          "sense": 1,
+          "tech_terms": 5,
+          "typo_space": 5,
+          "upper": 1,
+          "word_len": 9
+        },
+        "model": {
+          "digits": 5,
+          "first": 1,
+          "hedge": 1,
+          "long_words": 4,
+          "modal_zh": 1,
+          "query": 1,
+          "quote": 5,
+          "sense": 1,
+          "tech_terms": 5,
+          "typo_space": 6,
+          "upper": 1,
+          "word_len": 8
+        }
+      },
+      "n": 330,
+      "without_end": 0
+    },
+    "ministral14": {
+      "far": {
+        "all": 320,
+        "ending": 166,
+        "markup": 307
+      },
+      "largest": {
+        "human": {
+          "dots": 6,
+          "ending": 276,
+          "markup": 36,
+          "punct_run": 1,
+          "word_len": 1
+        },
+        "model": {
+          "dots": 6,
+          "ending": 274,
+          "markup": 38,
+          "punct_run": 1,
+          "word_len": 1
+        }
+      },
+      "n": 330,
+      "without_end": 307
+    },
+    "qwen9": {
+      "far": {
+        "all": 6,
+        "ending": 6,
+        "markup": 6
+      },
+      "largest": {
+        "human": {
+          "conclusion": 1,
+          "first": 1,
+          "modal_zh": 2,
+          "word_len": 2
+        },
+        "model": {
+          "conclusion": 1,
+          "first": 1,
+          "modal_zh": 2,
+          "word_len": 2
+        }
+      },
+      "n": 330,
+      "without_end": 0
+    }
+  },
+  "panels": [
+    {
+      "archive": "d2l-zh",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "architecture",
+      "groups": 2,
+      "n": 2,
+      "source": "glm9",
+      "split": "external"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "disagreement",
+      "groups": 1,
+      "n": 1,
+      "source": "glm9",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 1,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 1,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        }
+      },
+      "domain": "open-qa",
+      "groups": 2,
+      "n": 2,
+      "source": "glm9",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 0,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 1
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 0,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 1
+        }
+      },
+      "domain": "personal-essay",
+      "groups": 1,
+      "n": 1,
+      "source": "glm9",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "technical-blog",
+      "groups": 1,
+      "n": 1,
+      "source": "glm9",
+      "split": "external"
+    },
+    {
+      "archive": "wp2018",
+      "comparisons": {
+        "all": {
+          "both": 1,
+          "neither": 0,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 1,
+          "neither": 0,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 1,
+          "neither": 0,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        }
+      },
+      "domain": "fiction",
+      "groups": 1,
+      "n": 1,
+      "source": "glm9",
+      "split": "external"
+    },
+    {
+      "archive": "d2l-en",
+      "comparisons": {
+        "all": {
+          "both": 2,
+          "neither": 4,
+          "relaxed": 2,
+          "relaxed_only": 0,
+          "repeat": 4,
+          "repeat_only": 2
+        },
+        "ending": {
+          "both": 1,
+          "neither": 6,
+          "relaxed": 2,
+          "relaxed_only": 1,
+          "repeat": 1,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 6,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 2,
+          "repeat_only": 2
+        }
+      },
+      "domain": "architecture",
+      "groups": 7,
+      "n": 8,
+      "source": "ministral14",
+      "split": "external"
+    },
+    {
+      "archive": "d2l-zh",
+      "comparisons": {
+        "all": {
+          "both": 203,
+          "neither": 11,
+          "relaxed": 207,
+          "relaxed_only": 4,
+          "repeat": 300,
+          "repeat_only": 97
+        },
+        "ending": {
+          "both": 137,
+          "neither": 91,
+          "relaxed": 205,
+          "relaxed_only": 68,
+          "repeat": 156,
+          "repeat_only": 19
+        },
+        "markup": {
+          "both": 74,
+          "neither": 21,
+          "relaxed": 74,
+          "relaxed_only": 0,
+          "repeat": 294,
+          "repeat_only": 220
+        }
+      },
+      "domain": "architecture",
+      "groups": 9,
+      "n": 315,
+      "source": "ministral14",
+      "split": "external"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 15,
+          "neither": 4,
+          "relaxed": 16,
+          "relaxed_only": 1,
+          "repeat": 31,
+          "repeat_only": 16
+        },
+        "ending": {
+          "both": 10,
+          "neither": 16,
+          "relaxed": 16,
+          "relaxed_only": 6,
+          "repeat": 14,
+          "repeat_only": 4
+        },
+        "markup": {
+          "both": 9,
+          "neither": 6,
+          "relaxed": 9,
+          "relaxed_only": 0,
+          "repeat": 30,
+          "repeat_only": 21
+        }
+      },
+      "domain": "architecture",
+      "groups": 13,
+      "n": 36,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 47,
+          "neither": 68,
+          "relaxed": 60,
+          "relaxed_only": 13,
+          "repeat": 71,
+          "repeat_only": 24
+        },
+        "ending": {
+          "both": 42,
+          "neither": 81,
+          "relaxed": 61,
+          "relaxed_only": 19,
+          "repeat": 52,
+          "repeat_only": 10
+        },
+        "markup": {
+          "both": 6,
+          "neither": 106,
+          "relaxed": 26,
+          "relaxed_only": 20,
+          "repeat": 26,
+          "repeat_only": 20
+        }
+      },
+      "domain": "copywriting",
+      "groups": 152,
+      "n": 152,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 3,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 3,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 3,
+          "relaxed": 1,
+          "relaxed_only": 1,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "disagreement",
+      "groups": 4,
+      "n": 4,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "empathy",
+      "groups": 1,
+      "n": 1,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 2,
+          "neither": 61,
+          "relaxed": 6,
+          "relaxed_only": 4,
+          "repeat": 24,
+          "repeat_only": 22
+        },
+        "ending": {
+          "both": 1,
+          "neither": 82,
+          "relaxed": 6,
+          "relaxed_only": 5,
+          "repeat": 2,
+          "repeat_only": 1
+        },
+        "markup": {
+          "both": 1,
+          "neither": 61,
+          "relaxed": 5,
+          "relaxed_only": 4,
+          "repeat": 24,
+          "repeat_only": 23
+        }
+      },
+      "domain": "fiction",
+      "groups": 22,
+      "n": 89,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 2,
+          "neither": 0,
+          "relaxed": 2,
+          "relaxed_only": 0,
+          "repeat": 2,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 2,
+          "neither": 0,
+          "relaxed": 2,
+          "relaxed_only": 0,
+          "repeat": 2,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 1,
+          "neither": 1,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        }
+      },
+      "domain": "localization",
+      "groups": 1,
+      "n": 2,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 207,
+          "neither": 84,
+          "relaxed": 287,
+          "relaxed_only": 80,
+          "repeat": 224,
+          "repeat_only": 17
+        },
+        "ending": {
+          "both": 209,
+          "neither": 86,
+          "relaxed": 286,
+          "relaxed_only": 77,
+          "repeat": 225,
+          "repeat_only": 16
+        },
+        "markup": {
+          "both": 1,
+          "neither": 333,
+          "relaxed": 49,
+          "relaxed_only": 48,
+          "repeat": 7,
+          "repeat_only": 6
+        }
+      },
+      "domain": "open-qa",
+      "groups": 388,
+      "n": 388,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 1,
+          "neither": 16,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 11,
+          "repeat_only": 10
+        },
+        "ending": {
+          "both": 1,
+          "neither": 26,
+          "relaxed": 1,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 17,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 10,
+          "repeat_only": 10
+        }
+      },
+      "domain": "personal-essay",
+      "groups": 17,
+      "n": 27,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 20,
+          "neither": 41,
+          "relaxed": 25,
+          "relaxed_only": 5,
+          "repeat": 79,
+          "repeat_only": 59
+        },
+        "ending": {
+          "both": 10,
+          "neither": 92,
+          "relaxed": 25,
+          "relaxed_only": 15,
+          "repeat": 18,
+          "repeat_only": 8
+        },
+        "markup": {
+          "both": 17,
+          "neither": 41,
+          "relaxed": 22,
+          "relaxed_only": 5,
+          "repeat": 79,
+          "repeat_only": 62
+        }
+      },
+      "domain": "technical-blog",
+      "groups": 1,
+      "n": 125,
+      "source": "ministral14",
+      "split": "external"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 38,
+          "neither": 34,
+          "relaxed": 44,
+          "relaxed_only": 6,
+          "repeat": 129,
+          "repeat_only": 91
+        },
+        "ending": {
+          "both": 26,
+          "neither": 107,
+          "relaxed": 44,
+          "relaxed_only": 18,
+          "repeat": 44,
+          "repeat_only": 18
+        },
+        "markup": {
+          "both": 20,
+          "neither": 46,
+          "relaxed": 23,
+          "relaxed_only": 3,
+          "repeat": 120,
+          "repeat_only": 100
+        }
+      },
+      "domain": "technical-blog",
+      "groups": 32,
+      "n": 169,
+      "source": "ministral14",
+      "split": "test"
+    },
+    {
+      "archive": "wp2018",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 5,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 1
+        },
+        "ending": {
+          "both": 0,
+          "neither": 6,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 5,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 1,
+          "repeat_only": 1
+        }
+      },
+      "domain": "fiction",
+      "groups": 6,
+      "n": 6,
+      "source": "ministral14",
+      "split": "external"
+    },
+    {
+      "archive": "primary",
+      "comparisons": {
+        "all": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "ending": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        },
+        "markup": {
+          "both": 0,
+          "neither": 1,
+          "relaxed": 0,
+          "relaxed_only": 0,
+          "repeat": 0,
+          "repeat_only": 0
+        }
+      },
+      "domain": "fiction",
+      "groups": 1,
+      "n": 1,
+      "source": "qwen9",
+      "split": "test"
+    }
+  ],
+  "pooled": {
+    "comparisons": {
+      "all": {
+        "both": 538,
+        "neither": 337,
+        "relaxed": 654,
+        "relaxed_only": 116,
+        "repeat": 878,
+        "repeat_only": 340
+      },
+      "ending": {
+        "both": 441,
+        "neither": 603,
+        "relaxed": 652,
+        "relaxed_only": 211,
+        "repeat": 517,
+        "repeat_only": 76
+      },
+      "markup": {
+        "both": 131,
+        "neither": 652,
+        "relaxed": 213,
+        "relaxed_only": 82,
+        "repeat": 597,
+        "repeat_only": 466
+      }
+    },
+    "groups": 655,
+    "n": 1331
+  },
+  "snapshot": "1f8dea4ffea8db3c820ce595e9a60f46a84bac4099e85c34fbadca6266a4c563"
+}

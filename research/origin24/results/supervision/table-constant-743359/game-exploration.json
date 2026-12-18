@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "game-exploration",
+  "run": "table-constant-743359",
+  "sha256": "5d1e58fcaacfd4f7cbb2057c0aa214eed91bd477ad5b7a32b52ae85678af8b00",
+  "source": "4bb179fbd2e8d5f07d1b1be1fc004218c9bbf2980416820f95143c4865d4e3cf",
+  "weights": "dbb4cab3b8f996b5d9e2ca13d6c1cb7626fb230bf1e344bcd81b542ec025c73c"
+}

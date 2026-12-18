@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "game-exploration",
+    "records": "73324ba6dd465a5776045b23",
+    "study": "4bb179fbd2e8d5f07d1b1be1fc004218c9bbf2980416820f95143c4865d4e3cf"
+  },
+  "sha256": "620116061ff24f717d8ff648eb1ff0a753acc68ceeff1bcd05ed07b133ed13c9"
+}

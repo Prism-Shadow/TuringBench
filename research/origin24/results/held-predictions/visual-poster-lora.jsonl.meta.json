@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "poster",
+    "records": "e535f49862ca323c406c1bd0",
+    "study": "22bd3194485894559d0310ceb2a38625fe894d9bafb88016731f6f479c5ea7ba"
+  },
+  "sha256": "0bc4e5d34844a4fed408cb2beeb71941628cb96ec46a82c09d9777597c614b03"
+}

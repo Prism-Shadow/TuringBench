@@ -1,0 +1,32 @@
+{
+  "columns": [
+    "decision",
+    "speak_score",
+    "agrees",
+    "valid_mass"
+  ],
+  "domains": {
+    "proactive-speaking": {
+      "base": "c7d9462477f0af4a80a7f8046e67b64093c69ba38e3cd65654b63e63ff48b9ce",
+      "sha256": "dcea9b8caf9628e8f9a96a691fc75a9a0ada92a87ff0193f173efe7cff6d6bef",
+      "windows": 198
+    },
+    "restraint": {
+      "base": "5ae43c617d19f78418dd3dd91f9a18ad2df77f7323b32d31427ed32c44bbdc00",
+      "sha256": "31464498b278071aca138bcd0168af4a648b8a8399b241b3a689df9b9786a240",
+      "windows": 809
+    }
+  },
+  "models": {
+    "phi": "cfbefacb99257ffa30c83adab238a50856ac3083",
+    "q25": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "q4": "cdbee75f17c01a7cc42f958dc650907174af0554"
+  },
+  "sentences": {
+    "neutral": "Consider the recent conversation and decide which of the two options fits the current situation best.",
+    "short": "",
+    "speak": "Prefer speaking if the exchange concerns your interests or there is anything useful you can add.",
+    "wait": "Prefer waiting if the exchange belongs to someone else or there is nothing useful to add."
+  },
+  "version": "one-sentence-v1"
+}

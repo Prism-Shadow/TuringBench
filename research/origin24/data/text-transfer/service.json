@@ -1,0 +1,24 @@
+{
+  "inputs": "10a00c43322a35cd5056c6f0e6a9b7b5e309ddf64b4890509291c7631d24733e",
+  "original": "929b4027ce99e829e789e6416a4dc434950fff8054bab34c0e8388e8c8db082a",
+  "source": "b81f6a0845011bb4593d21dd58e2d76af4dd5d52e300ecc68cb8dee17ccc3cf8",
+  "stats": {
+    "counts": {
+      "card_scope": 6,
+      "numeric_turns": 3286,
+      "out_of_scope": 16,
+      "phone_request": 254,
+      "sessions": 5012,
+      "unresolved": 696
+    },
+    "eligible": 2314,
+    "groups": 73,
+    "new_groups": 23,
+    "new_staff_tasks": 85,
+    "pages": 1910,
+    "sessions": 5012,
+    "strict": 889,
+    "study": 1200
+  },
+  "version": "travel-prompt-v1"
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "banter",
+  "run": "direct-constant-743359",
+  "sha256": "341923e4be890b2c1585d4156ff0f5ccbb84cea4c87d288e01cf7c9eabf89114",
+  "source": "3f8353e437125c937899840e1000dcdd76f5ebecba4dc37421360a07df8df31f",
+  "weights": "2b3eb56198f651885c24fd52e10d3ecb7f2d686e677af20a1d8a5a394660009e"
+}

@@ -1,0 +1,64 @@
+{
+  "hashes": {
+    "1": "e84d9a294f1119913f0f4ae781b5f18b3c361193d8825746cb7e232a65e943ef",
+    "2": "577ae6c97ba8377006e9e32cad3f590712be04016dfe64b0c696e0e9ab8a46e2"
+  },
+  "prompts": 80524,
+  "scenarios": 20154,
+  "summary": {
+    "1": {
+      "analyzed": 8990,
+      "changed": {
+        "empirical_scale": 0,
+        "published": 0
+      },
+      "clean": 8900,
+      "fast": 36,
+      "games": 900,
+      "jobs": 7946,
+      "max_change": {
+        "empirical_scale": 0.00021272665119290157,
+        "published": 0.002296928004595966
+      },
+      "mu_variance": [
+        1.1328395061728453,
+        0.0
+      ],
+      "n": 9000,
+      "people": 45,
+      "residual_variance": 1.0933856737399281,
+      "slow": 10,
+      "states": 4363,
+      "ties": 338,
+      "variable_observations": 6135
+    },
+    "2": {
+      "analyzed": 8800,
+      "changed": {
+        "empirical_scale": 0,
+        "published": 0
+      },
+      "clean": 8800,
+      "fast": 77,
+      "games": 880,
+      "jobs": 12208,
+      "max_change": {
+        "empirical_scale": 0.00017911997903641286,
+        "published": 6.305406051398954e-05
+      },
+      "mu_variance": [
+        66.32339746900826,
+        65.23514462809936
+      ],
+      "n": 8800,
+      "people": 44,
+      "residual_variance": 1.0880601110537191,
+      "slow": 0,
+      "states": 6544,
+      "ties": 38,
+      "variable_observations": 8800
+    }
+  },
+  "uncollapsed_prompts": 80616,
+  "version": "points-v1"
+}

@@ -1,0 +1,167 @@
+{
+  "hanna": {
+    "criteria": [
+      "Relevance",
+      "Coherence",
+      "Empathy",
+      "Surprise",
+      "Engagement",
+      "Complexity"
+    ],
+    "excluded": 3,
+    "features": [
+      "abbr",
+      "advice",
+      "affect",
+      "apology",
+      "brackets",
+      "chars",
+      "clause_cv",
+      "clause_mean",
+      "collective",
+      "colon",
+      "comma",
+      "conclusion",
+      "condition",
+      "contraction",
+      "coord",
+      "dash",
+      "demonstrative",
+      "digits",
+      "dots",
+      "emphasis",
+      "ending",
+      "exclaim",
+      "filler",
+      "first",
+      "generic",
+      "han",
+      "head_echo",
+      "hedge",
+      "humor",
+      "latin",
+      "local_unique",
+      "long_words",
+      "markup",
+      "max_freq",
+      "modal_zh",
+      "number_phrases",
+      "opposition",
+      "punct",
+      "punct_run",
+      "query",
+      "quote",
+      "reason",
+      "refusal",
+      "rhetoric",
+      "second",
+      "self_mark",
+      "sense",
+      "sent_cv",
+      "sent_mean",
+      "sent_range",
+      "sentence_reuse",
+      "sentences",
+      "singletons",
+      "specific",
+      "structure",
+      "tech_terms",
+      "third",
+      "time_words",
+      "title_tokens",
+      "typo_space",
+      "unique",
+      "units",
+      "upper",
+      "word_len",
+      "word_repeat2",
+      "word_repeat3",
+      "word_repeat4"
+    ],
+    "judgments": 3069,
+    "match": {
+      "full": 71,
+      "prefix": 22
+    },
+    "matched": 93,
+    "prompts": 96,
+    "readers": 22,
+    "stories": 1023
+  },
+  "mqm_newstest2020_ende": {
+    "criteria": [
+      "major",
+      "mistranslation",
+      "omission",
+      "addition",
+      "grammar",
+      "terminology",
+      "awkward",
+      "weighted"
+    ],
+    "excluded": 0,
+    "included": 1418,
+    "judgments": 42540,
+    "rater_counts": {
+      "3": 14180
+    },
+    "segments": 1418
+  },
+  "mqm_newstest2020_zhen": {
+    "criteria": [
+      "major",
+      "mistranslation",
+      "omission",
+      "addition",
+      "grammar",
+      "terminology",
+      "awkward",
+      "weighted"
+    ],
+    "excluded": 0,
+    "included": 2000,
+    "judgments": 60000,
+    "rater_counts": {
+      "3": 20000
+    },
+    "segments": 2000
+  },
+  "mqm_newstest2021_ende": {
+    "criteria": [
+      "major",
+      "mistranslation",
+      "omission",
+      "addition",
+      "grammar",
+      "terminology",
+      "awkward",
+      "weighted"
+    ],
+    "excluded": 475,
+    "included": 527,
+    "judgments": 9909,
+    "rater_counts": {
+      "1": 9909
+    },
+    "segments": 1002
+  },
+  "mqm_newstest2021_zhen": {
+    "criteria": [
+      "major",
+      "mistranslation",
+      "omission",
+      "addition",
+      "grammar",
+      "terminology",
+      "awkward",
+      "weighted"
+    ],
+    "excluded": 0,
+    "included": 650,
+    "judgments": 9750,
+    "rater_counts": {
+      "1": 9750
+    },
+    "segments": 650
+  }
+}

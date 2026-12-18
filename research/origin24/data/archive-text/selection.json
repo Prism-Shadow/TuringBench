@@ -1,0 +1,421 @@
+{
+  "counts": {
+    "cal": 6472,
+    "dev": 4504,
+    "external": 231,
+    "test": 7104,
+    "train": 25925
+  },
+  "domains": {
+    "abstract": {
+      "content_sha256": "94f8c0d51e552d19ebf054114174fbaa8119b72617e2dcf00bf435dc0415f175",
+      "counts": {
+        "cal": 232,
+        "dev": 135,
+        "test": 191,
+        "train": 846
+      },
+      "groups": {
+        "cal": 202,
+        "dev": 127,
+        "test": 176,
+        "train": 750
+      },
+      "languages": {
+        "cal": {
+          "en": 232
+        },
+        "dev": {
+          "en": 135
+        },
+        "test": {
+          "en": 191
+        },
+        "train": {
+          "en": 846
+        }
+      },
+      "pairs": 1404
+    },
+    "architecture": {
+      "content_sha256": "f1d276a5cca7408ae70f3cdbcb86066a8ff7667b9842ef6a484f5534d9c4d639",
+      "counts": {
+        "cal": 443,
+        "dev": 283,
+        "test": 478,
+        "train": 1863
+      },
+      "groups": {
+        "cal": 121,
+        "dev": 72,
+        "test": 123,
+        "train": 494
+      },
+      "languages": {
+        "cal": {
+          "en": 384,
+          "zh": 59
+        },
+        "dev": {
+          "en": 264,
+          "zh": 19
+        },
+        "test": {
+          "en": 437,
+          "zh": 41
+        },
+        "train": {
+          "en": 1669,
+          "zh": 194
+        }
+      },
+      "pairs": 3067
+    },
+    "banter": {
+      "content_sha256": "e79a70aa325113cf6d0ab484d99c3b8e55c96f0067cf551770b35e4461ad498b",
+      "counts": {
+        "cal": 763,
+        "dev": 387,
+        "test": 701,
+        "train": 2053
+      },
+      "groups": {
+        "cal": 305,
+        "dev": 198,
+        "test": 306,
+        "train": 1169
+      },
+      "languages": {
+        "cal": {
+          "en": 494,
+          "zh": 269
+        },
+        "dev": {
+          "en": 209,
+          "zh": 178
+        },
+        "test": {
+          "en": 427,
+          "zh": 274
+        },
+        "train": {
+          "en": 974,
+          "zh": 1079
+        }
+      },
+      "pairs": 3904
+    },
+    "context-recall": {
+      "content_sha256": "ba5c3efad18c5f5cf27c15901982f3d2952fe2b6c8f76bebe271e7d7db6a0f1a",
+      "counts": {
+        "cal": 421,
+        "dev": 266,
+        "test": 441,
+        "train": 1597
+      },
+      "groups": {
+        "cal": 200,
+        "dev": 128,
+        "test": 219,
+        "train": 747
+      },
+      "languages": {
+        "cal": {
+          "zh": 421
+        },
+        "dev": {
+          "zh": 266
+        },
+        "test": {
+          "zh": 441
+        },
+        "train": {
+          "zh": 1597
+        }
+      },
+      "pairs": 2725
+    },
+    "copywriting": {
+      "content_sha256": "36178e6099a1c27e71083011d5bce1658aefdafcae8dcacb9ffca622e67cd8fa",
+      "counts": {
+        "cal": 515,
+        "dev": 377,
+        "test": 514,
+        "train": 2163
+      },
+      "groups": {
+        "cal": 515,
+        "dev": 377,
+        "test": 514,
+        "train": 2163
+      },
+      "languages": {
+        "cal": {
+          "zh": 515
+        },
+        "dev": {
+          "zh": 377
+        },
+        "test": {
+          "zh": 514
+        },
+        "train": {
+          "zh": 2163
+        }
+      },
+      "pairs": 3569
+    },
+    "disagreement": {
+      "content_sha256": "180b937898e1916e89d505d115829597ef619ca494f880dbe6160a6716aaec3a",
+      "counts": {
+        "cal": 707,
+        "dev": 477,
+        "test": 715,
+        "train": 2955
+      },
+      "groups": {
+        "cal": 707,
+        "dev": 477,
+        "test": 714,
+        "train": 2955
+      },
+      "languages": {
+        "cal": {
+          "en": 432,
+          "zh": 275
+        },
+        "dev": {
+          "en": 304,
+          "zh": 173
+        },
+        "test": {
+          "en": 455,
+          "zh": 260
+        },
+        "train": {
+          "en": 1863,
+          "zh": 1092
+        }
+      },
+      "pairs": 4854
+    },
+    "empathy": {
+      "content_sha256": "d79e0a9e7d270313c260e0e9b1c646f699741addab199385aeaccf9aef335359",
+      "counts": {
+        "cal": 576,
+        "dev": 506,
+        "test": 831,
+        "train": 2985
+      },
+      "groups": {
+        "cal": 322,
+        "dev": 194,
+        "test": 326,
+        "train": 1367
+      },
+      "languages": {
+        "cal": {
+          "en": 310,
+          "zh": 266
+        },
+        "dev": {
+          "en": 341,
+          "zh": 165
+        },
+        "test": {
+          "en": 571,
+          "zh": 260
+        },
+        "train": {
+          "en": 1877,
+          "zh": 1108
+        }
+      },
+      "pairs": 4898
+    },
+    "fiction": {
+      "content_sha256": "4ae25d2d09c483182fe309517a4dba7d099691d8765a358fa34855f8f0dd9a05",
+      "counts": {
+        "cal": 469,
+        "dev": 494,
+        "test": 830,
+        "train": 2482
+      },
+      "groups": {
+        "cal": 42,
+        "dev": 31,
+        "test": 50,
+        "train": 210
+      },
+      "languages": {
+        "cal": {
+          "en": 343,
+          "zh": 126
+        },
+        "dev": {
+          "en": 371,
+          "zh": 123
+        },
+        "test": {
+          "en": 713,
+          "zh": 117
+        },
+        "train": {
+          "en": 1953,
+          "zh": 529
+        }
+      },
+      "pairs": 4275
+    },
+    "localization": {
+      "content_sha256": "ca9b9c34b64a34c394a6723cd9d767800cf1cbf7f1d2046e625b41143d96b7b7",
+      "counts": {
+        "cal": 554,
+        "dev": 438,
+        "test": 623,
+        "train": 1934
+      },
+      "groups": {
+        "cal": 52,
+        "dev": 36,
+        "test": 52,
+        "train": 165
+      },
+      "languages": {
+        "cal": {
+          "zh": 554
+        },
+        "dev": {
+          "zh": 438
+        },
+        "test": {
+          "zh": 623
+        },
+        "train": {
+          "zh": 1934
+        }
+      },
+      "pairs": 3549
+    },
+    "open-qa": {
+      "content_sha256": "54e944e039a2c39d824c83c85d371f56455c95d542f4ff3f44aeef148a7073e7",
+      "counts": {
+        "cal": 1154,
+        "dev": 757,
+        "test": 1084,
+        "train": 4401
+      },
+      "groups": {
+        "cal": 1154,
+        "dev": 757,
+        "test": 1084,
+        "train": 4401
+      },
+      "languages": {
+        "cal": {
+          "en": 694,
+          "zh": 460
+        },
+        "dev": {
+          "en": 472,
+          "zh": 285
+        },
+        "test": {
+          "en": 658,
+          "zh": 426
+        },
+        "train": {
+          "en": 2712,
+          "zh": 1689
+        }
+      },
+      "pairs": 7396
+    },
+    "personal-essay": {
+      "content_sha256": "3e3a8dfeb2aacdf676f523745b5513c6e4ce86a152cf5cdf9516457eef86b906",
+      "counts": {
+        "cal": 403,
+        "dev": 301,
+        "test": 391,
+        "train": 1456
+      },
+      "groups": {
+        "cal": 393,
+        "dev": 283,
+        "test": 388,
+        "train": 1438
+      },
+      "languages": {
+        "cal": {
+          "en": 390,
+          "zh": 13
+        },
+        "dev": {
+          "en": 280,
+          "zh": 21
+        },
+        "test": {
+          "en": 387,
+          "zh": 4
+        },
+        "train": {
+          "en": 1432,
+          "zh": 24
+        }
+      },
+      "pairs": 2551
+    },
+    "technical-blog": {
+      "content_sha256": "a28619b4dc77abfd671cfec74324c233691aec92c3eb16fdefa814cffb3231a5",
+      "counts": {
+        "cal": 235,
+        "dev": 83,
+        "external": 231,
+        "test": 305,
+        "train": 1190
+      },
+      "groups": {
+        "cal": 38,
+        "dev": 18,
+        "external": 1,
+        "test": 35,
+        "train": 143
+      },
+      "languages": {
+        "cal": {
+          "en": 93,
+          "zh": 142
+        },
+        "dev": {
+          "en": 42,
+          "zh": 41
+        },
+        "external": {
+          "zh": 231
+        },
+        "test": {
+          "en": 164,
+          "zh": 141
+        },
+        "train": {
+          "en": 725,
+          "zh": 465
+        }
+      },
+      "pairs": 2044
+    }
+  },
+  "groups": {
+    "cal": 4051,
+    "dev": 2697,
+    "external": 1,
+    "test": 3986,
+    "train": 15997
+  },
+  "pairs": 44236,
+  "period_exclusions": "3741ab61a4dca9a06c98214c5b67a191fd9cc59d0ee3c18ec02aa0f6eec0a85a",
+  "policy": "archive",
+  "products": "92ee002f6f83ce124f48ecce59eb3a131e2595c48e71a7c79d23924b3e0a1ee4",
+  "removed_products": 29,
+  "version": "archive-text-1"
+}

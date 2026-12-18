@@ -1,0 +1,13 @@
+{
+  "batch": 12,
+  "device": "cpu",
+  "n": 3326,
+  "sha256": "8188ce41cc12cbbfb23a95dc1609fac74587d16a4f60f01cb22795c5aa5bdac7",
+  "sources": {
+    "adapter": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "data": "9adf3415a613251b62497dc452e71093565086af27e42de6afb39d6cb02898de",
+    "domain": "59525680e93cb0a67f7cf6746ee45f3973c302dbfd0cb07133934065d6a3b54e",
+    "reference": "f19ad340959585f296d954029ff7a6d9c3062dc15b2ad76b881e1e32e5b35a27",
+    "version": "paired-evidence-v1"
+  }
+}

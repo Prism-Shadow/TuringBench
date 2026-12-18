@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "restraint",
+  "run": "table-evidence-117731",
+  "sha256": "dda468cd9188bd2ac960bbbf00c5fb1fa1ff4d28ae362d9dc85c638dd37392da",
+  "source": "4a27c60ead3db02c0bf5bf0f50e21b73a959898730b5148e1b51f8d5347cecbc",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

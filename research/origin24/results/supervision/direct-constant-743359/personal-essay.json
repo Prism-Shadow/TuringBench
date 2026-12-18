@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "personal-essay",
+  "run": "direct-constant-743359",
+  "sha256": "498d82d2bcf2df56d870549b2c7b5bc73ffd098654a05f52f990c5024afc3425",
+  "source": "3ce9e6a033febe3090c4c3a83c8d978c12a2424b1cb374bf78d8cf71e077ce46",
+  "weights": "2b3eb56198f651885c24fd52e10d3ecb7f2d686e677af20a1d8a5a394660009e"
+}

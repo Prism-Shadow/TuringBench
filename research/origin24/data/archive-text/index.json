@@ -1,0 +1,280 @@
+{
+  "base": "Qwen/Qwen3-0.6B",
+  "comparison": {
+    "abstract": {
+      "common": 799,
+      "current": 799,
+      "labels": {
+        "ai": {
+          "same": 799
+        },
+        "human": {
+          "same": 799
+        }
+      },
+      "original": 799
+    },
+    "architecture": {
+      "common": 1827,
+      "current": 1827,
+      "labels": {
+        "ai": {
+          "same": 1827
+        },
+        "human": {
+          "same": 1827
+        }
+      },
+      "original": 1827
+    },
+    "banter": {
+      "common": 2000,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "same": 2000
+        },
+        "human": {
+          "same": 2000
+        }
+      },
+      "original": 2000
+    },
+    "context-recall": {
+      "common": 1597,
+      "current": 1597,
+      "labels": {
+        "ai": {
+          "same": 1597
+        },
+        "human": {
+          "same": 1597
+        }
+      },
+      "original": 1597
+    },
+    "copywriting": {
+      "common": 1978,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "opposite": 100,
+          "order": 180,
+          "other": 1267,
+          "same": 431
+        },
+        "human": {
+          "opposite": 263,
+          "order": 114,
+          "other": 1418,
+          "same": 183
+        }
+      },
+      "original": 2000
+    },
+    "disagreement": {
+      "common": 2000,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "same": 2000
+        },
+        "human": {
+          "same": 2000
+        }
+      },
+      "original": 2000
+    },
+    "empathy": {
+      "common": 2000,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "same": 2000
+        },
+        "human": {
+          "same": 2000
+        }
+      },
+      "original": 2000
+    },
+    "fiction": {
+      "common": 1847,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "opposite": 185,
+          "order": 135,
+          "other": 936,
+          "same": 591
+        },
+        "human": {
+          "opposite": 77,
+          "order": 175,
+          "other": 1108,
+          "same": 487
+        }
+      },
+      "original": 2000
+    },
+    "localization": {
+      "common": 1925,
+      "current": 1925,
+      "labels": {
+        "ai": {
+          "same": 1925
+        },
+        "human": {
+          "same": 1925
+        }
+      },
+      "original": 1925
+    },
+    "open-qa": {
+      "common": 1993,
+      "current": 2000,
+      "labels": {
+        "ai": {
+          "opposite": 3,
+          "order": 160,
+          "other": 555,
+          "same": 1275
+        },
+        "human": {
+          "opposite": 41,
+          "order": 128,
+          "other": 555,
+          "same": 1269
+        }
+      },
+      "original": 2000
+    },
+    "personal-essay": {
+      "common": 1451,
+      "current": 1451,
+      "labels": {
+        "ai": {
+          "opposite": 297,
+          "order": 133,
+          "other": 730,
+          "same": 291
+        },
+        "human": {
+          "opposite": 156,
+          "order": 124,
+          "other": 892,
+          "same": 279
+        }
+      },
+      "original": 1753
+    },
+    "technical-blog": {
+      "common": 1174,
+      "current": 1174,
+      "labels": {
+        "ai": {
+          "opposite": 240,
+          "order": 116,
+          "other": 575,
+          "same": 243
+        },
+        "human": {
+          "opposite": 143,
+          "order": 88,
+          "other": 765,
+          "same": 178
+        }
+      },
+      "original": 1425
+    }
+  },
+  "domains": {
+    "abstract": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "d8dfec7a494285317661b8ffb566d13eb83ba187ce4e70b310c1d8f32ac7a136",
+      "train_pairs": 799
+    },
+    "architecture": {
+      "dev_pairs": 96,
+      "shared": 1802,
+      "supervision_sha256": "02dee4fae2620004c11bb308f3074fe01d2d955c05a138a8ece85ce7d3a0314e",
+      "train_pairs": 1827
+    },
+    "banter": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "72dac481a2d8ca55d99dc7d55699e6e89f9f6f2c2a4227eb30485c95d16dcf4b",
+      "train_pairs": 2000
+    },
+    "context-recall": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "a16275a082e94634730d4c3ebd3bf581bf32c1dc62cce093731acd8f967605fc",
+      "train_pairs": 1597
+    },
+    "copywriting": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "7d103d6c52972b765dc47d5a018afa1f963066ce89aa875aa71a44f3a2cae65a",
+      "train_pairs": 2000
+    },
+    "disagreement": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "53ef98400d1dab4e855f058a90cde0560b23f2b605ae944c215d18168c450ec8",
+      "train_pairs": 2000
+    },
+    "empathy": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "1cb3948d25e42e309361b3ae4acb0dd9d2390a605c7ca31216f6ca3102e9a270",
+      "train_pairs": 2000
+    },
+    "fiction": {
+      "dev_pairs": 96,
+      "shared": 1568,
+      "supervision_sha256": "cf95122da78d644dbf3ce8cfcc5b875edadccae131fe108e9613e768b872377e",
+      "train_pairs": 2000
+    },
+    "localization": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "9c967bc92328470b3b6cd165200a4382dfcde67e697ed6f6bc914cbd64f08c72",
+      "train_pairs": 1925
+    },
+    "open-qa": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "eaa72dd945707d2da920ca38a46d86d936ca29c7f92a1287e2513cb9683a22d1",
+      "train_pairs": 2000
+    },
+    "personal-essay": {
+      "dev_pairs": 96,
+      "shared": 0,
+      "supervision_sha256": "ec7988b8bffafc3def043acf80a436809cee533e2e36439ad6b97a81fff78a95",
+      "train_pairs": 1451
+    },
+    "technical-blog": {
+      "dev_pairs": 83,
+      "shared": 1302,
+      "supervision_sha256": "3bdc86f94b5a68c3a7ab5d3338de2fa27629ce453b1ee801bb4149cb7e202297",
+      "train_pairs": 1174
+    }
+  },
+  "file": "readable.jsonl.gz",
+  "reader": "direct-fragments-v1",
+  "response_weights": [
+    0.35,
+    0.35,
+    0.35,
+    0.35,
+    3,
+    0.25
+  ],
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "rows": 4672,
+  "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+  "sha256": "aef01823da0861199732bfdc3cb33cf680bb858159322cc3636eec084f154bee",
+  "training_rows": 41546
+}

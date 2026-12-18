@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 592,
+    "dev": 266,
+    "test": 8293
+  },
+  "dependencies": {
+    "cross": "29ee0b3223352bfeab1ef8aa25d3f6b34a250b5387b756b4f386da1d43d7e216",
+    "data": "d35ead42b07ee8028fdde4cbf009de15d5da131365404d27a5390109f24a1e81",
+    "domain": "poetry",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "87ba1de48aea141b145ba6ddc72cf130273507289350b2b6ddfe06537bd42dfa",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "06274e6583e331b4e913e2993daec36992046cb793d800e545537d3b51d0383b",
+  "totals": {
+    "free": 24,
+    "items": 9151,
+    "prompts": 25737,
+    "tokens": 754317
+  }
+}

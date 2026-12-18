@@ -1,0 +1,1936 @@
+{
+  "domains": {
+    "abstract": {
+      "comparison": "systems",
+      "domain": "abstract",
+      "groups": 176,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 191,
+      "reference": "2c28849ac925948cc03fe2b7d225320c32b5782ca00bc413189a3238ed2eb9b5",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 40,
+          "later_opposite": 207,
+          "mixed": 11,
+          "n": 764,
+          "opposite": 208,
+          "original_same": 758,
+          "same": 93,
+          "sparse": 452
+        },
+        "human": {
+          "cells": 3,
+          "later_opposite": 0,
+          "mixed": 2,
+          "n": 382,
+          "opposite": 0,
+          "original_same": 382,
+          "same": 3,
+          "sparse": 377
+        },
+        "model": {
+          "cells": 37,
+          "later_opposite": 207,
+          "mixed": 9,
+          "n": 382,
+          "opposite": 208,
+          "original_same": 376,
+          "same": 90,
+          "sparse": 75
+        }
+      },
+      "test": 191,
+      "version": "cross-group-bins-v1"
+    },
+    "architecture": {
+      "comparison": "systems",
+      "domain": "architecture",
+      "groups": 123,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 478,
+      "reference": "9002f06ac839ab32d1755edc119e8a457c3437c2997d15ab098d4a4b70bb83ec",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 26,
+          "later_opposite": 217,
+          "mixed": 228,
+          "n": 1912,
+          "opposite": 217,
+          "original_same": 1489,
+          "same": 887,
+          "sparse": 580
+        },
+        "human": {
+          "cells": 9,
+          "later_opposite": 6,
+          "mixed": 24,
+          "n": 956,
+          "opposite": 6,
+          "original_same": 534,
+          "same": 504,
+          "sparse": 422
+        },
+        "model": {
+          "cells": 17,
+          "later_opposite": 211,
+          "mixed": 204,
+          "n": 956,
+          "opposite": 211,
+          "original_same": 955,
+          "same": 383,
+          "sparse": 158
+        }
+      },
+      "test": 478,
+      "version": "cross-group-bins-v1"
+    },
+    "banter": {
+      "comparison": "systems",
+      "domain": "banter",
+      "groups": 306,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 701,
+      "reference": "b378597a703b95b4439f91e443705adb06ef874221b5f6c3524a18374d6af370",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 8,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 2804,
+          "opposite": 0,
+          "original_same": 2804,
+          "same": 1646,
+          "sparse": 1158
+        },
+        "human": {
+          "cells": 3,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 1402,
+          "opposite": 0,
+          "original_same": 1402,
+          "same": 253,
+          "sparse": 1149
+        },
+        "model": {
+          "cells": 5,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 1402,
+          "opposite": 0,
+          "original_same": 1402,
+          "same": 1393,
+          "sparse": 9
+        }
+      },
+      "test": 701,
+      "version": "cross-group-bins-v1"
+    },
+    "books": {
+      "comparison": "systems",
+      "domain": "books",
+      "groups": 72,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 90,
+      "reference": "f6c8411de98125d92149730681e56b9e8140986f8e176c2c9faf5a991941faff",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 22,
+          "later_opposite": 213,
+          "mixed": 18,
+          "n": 820,
+          "opposite": 225,
+          "original_same": 384,
+          "same": 2,
+          "sparse": 575
+        },
+        "human": {
+          "cells": 2,
+          "later_opposite": 77,
+          "mixed": 0,
+          "n": 410,
+          "opposite": 77,
+          "original_same": 77,
+          "same": 0,
+          "sparse": 333
+        },
+        "model": {
+          "cells": 20,
+          "later_opposite": 136,
+          "mixed": 18,
+          "n": 410,
+          "opposite": 148,
+          "original_same": 307,
+          "same": 2,
+          "sparse": 242
+        }
+      },
+      "test": 205,
+      "version": "cross-group-bins-v1"
+    },
+    "browser-exploration": {
+      "comparison": "systems",
+      "domain": "browser-exploration",
+      "groups": 1227,
+      "labels": [
+        "原组",
+        "含目标距离的点击策略"
+      ],
+      "paired": 1227,
+      "reference": "8c5e1e708e7e4275a023ab05a1b792722be742345babe4f8e0353d6b9a6b5f8a",
+      "settings": [
+        "original",
+        "distance-informed-logit"
+      ],
+      "shown": {
+        "all": {
+          "cells": 44,
+          "later_opposite": 760,
+          "mixed": 14,
+          "n": 4726,
+          "opposite": 786,
+          "original_same": 4689,
+          "same": 3926,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 25,
+          "later_opposite": 713,
+          "mixed": 5,
+          "n": 2430,
+          "opposite": 730,
+          "original_same": 2411,
+          "same": 1695,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 19,
+          "later_opposite": 47,
+          "mixed": 9,
+          "n": 2296,
+          "opposite": 56,
+          "original_same": 2278,
+          "same": 2231,
+          "sparse": 0
+        }
+      },
+      "test": 1227,
+      "version": "cross-group-bins-v1"
+    },
+    "context-recall": {
+      "comparison": "systems",
+      "domain": "context-recall",
+      "groups": 219,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 441,
+      "reference": "846047ad561adb7f68117e1f58a83d03d3ecbd649703b3e381c8b0cef77b49ab",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 20,
+          "later_opposite": 385,
+          "mixed": 8,
+          "n": 1764,
+          "opposite": 385,
+          "original_same": 1746,
+          "same": 1026,
+          "sparse": 345
+        },
+        "human": {
+          "cells": 14,
+          "later_opposite": 158,
+          "mixed": 8,
+          "n": 882,
+          "opposite": 158,
+          "original_same": 875,
+          "same": 382,
+          "sparse": 334
+        },
+        "model": {
+          "cells": 6,
+          "later_opposite": 227,
+          "mixed": 0,
+          "n": 882,
+          "opposite": 227,
+          "original_same": 871,
+          "same": 644,
+          "sparse": 11
+        }
+      },
+      "test": 441,
+      "version": "cross-group-bins-v1"
+    },
+    "copywriting": {
+      "comparison": "systems",
+      "domain": "copywriting",
+      "groups": 514,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 514,
+      "reference": "cd33a1cb3eb35d037407ae2cea00407dad9434aeac3cdd3151ad45cb8cb7a364",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 27,
+          "later_opposite": 223,
+          "mixed": 0,
+          "n": 2056,
+          "opposite": 223,
+          "original_same": 2040,
+          "same": 1817,
+          "sparse": 16
+        },
+        "human": {
+          "cells": 21,
+          "later_opposite": 43,
+          "mixed": 0,
+          "n": 1028,
+          "opposite": 43,
+          "original_same": 1012,
+          "same": 969,
+          "sparse": 16
+        },
+        "model": {
+          "cells": 6,
+          "later_opposite": 180,
+          "mixed": 0,
+          "n": 1028,
+          "opposite": 180,
+          "original_same": 1028,
+          "same": 848,
+          "sparse": 0
+        }
+      },
+      "test": 514,
+      "version": "cross-group-bins-v1"
+    },
+    "data-viz": {
+      "comparison": "systems",
+      "domain": "data-viz",
+      "groups": 26,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 50,
+      "reference": "d9876a11d2535475879e97335e45900e65d07f263bffe9952b0a9a6e7b6341fe",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 31,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 216,
+          "opposite": 28,
+          "original_same": 0,
+          "same": 0,
+          "sparse": 188
+        },
+        "human": {
+          "cells": 16,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 108,
+          "opposite": 18,
+          "original_same": 0,
+          "same": 0,
+          "sparse": 90
+        },
+        "model": {
+          "cells": 15,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 108,
+          "opposite": 10,
+          "original_same": 0,
+          "same": 0,
+          "sparse": 98
+        }
+      },
+      "test": 54,
+      "version": "cross-group-bins-v1"
+    },
+    "desktop-workflow": {
+      "comparison": "systems",
+      "domain": "desktop-workflow",
+      "groups": 8,
+      "labels": [
+        "原组",
+        "全局切换策略"
+      ],
+      "paired": 401,
+      "reference": "a5e9592ecf922a2a0558c0b9048fde9f6300aec76a79102c4d1528fa51500ec1",
+      "settings": [
+        "original",
+        "recency-global"
+      ],
+      "shown": {
+        "all": {
+          "cells": 44,
+          "later_opposite": 282,
+          "mixed": 152,
+          "n": 1600,
+          "opposite": 458,
+          "original_same": 1311,
+          "same": 990,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 19,
+          "later_opposite": 50,
+          "mixed": 53,
+          "n": 802,
+          "opposite": 143,
+          "original_same": 664,
+          "same": 606,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 25,
+          "later_opposite": 232,
+          "mixed": 99,
+          "n": 798,
+          "opposite": 315,
+          "original_same": 647,
+          "same": 384,
+          "sparse": 0
+        }
+      },
+      "test": 401,
+      "version": "cross-group-bins-v1"
+    },
+    "disagreement": {
+      "comparison": "systems",
+      "domain": "disagreement",
+      "groups": 714,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 715,
+      "reference": "38889dd4610004f0306b68c082eeb7fdc2f86647c8e9ab5a459e0528fb48aae5",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 16,
+          "later_opposite": 7,
+          "mixed": 7,
+          "n": 2860,
+          "opposite": 7,
+          "original_same": 2860,
+          "same": 1708,
+          "sparse": 1138
+        },
+        "human": {
+          "cells": 12,
+          "later_opposite": 7,
+          "mixed": 7,
+          "n": 1430,
+          "opposite": 7,
+          "original_same": 1430,
+          "same": 278,
+          "sparse": 1138
+        },
+        "model": {
+          "cells": 4,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 1430,
+          "opposite": 0,
+          "original_same": 1430,
+          "same": 1430,
+          "sparse": 0
+        }
+      },
+      "test": 715,
+      "version": "cross-group-bins-v1"
+    },
+    "empathy": {
+      "comparison": "systems",
+      "domain": "empathy",
+      "groups": 326,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 831,
+      "reference": "1dcbb6e5be667a8103f27cda742ab2d5c842807fb84a8267d0aa224038301d33",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 11,
+          "later_opposite": 11,
+          "mixed": 17,
+          "n": 3324,
+          "opposite": 11,
+          "original_same": 3323,
+          "same": 1952,
+          "sparse": 1344
+        },
+        "human": {
+          "cells": 7,
+          "later_opposite": 0,
+          "mixed": 12,
+          "n": 1662,
+          "opposite": 0,
+          "original_same": 1661,
+          "same": 306,
+          "sparse": 1344
+        },
+        "model": {
+          "cells": 4,
+          "later_opposite": 11,
+          "mixed": 5,
+          "n": 1662,
+          "opposite": 11,
+          "original_same": 1662,
+          "same": 1646,
+          "sparse": 0
+        }
+      },
+      "test": 831,
+      "version": "cross-group-bins-v1"
+    },
+    "error-recovery": {
+      "comparison": "systems",
+      "domain": "error-recovery",
+      "groups": 1326,
+      "labels": [
+        "原组",
+        "短历史纠错策略"
+      ],
+      "paired": 1326,
+      "reference": "50b3cae1c9328847b18709a1dbe04f35e6bf87c755935addf2cb2e3331aba838",
+      "settings": [
+        "original",
+        "repair-state-1"
+      ],
+      "shown": {
+        "all": {
+          "cells": 26,
+          "later_opposite": 3808,
+          "mixed": 0,
+          "n": 5304,
+          "opposite": 3978,
+          "original_same": 5134,
+          "same": 1326,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 12,
+          "later_opposite": 2111,
+          "mixed": 0,
+          "n": 2652,
+          "opposite": 2190,
+          "original_same": 2573,
+          "same": 462,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 14,
+          "later_opposite": 1697,
+          "mixed": 0,
+          "n": 2652,
+          "opposite": 1788,
+          "original_same": 2561,
+          "same": 864,
+          "sparse": 0
+        }
+      },
+      "test": 1326,
+      "version": "cross-group-bins-v1"
+    },
+    "fiction": {
+      "comparison": "systems",
+      "domain": "fiction",
+      "groups": 50,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 830,
+      "reference": "e35e2ec1b170436d4f6064e0fc9cee06de3316ed066e4093be82ecce91d7276d",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 14,
+          "later_opposite": 315,
+          "mixed": 0,
+          "n": 3320,
+          "opposite": 315,
+          "original_same": 1011,
+          "same": 696,
+          "sparse": 2309
+        },
+        "human": {
+          "cells": 9,
+          "later_opposite": 1,
+          "mixed": 0,
+          "n": 1660,
+          "opposite": 1,
+          "original_same": 692,
+          "same": 691,
+          "sparse": 968
+        },
+        "model": {
+          "cells": 5,
+          "later_opposite": 314,
+          "mixed": 0,
+          "n": 1660,
+          "opposite": 314,
+          "original_same": 319,
+          "same": 5,
+          "sparse": 1341
+        }
+      },
+      "test": 830,
+      "version": "cross-group-bins-v1"
+    },
+    "finished-video": {
+      "comparison": "systems",
+      "domain": "finished-video",
+      "groups": 14,
+      "labels": [
+        "原组",
+        "Qwen3-VL",
+        "Ministral-3-3B"
+      ],
+      "paired": 71,
+      "reference": "1a6510995234715f1eb399ec74e1b0af4b71e3c2e1d5f5464a2517d2cf91d5ae",
+      "settings": [
+        "original",
+        "qvl",
+        "ministral"
+      ],
+      "shown": {
+        "all": {
+          "cells": 34,
+          "later_opposite": 32,
+          "mixed": 1,
+          "n": 284,
+          "opposite": 53,
+          "original_same": 34,
+          "same": 1,
+          "sparse": 229
+        },
+        "human": {
+          "cells": 19,
+          "later_opposite": 18,
+          "mixed": 1,
+          "n": 142,
+          "opposite": 31,
+          "original_same": 20,
+          "same": 1,
+          "sparse": 109
+        },
+        "model": {
+          "cells": 15,
+          "later_opposite": 14,
+          "mixed": 0,
+          "n": 142,
+          "opposite": 22,
+          "original_same": 14,
+          "same": 0,
+          "sparse": 120
+        }
+      },
+      "test": 71,
+      "version": "cross-group-bins-v1"
+    },
+    "game-cooperation": {
+      "comparison": "processing",
+      "domain": "game-cooperation",
+      "groups": 8,
+      "labels": [
+        "原组",
+        "无效移动计为等待"
+      ],
+      "paired": 40,
+      "reference": "13e1878f67f31bc5aafa193607e903a151be6c6e60b0f9a24212e160e8dc948e",
+      "settings": [
+        "original",
+        "no_op"
+      ],
+      "shown": {
+        "all": {
+          "cells": 35,
+          "later_opposite": 0,
+          "mixed": 1,
+          "n": 154,
+          "opposite": 11,
+          "original_same": 113,
+          "same": 50,
+          "sparse": 92
+        },
+        "human": {
+          "cells": 19,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 80,
+          "opposite": 2,
+          "original_same": 57,
+          "same": 47,
+          "sparse": 31
+        },
+        "model": {
+          "cells": 16,
+          "later_opposite": 0,
+          "mixed": 1,
+          "n": 74,
+          "opposite": 9,
+          "original_same": 56,
+          "same": 3,
+          "sparse": 61
+        }
+      },
+      "test": 40,
+      "version": "cross-group-bins-v1"
+    },
+    "game-exploration": {
+      "comparison": "systems",
+      "domain": "game-exploration",
+      "groups": 12,
+      "labels": [
+        "原组",
+        "独立网格策略"
+      ],
+      "paired": 96,
+      "reference": "6165943bdd15877e99c1c306706d5320ccb3ebab9b9c413891473b6ceffbdf22",
+      "settings": [
+        "original",
+        "grid-independent-v2"
+      ],
+      "shown": {
+        "all": {
+          "cells": 45,
+          "later_opposite": 15,
+          "mixed": 44,
+          "n": 382,
+          "opposite": 38,
+          "original_same": 317,
+          "same": 259,
+          "sparse": 41
+        },
+        "human": {
+          "cells": 24,
+          "later_opposite": 8,
+          "mixed": 31,
+          "n": 190,
+          "opposite": 26,
+          "original_same": 148,
+          "same": 133,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 21,
+          "later_opposite": 7,
+          "mixed": 13,
+          "n": 192,
+          "opposite": 12,
+          "original_same": 169,
+          "same": 126,
+          "sparse": 41
+        }
+      },
+      "test": 96,
+      "version": "cross-group-bins-v1"
+    },
+    "interaction-pace": {
+      "comparison": "systems",
+      "domain": "interaction-pace",
+      "groups": 1323,
+      "labels": [
+        "原组",
+        "高斯残差节奏"
+      ],
+      "paired": 1323,
+      "reference": "259077210f0ded1ef0a295a01b5f227fa57eac5302be367b72e3f528ac690397",
+      "settings": [
+        "original",
+        "log-ar-gaussian"
+      ],
+      "shown": {
+        "all": {
+          "cells": 60,
+          "later_opposite": 265,
+          "mixed": 1,
+          "n": 5291,
+          "opposite": 283,
+          "original_same": 5273,
+          "same": 5007,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 26,
+          "later_opposite": 104,
+          "mixed": 0,
+          "n": 2645,
+          "opposite": 116,
+          "original_same": 2633,
+          "same": 2529,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 34,
+          "later_opposite": 161,
+          "mixed": 1,
+          "n": 2646,
+          "opposite": 167,
+          "original_same": 2640,
+          "same": 2478,
+          "sparse": 0
+        }
+      },
+      "test": 1323,
+      "version": "cross-group-bins-v1"
+    },
+    "localization": {
+      "comparison": "systems",
+      "domain": "localization",
+      "groups": 52,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 623,
+      "reference": "7e41d03334e143a3475ab91cac17165717a4ab3dfde232a759919aa08582b356",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 22,
+          "later_opposite": 89,
+          "mixed": 3,
+          "n": 2492,
+          "opposite": 100,
+          "original_same": 1248,
+          "same": 802,
+          "sparse": 1587
+        },
+        "human": {
+          "cells": 18,
+          "later_opposite": 89,
+          "mixed": 3,
+          "n": 1246,
+          "opposite": 100,
+          "original_same": 451,
+          "same": 338,
+          "sparse": 805
+        },
+        "model": {
+          "cells": 4,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 1246,
+          "opposite": 0,
+          "original_same": 797,
+          "same": 464,
+          "sparse": 782
+        }
+      },
+      "test": 623,
+      "version": "cross-group-bins-v1"
+    },
+    "news": {
+      "comparison": "systems",
+      "domain": "news",
+      "groups": 225,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 225,
+      "reference": "181f400f9b1c83c0d143c33883291680c3299741d4b2253b95f34a5f27e87ea8",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 28,
+          "later_opposite": 606,
+          "mixed": 34,
+          "n": 1056,
+          "opposite": 606,
+          "original_same": 1049,
+          "same": 409,
+          "sparse": 7
+        },
+        "human": {
+          "cells": 4,
+          "later_opposite": 354,
+          "mixed": 0,
+          "n": 528,
+          "opposite": 354,
+          "original_same": 524,
+          "same": 170,
+          "sparse": 4
+        },
+        "model": {
+          "cells": 24,
+          "later_opposite": 252,
+          "mixed": 34,
+          "n": 528,
+          "opposite": 252,
+          "original_same": 525,
+          "same": 239,
+          "sparse": 3
+        }
+      },
+      "test": 264,
+      "version": "cross-group-bins-v1"
+    },
+    "open-qa": {
+      "comparison": "systems",
+      "domain": "open-qa",
+      "groups": 1084,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 1084,
+      "reference": "e05a84e148090fe0d5d0fe7f8e6b52ba5feb8ba017c28f9c324dccb63d35855f",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 21,
+          "later_opposite": 982,
+          "mixed": 166,
+          "n": 4336,
+          "opposite": 982,
+          "original_same": 4177,
+          "same": 2989,
+          "sparse": 199
+        },
+        "human": {
+          "cells": 14,
+          "later_opposite": 936,
+          "mixed": 166,
+          "n": 2168,
+          "opposite": 936,
+          "original_same": 2009,
+          "same": 867,
+          "sparse": 199
+        },
+        "model": {
+          "cells": 7,
+          "later_opposite": 46,
+          "mixed": 0,
+          "n": 2168,
+          "opposite": 46,
+          "original_same": 2168,
+          "same": 2122,
+          "sparse": 0
+        }
+      },
+      "test": 1084,
+      "version": "cross-group-bins-v1"
+    },
+    "personal-essay": {
+      "comparison": "systems",
+      "domain": "personal-essay",
+      "groups": 388,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 391,
+      "reference": "0196e4e5b302a3dcd9bf451e3f041684d3a9de6df67cd18ff8e3ab5d95e5b310",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 35,
+          "later_opposite": 168,
+          "mixed": 0,
+          "n": 1564,
+          "opposite": 168,
+          "original_same": 1474,
+          "same": 1306,
+          "sparse": 90
+        },
+        "human": {
+          "cells": 26,
+          "later_opposite": 135,
+          "mixed": 0,
+          "n": 782,
+          "opposite": 135,
+          "original_same": 692,
+          "same": 557,
+          "sparse": 90
+        },
+        "model": {
+          "cells": 9,
+          "later_opposite": 33,
+          "mixed": 0,
+          "n": 782,
+          "opposite": 33,
+          "original_same": 782,
+          "same": 749,
+          "sparse": 0
+        }
+      },
+      "test": 391,
+      "version": "cross-group-bins-v1"
+    },
+    "photo": {
+      "comparison": "systems",
+      "domain": "photo",
+      "groups": 741,
+      "labels": [
+        "原组",
+        "FLUX.1 schnell",
+        "PixArt-Σ"
+      ],
+      "paired": 741,
+      "reference": "3c4860107266dee6a1f4b4a9fe510be1f00a5a9f61ebb4536501f65de448bf89",
+      "settings": [
+        "original",
+        "flux_schnell",
+        "pixart_sigma"
+      ],
+      "shown": {
+        "all": {
+          "cells": 107,
+          "later_opposite": 1010,
+          "mixed": 25,
+          "n": 2962,
+          "opposite": 1023,
+          "original_same": 2942,
+          "same": 1914,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 54,
+          "later_opposite": 426,
+          "mixed": 3,
+          "n": 1482,
+          "opposite": 432,
+          "original_same": 1476,
+          "same": 1047,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 53,
+          "later_opposite": 584,
+          "mixed": 22,
+          "n": 1480,
+          "opposite": 591,
+          "original_same": 1466,
+          "same": 867,
+          "sparse": 0
+        }
+      },
+      "test": 741,
+      "version": "cross-group-bins-v1"
+    },
+    "photo-32": {
+      "comparison": "processing",
+      "domain": "photo-32",
+      "groups": 9962,
+      "labels": [
+        "原组",
+        "两侧重存 JPEG"
+      ],
+      "paired": 9962,
+      "reference": "ffcb7a5ac7ed9bbeb70de59070cae367694db67629a368dc791957000c30bead",
+      "settings": [
+        "original",
+        "jpeg"
+      ],
+      "shown": {
+        "all": {
+          "cells": 105,
+          "later_opposite": 23,
+          "mixed": 4,
+          "n": 39847,
+          "opposite": 28,
+          "original_same": 39838,
+          "same": 39815,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 50,
+          "later_opposite": 15,
+          "mixed": 0,
+          "n": 19924,
+          "opposite": 15,
+          "original_same": 19924,
+          "same": 19909,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 55,
+          "later_opposite": 8,
+          "mixed": 4,
+          "n": 19923,
+          "opposite": 13,
+          "original_same": 19914,
+          "same": 19906,
+          "sparse": 0
+        }
+      },
+      "test": 9962,
+      "version": "cross-group-bins-v1"
+    },
+    "poetry": {
+      "comparison": "systems",
+      "domain": "poetry",
+      "groups": 56,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 83,
+      "reference": "87ba1de48aea141b145ba6ddc72cf130273507289350b2b6ddfe06537bd42dfa",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 17,
+          "later_opposite": 35,
+          "mixed": 0,
+          "n": 1056,
+          "opposite": 43,
+          "original_same": 304,
+          "same": 223,
+          "sparse": 790
+        },
+        "human": {
+          "cells": 9,
+          "later_opposite": 1,
+          "mixed": 0,
+          "n": 528,
+          "opposite": 3,
+          "original_same": 23,
+          "same": 22,
+          "sparse": 503
+        },
+        "model": {
+          "cells": 8,
+          "later_opposite": 34,
+          "mixed": 0,
+          "n": 528,
+          "opposite": 40,
+          "original_same": 281,
+          "same": 201,
+          "sparse": 287
+        }
+      },
+      "test": 264,
+      "version": "cross-group-bins-v1"
+    },
+    "poster": {
+      "comparison": "systems",
+      "domain": "poster",
+      "groups": 40,
+      "labels": [
+        "原组",
+        "Qwen3-VL",
+        "Ministral-3-3B"
+      ],
+      "paired": 128,
+      "reference": "602d8dc6e22a601382052b30f37b0c240401861ec7088321e630e5d8c87141a3",
+      "settings": [
+        "original",
+        "qvl",
+        "ministral"
+      ],
+      "shown": {
+        "all": {
+          "cells": 53,
+          "later_opposite": 20,
+          "mixed": 45,
+          "n": 512,
+          "opposite": 30,
+          "original_same": 129,
+          "same": 64,
+          "sparse": 373
+        },
+        "human": {
+          "cells": 26,
+          "later_opposite": 11,
+          "mixed": 3,
+          "n": 256,
+          "opposite": 17,
+          "original_same": 48,
+          "same": 34,
+          "sparse": 202
+        },
+        "model": {
+          "cells": 27,
+          "later_opposite": 9,
+          "mixed": 42,
+          "n": 256,
+          "opposite": 13,
+          "original_same": 81,
+          "same": 30,
+          "sparse": 171
+        }
+      },
+      "test": 128,
+      "version": "cross-group-bins-v1"
+    },
+    "proactive-speaking": {
+      "comparison": "systems",
+      "domain": "proactive-speaking",
+      "groups": 19,
+      "labels": [
+        "原组",
+        "接话统计模型"
+      ],
+      "paired": 198,
+      "reference": "a121f8544b99c6db595d0f99d900c458e4fbca4296afb6810f3d48045d85fdc5",
+      "settings": [
+        "original",
+        "turn-logit"
+      ],
+      "shown": {
+        "all": {
+          "cells": 29,
+          "later_opposite": 164,
+          "mixed": 84,
+          "n": 773,
+          "opposite": 522,
+          "original_same": 273,
+          "same": 53,
+          "sparse": 114
+        },
+        "human": {
+          "cells": 15,
+          "later_opposite": 104,
+          "mixed": 58,
+          "n": 377,
+          "opposite": 302,
+          "original_same": 146,
+          "same": 12,
+          "sparse": 5
+        },
+        "model": {
+          "cells": 14,
+          "later_opposite": 60,
+          "mixed": 26,
+          "n": 396,
+          "opposite": 220,
+          "original_same": 127,
+          "same": 41,
+          "sparse": 109
+        }
+      },
+      "test": 198,
+      "version": "cross-group-bins-v1"
+    },
+    "python": {
+      "comparison": "systems",
+      "domain": "python",
+      "groups": 146,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 146,
+      "reference": "66de82cb10821bb8d57a214bbe776a2e38bfd7da18c7a16bc39b0501ca3d45f9",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 25,
+          "later_opposite": 410,
+          "mixed": 7,
+          "n": 584,
+          "opposite": 422,
+          "original_same": 552,
+          "same": 139,
+          "sparse": 16
+        },
+        "human": {
+          "cells": 18,
+          "later_opposite": 177,
+          "mixed": 6,
+          "n": 292,
+          "opposite": 189,
+          "original_same": 270,
+          "same": 91,
+          "sparse": 6
+        },
+        "model": {
+          "cells": 7,
+          "later_opposite": 233,
+          "mixed": 1,
+          "n": 292,
+          "opposite": 233,
+          "original_same": 282,
+          "same": 48,
+          "sparse": 10
+        }
+      },
+      "test": 146,
+      "version": "cross-group-bins-v1"
+    },
+    "recipes": {
+      "comparison": "systems",
+      "domain": "recipes",
+      "groups": 61,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 69,
+      "reference": "74d747ac112199c37246bd2b3bfeb94811a2d4102587631ce38934a89768d709",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 26,
+          "later_opposite": 51,
+          "mixed": 0,
+          "n": 288,
+          "opposite": 64,
+          "original_same": 130,
+          "same": 25,
+          "sparse": 199
+        },
+        "human": {
+          "cells": 2,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 144,
+          "opposite": 0,
+          "original_same": 1,
+          "same": 1,
+          "sparse": 143
+        },
+        "model": {
+          "cells": 24,
+          "later_opposite": 51,
+          "mixed": 0,
+          "n": 144,
+          "opposite": 64,
+          "original_same": 129,
+          "same": 24,
+          "sparse": 56
+        }
+      },
+      "test": 72,
+      "version": "cross-group-bins-v1"
+    },
+    "reddit": {
+      "comparison": "systems",
+      "domain": "reddit",
+      "groups": 68,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 120,
+      "reference": "63ae4a2a3663031660027653f9ad5f4e764ca41ada8be728bb4316610abc2dcc",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 25,
+          "later_opposite": 147,
+          "mixed": 44,
+          "n": 1128,
+          "opposite": 195,
+          "original_same": 995,
+          "same": 71,
+          "sparse": 818
+        },
+        "human": {
+          "cells": 3,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 564,
+          "opposite": 0,
+          "original_same": 559,
+          "same": 0,
+          "sparse": 564
+        },
+        "model": {
+          "cells": 22,
+          "later_opposite": 147,
+          "mixed": 44,
+          "n": 564,
+          "opposite": 195,
+          "original_same": 436,
+          "same": 71,
+          "sparse": 254
+        }
+      },
+      "test": 282,
+      "version": "cross-group-bins-v1"
+    },
+    "restraint": {
+      "comparison": "systems",
+      "domain": "restraint",
+      "groups": 19,
+      "labels": [
+        "原组",
+        "接话统计模型"
+      ],
+      "paired": 809,
+      "reference": "283c2889ba7a0175655b659d2068f5dc3e8b39de31c0e012602f2049d1ea2566",
+      "settings": [
+        "original",
+        "turn-logit"
+      ],
+      "shown": {
+        "all": {
+          "cells": 34,
+          "later_opposite": 435,
+          "mixed": 346,
+          "n": 2844,
+          "opposite": 580,
+          "original_same": 2699,
+          "same": 1918,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 15,
+          "later_opposite": 100,
+          "mixed": 177,
+          "n": 1615,
+          "opposite": 100,
+          "original_same": 1615,
+          "same": 1338,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 19,
+          "later_opposite": 335,
+          "mixed": 169,
+          "n": 1229,
+          "opposite": 480,
+          "original_same": 1084,
+          "same": 580,
+          "sparse": 0
+        }
+      },
+      "test": 809,
+      "version": "cross-group-bins-v1"
+    },
+    "reviews": {
+      "comparison": "systems",
+      "domain": "reviews",
+      "groups": 75,
+      "labels": [
+        "原组",
+        "ChatGPT",
+        "Cohere",
+        "Cohere Chat",
+        "GPT-3",
+        "GPT-4"
+      ],
+      "paired": 75,
+      "reference": "ce46c878cd2894ddef274522507ccfa467d3947f84b396dfceada06279961dd6",
+      "settings": [
+        "original",
+        "chatgpt",
+        "cohere",
+        "cohere-chat",
+        "gpt3",
+        "gpt4"
+      ],
+      "shown": {
+        "all": {
+          "cells": 33,
+          "later_opposite": 87,
+          "mixed": 18,
+          "n": 540,
+          "opposite": 88,
+          "original_same": 419,
+          "same": 226,
+          "sparse": 208
+        },
+        "human": {
+          "cells": 25,
+          "later_opposite": 69,
+          "mixed": 14,
+          "n": 270,
+          "opposite": 70,
+          "original_same": 257,
+          "same": 159,
+          "sparse": 27
+        },
+        "model": {
+          "cells": 8,
+          "later_opposite": 18,
+          "mixed": 4,
+          "n": 270,
+          "opposite": 18,
+          "original_same": 162,
+          "same": 67,
+          "sparse": 181
+        }
+      },
+      "test": 135,
+      "version": "cross-group-bins-v1"
+    },
+    "slide-aesthetics": {
+      "comparison": "systems",
+      "domain": "slide-aesthetics",
+      "groups": 27,
+      "labels": [
+        "原组",
+        "Qwen3-VL",
+        "Ministral-3-3B"
+      ],
+      "paired": 58,
+      "reference": "097823e8442c8da744d5841dd23997e3338a044674d25d6b0deb815c838009b8",
+      "settings": [
+        "original",
+        "qvl",
+        "ministral"
+      ],
+      "shown": {
+        "all": {
+          "cells": 36,
+          "later_opposite": 0,
+          "mixed": 19,
+          "n": 232,
+          "opposite": 29,
+          "original_same": 10,
+          "same": 0,
+          "sparse": 184
+        },
+        "human": {
+          "cells": 16,
+          "later_opposite": 0,
+          "mixed": 7,
+          "n": 116,
+          "opposite": 11,
+          "original_same": 7,
+          "same": 0,
+          "sparse": 98
+        },
+        "model": {
+          "cells": 20,
+          "later_opposite": 0,
+          "mixed": 12,
+          "n": 116,
+          "opposite": 18,
+          "original_same": 3,
+          "same": 0,
+          "sparse": 86
+        }
+      },
+      "test": 58,
+      "version": "cross-group-bins-v1"
+    },
+    "speech": {
+      "comparison": "processing",
+      "domain": "speech",
+      "groups": 48,
+      "labels": [
+        "原组",
+        "两侧语音限带"
+      ],
+      "paired": 5370,
+      "reference": "6ddd468038cfc062a45469b27697628588c7a5eb6faaa90ad2d7981c9dbe58d9",
+      "settings": [
+        "original",
+        "narrow"
+      ],
+      "shown": {
+        "all": {
+          "cells": 100,
+          "later_opposite": 2074,
+          "mixed": 2428,
+          "n": 21449,
+          "opposite": 7052,
+          "original_same": 14406,
+          "same": 10920,
+          "sparse": 1049
+        },
+        "human": {
+          "cells": 49,
+          "later_opposite": 1711,
+          "mixed": 325,
+          "n": 10740,
+          "opposite": 5974,
+          "original_same": 6244,
+          "same": 3868,
+          "sparse": 573
+        },
+        "model": {
+          "cells": 51,
+          "later_opposite": 363,
+          "mixed": 2103,
+          "n": 10709,
+          "opposite": 1078,
+          "original_same": 8162,
+          "same": 7052,
+          "sparse": 476
+        }
+      },
+      "test": 5370,
+      "version": "cross-group-bins-v1"
+    },
+    "storyboard": {
+      "comparison": "systems",
+      "domain": "storyboard",
+      "groups": 28,
+      "labels": [
+        "原组",
+        "Qwen3-VL",
+        "Ministral-3-3B"
+      ],
+      "paired": 279,
+      "reference": "28fdcc94cefae82a2fe5ed1932d8b630a02efe5e779102377fc0410329e7bcf8",
+      "settings": [
+        "original",
+        "qvl",
+        "ministral"
+      ],
+      "shown": {
+        "all": {
+          "cells": 50,
+          "later_opposite": 839,
+          "mixed": 21,
+          "n": 1116,
+          "opposite": 1014,
+          "original_same": 890,
+          "same": 18,
+          "sparse": 63
+        },
+        "human": {
+          "cells": 26,
+          "later_opposite": 448,
+          "mixed": 10,
+          "n": 558,
+          "opposite": 532,
+          "original_same": 469,
+          "same": 16,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 24,
+          "later_opposite": 391,
+          "mixed": 11,
+          "n": 558,
+          "opposite": 482,
+          "original_same": 421,
+          "same": 2,
+          "sparse": 63
+        }
+      },
+      "test": 279,
+      "version": "cross-group-bins-v1"
+    },
+    "technical-blog": {
+      "comparison": "systems",
+      "domain": "technical-blog",
+      "groups": 35,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 305,
+      "reference": "7eaea3cd98ed547f809028c981a339b1b737539f46a2c804c9f82139045e4d1d",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 35,
+          "later_opposite": 29,
+          "mixed": 18,
+          "n": 1220,
+          "opposite": 29,
+          "original_same": 1220,
+          "same": 1173,
+          "sparse": 0
+        },
+        "human": {
+          "cells": 20,
+          "later_opposite": 17,
+          "mixed": 0,
+          "n": 610,
+          "opposite": 17,
+          "original_same": 610,
+          "same": 593,
+          "sparse": 0
+        },
+        "model": {
+          "cells": 15,
+          "later_opposite": 12,
+          "mixed": 18,
+          "n": 610,
+          "opposite": 12,
+          "original_same": 610,
+          "same": 580,
+          "sparse": 0
+        }
+      },
+      "test": 305,
+      "version": "cross-group-bins-v1"
+    },
+    "web-ui": {
+      "comparison": "systems",
+      "domain": "web-ui",
+      "groups": 27,
+      "labels": [
+        "原组",
+        "GLM-4-9B",
+        "Ministral-3-14B",
+        "Qwen3.5-9B"
+      ],
+      "paired": 31,
+      "reference": "20a0edd94699f6f857fb07fe78bfe44566706ba33eb2c7bd2fd8cea129a027ee",
+      "settings": [
+        "original",
+        "glm9",
+        "ministral14",
+        "qwen9"
+      ],
+      "shown": {
+        "all": {
+          "cells": 50,
+          "later_opposite": 8,
+          "mixed": 0,
+          "n": 127,
+          "opposite": 18,
+          "original_same": 70,
+          "same": 19,
+          "sparse": 90
+        },
+        "human": {
+          "cells": 23,
+          "later_opposite": 8,
+          "mixed": 0,
+          "n": 63,
+          "opposite": 15,
+          "original_same": 41,
+          "same": 16,
+          "sparse": 32
+        },
+        "model": {
+          "cells": 27,
+          "later_opposite": 0,
+          "mixed": 0,
+          "n": 64,
+          "opposite": 3,
+          "original_same": 29,
+          "same": 3,
+          "sparse": 58
+        }
+      },
+      "test": 32,
+      "version": "cross-group-bins-v1"
+    }
+  },
+  "folds": 5,
+  "totals": {
+    "processing": {
+      "domains": 3,
+      "equal_domain": {
+        "later_opposite": 0.032423897470422465,
+        "mixed": 0.03993088032889556,
+        "opposite": 0.13363705190266803,
+        "original_same": 0.801726691106461,
+        "same": 0.6109956323217441,
+        "sparse": 0.21543643544669233
+      },
+      "paired": 15372,
+      "test": 15372,
+      "total": {
+        "cells": 240,
+        "later_opposite": 2097,
+        "mixed": 2433,
+        "n": 61450,
+        "opposite": 7091,
+        "original_same": 54357,
+        "same": 50785,
+        "sparse": 1141
+      }
+    },
+    "systems": {
+      "domains": 33,
+      "equal_domain": {
+        "later_opposite": 0.1836207616159318,
+        "mixed": 0.029778372237157257,
+        "opposite": 0.22760099942523443,
+        "original_same": 0.7252333929226218,
+        "same": 0.4016436655643698,
+        "sparse": 0.34097696277323847
+      },
+      "paired": 14650,
+      "test": 15215,
+      "total": {
+        "cells": 1094,
+        "later_opposite": 11820,
+        "mixed": 1331,
+        "n": 60257,
+        "opposite": 13128,
+        "original_same": 51754,
+        "same": 32685,
+        "sparse": 13113
+      }
+    }
+  },
+  "version": "cross-group-bins-v1"
+}

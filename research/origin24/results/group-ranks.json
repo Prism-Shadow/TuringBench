@@ -1,0 +1,1870 @@
+{
+  "alpha": 0.05,
+  "domains": {
+    "abstract": {
+      "cal_groups": 202,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 382,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 382
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.041884816753926704,
+            "groups": 176,
+            "human_groups_missed": 8,
+            "human_missed": 9,
+            "human_only": 178,
+            "human_risk": 0.045454545454545456,
+            "model_groups_missed": 7,
+            "model_missed": 7,
+            "model_only": 188,
+            "model_risk": 0.03977272727272727,
+            "n": 382,
+            "neither": 0.0,
+            "single": 0.9581151832460733
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.337696335078534,
+            "groups": 176,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 107,
+            "human_risk": 0.03409090909090909,
+            "model_groups_missed": 8,
+            "model_missed": 8,
+            "model_only": 146,
+            "model_risk": 0.045454545454545456,
+            "n": 382,
+            "neither": 0.0,
+            "single": 0.662303664921466
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.3324607329842932,
+            "groups": 176,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 109,
+            "human_risk": 0.03409090909090909,
+            "model_groups_missed": 7,
+            "model_missed": 7,
+            "model_only": 146,
+            "model_risk": 0.03977272727272727,
+            "n": 382,
+            "neither": 0.0,
+            "single": 0.6675392670157068
+          }
+        }
+      }
+    },
+    "architecture": {
+      "cal_groups": 121,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 956,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 956
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.0,
+            "groups": 123,
+            "human_groups_missed": 1,
+            "human_missed": 1,
+            "human_only": 484,
+            "human_risk": 0.008130081300813009,
+            "model_groups_missed": 5,
+            "model_missed": 7,
+            "model_only": 472,
+            "model_risk": 0.04065040650406504,
+            "n": 956,
+            "neither": 0.0,
+            "single": 1.0
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.2939330543933054,
+            "groups": 123,
+            "human_groups_missed": 5,
+            "human_missed": 5,
+            "human_only": 291,
+            "human_risk": 0.04065040650406504,
+            "model_groups_missed": 5,
+            "model_missed": 6,
+            "model_only": 384,
+            "model_risk": 0.04065040650406504,
+            "n": 956,
+            "neither": 0.0,
+            "single": 0.7060669456066946
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.3023012552301255,
+            "groups": 123,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 284,
+            "human_risk": 0.04878048780487805,
+            "model_groups_missed": 5,
+            "model_missed": 5,
+            "model_only": 383,
+            "model_risk": 0.04065040650406504,
+            "n": 956,
+            "neither": 0.0,
+            "single": 0.6976987447698745
+          }
+        }
+      }
+    },
+    "banter": {
+      "cal_groups": 305,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 2,
+        "n": 1402,
+        "observed_training": 41,
+        "same_human": 2,
+        "same_model": 2,
+        "shared": 2,
+        "unique": 1394
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.1768901569186876,
+            "groups": 306,
+            "human_groups_missed": 18,
+            "human_missed": 22,
+            "human_only": 593,
+            "human_risk": 0.058823529411764705,
+            "model_groups_missed": 21,
+            "model_missed": 32,
+            "model_only": 561,
+            "model_risk": 0.06862745098039216,
+            "n": 1402,
+            "neither": 0.0,
+            "single": 0.8231098430813124
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.551355206847361,
+            "groups": 306,
+            "human_groups_missed": 11,
+            "human_missed": 11,
+            "human_only": 337,
+            "human_risk": 0.03594771241830065,
+            "model_groups_missed": 11,
+            "model_missed": 13,
+            "model_only": 292,
+            "model_risk": 0.03594771241830065,
+            "n": 1402,
+            "neither": 0.0,
+            "single": 0.4486447931526391
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.514265335235378,
+            "groups": 306,
+            "human_groups_missed": 14,
+            "human_missed": 14,
+            "human_only": 357,
+            "human_risk": 0.0457516339869281,
+            "model_groups_missed": 14,
+            "model_missed": 16,
+            "model_only": 324,
+            "model_risk": 0.0457516339869281,
+            "n": 1402,
+            "neither": 0.0,
+            "single": 0.48573466476462196
+          }
+        }
+      }
+    },
+    "browser-exploration": {
+      "cal_groups": 1205,
+      "collisions": {
+        "identical_pairs": 19,
+        "irreducible_here": 28,
+        "n": 2454,
+        "observed_training": 171,
+        "same_human": 28,
+        "same_model": 31,
+        "shared": 26,
+        "unique": 2394
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.5415647921760391,
+            "groups": 1227,
+            "human_groups_missed": 50,
+            "human_missed": 50,
+            "human_only": 553,
+            "human_risk": 0.040749796251018745,
+            "model_groups_missed": 55,
+            "model_missed": 55,
+            "model_only": 572,
+            "model_risk": 0.04482477587612062,
+            "n": 2454,
+            "neither": 0.0,
+            "single": 0.45843520782396086
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.4967400162999185,
+            "groups": 1227,
+            "human_groups_missed": 58,
+            "human_missed": 58,
+            "human_only": 607,
+            "human_risk": 0.04726976365118175,
+            "model_groups_missed": 64,
+            "model_missed": 64,
+            "model_only": 628,
+            "model_risk": 0.05215973920130399,
+            "n": 2454,
+            "neither": 0.0,
+            "single": 0.5032599837000815
+          }
+        }
+      }
+    },
+    "context-recall": {
+      "cal_groups": 200,
+      "collisions": {
+        "identical_pairs": 1,
+        "irreducible_here": 10,
+        "n": 882,
+        "observed_training": 122,
+        "same_human": 14,
+        "same_model": 12,
+        "shared": 9,
+        "unique": 834
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.36621315192743764,
+            "groups": 219,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 297,
+            "human_risk": 0.0273972602739726,
+            "model_groups_missed": 11,
+            "model_missed": 11,
+            "model_only": 262,
+            "model_risk": 0.0502283105022831,
+            "n": 882,
+            "neither": 0.0,
+            "single": 0.6337868480725624
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.7732426303854876,
+            "groups": 219,
+            "human_groups_missed": 12,
+            "human_missed": 12,
+            "human_only": 130,
+            "human_risk": 0.0547945205479452,
+            "model_groups_missed": 18,
+            "model_missed": 18,
+            "model_only": 70,
+            "model_risk": 0.0821917808219178,
+            "n": 882,
+            "neither": 0.0,
+            "single": 0.22675736961451248
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.7959183673469388,
+            "groups": 219,
+            "human_groups_missed": 10,
+            "human_missed": 10,
+            "human_only": 129,
+            "human_risk": 0.045662100456621,
+            "model_groups_missed": 15,
+            "model_missed": 15,
+            "model_only": 51,
+            "model_risk": 0.0684931506849315,
+            "n": 882,
+            "neither": 0.0,
+            "single": 0.20408163265306123
+          }
+        }
+      }
+    },
+    "copywriting": {
+      "cal_groups": 515,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 1036,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 1036
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.0,
+            "groups": 518,
+            "human_groups_missed": 31,
+            "human_missed": 31,
+            "human_only": 487,
+            "human_risk": 0.059845559845559844,
+            "model_groups_missed": 28,
+            "model_missed": 28,
+            "model_only": 490,
+            "model_risk": 0.05405405405405406,
+            "n": 1036,
+            "neither": 0.05694980694980695,
+            "single": 0.943050193050193
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.0,
+            "groups": 518,
+            "human_groups_missed": 15,
+            "human_missed": 15,
+            "human_only": 516,
+            "human_risk": 0.02895752895752896,
+            "model_groups_missed": 23,
+            "model_missed": 23,
+            "model_only": 506,
+            "model_risk": 0.0444015444015444,
+            "n": 1036,
+            "neither": 0.013513513513513514,
+            "single": 0.9864864864864865
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.0,
+            "groups": 518,
+            "human_groups_missed": 21,
+            "human_missed": 21,
+            "human_only": 509,
+            "human_risk": 0.04054054054054054,
+            "model_groups_missed": 26,
+            "model_missed": 26,
+            "model_only": 500,
+            "model_risk": 0.05019305019305019,
+            "n": 1036,
+            "neither": 0.026061776061776062,
+            "single": 0.9739382239382239
+          }
+        }
+      }
+    },
+    "data-viz": {
+      "cal_groups": 24,
+      "collisions": {
+        "identical_pairs": 21,
+        "irreducible_here": 21,
+        "n": 108,
+        "observed_training": 0,
+        "same_human": 21,
+        "same_model": 21,
+        "shared": 21,
+        "unique": 87
+      },
+      "engines": {
+        "lora": {
+          "external": {
+            "both": 1.0,
+            "groups": 43,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 104,
+            "neither": 0.0,
+            "single": 0.0
+          },
+          "test": {
+            "both": 1.0,
+            "groups": 28,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 108,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "external": {
+            "both": 0.8942307692307693,
+            "groups": 43,
+            "human_groups_missed": 5,
+            "human_missed": 5,
+            "human_only": 4,
+            "human_risk": 0.11627906976744186,
+            "model_groups_missed": 2,
+            "model_missed": 2,
+            "model_only": 7,
+            "model_risk": 0.046511627906976744,
+            "n": 104,
+            "neither": 0.0,
+            "single": 0.10576923076923077
+          },
+          "test": {
+            "both": 0.9444444444444444,
+            "groups": 28,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 0,
+            "human_risk": 0.07142857142857142,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 6,
+            "model_risk": 0.0,
+            "n": 108,
+            "neither": 0.0,
+            "single": 0.05555555555555555
+          }
+        }
+      }
+    },
+    "desktop-workflow": {
+      "cal_groups": 6,
+      "collisions": {
+        "identical_pairs": 1,
+        "irreducible_here": 7,
+        "n": 802,
+        "observed_training": 39,
+        "same_human": 11,
+        "same_model": 9,
+        "shared": 4,
+        "unique": 783
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 1.0,
+            "groups": 8,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 802,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 1.0,
+            "groups": 8,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 802,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "disagreement": {
+      "cal_groups": 707,
+      "collisions": {
+        "identical_pairs": 1,
+        "irreducible_here": 2,
+        "n": 1430,
+        "observed_training": 48,
+        "same_human": 2,
+        "same_model": 3,
+        "shared": 2,
+        "unique": 1416
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.08881118881118881,
+            "groups": 714,
+            "human_groups_missed": 27,
+            "human_missed": 27,
+            "human_only": 654,
+            "human_risk": 0.037815126050420166,
+            "model_groups_missed": 33,
+            "model_missed": 33,
+            "model_only": 649,
+            "model_risk": 0.046218487394957986,
+            "n": 1430,
+            "neither": 0.0,
+            "single": 0.9111888111888112
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.3986013986013986,
+            "groups": 714,
+            "human_groups_missed": 32,
+            "human_missed": 32,
+            "human_only": 421,
+            "human_risk": 0.04481792717086835,
+            "model_groups_missed": 21,
+            "model_missed": 21,
+            "model_only": 439,
+            "model_risk": 0.029411764705882353,
+            "n": 1430,
+            "neither": 0.0,
+            "single": 0.6013986013986014
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.39370629370629373,
+            "groups": 714,
+            "human_groups_missed": 26,
+            "human_missed": 26,
+            "human_only": 451,
+            "human_risk": 0.036414565826330535,
+            "model_groups_missed": 27,
+            "model_missed": 27,
+            "model_only": 416,
+            "model_risk": 0.037815126050420166,
+            "n": 1430,
+            "neither": 0.0,
+            "single": 0.6062937062937063
+          }
+        }
+      }
+    },
+    "empathy": {
+      "cal_groups": 322,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 1662,
+        "observed_training": 74,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 1644
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.01022864019253911,
+            "groups": 326,
+            "human_groups_missed": 27,
+            "human_missed": 39,
+            "human_only": 827,
+            "human_risk": 0.08282208588957055,
+            "model_groups_missed": 24,
+            "model_missed": 41,
+            "model_only": 818,
+            "model_risk": 0.0736196319018405,
+            "n": 1662,
+            "neither": 0.0,
+            "single": 0.9897713598074609
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.4651022864019254,
+            "groups": 326,
+            "human_groups_missed": 13,
+            "human_missed": 13,
+            "human_only": 516,
+            "human_risk": 0.03987730061349693,
+            "model_groups_missed": 16,
+            "model_missed": 20,
+            "model_only": 373,
+            "model_risk": 0.049079754601226995,
+            "n": 1662,
+            "neither": 0.0,
+            "single": 0.5348977135980746
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.4687123947051745,
+            "groups": 326,
+            "human_groups_missed": 13,
+            "human_missed": 14,
+            "human_only": 509,
+            "human_risk": 0.03987730061349693,
+            "model_groups_missed": 15,
+            "model_missed": 19,
+            "model_only": 374,
+            "model_risk": 0.046012269938650305,
+            "n": 1662,
+            "neither": 0.0,
+            "single": 0.5312876052948255
+          }
+        }
+      }
+    },
+    "error-recovery": {
+      "cal_groups": 1312,
+      "collisions": {
+        "identical_pairs": 147,
+        "irreducible_here": 946,
+        "n": 2652,
+        "observed_training": 2461,
+        "same_human": 1116,
+        "same_model": 1076,
+        "shared": 98,
+        "unique": 479
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.8838612368024132,
+            "groups": 1326,
+            "human_groups_missed": 54,
+            "human_missed": 54,
+            "human_only": 87,
+            "human_risk": 0.04072398190045249,
+            "model_groups_missed": 24,
+            "model_missed": 24,
+            "model_only": 221,
+            "model_risk": 0.01809954751131222,
+            "n": 2652,
+            "neither": 0.0,
+            "single": 0.11613876319758673
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.8514328808446455,
+            "groups": 1326,
+            "human_groups_missed": 56,
+            "human_missed": 56,
+            "human_only": 172,
+            "human_risk": 0.042232277526395176,
+            "model_groups_missed": 57,
+            "model_missed": 57,
+            "model_only": 222,
+            "model_risk": 0.042986425339366516,
+            "n": 2652,
+            "neither": 0.0,
+            "single": 0.14856711915535445
+          }
+        }
+      }
+    },
+    "fiction": {
+      "cal_groups": 51,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 1812,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 1812
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.3868653421633554,
+            "groups": 62,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 280,
+            "human_risk": 0.03225806451612903,
+            "model_groups_missed": 7,
+            "model_missed": 9,
+            "model_only": 831,
+            "model_risk": 0.11290322580645161,
+            "n": 1812,
+            "neither": 0.0,
+            "single": 0.6131346578366446
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.7455849889624724,
+            "groups": 62,
+            "human_groups_missed": 1,
+            "human_missed": 1,
+            "human_only": 71,
+            "human_risk": 0.016129032258064516,
+            "model_groups_missed": 1,
+            "model_missed": 1,
+            "model_only": 390,
+            "model_risk": 0.016129032258064516,
+            "n": 1812,
+            "neither": 0.0,
+            "single": 0.2544150110375276
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.7317880794701986,
+            "groups": 62,
+            "human_groups_missed": 1,
+            "human_missed": 1,
+            "human_only": 98,
+            "human_risk": 0.016129032258064516,
+            "model_groups_missed": 2,
+            "model_missed": 2,
+            "model_only": 388,
+            "model_risk": 0.03225806451612903,
+            "n": 1812,
+            "neither": 0.0,
+            "single": 0.2682119205298013
+          }
+        }
+      }
+    },
+    "finished-video": {
+      "cal_groups": 16,
+      "collisions": {
+        "identical_pairs": 14,
+        "irreducible_here": 14,
+        "n": 142,
+        "observed_training": 0,
+        "same_human": 14,
+        "same_model": 14,
+        "shared": 14,
+        "unique": 128
+      },
+      "engines": {
+        "lora": {
+          "external": {
+            "both": 1.0,
+            "groups": 120,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 1318,
+            "neither": 0.0,
+            "single": 0.0
+          },
+          "test": {
+            "both": 1.0,
+            "groups": 14,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 142,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "external": {
+            "both": 1.0,
+            "groups": 120,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 1318,
+            "neither": 0.0,
+            "single": 0.0
+          },
+          "test": {
+            "both": 1.0,
+            "groups": 14,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 142,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "game-cooperation": {
+      "cal_groups": 7,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 80,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 80
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 1.0,
+            "groups": 8,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 80,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 1.0,
+            "groups": 8,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 80,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "game-exploration": {
+      "cal_groups": 16,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 192,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 192
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 1.0,
+            "groups": 12,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 192,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 1.0,
+            "groups": 12,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 192,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "interaction-pace": {
+      "cal_groups": 1303,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 2646,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 2646
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.5411942554799698,
+            "groups": 1323,
+            "human_groups_missed": 73,
+            "human_missed": 73,
+            "human_only": 720,
+            "human_risk": 0.05517762660619804,
+            "model_groups_missed": 60,
+            "model_missed": 60,
+            "model_only": 494,
+            "model_risk": 0.045351473922902494,
+            "n": 2646,
+            "neither": 0.0,
+            "single": 0.45880574452003026
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.5226757369614512,
+            "groups": 1323,
+            "human_groups_missed": 70,
+            "human_missed": 70,
+            "human_only": 748,
+            "human_risk": 0.05291005291005291,
+            "model_groups_missed": 68,
+            "model_missed": 68,
+            "model_only": 515,
+            "model_risk": 0.05139833711262283,
+            "n": 2646,
+            "neither": 0.0,
+            "single": 0.47732426303854875
+          }
+        }
+      }
+    },
+    "localization": {
+      "cal_groups": 52,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 1246,
+        "observed_training": 9,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 1245
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.8940609951845907,
+            "groups": 52,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 112,
+            "human_risk": 0.038461538461538464,
+            "model_groups_missed": 2,
+            "model_missed": 2,
+            "model_only": 20,
+            "model_risk": 0.038461538461538464,
+            "n": 1246,
+            "neither": 0.0,
+            "single": 0.10593900481540931
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.9606741573033708,
+            "groups": 52,
+            "human_groups_missed": 3,
+            "human_missed": 3,
+            "human_only": 13,
+            "human_risk": 0.057692307692307696,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 36,
+            "model_risk": 0.0,
+            "n": 1246,
+            "neither": 0.0,
+            "single": 0.03932584269662921
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.956661316211878,
+            "groups": 52,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 16,
+            "human_risk": 0.11538461538461539,
+            "model_groups_missed": 1,
+            "model_missed": 1,
+            "model_only": 38,
+            "model_risk": 0.019230769230769232,
+            "n": 1246,
+            "neither": 0.0,
+            "single": 0.04333868378812199
+          }
+        }
+      }
+    },
+    "open-qa": {
+      "cal_groups": 1158,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 2178,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 2178
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.0,
+            "groups": 1089,
+            "human_groups_missed": 48,
+            "human_missed": 48,
+            "human_only": 1043,
+            "human_risk": 0.0440771349862259,
+            "model_groups_missed": 51,
+            "model_missed": 51,
+            "model_only": 1038,
+            "model_risk": 0.046831955922865015,
+            "n": 2178,
+            "neither": 0.04453627180899908,
+            "single": 0.9554637281910009
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.014692378328741965,
+            "groups": 1089,
+            "human_groups_missed": 45,
+            "human_missed": 45,
+            "human_only": 1084,
+            "human_risk": 0.04132231404958678,
+            "model_groups_missed": 55,
+            "model_missed": 55,
+            "model_only": 1062,
+            "model_risk": 0.050505050505050504,
+            "n": 2178,
+            "neither": 0.0,
+            "single": 0.9853076216712581
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.013314967860422406,
+            "groups": 1089,
+            "human_groups_missed": 48,
+            "human_missed": 48,
+            "human_only": 1085,
+            "human_risk": 0.0440771349862259,
+            "model_groups_missed": 57,
+            "model_missed": 57,
+            "model_only": 1064,
+            "model_risk": 0.05234159779614325,
+            "n": 2178,
+            "neither": 0.0,
+            "single": 0.9866850321395776
+          }
+        }
+      }
+    },
+    "personal-essay": {
+      "cal_groups": 409,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 860,
+        "observed_training": 1,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 860
+      },
+      "engines": {
+        "direct": {
+          "test": {
+            "both": 0.0,
+            "groups": 396,
+            "human_groups_missed": 23,
+            "human_missed": 23,
+            "human_only": 432,
+            "human_risk": 0.05808080808080808,
+            "model_groups_missed": 27,
+            "model_missed": 27,
+            "model_only": 417,
+            "model_risk": 0.06818181818181818,
+            "n": 860,
+            "neither": 0.012790697674418604,
+            "single": 0.9872093023255814
+          }
+        },
+        "lora": {
+          "test": {
+            "both": 0.33372093023255817,
+            "groups": 396,
+            "human_groups_missed": 9,
+            "human_missed": 9,
+            "human_only": 284,
+            "human_risk": 0.022727272727272728,
+            "model_groups_missed": 27,
+            "model_missed": 27,
+            "model_only": 289,
+            "model_risk": 0.06818181818181818,
+            "n": 860,
+            "neither": 0.0,
+            "single": 0.6662790697674419
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.32325581395348835,
+            "groups": 396,
+            "human_groups_missed": 14,
+            "human_missed": 14,
+            "human_only": 288,
+            "human_risk": 0.03535353535353535,
+            "model_groups_missed": 30,
+            "model_missed": 30,
+            "model_only": 294,
+            "model_risk": 0.07575757575757576,
+            "n": 860,
+            "neither": 0.0,
+            "single": 0.6767441860465117
+          }
+        }
+      }
+    },
+    "photo": {
+      "cal_groups": 746,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 1482,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 1482
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.15856950067476383,
+            "groups": 741,
+            "human_groups_missed": 42,
+            "human_missed": 42,
+            "human_only": 653,
+            "human_risk": 0.05668016194331984,
+            "model_groups_missed": 51,
+            "model_missed": 51,
+            "model_only": 594,
+            "model_risk": 0.06882591093117409,
+            "n": 1482,
+            "neither": 0.0,
+            "single": 0.8414304993252362
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.1680161943319838,
+            "groups": 741,
+            "human_groups_missed": 39,
+            "human_missed": 39,
+            "human_only": 635,
+            "human_risk": 0.05263157894736842,
+            "model_groups_missed": 43,
+            "model_missed": 43,
+            "model_only": 598,
+            "model_risk": 0.058029689608636977,
+            "n": 1482,
+            "neither": 0.0,
+            "single": 0.8319838056680162
+          }
+        }
+      }
+    },
+    "photo-32": {
+      "cal_groups": 8886,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 19924,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 19924
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.12733386870106406,
+            "groups": 9962,
+            "human_groups_missed": 507,
+            "human_missed": 507,
+            "human_only": 8838,
+            "human_risk": 0.05089339490062236,
+            "model_groups_missed": 541,
+            "model_missed": 541,
+            "model_only": 8549,
+            "model_risk": 0.054306364183898816,
+            "n": 19924,
+            "neither": 0.0,
+            "single": 0.872666131298936
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.12151174462959245,
+            "groups": 9962,
+            "human_groups_missed": 490,
+            "human_missed": 490,
+            "human_only": 8893,
+            "human_risk": 0.04918691025898414,
+            "model_groups_missed": 528,
+            "model_missed": 528,
+            "model_only": 8610,
+            "model_risk": 0.053001405340293115,
+            "n": 19924,
+            "neither": 0.0,
+            "single": 0.8784882553704075
+          }
+        }
+      }
+    },
+    "poster": {
+      "cal_groups": 36,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 256,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 256
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.953125,
+            "groups": 40,
+            "human_groups_missed": 1,
+            "human_missed": 1,
+            "human_only": 7,
+            "human_risk": 0.025,
+            "model_groups_missed": 4,
+            "model_missed": 4,
+            "model_only": 5,
+            "model_risk": 0.1,
+            "n": 256,
+            "neither": 0.0,
+            "single": 0.046875
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.953125,
+            "groups": 40,
+            "human_groups_missed": 1,
+            "human_missed": 1,
+            "human_only": 7,
+            "human_risk": 0.025,
+            "model_groups_missed": 4,
+            "model_missed": 4,
+            "model_only": 5,
+            "model_risk": 0.1,
+            "n": 256,
+            "neither": 0.0,
+            "single": 0.046875
+          }
+        }
+      }
+    },
+    "proactive-speaking": {
+      "cal_groups": 24,
+      "collisions": {
+        "identical_pairs": 29,
+        "irreducible_here": 80,
+        "n": 396,
+        "observed_training": 274,
+        "same_human": 94,
+        "same_model": 95,
+        "shared": 30,
+        "unique": 219
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 1.0,
+            "groups": 19,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 396,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.9974747474747475,
+            "groups": 19,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 1,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 396,
+            "neither": 0.0,
+            "single": 0.0025252525252525255
+          }
+        }
+      }
+    },
+    "python": {
+      "cal_groups": 133,
+      "collisions": {
+        "identical_pairs": 3,
+        "irreducible_here": 3,
+        "n": 292,
+        "observed_training": 45,
+        "same_human": 3,
+        "same_model": 4,
+        "shared": 3,
+        "unique": 281
+      },
+      "engines": {
+        "lora": {
+          "external": {
+            "both": 0.8647798742138365,
+            "groups": 159,
+            "human_groups_missed": 6,
+            "human_missed": 6,
+            "human_only": 27,
+            "human_risk": 0.03773584905660377,
+            "model_groups_missed": 10,
+            "model_missed": 10,
+            "model_only": 16,
+            "model_risk": 0.06289308176100629,
+            "n": 318,
+            "neither": 0.0,
+            "single": 0.13522012578616352
+          },
+          "test": {
+            "both": 0.7636986301369864,
+            "groups": 146,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 59,
+            "human_risk": 0.0,
+            "model_groups_missed": 6,
+            "model_missed": 6,
+            "model_only": 10,
+            "model_risk": 0.0410958904109589,
+            "n": 292,
+            "neither": 0.0,
+            "single": 0.2363013698630137
+          }
+        },
+        "reference": {
+          "external": {
+            "both": 0.8427672955974843,
+            "groups": 159,
+            "human_groups_missed": 7,
+            "human_missed": 7,
+            "human_only": 29,
+            "human_risk": 0.0440251572327044,
+            "model_groups_missed": 10,
+            "model_missed": 10,
+            "model_only": 21,
+            "model_risk": 0.06289308176100629,
+            "n": 318,
+            "neither": 0.0,
+            "single": 0.15723270440251572
+          },
+          "test": {
+            "both": 0.7602739726027398,
+            "groups": 146,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 58,
+            "human_risk": 0.0,
+            "model_groups_missed": 10,
+            "model_missed": 10,
+            "model_only": 12,
+            "model_risk": 0.0684931506849315,
+            "n": 292,
+            "neither": 0.0,
+            "single": 0.23972602739726026
+          }
+        }
+      }
+    },
+    "restraint": {
+      "cal_groups": 24,
+      "collisions": {
+        "identical_pairs": 100,
+        "irreducible_here": 258,
+        "n": 1618,
+        "observed_training": 1191,
+        "same_human": 516,
+        "same_model": 301,
+        "shared": 86,
+        "unique": 814
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.9981458590852905,
+            "groups": 19,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 3,
+            "model_risk": 0.0,
+            "n": 1618,
+            "neither": 0.0,
+            "single": 0.001854140914709518
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.9956736711990112,
+            "groups": 19,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 7,
+            "model_risk": 0.0,
+            "n": 1618,
+            "neither": 0.0,
+            "single": 0.004326328800988875
+          }
+        }
+      }
+    },
+    "slide-aesthetics": {
+      "cal_groups": 26,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 116,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 116
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.9913793103448276,
+            "groups": 27,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 1,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 116,
+            "neither": 0.0,
+            "single": 0.008620689655172414
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 1.0,
+            "groups": 27,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 116,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "speech": {
+      "cal_groups": 5,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 10740,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 10740
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 1.0,
+            "groups": 48,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 10740,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 1.0,
+            "groups": 48,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 10740,
+            "neither": 0.0,
+            "single": 0.0
+          }
+        }
+      }
+    },
+    "storyboard": {
+      "cal_groups": 20,
+      "collisions": {
+        "identical_pairs": 19,
+        "irreducible_here": 19,
+        "n": 558,
+        "observed_training": 0,
+        "same_human": 19,
+        "same_model": 19,
+        "shared": 19,
+        "unique": 539
+      },
+      "engines": {
+        "lora": {
+          "external": {
+            "both": 1.0,
+            "groups": 1,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 24,
+            "neither": 0.0,
+            "single": 0.0
+          },
+          "test": {
+            "both": 0.989247311827957,
+            "groups": 28,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 6,
+            "human_risk": 0.0,
+            "model_groups_missed": 3,
+            "model_missed": 4,
+            "model_only": 0,
+            "model_risk": 0.10714285714285714,
+            "n": 558,
+            "neither": 0.0,
+            "single": 0.010752688172043012
+          }
+        },
+        "reference": {
+          "external": {
+            "both": 1.0,
+            "groups": 1,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 0,
+            "human_risk": 0.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 0,
+            "model_risk": 0.0,
+            "n": 24,
+            "neither": 0.0,
+            "single": 0.0
+          },
+          "test": {
+            "both": 0.9802867383512545,
+            "groups": 28,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 9,
+            "human_risk": 0.0,
+            "model_groups_missed": 1,
+            "model_missed": 2,
+            "model_only": 2,
+            "model_risk": 0.03571428571428571,
+            "n": 558,
+            "neither": 0.0,
+            "single": 0.01971326164874552
+          }
+        }
+      }
+    },
+    "technical-blog": {
+      "cal_groups": 45,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 824,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 824
+      },
+      "engines": {
+        "direct": {
+          "external": {
+            "both": 0.5324675324675324,
+            "groups": 1,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 61,
+            "human_risk": 0.0,
+            "model_groups_missed": 1,
+            "model_missed": 1,
+            "model_only": 155,
+            "model_risk": 1.0,
+            "n": 462,
+            "neither": 0.0,
+            "single": 0.4675324675324675
+          },
+          "test": {
+            "both": 0.3907766990291262,
+            "groups": 46,
+            "human_groups_missed": 0,
+            "human_missed": 0,
+            "human_only": 160,
+            "human_risk": 0.0,
+            "model_groups_missed": 2,
+            "model_missed": 2,
+            "model_only": 342,
+            "model_risk": 0.043478260869565216,
+            "n": 824,
+            "neither": 0.0,
+            "single": 0.6092233009708737
+          }
+        },
+        "lora": {
+          "external": {
+            "both": 0.7554112554112554,
+            "groups": 1,
+            "human_groups_missed": 1,
+            "human_missed": 11,
+            "human_only": 2,
+            "human_risk": 1.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 111,
+            "model_risk": 0.0,
+            "n": 462,
+            "neither": 0.0,
+            "single": 0.24458874458874458
+          },
+          "test": {
+            "both": 0.6978155339805825,
+            "groups": 46,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 34,
+            "human_risk": 0.043478260869565216,
+            "model_groups_missed": 1,
+            "model_missed": 1,
+            "model_only": 215,
+            "model_risk": 0.021739130434782608,
+            "n": 824,
+            "neither": 0.0,
+            "single": 0.30218446601941745
+          }
+        },
+        "reference": {
+          "external": {
+            "both": 0.7489177489177489,
+            "groups": 1,
+            "human_groups_missed": 1,
+            "human_missed": 12,
+            "human_only": 3,
+            "human_risk": 1.0,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 113,
+            "model_risk": 0.0,
+            "n": 462,
+            "neither": 0.0,
+            "single": 0.2510822510822511
+          },
+          "test": {
+            "both": 0.6953883495145631,
+            "groups": 46,
+            "human_groups_missed": 3,
+            "human_missed": 4,
+            "human_only": 32,
+            "human_risk": 0.06521739130434782,
+            "model_groups_missed": 1,
+            "model_missed": 1,
+            "model_only": 219,
+            "model_risk": 0.021739130434782608,
+            "n": 824,
+            "neither": 0.0,
+            "single": 0.30461165048543687
+          }
+        }
+      }
+    },
+    "web-ui": {
+      "cal_groups": 37,
+      "collisions": {
+        "identical_pairs": 0,
+        "irreducible_here": 0,
+        "n": 64,
+        "observed_training": 0,
+        "same_human": 0,
+        "same_model": 0,
+        "shared": 0,
+        "unique": 64
+      },
+      "engines": {
+        "lora": {
+          "test": {
+            "both": 0.09375,
+            "groups": 27,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 28,
+            "human_risk": 0.07407407407407407,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 30,
+            "model_risk": 0.0,
+            "n": 64,
+            "neither": 0.0,
+            "single": 0.90625
+          }
+        },
+        "reference": {
+          "test": {
+            "both": 0.09375,
+            "groups": 27,
+            "human_groups_missed": 2,
+            "human_missed": 2,
+            "human_only": 28,
+            "human_risk": 0.07407407407407407,
+            "model_groups_missed": 0,
+            "model_missed": 0,
+            "model_only": 30,
+            "model_risk": 0.0,
+            "n": 64,
+            "neither": 0.0,
+            "single": 0.90625
+          }
+        }
+      }
+    }
+  },
+  "macro": {
+    "direct": {
+      "both": 0.19631091591507102,
+      "domain_count": 12,
+      "human_risk": 0.04109714452261232,
+      "model_risk": 0.056918988987713214,
+      "neither": 0.00952306470276872,
+      "single": 0.7941660193821602
+    },
+    "lora": {
+      "both": 0.7171790813677066,
+      "domain_count": 24,
+      "human_risk": 0.025866572857964943,
+      "model_risk": 0.029297983282533125,
+      "neither": 0.0005630630630630631,
+      "single": 0.28225785556923033
+    },
+    "reference": {
+      "both": 0.7090666850395629,
+      "domain_count": 24,
+      "human_risk": 0.03341774762998473,
+      "model_risk": 0.030006665194370043,
+      "neither": 0.001085907335907336,
+      "single": 0.2898474076245297
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "slide-aesthetics",
+  "run": "table-evidence-743359",
+  "sha256": "03b0d8e74e0f5f3a89ca59fc0a50cfb4f7e9149eace4e1b2ebdc1c770fb2dbff",
+  "source": "360d2c58979256167a657e2e80af6177b50a5baf3876e612a2214a57e164a069",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

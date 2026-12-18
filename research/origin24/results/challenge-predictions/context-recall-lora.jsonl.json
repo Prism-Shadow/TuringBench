@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "context-recall",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "ab73b64edb0ee33447284b4f90ee0baabf1210c667d9f723192e9a933b5bc742",
+      "novel_phrases": 207,
+      "pairs": 441,
+      "sha256": "73609d0bd66c5f8104e9c775827cd5af4d07ef8770b38afd05eee8cacb9d552c"
+    },
+    "ref": "1f454498cc540a7bc963920824561fe1a43f1694eaa635ca1c18a2b920a08e8a"
+  },
+  "sha256": "18f6e26dabaa4df70d397acf72f64ad3f4815131820f8ac0b330dcd78da29a95"
+}

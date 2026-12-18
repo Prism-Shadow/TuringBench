@@ -1,0 +1,15 @@
+{
+  "batch": 24,
+  "cases": 518,
+  "deps": {
+    "device": "cpu",
+    "main": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+    "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "ref": "0b71b960340781d620f7dd69c3d92f68bf7305a8ff435b8e038e5a385871ae2b",
+    "study": "92ee002f6f83ce124f48ecce59eb3a131e2595c48e71a7c79d23924b3e0a1ee4",
+    "version": 1
+  },
+  "prompts": 9404,
+  "sha256": "ed64959b9d0f6a5039bda5c0d68581de1b181c70247dad436bb49b13874f0527",
+  "threads": 4
+}

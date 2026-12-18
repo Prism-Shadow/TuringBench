@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+      "domain": "empathy",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "06b8717465e2f8d77fe880b2fe7221b710574adc6f9273df19084b52c75f4f94"
+    },
+    "inputs": "26e21351314c741579cf1d19a8f5d67171516a19a489650e07bee04fa9ed2785",
+    "queries": 10282,
+    "samples": 6319,
+    "tasks": "d88d0abd343bb177a8b5f49d3df069ee6b8727cc08e708a1b355d31525662319"
+  },
+  "sha256": "2330b199b5624208fa4dc6ca7b2faf27d79919368519be150c407a6fd56d3ded"
+}

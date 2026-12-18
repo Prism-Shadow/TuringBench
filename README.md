@@ -7,6 +7,14 @@
 已加入“直接表述”规则：识别正文中的防御性措辞、自证说明、验证记录和多余来源引用，同时保留必要的事实限定与引用。[查阅规则和 16 条对照](validation/direct-expression-001/index.html)，[配置与使用方法](00_methods/direct-expression-v1.md)。Q/D 为新增候选配置，尚未实测证明准确率提升。
 
 
+## 2022 年前作品与模型产物的对照研究
+
+[Origin24 研究与本机分析工具](research/origin24/README.md)覆盖[领域清单](01_domains/domains.xlsx)的 24 个领域，另含照片、微型图像、语音、Python、学术摘要和开放问答。主研究共 162,252 对历史与模型材料。另有[六类英文写作](research/origin24/GENRES.md)，包括 7,417 份年代可核的历史对照。原选题和人工审核状态保持不变。
+
+可从[原表 24 题的结论与复核方法](research/origin24/FINDINGS.md)、[21 页中文报告](research/origin24/output/pdf/Origin24-report-zh.pdf)、[Excel 结果表](research/origin24/output/Origin24-results-zh.xlsx)、[主要发现](research/origin24/REPORT.md)、[按领域看数据](research/origin24/DATA.md)、[微调集](research/origin24/sft/README.md)或[模型卡](research/origin24/MODEL.md)开始。下载 [explorer.html](research/origin24/explorer.html) 可以离线盲看同题作品和[检查不同生成器的误判](research/origin24/MATCHED.md)。在本机[分析一份素材](research/origin24/INPUTS.md)可查看正反线索、来源条件估计和拒判理由。
+
+[离线复查页](research/origin24/evidence.html)可以查看中文计数说明版 36 个领域的留出测试。按[复查步骤](research/origin24/EVIDENCE_BOARD.md)查看误报、相反证据、[更换模型时的反例](research/origin24/CUE_TRANSFER.md)和来源比例假设对判断的影响。该版用 [51,516 条中文说明记录](research/origin24/sft/counts.jsonl.gz)微调。原表 24 域等权 AUC 为 0.7519，26.97% 有明确判定。部分生成器的[开放问答明显漏判](research/origin24/SCORE_SHIFT.md)，请结合[误报区间](research/origin24/COUNT_ALERTS.md)阅读。
+
 ## 直接查阅
 
 已有 [采集与审核 Skill](.agents/skills/turingbench-curation/SKILL.md)、[散文生成器 Skill](.agents/skills/turingbench-essay-generator/SKILL.md)、[内容检查 Skill](.agents/skills/turingbench-essay-quality/SKILL.md) 和 [散文判别器 Skill](.agents/skills/turingbench-essay-discriminator/SKILL.md)，附安装器、人工审核网页和原始回执核验。内容质量 Q 与来源分类 D 分开。

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "peft": "0.18.1",
+  "platform": "Windows",
+  "python": "3.11.15",
+  "sha256": "9f6e6b9a268367a4ee2b9035eaada001e8d0cd710f754dd8d271d502ff5b3b42",
+  "threads": 4,
+  "torch": "2.10.0+cu128",
+  "transformers": "5.3.0"
+}

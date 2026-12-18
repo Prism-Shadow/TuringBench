@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; frame-src 'none'; connect-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'">
+<title>检查来源判定 · Origin24</title>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<header>
+  <div class="bound bar">
+    <div class="brand"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 28V4h34M3 19h23M3 28h32" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="26" cy="19" r="4" fill="#df9a57"/></svg> TuringBench <span>Origin24</span></div>
+    <nav><a href="#case-panel">检查单件</a><a href="#guide">如何理解</a></nav>
+  </div>
+</header>
+<main class="bound">
+  <div id="preview" hidden>界面测试用的临时数据，不能作为研究结果。</div>
+  <div class="hero">
+    <div><h1>为什么给出这个判断？</h1>
+      <p>复核两种方向的线索，查看判错和保留判断的实例。</p>
+    </div>
+    <div class="stats" id="main-stat"></div>
+  </div>
+  <noscript>需要启用浏览器的 JavaScript。页面不连接任何服务器。</noscript>
+  <div class="options">
+    <label class="domain-field"><span>选择领域</span><select id="domain" aria-label="选择领域"></select></label>
+    <div class="prior-field">
+      <label for="prior">假设模型稿占比 <output for="prior" id="prior-label">50%</output></label>
+      <input id="prior" type="range" min="1" max="99" value="50">
+      <div class="presets"><button data-prior="1">1%</button><button data-prior="5">5%</button><button data-prior="10">10%</button><button data-prior="20">20%</button><button data-prior="50" aria-pressed="true">50%</button></div>
+    </div>
+  </div>
+
+  <div class="surface">
+    <div class="population">
+      <div class="wide-row"><h2>留出测试</h2><span id="size"></span></div>
+      <p id="quality"></p>
+      <div class="matrix-label" id="matrix-label">按已知来源与判定方向筛选材料</div>
+      <div id="matrix"></div>
+      <div class="operating" id="operating"></div>
+      <h3>假设每千件会有多少提醒</h3>
+      <div id="mix"></div>
+      <p class="muted">按本领域的检出率和误报率估算。假设两类材料的内容分布各自不变。少量或零误报也会有抽样误差。</p>
+      <details id="alert-study">
+        <summary>每个来源组只看一题，提示还可靠吗</summary>
+        <div id="alert-note"></div>
+      </details>
+      <details id="settings"><summary>适用条件与其他生成设置</summary><div id="domain-notes"></div></details>
+      <hr>
+      <h3>分数相近的材料</h3>
+      <p class="muted">横轴固定为两类各半时的分数。柱高表示材料数。选中一列可查看该分数段，当前样本所在列带圆点。</p>
+      <div id="bands"></div>
+      <div class="axis"><span>0%</span><span>50%</span><span>100%</span></div>
+      <div class="legend"><span class="h">历史样本</span><span class="m">模型稿</span></div>
+      <p id="band-info"></p>
+      <details id="shift" hidden>
+        <summary>同一批问题，换生成器比较</summary>
+        <div id="shift-info"></div>
+      </details>
+      <button class="action ghost full" id="download-csv">保存本领域结果 · CSV</button>
+    </div>
+
+    <section class="case" id="case-panel" aria-label="逐条复查">
+      <div class="seek">
+        <div class="wide-row">
+          <h2>检查单件</h2>
+          <div class="pager"><button id="prev" aria-label="上一件">←</button><span id="where"></span><button id="next" aria-label="下一件">→</button></div>
+        </div>
+        <div class="search">
+          <select id="mode" aria-label="选择要复查的情形"></select>
+          <form id="jump">
+           <input id="query" placeholder="题号或编号前缀" aria-label="本领域题号或编号前缀" maxlength="24" autocomplete="off">
+           <button>前往</button>
+          </form>
+        </div>
+        <p id="message" role="status" hidden></p>
+      </div>
+      <div id="empty" hidden><h3>此条件下没有材料</h3><p>可改选其他判定，或查看本领域全部材料。</p><button class="action" id="reset">显示全部</button></div>
+      <div id="item">
+        <div class="sample-line"><div id="position"></div><div class="seg" aria-label="同题版本"><button id="human">历史样本</button><button id="machine">模型稿</button></div></div>
+        <div class="verdict" id="verdict" aria-live="polite"></div>
+        <div id="risk-flag" hidden></div>
+        <details id="stream" hidden><summary>本方向的提示在留出样本中有多准</summary><div id="stream-text"></div></details>
+        <details id="readable" hidden><summary>阅读同题原文与生成稿</summary><div id="text"></div></details>
+        <div class="evidence-head"><h3>主要线索与相反线索</h3><span id="support"></span></div>
+        <p class="muted">只统计同一个训练题中恰有一份稿件落在该测量档的情况。两边都在档内或都在档外时忽略。</p>
+        <div id="reasons"></div>
+        <details id="full"><summary>查看测量表与校正后的中文说明</summary><div id="explanation"></div></details>
+        <details id="calibration"><summary>重算校准与删组结果</summary><div id="refits"></div></details>
+        <div class="export"><div><button class="action" id="download-json">保存单件 · JSON</button><button class="action ghost" id="download-txt">保存摘要 · TXT</button></div><button class="text-action" id="show-pair">查看同题另一件 →</button></div>
+        <div id="repro"></div>
+      </div>
+    </section>
+  </div>
+  <section class="guide" id="guide">
+    <h2>如何理解这些数字</h2>
+    <div class="trio">
+      <div><b>01　只重放已保存的测试记录</b><p>本页在浏览器本地运行。资料中的标签用于统计对错，模型只看当前材料计算出的测量表。要分析新素材，请在仓库内运行 <code>read-counts.cmd</code>。另六类英文文体需要手选领域。</p></div>
+      <div><b>02　概率随使用环境改变</b><p>改变占比假设会调整估计与判定，不改变测试件数、真实标签或原始分差。估计值不能换算成作者使用 AI 的百分比。若更换素材来源或生成器，连排序方向都可能变化。</p></div>
+      <div><b>03　给出方向需要多项条件</b><p>估计至少为 80% 或至多为 20%，反向来源尾部不超过 5%，有同向线索且通过移除检验，还需满足开发与校准限制。证据不足的条目保留在分母里。</p></div>
+    </div>
+    <details><summary>数据范围、校正与出处</summary>
+      <p>历史样本以 2022 年前的出版、事件或档案为依据。标签指本次对照中记录的来源，不能排除历史作者使用过其他工具。原表 24 域、六个扩展域与新增六类英文材料有不同的任务约束。后六类有各自的参考数据和校准，没有参与微调语言模型参数。</p>
+      <p>模型根据训练档案中的计数表给出中文说明。程序按表逐词元核对并校正，在已校正说明末尾读取“模型”相对“人类”的分差，然后使用独立校准数据估算概率。遮去主要线索只改变输入表，材料本身保持不变。删行结果提示读数与线索是否同方向变化，无法证明作品的成因。</p>
+      <p>AUC 衡量随机抽取两种来源时模型稿得分较高的比例，平分算一半。区间按测试来源组共同重抽。主测试记录使用指定领域。自动选域和新材料还会有语言、长度或超界检查。请参考仓库中的 <code>COUNTS.md</code>、<code>COUNT_ALERTS.md</code>、<code>SCORE_SHIFT.md</code>、<code>DATA.md</code> 与 <code>SOURCES.md</code>。</p>
+      <p class="muted" id="stamp"></p><div id="notices"></div>
+    </details>
+  </section>
+  <footer>依据会随题材、年代、设定与编辑方式而变化。请勿用于认定作弊、抄袭或作者身份。</footer>
+  <p id="fatal" role="alert" hidden></p>
+</main>
+<script id="records" type="application/json">/*__DATA__*/</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

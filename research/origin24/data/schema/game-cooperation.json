@@ -1,0 +1,69 @@
+{
+  "checks": {
+    "blocked_near": "靠近同伴时位置朝向均未改变的方向输入占比",
+    "dual_wait": "双方同时等待比例",
+    "repeat_block": "连续原地同向输入占比",
+    "same_action": "与同伴同一动作占比"
+  },
+  "columns": [
+    "action_entropy",
+    "blocked",
+    "blocked_near",
+    "change_near",
+    "dual_wait",
+    "follow",
+    "interact",
+    "lag2",
+    "n_events",
+    "opposite",
+    "repeat_block",
+    "same_action",
+    "same_run",
+    "stuck",
+    "switch",
+    "wait"
+  ],
+  "counts": {
+    "cal": 35,
+    "dev": 30,
+    "test": 40,
+    "train": 181
+  },
+  "description": {
+    "action_entropy": "动作分布熵（比特）",
+    "blocked": "方向输入未改变位置或朝向比例",
+    "blocked_near": "靠近同伴时位置朝向均未改变的方向输入占比",
+    "change_near": "靠近同伴时切换动作占比",
+    "dual_wait": "双方同时等待比例",
+    "follow": "下一步跟随同伴方向输入占比",
+    "interact": "物品交互动作比例",
+    "lag2": "隔一步回到相同行为的比例",
+    "n_events": "记录步数",
+    "opposite": "相邻反向输入比例",
+    "repeat_block": "连续原地同向输入占比",
+    "same_action": "与同伴同一动作占比",
+    "same_run": "最长相同行为占比",
+    "stuck": "方向输入未改变位置比例",
+    "switch": "相邻行为变化率",
+    "wait": "等待动作比例"
+  },
+  "domain": "game-cooperation",
+  "family": "behavior",
+  "groups": {
+    "cal": 7,
+    "dev": 6,
+    "test": 8,
+    "train": 37
+  },
+  "label": "游戏协作",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "59525680e93cb0a67f7cf6746ee45f3973c302dbfd0cb07133934065d6a3b54e",
+  "supplement": {
+    "counts": {
+      "human-human": 200
+    },
+    "file": "game-cooperation-stress.jsonl.gz",
+    "sha256": "40f0d88ca5b4e69760a24606482985fb6ebae4ef506f24a1d05b1622a98d3664"
+  }
+}

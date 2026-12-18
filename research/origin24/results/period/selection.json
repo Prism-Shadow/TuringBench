@@ -1,0 +1,2059 @@
+{
+  "basis": {
+    "2019 年两个 Git 对象": 286,
+    "2021 年仓库及同期 SHA-256 和大小": 912,
+    "ASVspoof 2019 协议与成员校验和": 9434,
+    "CIFAR-10 的色差和亮度核对": 58653,
+    "COCO 2017 图像经统一变换后像素一致": 5000,
+    "与 2019 年处理文件中的属性和正文对应": 3598,
+    "与 2021 年记录的 MD5 一致": 3549,
+    "与 2021 年记录的 SHA-256 和大小一致": 3099,
+    "与早期模板的图层位置相符": 1368,
+    "压缩包内日期与旧服务器日期": 17486,
+    "完整对话在 2021 年旧库内出现": 3054,
+    "完整语料与 2020 年归档逐行核对": 5399,
+    "对话时间与 2021 年仓库": 8832,
+    "截止日前仓库版本": 13453,
+    "所属 XML 与 2019 年文件逐字节相同": 2489,
+    "旧库中尚未同时确认题目与完整回答": 33,
+    "旧库问题中含标题且完整回答匹配": 7396,
+    "旧网页按顺序出现上文与目标段落": 960,
+    "旧页面未按顺序匹配两个完整片段": 121,
+    "早期版本内两个完整片段连续匹配": 4166,
+    "末次论文版本在截止日前，与另一个语料库的底稿有差异": 5,
+    "本次未取得截止日前的可核验网页": 1232,
+    "点击记录时间与旧服务器日期": 8200,
+    "论文末次版本日期与标题核对": 1399,
+    "馆藏上传时间与源文件时间上界": 2128
+  },
+  "eligibility_sha256": "cb991e0d00a4e455e1c3e6d06602fb9528a263974ad818a38405dc86c7c341f8",
+  "excluded": {
+    "no-early-page": {
+      "cal": 197,
+      "dev": 121,
+      "test": 199,
+      "train": 715
+    },
+    "page-not-matched": {
+      "cal": 21,
+      "dev": 18,
+      "test": 23,
+      "train": 59
+    },
+    "qa-answer-unconfirmed": {
+      "cal": 4,
+      "dev": 4,
+      "test": 5,
+      "train": 20
+    }
+  },
+  "exclusions_sha256": "3741ab61a4dca9a06c98214c5b67a191fd9cc59d0ee3c18ec02aa0f6eec0a85a",
+  "policies": {
+    "all": {
+      "pairs": {
+        "abstract": {
+          "groups": 1255,
+          "pairs": 1404,
+          "split_groups": {
+            "cal": 202,
+            "dev": 127,
+            "test": 176,
+            "train": 750
+          },
+          "splits": {
+            "cal": 232,
+            "dev": 135,
+            "test": 191,
+            "train": 846
+          }
+        },
+        "architecture": {
+          "groups": 810,
+          "pairs": 3067,
+          "split_groups": {
+            "cal": 121,
+            "dev": 72,
+            "test": 123,
+            "train": 494
+          },
+          "splits": {
+            "cal": 443,
+            "dev": 283,
+            "test": 478,
+            "train": 1863
+          }
+        },
+        "banter": {
+          "groups": 1978,
+          "pairs": 3904,
+          "split_groups": {
+            "cal": 305,
+            "dev": 198,
+            "test": 306,
+            "train": 1169
+          },
+          "splits": {
+            "cal": 763,
+            "dev": 387,
+            "test": 701,
+            "train": 2053
+          }
+        },
+        "browser-exploration": {
+          "groups": 8200,
+          "pairs": 8200,
+          "split_groups": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          },
+          "splits": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          }
+        },
+        "combined": {
+          "groups": 110170,
+          "pairs": 162252,
+          "split_groups": {
+            "cal": 16574,
+            "dev": 10987,
+            "external": 324,
+            "test": 17676,
+            "train": 64609
+          },
+          "splits": {
+            "cal": 23571,
+            "dev": 16177,
+            "external": 1113,
+            "test": 29596,
+            "train": 91795
+          }
+        },
+        "context-recall": {
+          "groups": 1294,
+          "pairs": 2725,
+          "split_groups": {
+            "cal": 200,
+            "dev": 128,
+            "test": 219,
+            "train": 747
+          },
+          "splits": {
+            "cal": 421,
+            "dev": 266,
+            "test": 441,
+            "train": 1597
+          }
+        },
+        "copywriting": {
+          "groups": 3598,
+          "pairs": 3598,
+          "split_groups": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          },
+          "splits": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          }
+        },
+        "core": {
+          "groups": 36684,
+          "pairs": 79261,
+          "split_groups": {
+            "cal": 5444,
+            "dev": 3707,
+            "external": 165,
+            "test": 5514,
+            "train": 21854
+          },
+          "splits": {
+            "cal": 11674,
+            "dev": 8152,
+            "external": 954,
+            "test": 12097,
+            "train": 46384
+          }
+        },
+        "data-viz": {
+          "groups": 177,
+          "pairs": 306,
+          "split_groups": {
+            "cal": 24,
+            "dev": 9,
+            "external": 43,
+            "test": 28,
+            "train": 73
+          },
+          "splits": {
+            "cal": 47,
+            "dev": 25,
+            "external": 52,
+            "test": 54,
+            "train": 128
+          }
+        },
+        "desktop-workflow": {
+          "groups": 44,
+          "pairs": 2967,
+          "split_groups": {
+            "cal": 6,
+            "dev": 5,
+            "test": 8,
+            "train": 25
+          },
+          "splits": {
+            "cal": 425,
+            "dev": 376,
+            "test": 401,
+            "train": 1765
+          }
+        },
+        "disagreement": {
+          "groups": 4853,
+          "pairs": 4854,
+          "split_groups": {
+            "cal": 707,
+            "dev": 477,
+            "test": 714,
+            "train": 2955
+          },
+          "splits": {
+            "cal": 707,
+            "dev": 477,
+            "test": 715,
+            "train": 2955
+          }
+        },
+        "empathy": {
+          "groups": 2209,
+          "pairs": 4898,
+          "split_groups": {
+            "cal": 322,
+            "dev": 194,
+            "test": 326,
+            "train": 1367
+          },
+          "splits": {
+            "cal": 576,
+            "dev": 506,
+            "test": 831,
+            "train": 2985
+          }
+        },
+        "error-recovery": {
+          "groups": 8771,
+          "pairs": 8771,
+          "split_groups": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          },
+          "splits": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          }
+        },
+        "extra": {
+          "groups": 73486,
+          "pairs": 82991,
+          "split_groups": {
+            "cal": 11130,
+            "dev": 7280,
+            "external": 159,
+            "test": 12162,
+            "train": 42755
+          },
+          "splits": {
+            "cal": 11897,
+            "dev": 8025,
+            "external": 159,
+            "test": 17499,
+            "train": 45411
+          }
+        },
+        "fiction": {
+          "groups": 391,
+          "pairs": 4666,
+          "split_groups": {
+            "cal": 51,
+            "dev": 37,
+            "test": 62,
+            "train": 241
+          },
+          "splits": {
+            "cal": 528,
+            "dev": 533,
+            "test": 906,
+            "train": 2699
+          }
+        },
+        "finished-video": {
+          "groups": 203,
+          "pairs": 959,
+          "split_groups": {
+            "cal": 16,
+            "dev": 12,
+            "external": 120,
+            "test": 14,
+            "train": 41
+          },
+          "splits": {
+            "cal": 37,
+            "dev": 43,
+            "external": 659,
+            "test": 71,
+            "train": 149
+          }
+        },
+        "game-cooperation": {
+          "groups": 58,
+          "pairs": 286,
+          "split_groups": {
+            "cal": 7,
+            "dev": 6,
+            "test": 8,
+            "train": 37
+          },
+          "splits": {
+            "cal": 35,
+            "dev": 30,
+            "test": 40,
+            "train": 181
+          }
+        },
+        "game-exploration": {
+          "groups": 80,
+          "pairs": 640,
+          "split_groups": {
+            "cal": 16,
+            "dev": 6,
+            "test": 12,
+            "train": 46
+          },
+          "splits": {
+            "cal": 128,
+            "dev": 48,
+            "test": 96,
+            "train": 368
+          }
+        },
+        "interaction-pace": {
+          "groups": 8715,
+          "pairs": 8715,
+          "split_groups": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          },
+          "splits": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          }
+        },
+        "localization": {
+          "groups": 305,
+          "pairs": 3549,
+          "split_groups": {
+            "cal": 52,
+            "dev": 36,
+            "test": 52,
+            "train": 165
+          },
+          "splits": {
+            "cal": 554,
+            "dev": 438,
+            "test": 623,
+            "train": 1934
+          }
+        },
+        "open-qa": {
+          "groups": 7429,
+          "pairs": 7429,
+          "split_groups": {
+            "cal": 1158,
+            "dev": 761,
+            "test": 1089,
+            "train": 4421
+          },
+          "splits": {
+            "cal": 1158,
+            "dev": 761,
+            "test": 1089,
+            "train": 4421
+          }
+        },
+        "personal-essay": {
+          "groups": 2600,
+          "pairs": 3042,
+          "split_groups": {
+            "cal": 409,
+            "dev": 294,
+            "test": 396,
+            "train": 1501
+          },
+          "splits": {
+            "cal": 478,
+            "dev": 375,
+            "test": 430,
+            "train": 1759
+          }
+        },
+        "photo": {
+          "groups": 5000,
+          "pairs": 5000,
+          "split_groups": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          },
+          "splits": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          }
+        },
+        "photo-32": {
+          "groups": 58653,
+          "pairs": 58653,
+          "split_groups": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          },
+          "splits": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          }
+        },
+        "poster": {
+          "groups": 256,
+          "pairs": 942,
+          "split_groups": {
+            "cal": 36,
+            "dev": 26,
+            "test": 40,
+            "train": 154
+          },
+          "splits": {
+            "cal": 151,
+            "dev": 108,
+            "test": 128,
+            "train": 555
+          }
+        },
+        "proactive-speaking": {
+          "groups": 153,
+          "pairs": 1860,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 299,
+            "dev": 201,
+            "test": 198,
+            "train": 1162
+          }
+        },
+        "python": {
+          "groups": 1071,
+          "pairs": 1071,
+          "split_groups": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          },
+          "splits": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          }
+        },
+        "restraint": {
+          "groups": 153,
+          "pairs": 6972,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 1144,
+            "dev": 772,
+            "test": 809,
+            "train": 4247
+          }
+        },
+        "slide-aesthetics": {
+          "groups": 198,
+          "pairs": 426,
+          "split_groups": {
+            "cal": 26,
+            "dev": 18,
+            "test": 27,
+            "train": 127
+          },
+          "splits": {
+            "cal": 65,
+            "dev": 37,
+            "test": 58,
+            "train": 266
+          }
+        },
+        "speech": {
+          "groups": 78,
+          "pairs": 9434,
+          "split_groups": {
+            "cal": 5,
+            "dev": 5,
+            "test": 48,
+            "train": 20
+          },
+          "splits": {
+            "cal": 742,
+            "dev": 742,
+            "test": 5370,
+            "train": 2580
+          }
+        },
+        "storyboard": {
+          "groups": 127,
+          "pairs": 1181,
+          "split_groups": {
+            "cal": 20,
+            "dev": 13,
+            "external": 1,
+            "test": 28,
+            "train": 65
+          },
+          "splits": {
+            "cal": 177,
+            "dev": 109,
+            "external": 12,
+            "test": 279,
+            "train": 604
+          }
+        },
+        "technical-blog": {
+          "groups": 283,
+          "pairs": 2515,
+          "split_groups": {
+            "cal": 45,
+            "dev": 22,
+            "external": 1,
+            "test": 46,
+            "train": 169
+          },
+          "splits": {
+            "cal": 319,
+            "dev": 109,
+            "external": 231,
+            "test": 412,
+            "train": 1444
+          }
+        },
+        "web-ui": {
+          "groups": 182,
+          "pairs": 218,
+          "split_groups": {
+            "cal": 37,
+            "dev": 14,
+            "test": 27,
+            "train": 104
+          },
+          "splits": {
+            "cal": 42,
+            "dev": 14,
+            "test": 32,
+            "train": 130
+          }
+        }
+      },
+      "training": {
+        "passages": {
+          "cases": 24365,
+          "domains": {
+            "abstract": 3194,
+            "architecture": 7096,
+            "banter": 4076,
+            "context-recall": 3962,
+            "copywriting": 8698,
+            "disagreement": 6410,
+            "empathy": 6430,
+            "fiction": 10500,
+            "localization": 7244,
+            "open-qa": 11618,
+            "personal-essay": 6828,
+            "technical-blog": 5586
+          },
+          "public_rows": 9728,
+          "rows": 81642,
+          "shared": {
+            "architecture": 3490,
+            "fiction": 3742,
+            "technical-blog": 2496
+          }
+        },
+        "readable": {
+          "cases": 21326,
+          "domains": {
+            "abstract": 1598,
+            "architecture": 3654,
+            "banter": 4000,
+            "context-recall": 3194,
+            "copywriting": 4000,
+            "disagreement": 4000,
+            "empathy": 4000,
+            "fiction": 4000,
+            "localization": 3850,
+            "open-qa": 4000,
+            "personal-essay": 3506,
+            "technical-blog": 2850
+          },
+          "public_rows": 4548,
+          "rows": 42652,
+          "shared": {
+            "architecture": 1802,
+            "fiction": 1444,
+            "technical-blog": 1302
+          }
+        },
+        "table": {
+          "cases": 48101,
+          "domains": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 5200,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5200,
+            "personal-essay": 3518,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2888,
+            "web-ui": 260
+          },
+          "public_rows": 96202,
+          "rows": 96202,
+          "shared": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 5200,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5200,
+            "personal-essay": 3518,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2888,
+            "web-ui": 260
+          }
+        }
+      }
+    },
+    "archive": {
+      "pairs": {
+        "abstract": {
+          "groups": 1255,
+          "pairs": 1404,
+          "split_groups": {
+            "cal": 202,
+            "dev": 127,
+            "test": 176,
+            "train": 750
+          },
+          "splits": {
+            "cal": 232,
+            "dev": 135,
+            "test": 191,
+            "train": 846
+          }
+        },
+        "architecture": {
+          "groups": 810,
+          "pairs": 3067,
+          "split_groups": {
+            "cal": 121,
+            "dev": 72,
+            "test": 123,
+            "train": 494
+          },
+          "splits": {
+            "cal": 443,
+            "dev": 283,
+            "test": 478,
+            "train": 1863
+          }
+        },
+        "banter": {
+          "groups": 1978,
+          "pairs": 3904,
+          "split_groups": {
+            "cal": 305,
+            "dev": 198,
+            "test": 306,
+            "train": 1169
+          },
+          "splits": {
+            "cal": 763,
+            "dev": 387,
+            "test": 701,
+            "train": 2053
+          }
+        },
+        "browser-exploration": {
+          "groups": 8200,
+          "pairs": 8200,
+          "split_groups": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          },
+          "splits": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          }
+        },
+        "combined": {
+          "groups": 109937,
+          "pairs": 160866,
+          "split_groups": {
+            "cal": 16541,
+            "dev": 10962,
+            "external": 324,
+            "test": 17640,
+            "train": 64470
+          },
+          "splits": {
+            "cal": 23349,
+            "dev": 16034,
+            "external": 1113,
+            "test": 29369,
+            "train": 91001
+          }
+        },
+        "context-recall": {
+          "groups": 1294,
+          "pairs": 2725,
+          "split_groups": {
+            "cal": 200,
+            "dev": 128,
+            "test": 219,
+            "train": 747
+          },
+          "splits": {
+            "cal": 421,
+            "dev": 266,
+            "test": 441,
+            "train": 1597
+          }
+        },
+        "copywriting": {
+          "groups": 3598,
+          "pairs": 3598,
+          "split_groups": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          },
+          "splits": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          }
+        },
+        "core": {
+          "groups": 36484,
+          "pairs": 77908,
+          "split_groups": {
+            "cal": 5415,
+            "dev": 3686,
+            "external": 165,
+            "test": 5483,
+            "train": 21735
+          },
+          "splits": {
+            "cal": 11456,
+            "dev": 8013,
+            "external": 954,
+            "test": 11875,
+            "train": 45610
+          }
+        },
+        "data-viz": {
+          "groups": 177,
+          "pairs": 306,
+          "split_groups": {
+            "cal": 24,
+            "dev": 9,
+            "external": 43,
+            "test": 28,
+            "train": 73
+          },
+          "splits": {
+            "cal": 47,
+            "dev": 25,
+            "external": 52,
+            "test": 54,
+            "train": 128
+          }
+        },
+        "desktop-workflow": {
+          "groups": 44,
+          "pairs": 2967,
+          "split_groups": {
+            "cal": 6,
+            "dev": 5,
+            "test": 8,
+            "train": 25
+          },
+          "splits": {
+            "cal": 425,
+            "dev": 376,
+            "test": 401,
+            "train": 1765
+          }
+        },
+        "disagreement": {
+          "groups": 4853,
+          "pairs": 4854,
+          "split_groups": {
+            "cal": 707,
+            "dev": 477,
+            "test": 714,
+            "train": 2955
+          },
+          "splits": {
+            "cal": 707,
+            "dev": 477,
+            "test": 715,
+            "train": 2955
+          }
+        },
+        "empathy": {
+          "groups": 2209,
+          "pairs": 4898,
+          "split_groups": {
+            "cal": 322,
+            "dev": 194,
+            "test": 326,
+            "train": 1367
+          },
+          "splits": {
+            "cal": 576,
+            "dev": 506,
+            "test": 831,
+            "train": 2985
+          }
+        },
+        "error-recovery": {
+          "groups": 8771,
+          "pairs": 8771,
+          "split_groups": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          },
+          "splits": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          }
+        },
+        "extra": {
+          "groups": 73453,
+          "pairs": 82958,
+          "split_groups": {
+            "cal": 11126,
+            "dev": 7276,
+            "external": 159,
+            "test": 12157,
+            "train": 42735
+          },
+          "splits": {
+            "cal": 11893,
+            "dev": 8021,
+            "external": 159,
+            "test": 17494,
+            "train": 45391
+          }
+        },
+        "fiction": {
+          "groups": 333,
+          "pairs": 4275,
+          "split_groups": {
+            "cal": 42,
+            "dev": 31,
+            "test": 50,
+            "train": 210
+          },
+          "splits": {
+            "cal": 469,
+            "dev": 494,
+            "test": 830,
+            "train": 2482
+          }
+        },
+        "finished-video": {
+          "groups": 203,
+          "pairs": 959,
+          "split_groups": {
+            "cal": 16,
+            "dev": 12,
+            "external": 120,
+            "test": 14,
+            "train": 41
+          },
+          "splits": {
+            "cal": 37,
+            "dev": 43,
+            "external": 659,
+            "test": 71,
+            "train": 149
+          }
+        },
+        "game-cooperation": {
+          "groups": 58,
+          "pairs": 286,
+          "split_groups": {
+            "cal": 7,
+            "dev": 6,
+            "test": 8,
+            "train": 37
+          },
+          "splits": {
+            "cal": 35,
+            "dev": 30,
+            "test": 40,
+            "train": 181
+          }
+        },
+        "game-exploration": {
+          "groups": 80,
+          "pairs": 640,
+          "split_groups": {
+            "cal": 16,
+            "dev": 6,
+            "test": 12,
+            "train": 46
+          },
+          "splits": {
+            "cal": 128,
+            "dev": 48,
+            "test": 96,
+            "train": 368
+          }
+        },
+        "interaction-pace": {
+          "groups": 8715,
+          "pairs": 8715,
+          "split_groups": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          },
+          "splits": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          }
+        },
+        "localization": {
+          "groups": 305,
+          "pairs": 3549,
+          "split_groups": {
+            "cal": 52,
+            "dev": 36,
+            "test": 52,
+            "train": 165
+          },
+          "splits": {
+            "cal": 554,
+            "dev": 438,
+            "test": 623,
+            "train": 1934
+          }
+        },
+        "open-qa": {
+          "groups": 7396,
+          "pairs": 7396,
+          "split_groups": {
+            "cal": 1154,
+            "dev": 757,
+            "test": 1084,
+            "train": 4401
+          },
+          "splits": {
+            "cal": 1154,
+            "dev": 757,
+            "test": 1084,
+            "train": 4401
+          }
+        },
+        "personal-essay": {
+          "groups": 2502,
+          "pairs": 2551,
+          "split_groups": {
+            "cal": 393,
+            "dev": 283,
+            "test": 388,
+            "train": 1438
+          },
+          "splits": {
+            "cal": 403,
+            "dev": 301,
+            "test": 391,
+            "train": 1456
+          }
+        },
+        "photo": {
+          "groups": 5000,
+          "pairs": 5000,
+          "split_groups": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          },
+          "splits": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          }
+        },
+        "photo-32": {
+          "groups": 58653,
+          "pairs": 58653,
+          "split_groups": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          },
+          "splits": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          }
+        },
+        "poster": {
+          "groups": 256,
+          "pairs": 942,
+          "split_groups": {
+            "cal": 36,
+            "dev": 26,
+            "test": 40,
+            "train": 154
+          },
+          "splits": {
+            "cal": 151,
+            "dev": 108,
+            "test": 128,
+            "train": 555
+          }
+        },
+        "proactive-speaking": {
+          "groups": 153,
+          "pairs": 1860,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 299,
+            "dev": 201,
+            "test": 198,
+            "train": 1162
+          }
+        },
+        "python": {
+          "groups": 1071,
+          "pairs": 1071,
+          "split_groups": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          },
+          "splits": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          }
+        },
+        "restraint": {
+          "groups": 153,
+          "pairs": 6972,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 1144,
+            "dev": 772,
+            "test": 809,
+            "train": 4247
+          }
+        },
+        "slide-aesthetics": {
+          "groups": 198,
+          "pairs": 426,
+          "split_groups": {
+            "cal": 26,
+            "dev": 18,
+            "test": 27,
+            "train": 127
+          },
+          "splits": {
+            "cal": 65,
+            "dev": 37,
+            "test": 58,
+            "train": 266
+          }
+        },
+        "speech": {
+          "groups": 78,
+          "pairs": 9434,
+          "split_groups": {
+            "cal": 5,
+            "dev": 5,
+            "test": 48,
+            "train": 20
+          },
+          "splits": {
+            "cal": 742,
+            "dev": 742,
+            "test": 5370,
+            "train": 2580
+          }
+        },
+        "storyboard": {
+          "groups": 127,
+          "pairs": 1181,
+          "split_groups": {
+            "cal": 20,
+            "dev": 13,
+            "external": 1,
+            "test": 28,
+            "train": 65
+          },
+          "splits": {
+            "cal": 177,
+            "dev": 109,
+            "external": 12,
+            "test": 279,
+            "train": 604
+          }
+        },
+        "technical-blog": {
+          "groups": 235,
+          "pairs": 2044,
+          "split_groups": {
+            "cal": 38,
+            "dev": 18,
+            "external": 1,
+            "test": 35,
+            "train": 143
+          },
+          "splits": {
+            "cal": 235,
+            "dev": 83,
+            "external": 231,
+            "test": 305,
+            "train": 1190
+          }
+        },
+        "web-ui": {
+          "groups": 182,
+          "pairs": 218,
+          "split_groups": {
+            "cal": 37,
+            "dev": 14,
+            "test": 27,
+            "train": 104
+          },
+          "splits": {
+            "cal": 42,
+            "dev": 14,
+            "test": 32,
+            "train": 130
+          }
+        }
+      },
+      "training": {
+        "passages": {
+          "cases": 23581,
+          "domains": {
+            "abstract": 3194,
+            "architecture": 7096,
+            "banter": 4076,
+            "context-recall": 3962,
+            "copywriting": 8698,
+            "disagreement": 6410,
+            "empathy": 6430,
+            "fiction": 9636,
+            "localization": 7244,
+            "open-qa": 11590,
+            "personal-essay": 5620,
+            "technical-blog": 4582
+          },
+          "public_rows": 9728,
+          "rows": 78538,
+          "shared": {
+            "architecture": 3490,
+            "fiction": 3742,
+            "technical-blog": 2496
+          }
+        },
+        "readable": {
+          "cases": 20613,
+          "domains": {
+            "abstract": 1598,
+            "architecture": 3654,
+            "banter": 4000,
+            "context-recall": 3194,
+            "copywriting": 4000,
+            "disagreement": 4000,
+            "empathy": 4000,
+            "fiction": 3694,
+            "localization": 3850,
+            "open-qa": 3986,
+            "personal-essay": 2902,
+            "technical-blog": 2348
+          },
+          "public_rows": 4548,
+          "rows": 41226,
+          "shared": {
+            "architecture": 1802,
+            "fiction": 1444,
+            "technical-blog": 1302
+          }
+        },
+        "table": {
+          "cases": 47319,
+          "domains": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 4780,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5170,
+            "personal-essay": 2912,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2380,
+            "web-ui": 260
+          },
+          "public_rows": 94638,
+          "rows": 94638,
+          "shared": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 4780,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5170,
+            "personal-essay": 2912,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2380,
+            "web-ui": 260
+          }
+        }
+      }
+    },
+    "qa-verified": {
+      "pairs": {
+        "abstract": {
+          "groups": 1255,
+          "pairs": 1404,
+          "split_groups": {
+            "cal": 202,
+            "dev": 127,
+            "test": 176,
+            "train": 750
+          },
+          "splits": {
+            "cal": 232,
+            "dev": 135,
+            "test": 191,
+            "train": 846
+          }
+        },
+        "architecture": {
+          "groups": 810,
+          "pairs": 3067,
+          "split_groups": {
+            "cal": 121,
+            "dev": 72,
+            "test": 123,
+            "train": 494
+          },
+          "splits": {
+            "cal": 443,
+            "dev": 283,
+            "test": 478,
+            "train": 1863
+          }
+        },
+        "banter": {
+          "groups": 1978,
+          "pairs": 3904,
+          "split_groups": {
+            "cal": 305,
+            "dev": 198,
+            "test": 306,
+            "train": 1169
+          },
+          "splits": {
+            "cal": 763,
+            "dev": 387,
+            "test": 701,
+            "train": 2053
+          }
+        },
+        "browser-exploration": {
+          "groups": 8200,
+          "pairs": 8200,
+          "split_groups": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          },
+          "splits": {
+            "cal": 1205,
+            "dev": 863,
+            "test": 1227,
+            "train": 4905
+          }
+        },
+        "combined": {
+          "groups": 110137,
+          "pairs": 162219,
+          "split_groups": {
+            "cal": 16570,
+            "dev": 10983,
+            "external": 324,
+            "test": 17671,
+            "train": 64589
+          },
+          "splits": {
+            "cal": 23567,
+            "dev": 16173,
+            "external": 1113,
+            "test": 29591,
+            "train": 91775
+          }
+        },
+        "context-recall": {
+          "groups": 1294,
+          "pairs": 2725,
+          "split_groups": {
+            "cal": 200,
+            "dev": 128,
+            "test": 219,
+            "train": 747
+          },
+          "splits": {
+            "cal": 421,
+            "dev": 266,
+            "test": 441,
+            "train": 1597
+          }
+        },
+        "copywriting": {
+          "groups": 3598,
+          "pairs": 3598,
+          "split_groups": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          },
+          "splits": {
+            "cal": 515,
+            "dev": 379,
+            "test": 518,
+            "train": 2186
+          }
+        },
+        "core": {
+          "groups": 36684,
+          "pairs": 79261,
+          "split_groups": {
+            "cal": 5444,
+            "dev": 3707,
+            "external": 165,
+            "test": 5514,
+            "train": 21854
+          },
+          "splits": {
+            "cal": 11674,
+            "dev": 8152,
+            "external": 954,
+            "test": 12097,
+            "train": 46384
+          }
+        },
+        "data-viz": {
+          "groups": 177,
+          "pairs": 306,
+          "split_groups": {
+            "cal": 24,
+            "dev": 9,
+            "external": 43,
+            "test": 28,
+            "train": 73
+          },
+          "splits": {
+            "cal": 47,
+            "dev": 25,
+            "external": 52,
+            "test": 54,
+            "train": 128
+          }
+        },
+        "desktop-workflow": {
+          "groups": 44,
+          "pairs": 2967,
+          "split_groups": {
+            "cal": 6,
+            "dev": 5,
+            "test": 8,
+            "train": 25
+          },
+          "splits": {
+            "cal": 425,
+            "dev": 376,
+            "test": 401,
+            "train": 1765
+          }
+        },
+        "disagreement": {
+          "groups": 4853,
+          "pairs": 4854,
+          "split_groups": {
+            "cal": 707,
+            "dev": 477,
+            "test": 714,
+            "train": 2955
+          },
+          "splits": {
+            "cal": 707,
+            "dev": 477,
+            "test": 715,
+            "train": 2955
+          }
+        },
+        "empathy": {
+          "groups": 2209,
+          "pairs": 4898,
+          "split_groups": {
+            "cal": 322,
+            "dev": 194,
+            "test": 326,
+            "train": 1367
+          },
+          "splits": {
+            "cal": 576,
+            "dev": 506,
+            "test": 831,
+            "train": 2985
+          }
+        },
+        "error-recovery": {
+          "groups": 8771,
+          "pairs": 8771,
+          "split_groups": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          },
+          "splits": {
+            "cal": 1312,
+            "dev": 890,
+            "test": 1326,
+            "train": 5243
+          }
+        },
+        "extra": {
+          "groups": 73453,
+          "pairs": 82958,
+          "split_groups": {
+            "cal": 11126,
+            "dev": 7276,
+            "external": 159,
+            "test": 12157,
+            "train": 42735
+          },
+          "splits": {
+            "cal": 11893,
+            "dev": 8021,
+            "external": 159,
+            "test": 17494,
+            "train": 45391
+          }
+        },
+        "fiction": {
+          "groups": 391,
+          "pairs": 4666,
+          "split_groups": {
+            "cal": 51,
+            "dev": 37,
+            "test": 62,
+            "train": 241
+          },
+          "splits": {
+            "cal": 528,
+            "dev": 533,
+            "test": 906,
+            "train": 2699
+          }
+        },
+        "finished-video": {
+          "groups": 203,
+          "pairs": 959,
+          "split_groups": {
+            "cal": 16,
+            "dev": 12,
+            "external": 120,
+            "test": 14,
+            "train": 41
+          },
+          "splits": {
+            "cal": 37,
+            "dev": 43,
+            "external": 659,
+            "test": 71,
+            "train": 149
+          }
+        },
+        "game-cooperation": {
+          "groups": 58,
+          "pairs": 286,
+          "split_groups": {
+            "cal": 7,
+            "dev": 6,
+            "test": 8,
+            "train": 37
+          },
+          "splits": {
+            "cal": 35,
+            "dev": 30,
+            "test": 40,
+            "train": 181
+          }
+        },
+        "game-exploration": {
+          "groups": 80,
+          "pairs": 640,
+          "split_groups": {
+            "cal": 16,
+            "dev": 6,
+            "test": 12,
+            "train": 46
+          },
+          "splits": {
+            "cal": 128,
+            "dev": 48,
+            "test": 96,
+            "train": 368
+          }
+        },
+        "interaction-pace": {
+          "groups": 8715,
+          "pairs": 8715,
+          "split_groups": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          },
+          "splits": {
+            "cal": 1303,
+            "dev": 883,
+            "test": 1323,
+            "train": 5206
+          }
+        },
+        "localization": {
+          "groups": 305,
+          "pairs": 3549,
+          "split_groups": {
+            "cal": 52,
+            "dev": 36,
+            "test": 52,
+            "train": 165
+          },
+          "splits": {
+            "cal": 554,
+            "dev": 438,
+            "test": 623,
+            "train": 1934
+          }
+        },
+        "open-qa": {
+          "groups": 7396,
+          "pairs": 7396,
+          "split_groups": {
+            "cal": 1154,
+            "dev": 757,
+            "test": 1084,
+            "train": 4401
+          },
+          "splits": {
+            "cal": 1154,
+            "dev": 757,
+            "test": 1084,
+            "train": 4401
+          }
+        },
+        "personal-essay": {
+          "groups": 2600,
+          "pairs": 3042,
+          "split_groups": {
+            "cal": 409,
+            "dev": 294,
+            "test": 396,
+            "train": 1501
+          },
+          "splits": {
+            "cal": 478,
+            "dev": 375,
+            "test": 430,
+            "train": 1759
+          }
+        },
+        "photo": {
+          "groups": 5000,
+          "pairs": 5000,
+          "split_groups": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          },
+          "splits": {
+            "cal": 746,
+            "dev": 504,
+            "test": 741,
+            "train": 3009
+          }
+        },
+        "photo-32": {
+          "groups": 58653,
+          "pairs": 58653,
+          "split_groups": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          },
+          "splits": {
+            "cal": 8886,
+            "dev": 5781,
+            "test": 9962,
+            "train": 34024
+          }
+        },
+        "poster": {
+          "groups": 256,
+          "pairs": 942,
+          "split_groups": {
+            "cal": 36,
+            "dev": 26,
+            "test": 40,
+            "train": 154
+          },
+          "splits": {
+            "cal": 151,
+            "dev": 108,
+            "test": 128,
+            "train": 555
+          }
+        },
+        "proactive-speaking": {
+          "groups": 153,
+          "pairs": 1860,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 299,
+            "dev": 201,
+            "test": 198,
+            "train": 1162
+          }
+        },
+        "python": {
+          "groups": 1071,
+          "pairs": 1071,
+          "split_groups": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          },
+          "splits": {
+            "cal": 133,
+            "dev": 102,
+            "external": 159,
+            "test": 146,
+            "train": 531
+          }
+        },
+        "restraint": {
+          "groups": 153,
+          "pairs": 6972,
+          "split_groups": {
+            "cal": 24,
+            "dev": 16,
+            "test": 19,
+            "train": 94
+          },
+          "splits": {
+            "cal": 1144,
+            "dev": 772,
+            "test": 809,
+            "train": 4247
+          }
+        },
+        "slide-aesthetics": {
+          "groups": 198,
+          "pairs": 426,
+          "split_groups": {
+            "cal": 26,
+            "dev": 18,
+            "test": 27,
+            "train": 127
+          },
+          "splits": {
+            "cal": 65,
+            "dev": 37,
+            "test": 58,
+            "train": 266
+          }
+        },
+        "speech": {
+          "groups": 78,
+          "pairs": 9434,
+          "split_groups": {
+            "cal": 5,
+            "dev": 5,
+            "test": 48,
+            "train": 20
+          },
+          "splits": {
+            "cal": 742,
+            "dev": 742,
+            "test": 5370,
+            "train": 2580
+          }
+        },
+        "storyboard": {
+          "groups": 127,
+          "pairs": 1181,
+          "split_groups": {
+            "cal": 20,
+            "dev": 13,
+            "external": 1,
+            "test": 28,
+            "train": 65
+          },
+          "splits": {
+            "cal": 177,
+            "dev": 109,
+            "external": 12,
+            "test": 279,
+            "train": 604
+          }
+        },
+        "technical-blog": {
+          "groups": 283,
+          "pairs": 2515,
+          "split_groups": {
+            "cal": 45,
+            "dev": 22,
+            "external": 1,
+            "test": 46,
+            "train": 169
+          },
+          "splits": {
+            "cal": 319,
+            "dev": 109,
+            "external": 231,
+            "test": 412,
+            "train": 1444
+          }
+        },
+        "web-ui": {
+          "groups": 182,
+          "pairs": 218,
+          "split_groups": {
+            "cal": 37,
+            "dev": 14,
+            "test": 27,
+            "train": 104
+          },
+          "splits": {
+            "cal": 42,
+            "dev": 14,
+            "test": 32,
+            "train": 130
+          }
+        }
+      },
+      "training": {
+        "passages": {
+          "cases": 24351,
+          "domains": {
+            "abstract": 3194,
+            "architecture": 7096,
+            "banter": 4076,
+            "context-recall": 3962,
+            "copywriting": 8698,
+            "disagreement": 6410,
+            "empathy": 6430,
+            "fiction": 10500,
+            "localization": 7244,
+            "open-qa": 11590,
+            "personal-essay": 6828,
+            "technical-blog": 5586
+          },
+          "public_rows": 9728,
+          "rows": 81614,
+          "shared": {
+            "architecture": 3490,
+            "fiction": 3742,
+            "technical-blog": 2496
+          }
+        },
+        "readable": {
+          "cases": 21319,
+          "domains": {
+            "abstract": 1598,
+            "architecture": 3654,
+            "banter": 4000,
+            "context-recall": 3194,
+            "copywriting": 4000,
+            "disagreement": 4000,
+            "empathy": 4000,
+            "fiction": 4000,
+            "localization": 3850,
+            "open-qa": 3986,
+            "personal-essay": 3506,
+            "technical-blog": 2850
+          },
+          "public_rows": 4548,
+          "rows": 42638,
+          "shared": {
+            "architecture": 1802,
+            "fiction": 1444,
+            "technical-blog": 1302
+          }
+        },
+        "table": {
+          "cases": 48086,
+          "domains": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 5200,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5170,
+            "personal-essay": 3518,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2888,
+            "web-ui": 260
+          },
+          "public_rows": 96172,
+          "rows": 96172,
+          "shared": {
+            "abstract": 1692,
+            "architecture": 3726,
+            "banter": 4106,
+            "browser-exploration": 5200,
+            "context-recall": 3194,
+            "copywriting": 4372,
+            "data-viz": 256,
+            "desktop-workflow": 3530,
+            "disagreement": 5200,
+            "empathy": 5200,
+            "error-recovery": 5200,
+            "fiction": 5200,
+            "finished-video": 298,
+            "game-cooperation": 362,
+            "game-exploration": 736,
+            "interaction-pace": 5200,
+            "localization": 3868,
+            "open-qa": 5170,
+            "personal-essay": 3518,
+            "photo": 5200,
+            "photo-32": 5200,
+            "poster": 1110,
+            "proactive-speaking": 2324,
+            "python": 1062,
+            "restraint": 5200,
+            "slide-aesthetics": 532,
+            "speech": 5160,
+            "storyboard": 1208,
+            "technical-blog": 2888,
+            "web-ui": 260
+          }
+        }
+      }
+    }
+  },
+  "reasons": {
+    "no-early-page": "本次未取得截止日前的可核验网页",
+    "page-not-matched": "旧页面未按顺序匹配两个完整片段",
+    "qa-answer-unconfirmed": "旧库中尚未同时确认题目与完整回答"
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "dependencies": {
+    "held": {
+      "challenge": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12",
+      "domain": "localization",
+      "primary": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+      "sha256": "410ddb237904fae256b5cd075806731d0d8f459c31272fe5dbf04ae33932e887",
+      "stage": "held",
+      "versions": [
+        "initial",
+        "corrected",
+        "extended"
+      ]
+    },
+    "primary": {
+      "domain": "localization",
+      "primary": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+      "sha256": "337eb787e5c1cfb40cfc2ccdf0dd9550115cd870b5dc2a15553d38d983576524",
+      "stage": "primary",
+      "versions": [
+        "initial",
+        "corrected",
+        "extended"
+      ]
+    }
+  },
+  "groups": 52,
+  "items": 623,
+  "sides": {
+    "ai": {
+      "changes": {
+        "anchor_loss": 2,
+        "missing_year": 2
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 2,
+            "mean": 0.038461538461538464,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 2,
+            "mean": 0.041666666666666664,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 2,
+            "mean": 0.038461538461538464,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 2,
+            "mean": 0.041666666666666664,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 4,
+            "mean": 0.06410256346153846,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 4,
+            "mean": 0.08333333333333333,
+            "n": 48
+          }
+        }
+      }
+    },
+    "glm9": {
+      "changes": {
+        "anchor_loss": 2,
+        "missing_year": 2
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 2,
+            "mean": 0.025641025,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 2,
+            "mean": 0.041666666666666664,
+            "n": 48
+          }
+        }
+      }
+    },
+    "human": {
+      "changes": {
+        "anchor_loss": 2,
+        "missing_year": 2
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 3,
+            "mean": 0.004815409309791332,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 3,
+            "mean": 0.004815409309791332,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 2,
+            "mean": 0.016025640384615385,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 3,
+            "mean": 0.004815409309791332,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 2,
+            "mean": 0.03125,
+            "n": 48
+          }
+        }
+      }
+    },
+    "ministral14": {
+      "changes": {
+        "anchor_loss": 1,
+        "missing_year": 1
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 1,
+            "mean": 0.019230769230769232,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 1,
+            "mean": 0.14285714285714285,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 1,
+            "mean": 0.019230769230769232,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 1,
+            "mean": 0.14285714285714285,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 2,
+            "mean": 0.025641025,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 7,
+            "mean": 0.011235955056179775,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 1,
+            "mean": 0.14285714285714285,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 1,
+            "mean": 0.020833333333333332,
+            "n": 48
+          }
+        }
+      }
+    },
+    "phi": {
+      "changes": {
+        "anchor_loss": 3,
+        "missing_year": 3
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 3,
+            "mean": 0.057692307692307696,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 6,
+            "mean": 0.009630818619582664,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 3,
+            "mean": 0.0625,
+            "n": 48
+          }
+        }
+      }
+    },
+    "qwen9": {
+      "changes": {
+        "anchor_loss": 1,
+        "missing_year": 1
+      },
+      "rates": {
+        "corrected": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 4,
+            "mean": 0.006420545746388443,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "extended": {
+          "anchor_loss": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 4,
+            "mean": 0.006420545746388443,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 48
+          }
+        },
+        "initial": {
+          "anchor_loss": {
+            "affected": 1,
+            "mean": 0.019230769230769232,
+            "n": 52
+          },
+          "anchor_new": {
+            "affected": 4,
+            "mean": 0.006420545746388443,
+            "n": 623
+          },
+          "missing_percent": {
+            "affected": 0,
+            "mean": 0.0,
+            "n": 7
+          },
+          "missing_year": {
+            "affected": 1,
+            "mean": 0.020833333333333332,
+            "n": 48
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "predictions": "1fdefc51f05fff497220351beee9d4ab0b4e463663321a30cf327c6ca9c34abc",
+  "settings": {
+    "adapter": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "batch": 3,
+    "device": "cpu",
+    "inventory": "947fbeb188a8946dbe0b6efb0a537848e5359e482f50406dab8292d8e55f827c",
+    "pairs_per_domain": 12,
+    "threads": 4,
+    "training": "9dc7e6753efd3761c0ad64098f62c95087a8da4ecc05e2b9ad2a53d1cda27227"
+  }
+}

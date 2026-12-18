@@ -1,0 +1,255 @@
+{
+  "lora": {
+    "auto": {
+      "all": [
+        null,
+        null,
+        null,
+        {
+          "effective_groups": 1.0,
+          "equal_group": 0.0,
+          "groups": 1,
+          "human": 1,
+          "human_groups": 1,
+          "interval": null,
+          "mean_score": 0.39724698557661753,
+          "model": 0,
+          "model_groups": 0,
+          "n": 1,
+          "rate": 0.0,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 34.84555984555985,
+          "equal_group": 0.45081967213114754,
+          "groups": 61,
+          "human": 49,
+          "human_groups": 41,
+          "interval": [
+            0.40594059405940597,
+            0.5600306122448978
+          ],
+          "mean_score": 0.46625552192652375,
+          "model": 46,
+          "model_groups": 34,
+          "n": 95,
+          "rate": 0.4842105263157895,
+          "wrong_domain": 48
+        },
+        {
+          "effective_groups": 46.73597359735974,
+          "equal_group": 0.5092592592592593,
+          "groups": 81,
+          "human": 60,
+          "human_groups": 48,
+          "interval": [
+            0.42424242424242425,
+            0.5655737704918032
+          ],
+          "mean_score": 0.5333313906415282,
+          "model": 59,
+          "model_groups": 51,
+          "n": 119,
+          "rate": 0.4957983193277311,
+          "wrong_domain": 68
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "known": {
+      "all": [
+        null,
+        null,
+        null,
+        {
+          "effective_groups": 1.0,
+          "equal_group": 0.0,
+          "groups": 1,
+          "human": 1,
+          "human_groups": 1,
+          "interval": null,
+          "mean_score": 0.39724698557661753,
+          "model": 0,
+          "model_groups": 0,
+          "n": 1,
+          "rate": 0.0,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 15.524752475247524,
+          "equal_group": 0.5476190476190476,
+          "groups": 22,
+          "human": 26,
+          "human_groups": 18,
+          "interval": [
+            0.44680851063829785,
+            0.6250416666666665
+          ],
+          "mean_score": 0.4673796350319003,
+          "model": 30,
+          "model_groups": 20,
+          "n": 56,
+          "rate": 0.5357142857142857,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 12.750915750915752,
+          "equal_group": 0.4825757575757576,
+          "groups": 22,
+          "human": 31,
+          "human_groups": 19,
+          "interval": [
+            0.375,
+            0.5517241379310345
+          ],
+          "mean_score": 0.5332824202613484,
+          "model": 28,
+          "model_groups": 19,
+          "n": 59,
+          "rate": 0.4745762711864407,
+          "wrong_domain": 0
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "reference": {
+    "auto": {
+      "all": [
+        null,
+        null,
+        null,
+        {
+          "effective_groups": 2.0,
+          "equal_group": 0.5,
+          "groups": 2,
+          "human": 1,
+          "human_groups": 1,
+          "interval": null,
+          "mean_score": 0.3931600188476996,
+          "model": 1,
+          "model_groups": 1,
+          "n": 2,
+          "rate": 0.5,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 41.30882352941177,
+          "equal_group": 0.4424882629107981,
+          "groups": 71,
+          "human": 55,
+          "human_groups": 47,
+          "interval": [
+            0.3976897512864494,
+            0.5593298087389208
+          ],
+          "mean_score": 0.46470485166977205,
+          "model": 51,
+          "model_groups": 38,
+          "n": 106,
+          "rate": 0.4811320754716981,
+          "wrong_domain": 60
+        },
+        {
+          "effective_groups": 42.8988326848249,
+          "equal_group": 0.5043035993740219,
+          "groups": 71,
+          "human": 52,
+          "human_groups": 43,
+          "interval": [
+            0.42857142857142855,
+            0.5824202496532593
+          ],
+          "mean_score": 0.5361872413762228,
+          "model": 53,
+          "model_groups": 44,
+          "n": 105,
+          "rate": 0.5047619047619047,
+          "wrong_domain": 54
+        },
+        {
+          "effective_groups": 2.0,
+          "equal_group": 0.0,
+          "groups": 2,
+          "human": 2,
+          "human_groups": 2,
+          "interval": null,
+          "mean_score": 0.6229153411260395,
+          "model": 0,
+          "model_groups": 0,
+          "n": 2,
+          "rate": 0.0,
+          "wrong_domain": 2
+        },
+        null,
+        null,
+        null
+      ]
+    },
+    "known": {
+      "all": [
+        null,
+        null,
+        null,
+        {
+          "effective_groups": 2.0,
+          "equal_group": 0.5,
+          "groups": 2,
+          "human": 1,
+          "human_groups": 1,
+          "interval": null,
+          "mean_score": 0.3931600188476996,
+          "model": 1,
+          "model_groups": 1,
+          "n": 2,
+          "rate": 0.5,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 15.201005025125628,
+          "equal_group": 0.47943722943722944,
+          "groups": 22,
+          "human": 27,
+          "human_groups": 19,
+          "interval": [
+            0.4137743628185907,
+            0.6
+          ],
+          "mean_score": 0.4648383836558395,
+          "model": 28,
+          "model_groups": 18,
+          "n": 55,
+          "rate": 0.509090909090909,
+          "wrong_domain": 0
+        },
+        {
+          "effective_groups": 13.650980392156862,
+          "equal_group": 0.5111570247933884,
+          "groups": 22,
+          "human": 30,
+          "human_groups": 18,
+          "interval": [
+            0.4029714233709501,
+            0.58
+          ],
+          "mean_score": 0.5368008019379233,
+          "model": 29,
+          "model_groups": 19,
+          "n": 59,
+          "rate": 0.4915254237288136,
+          "wrong_domain": 0
+        },
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}

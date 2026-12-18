@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "disagreement",
+  "run": "direct-evidence-117731",
+  "sha256": "cd4c9ff6dffda250b62e9c037943c41ca9650eb32705bcd63f9359611499aca8",
+  "source": "e1d3af0ea95c99e263336cad0b1f954ca6d1e122512007a5aab40081e87d7dc4",
+  "weights": "e79f7fa13a13c6242544e632526d62ad117c460f2aeea8dca2123560f4a95934"
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "panels": {
+        "personal-essay": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c"
+      },
+      "reader": "direct-fragments-v1",
+      "replay": null,
+      "version": "ending-1"
+    },
+    "inputs": "0374a0948bead8d0b30b06b2f0efe1afcd0d30093ae52112578d85c644a35ab2",
+    "queries": 6904,
+    "samples": 430,
+    "tasks": "5fe65b2ca0b5681522d69e6dcea11f544bc1e6286b76ec19630ef92ffbe2c8df"
+  },
+  "sha256": "8a1accac705c9e15f5f60a51c39f63cbfea25db90529caba4a480201447817cb"
+}

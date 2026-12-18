@@ -1,0 +1,4349 @@
+{
+  "draws": 5000,
+  "experiments": {
+    "1": {
+      "actions": {
+        "all": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.21027865631089718,
+              0.29799097649722334
+            ],
+            "dynamic.excess": [
+              -0.09200723572900224,
+              -0.03446622425774955
+            ],
+            "dynamic.first_arm": [
+              0.730763991639474,
+              0.7762076187852317
+            ],
+            "dynamic.loss": [
+              0.1251526151548901,
+              0.17119013048339288
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.04215848305534806,
+              0.0551878226157818
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.6304762535933462,
+              0.7273053492258422
+            ],
+            "human.loss": [
+              0.1813627784301189,
+              0.24207717113310354
+            ],
+            "human.posterior_cost": [
+              0.12606613157204202,
+              0.20370829425447312
+            ],
+            "human.scaled_cost": [
+              0.11957679203126417,
+              0.16934086914847318
+            ],
+            "myopic.different": [
+              0.296596975088968,
+              0.3622213996527533
+            ],
+            "myopic.excess": [
+              -0.1592894272074866,
+              -0.10410242454420615
+            ],
+            "myopic.first_arm": [
+              0.47786087227628293,
+              0.5311930117724036
+            ],
+            "myopic.loss": [
+              0.06788594496112053,
+              0.09580505174140425
+            ],
+            "myopic.posterior_cost": [
+              0.13007141717155207,
+              0.15728476294552435
+            ],
+            "myopic.scaled_cost": [
+              0.028014255101008915,
+              0.03661648207451124
+            ],
+            "posterior.different": [
+              0.4013920999987156,
+              0.4305157019793703
+            ],
+            "posterior.excess": [
+              -0.009931253442506558,
+              0.04618941882344604
+            ],
+            "posterior.first_arm": [
+              0.4998327215664813,
+              0.5260577191728323
+            ],
+            "posterior.loss": [
+              0.21425198480988267,
+              0.24555898554528233
+            ],
+            "posterior.posterior_cost": [
+              0.24922510868322353,
+              0.26739668680034556
+            ],
+            "posterior.scaled_cost": [
+              0.1720986185698488,
+              0.17915729955188742
+            ],
+            "scale_disagreement": [
+              0.12194036493101913,
+              0.15133993105748916
+            ],
+            "scaled_dynamic.different": [
+              0.23673342286839877,
+              0.3176365861800377
+            ],
+            "scaled_dynamic.excess": [
+              -0.15608801672142886,
+              -0.10224543141739868
+            ],
+            "scaled_dynamic.first_arm": [
+              0.589088937312563,
+              0.6465845021887338
+            ],
+            "scaled_dynamic.loss": [
+              0.06542282005885994,
+              0.10406174673878378
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.037114675925776004,
+              0.04704423542394062
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.296596975088968,
+              0.3622213996527533
+            ],
+            "scaled_myopic.excess": [
+              -0.1592894272074866,
+              -0.10410242454420615
+            ],
+            "scaled_myopic.first_arm": [
+              0.47786087227628293,
+              0.5311930117724036
+            ],
+            "scaled_myopic.loss": [
+              0.06788594496112053,
+              0.09580505174140425
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.13007141717155207,
+              0.15728476294552435
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.028014255101008915,
+              0.03661648207451124
+            ],
+            "scaled_posterior.different": [
+              0.326667474150981,
+              0.3803182249542694
+            ],
+            "scaled_posterior.excess": [
+              -0.12380172866484285,
+              -0.06768940257178659
+            ],
+            "scaled_posterior.first_arm": [
+              0.4870467577793045,
+              0.532309538641826
+            ],
+            "scaled_posterior.loss": [
+              0.10236939791042461,
+              0.13215005864125282
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.15279633548017102,
+              0.17849470278589283
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.06100315907331911,
+              0.06962770612414852
+            ],
+            "true_tie": [
+              0.34405601024721466,
+              0.40545207708184233
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.25339265850945497,
+            "dynamic.excess": -0.0631813125695217,
+            "dynamic.first_arm": 0.753615127919911,
+            "dynamic.loss": 0.14760845383759733,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.048650208447573555,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.6814238042269188,
+            "human.loss": 0.21078976640711902,
+            "human.posterior_cost": 0.1635520504093236,
+            "human.scaled_cost": 0.14432331691185843,
+            "myopic.different": 0.3291991101223582,
+            "myopic.excess": -0.13081201334816464,
+            "myopic.first_arm": 0.5039488320355952,
+            "myopic.loss": 0.0799777530589544,
+            "myopic.posterior_cost": 0.14230567591161866,
+            "myopic.scaled_cost": 0.03172093373978774,
+            "posterior.different": 0.41572623760399785,
+            "posterior.excess": 0.018752468524580266,
+            "posterior.first_arm": 0.5128521876825984,
+            "posterior.loss": 0.22954223493169926,
+            "posterior.posterior_cost": 0.25752178163417416,
+            "posterior.scaled_cost": 0.17573406748050807,
+            "scale_disagreement": 0.13648498331479422,
+            "scaled_dynamic.different": 0.2755283648498332,
+            "scaled_dynamic.excess": -0.12869855394883203,
+            "scaled_dynamic.first_arm": 0.6171301446051168,
+            "scaled_dynamic.loss": 0.08209121245828699,
+            "scaled_dynamic.posterior_cost": 0.04199524994932418,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.3291991101223582,
+            "scaled_myopic.excess": -0.13081201334816464,
+            "scaled_myopic.first_arm": 0.5039488320355952,
+            "scaled_myopic.loss": 0.0799777530589544,
+            "scaled_myopic.posterior_cost": 0.14230567591161866,
+            "scaled_myopic.scaled_cost": 0.03172093373978774,
+            "scaled_posterior.different": 0.3531562099017362,
+            "scaled_posterior.excess": -0.09486213119308441,
+            "scaled_posterior.first_arm": 0.5093834860116,
+            "scaled_posterior.loss": 0.11592763521403464,
+            "scaled_posterior.posterior_cost": 0.16440045172645526,
+            "scaled_posterior.scaled_cost": 0.06509091403240737,
+            "true_tie": 0.37519466073414903,
+            "unique.dynamic.excess": -0.12912137263047405,
+            "unique.dynamic.loss": 0.029470205952422855,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.1585915785828969,
+            "unique.myopic.excess": -0.14781784261145037,
+            "unique.myopic.loss": 0.010773735971446501,
+            "unique.posterior.excess": 0.005844450346463816,
+            "unique.posterior.loss": 0.1644360289293607,
+            "unique.scaled_dynamic.excess": -0.14858556939237333,
+            "unique.scaled_dynamic.loss": 0.010006009190523465,
+            "unique.scaled_myopic.excess": -0.14781784261145037,
+            "unique.scaled_myopic.loss": 0.010773735971446501,
+            "unique.scaled_posterior.excess": -0.1220237068387745,
+            "unique.scaled_posterior.loss": 0.036567871744122384
+          },
+          "n": 8990,
+          "states": 4361
+        },
+        "all_latencies": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.2101638888888889,
+              0.2982791666666666
+            ],
+            "dynamic.excess": [
+              -0.09189305555555556,
+              -0.03460833333333337
+            ],
+            "dynamic.first_arm": [
+              0.7308319444444444,
+              0.776336111111111
+            ],
+            "dynamic.loss": [
+              0.125,
+              0.17100138888888888
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.042116638772400995,
+              0.05513061938646062
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.6306638888888889,
+              0.7274527777777776
+            ],
+            "human.loss": [
+              0.18133333333333335,
+              0.2421111111111111
+            ],
+            "human.posterior_cost": [
+              0.12611492086265363,
+              0.20370952146516427
+            ],
+            "human.scaled_cost": [
+              0.11952535078775323,
+              0.16933077306738345
+            ],
+            "myopic.different": [
+              0.2967222222222222,
+              0.36233333333333334
+            ],
+            "myopic.excess": [
+              -0.15939027777777778,
+              -0.10394444444444445
+            ],
+            "myopic.first_arm": [
+              0.4777222222222222,
+              0.5312777777777777
+            ],
+            "myopic.loss": [
+              0.06783333333333333,
+              0.09566805555555553
+            ],
+            "myopic.posterior_cost": [
+              0.13011807031410394,
+              0.15727633397493146
+            ],
+            "myopic.scaled_cost": [
+              0.02803137232168417,
+              0.03662512276934756
+            ],
+            "posterior.different": [
+              0.40146049961763003,
+              0.43056836977462515
+            ],
+            "posterior.excess": [
+              -0.009976476839469313,
+              0.04617127137148112
+            ],
+            "posterior.first_arm": [
+              0.49975297401309765,
+              0.5260787502571551
+            ],
+            "posterior.loss": [
+              0.21418215338959065,
+              0.24548382449060718
+            ],
+            "posterior.posterior_cost": [
+              0.249263765354706,
+              0.26747269636869375
+            ],
+            "posterior.scaled_cost": [
+              0.17210684068084317,
+              0.1791849301184341
+            ],
+            "scale_disagreement": [
+              0.1218888888888889,
+              0.15122222222222223
+            ],
+            "scaled_dynamic.different": [
+              0.23666527777777777,
+              0.3173430555555554
+            ],
+            "scaled_dynamic.excess": [
+              -0.15611250000000002,
+              -0.10238611111111115
+            ],
+            "scaled_dynamic.first_arm": [
+              0.5891652777777777,
+              0.6467222222222222
+            ],
+            "scaled_dynamic.loss": [
+              0.06527777777777778,
+              0.10394583333333332
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.037111493830619104,
+              0.047044780685931355
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.2967222222222222,
+              0.36233333333333334
+            ],
+            "scaled_myopic.excess": [
+              -0.15939027777777778,
+              -0.10394444444444445
+            ],
+            "scaled_myopic.first_arm": [
+              0.4777222222222222,
+              0.5312777777777777
+            ],
+            "scaled_myopic.loss": [
+              0.06783333333333333,
+              0.09566805555555553
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.13011807031410394,
+              0.15727633397493146
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.02803137232168417,
+              0.03662512276934756
+            ],
+            "scaled_posterior.different": [
+              0.3267194779264265,
+              0.380350164072852
+            ],
+            "scaled_posterior.excess": [
+              -0.12378993100664479,
+              -0.06776369190395456
+            ],
+            "scaled_posterior.first_arm": [
+              0.48709946684212385,
+              0.5323537197995674
+            ],
+            "scaled_posterior.loss": [
+              0.10235967505896577,
+              0.13202694356827616
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.15284629001792122,
+              0.17848969291691627
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.06101629673356544,
+              0.06962375435840125
+            ],
+            "true_tie": [
+              0.34444444444444444,
+              0.40555555555555556
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.25344444444444447,
+            "dynamic.excess": -0.06333333333333334,
+            "dynamic.first_arm": 0.7536666666666667,
+            "dynamic.loss": 0.14744444444444443,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.048609541801170913,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.6816666666666666,
+            "human.loss": 0.21077777777777779,
+            "human.posterior_cost": 0.16358344427955201,
+            "human.scaled_cost": 0.14437776250936277,
+            "myopic.different": 0.32922222222222225,
+            "myopic.excess": -0.13083333333333333,
+            "myopic.first_arm": 0.504,
+            "myopic.loss": 0.07994444444444444,
+            "myopic.posterior_cost": 0.1423359294497374,
+            "myopic.scaled_cost": 0.03173499835263887,
+            "posterior.different": 0.4157958853378027,
+            "posterior.excess": 0.018672470645421026,
+            "posterior.first_arm": 0.5128479380386043,
+            "posterior.loss": 0.22945024842319875,
+            "posterior.posterior_cost": 0.2575790803316132,
+            "posterior.scaled_cost": 0.1757448777663219,
+            "scale_disagreement": 0.13644444444444445,
+            "scaled_dynamic.different": 0.27544444444444444,
+            "scaled_dynamic.excess": -0.12877777777777777,
+            "scaled_dynamic.first_arm": 0.6172222222222222,
+            "scaled_dynamic.loss": 0.082,
+            "scaled_dynamic.posterior_cost": 0.041981026255724946,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.32922222222222225,
+            "scaled_myopic.excess": -0.13083333333333333,
+            "scaled_myopic.first_arm": 0.504,
+            "scaled_myopic.loss": 0.07994444444444444,
+            "scaled_myopic.posterior_cost": 0.1423359294497374,
+            "scaled_myopic.scaled_cost": 0.03173499835263887,
+            "scaled_posterior.different": 0.353244526117935,
+            "scaled_posterior.excess": -0.09491730480410737,
+            "scaled_posterior.first_arm": 0.5094053562529922,
+            "scaled_posterior.loss": 0.11586047297367044,
+            "scaled_posterior.posterior_cost": 0.1644373839666329,
+            "scaled_posterior.scaled_cost": 0.0651038522366038,
+            "true_tie": 0.37555555555555553,
+            "unique.dynamic.excess": -0.12906358267040735,
+            "unique.dynamic.loss": 0.029456017125641568,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.158519599796049,
+            "unique.myopic.excess": -0.14775184480779438,
+            "unique.myopic.loss": 0.01076775498825454,
+            "unique.posterior.excess": 0.005805744788871045,
+            "unique.posterior.loss": 0.16432534458491999,
+            "unique.scaled_dynamic.excess": -0.14851885704094211,
+            "unique.scaled_dynamic.loss": 0.01000074275510679,
+            "unique.scaled_myopic.excess": -0.14775184480779438,
+            "unique.scaled_myopic.loss": 0.01076775498825454,
+            "unique.scaled_posterior.excess": -0.12198035443781581,
+            "unique.scaled_posterior.loss": 0.036539245358233115
+          },
+          "n": 9000,
+          "states": 4363
+        },
+        "disagreement": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.31238085055832737,
+              0.5156879862602667
+            ],
+            "dynamic.excess": [
+              0.15099429284822544,
+              0.2987176706322701
+            ],
+            "dynamic.first_arm": [
+              1.0,
+              1.0
+            ],
+            "dynamic.loss": [
+              0.45295573731087996,
+              0.579418001030474
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.3333723604338632,
+              0.37941028303466345
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.4843120137397332,
+              0.6876191494416726
+            ],
+            "human.loss": [
+              0.2366861586689173,
+              0.3526799492945326
+            ],
+            "human.posterior_cost": [
+              0.09150575422856178,
+              0.16369932221706884
+            ],
+            "human.scaled_cost": [
+              0.1564977296308207,
+              0.22170302506467165
+            ],
+            "myopic.different": [
+              0.4843120137397332,
+              0.6876191494416726
+            ],
+            "myopic.excess": [
+              -0.3105069361723248,
+              -0.20454545454545456
+            ],
+            "myopic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "myopic.loss": [
+              0.019736559989166742,
+              0.05428347660236271
+            ],
+            "myopic.posterior_cost": [
+              0.29684058537790925,
+              0.3180759438378557
+            ],
+            "myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "posterior.different": [
+              0.4936522943980032,
+              0.5333677711201291
+            ],
+            "posterior.excess": [
+              -0.12623034846342615,
+              -0.019660982218522617
+            ],
+            "posterior.first_arm": [
+              0.39845322474776806,
+              0.40457907498304335
+            ],
+            "posterior.loss": [
+              0.1932789072028163,
+              0.2488440142980741
+            ],
+            "posterior.posterior_cost": [
+              0.17705417391499453,
+              0.18957284099978178
+            ],
+            "posterior.scaled_cost": [
+              0.12488604036241484,
+              0.14057065338404454
+            ],
+            "scale_disagreement": [
+              1.0,
+              1.0
+            ],
+            "scaled_dynamic.different": [
+              0.4843120137397332,
+              0.6876191494416726
+            ],
+            "scaled_dynamic.excess": [
+              -0.3105069361723248,
+              -0.20454545454545456
+            ],
+            "scaled_dynamic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.loss": [
+              0.019736559989166742,
+              0.05428347660236271
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.29684058537790925,
+              0.3180759438378557
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.4843120137397332,
+              0.6876191494416726
+            ],
+            "scaled_myopic.excess": [
+              -0.3105069361723248,
+              -0.20454545454545456
+            ],
+            "scaled_myopic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.loss": [
+              0.019736559989166742,
+              0.05428347660236271
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.29684058537790925,
+              0.3180759438378557
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_posterior.different": [
+              0.48318514584947336,
+              0.594362600622459
+            ],
+            "scaled_posterior.excess": [
+              -0.2183253848986154,
+              -0.11542948385227285
+            ],
+            "scaled_posterior.first_arm": [
+              0.21813697320580996,
+              0.23205806474396465
+            ],
+            "scaled_posterior.loss": [
+              0.10636096764697668,
+              0.14779669411145166
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.22878008358928237,
+              0.24541171544562906
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.055243096596951514,
+              0.06107973774066318
+            ],
+            "true_tie": [
+              0.4467880550432686,
+              0.5627610302887496
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.4189079054604727,
+            "dynamic.excess": 0.22493887530562348,
+            "dynamic.first_arm": 1.0,
+            "dynamic.loss": 0.5158924205378973,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.3564509975091168,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5810920945395273,
+            "human.loss": 0.29095354523227385,
+            "human.posterior_cost": 0.12876603093149042,
+            "human.scaled_cost": 0.18810467859934019,
+            "myopic.different": 0.5810920945395273,
+            "myopic.excess": -0.25509372453137735,
+            "myopic.first_arm": 0.0,
+            "myopic.loss": 0.035859820700896494,
+            "myopic.posterior_cost": 0.30769135863441266,
+            "myopic.scaled_cost": 0.0,
+            "posterior.different": 0.5127311443513932,
+            "posterior.excess": -0.0702008262601021,
+            "posterior.first_arm": 0.4015060845039077,
+            "posterior.loss": 0.22075271897217175,
+            "posterior.posterior_cost": 0.1834859975346145,
+            "posterior.scaled_cost": 0.13279692818968725,
+            "scale_disagreement": 1.0,
+            "scaled_dynamic.different": 0.5810920945395273,
+            "scaled_dynamic.excess": -0.25509372453137735,
+            "scaled_dynamic.first_arm": 0.0,
+            "scaled_dynamic.loss": 0.035859820700896494,
+            "scaled_dynamic.posterior_cost": 0.30769135863441266,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.5810920945395273,
+            "scaled_myopic.excess": -0.25509372453137735,
+            "scaled_myopic.first_arm": 0.0,
+            "scaled_myopic.loss": 0.035859820700896494,
+            "scaled_myopic.posterior_cost": 0.30769135863441266,
+            "scaled_myopic.scaled_cost": 0.0,
+            "scaled_posterior.different": 0.5365288452968944,
+            "scaled_posterior.excess": -0.1645973532484523,
+            "scaled_posterior.first_arm": 0.22505097991780423,
+            "scaled_posterior.loss": 0.12635619198382156,
+            "scaled_posterior.posterior_cost": 0.2373284705722183,
+            "scaled_posterior.scaled_cost": 0.058235456205728064,
+            "true_tie": 0.5044824775876121,
+            "unique.dynamic.excess": 0.12833072074221008,
+            "unique.dynamic.loss": 0.2905439319160234,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.16221321117381332,
+            "unique.myopic.excess": -0.14997538443366942,
+            "unique.myopic.loss": 0.012237826740143856,
+            "unique.posterior.excess": -0.03843823808789864,
+            "unique.posterior.loss": 0.1237749730859146,
+            "unique.scaled_dynamic.excess": -0.14997538443366942,
+            "unique.scaled_dynamic.loss": 0.012237826740143856,
+            "unique.scaled_myopic.excess": -0.14997538443366942,
+            "unique.scaled_myopic.loss": 0.012237826740143856,
+            "unique.scaled_posterior.excess": -0.08835948839460543,
+            "unique.scaled_posterior.loss": 0.07385372277920785
+          },
+          "n": 1227,
+          "states": 305
+        },
+        "first": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.10333333333333333,
+              0.23857302118171683
+            ],
+            "dynamic.excess": [
+              -0.004459308807134894,
+              0.04575892857142857
+            ],
+            "dynamic.first_arm": [
+              1.0,
+              1.0
+            ],
+            "dynamic.loss": [
+              0.3426028921023359,
+              0.4242761692650334
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.7614269788182831,
+              0.8966666666666666
+            ],
+            "human.loss": [
+              0.3225806451612903,
+              0.4035674470457079
+            ],
+            "human.posterior_cost": [
+              0.11679808196202957,
+              0.26966004466365656
+            ],
+            "human.scaled_cost": [
+              0.03693476217497165,
+              0.08527391418107598
+            ],
+            "myopic.different": [
+              0.5,
+              0.5
+            ],
+            "myopic.excess": [
+              -0.0005574136008918618,
+              0.06124892303719647
+            ],
+            "myopic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "myopic.loss": [
+              0.36915367483296213,
+              0.41917502787068006
+            ],
+            "myopic.posterior_cost": [
+              0.5651520094936913,
+              0.5651520094936916
+            ],
+            "myopic.scaled_cost": [
+              0.1787165911692176,
+              0.1787165911692177
+            ],
+            "posterior.different": [
+              0.5,
+              0.5
+            ],
+            "posterior.excess": [
+              -0.0005574136008918618,
+              0.06124892303719647
+            ],
+            "posterior.first_arm": [
+              0.5,
+              0.5
+            ],
+            "posterior.loss": [
+              0.36915367483296213,
+              0.41917502787068006
+            ],
+            "posterior.posterior_cost": [
+              0.5651520094936913,
+              0.5651520094936916
+            ],
+            "posterior.scaled_cost": [
+              0.1787165911692176,
+              0.1787165911692177
+            ],
+            "scale_disagreement": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.different": [
+              0.10333333333333333,
+              0.23857302118171683
+            ],
+            "scaled_dynamic.excess": [
+              -0.004459308807134894,
+              0.04575892857142857
+            ],
+            "scaled_dynamic.first_arm": [
+              1.0,
+              1.0
+            ],
+            "scaled_dynamic.loss": [
+              0.3426028921023359,
+              0.4242761692650334
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.5,
+              0.5
+            ],
+            "scaled_myopic.excess": [
+              -0.0005574136008918618,
+              0.06124892303719647
+            ],
+            "scaled_myopic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "scaled_myopic.loss": [
+              0.36915367483296213,
+              0.41917502787068006
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.5651520094936913,
+              0.5651520094936916
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.1787165911692176,
+              0.1787165911692177
+            ],
+            "scaled_posterior.different": [
+              0.5,
+              0.5
+            ],
+            "scaled_posterior.excess": [
+              -0.0005574136008918618,
+              0.06124892303719647
+            ],
+            "scaled_posterior.first_arm": [
+              0.5,
+              0.5
+            ],
+            "scaled_posterior.loss": [
+              0.36915367483296213,
+              0.41917502787068006
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.5651520094936913,
+              0.5651520094936916
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.1787165911692176,
+              0.1787165911692177
+            ],
+            "true_tie": [
+              0.3437412611856823,
+              0.40625
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.16703786191536749,
+            "dynamic.excess": 0.0200445434298441,
+            "dynamic.first_arm": 1.0,
+            "dynamic.loss": 0.3830734966592428,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.0,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.8329621380846325,
+            "human.loss": 0.36302895322939865,
+            "human.posterior_cost": 0.18880356664599934,
+            "human.scaled_cost": 0.059704874555417925,
+            "myopic.different": 0.5,
+            "myopic.excess": 0.030623608017817373,
+            "myopic.first_arm": 0.5,
+            "myopic.loss": 0.39365256124721604,
+            "myopic.posterior_cost": 0.5651520094936919,
+            "myopic.scaled_cost": 0.17871659116921762,
+            "posterior.different": 0.5,
+            "posterior.excess": 0.030623608017817373,
+            "posterior.first_arm": 0.5,
+            "posterior.loss": 0.39365256124721604,
+            "posterior.posterior_cost": 0.5651520094936919,
+            "posterior.scaled_cost": 0.17871659116921762,
+            "scale_disagreement": 0.0,
+            "scaled_dynamic.different": 0.16703786191536749,
+            "scaled_dynamic.excess": 0.0200445434298441,
+            "scaled_dynamic.first_arm": 1.0,
+            "scaled_dynamic.loss": 0.3830734966592428,
+            "scaled_dynamic.posterior_cost": 0.0,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.5,
+            "scaled_myopic.excess": 0.030623608017817373,
+            "scaled_myopic.first_arm": 0.5,
+            "scaled_myopic.loss": 0.39365256124721604,
+            "scaled_myopic.posterior_cost": 0.5651520094936919,
+            "scaled_myopic.scaled_cost": 0.17871659116921762,
+            "scaled_posterior.different": 0.5,
+            "scaled_posterior.excess": 0.030623608017817373,
+            "scaled_posterior.first_arm": 0.5,
+            "scaled_posterior.loss": 0.39365256124721604,
+            "scaled_posterior.posterior_cost": 0.5651520094936919,
+            "scaled_posterior.scaled_cost": 0.17871659116921762,
+            "true_tie": 0.3752783964365256,
+            "unique.dynamic.excess": 0.02004454342984408,
+            "unique.dynamic.loss": 0.38307349665924245,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.3630289532293983,
+            "unique.myopic.excess": 0.030623608017817345,
+            "unique.myopic.loss": 0.3936525612472157,
+            "unique.posterior.excess": 0.030623608017817345,
+            "unique.posterior.loss": 0.3936525612472157,
+            "unique.scaled_dynamic.excess": 0.02004454342984408,
+            "unique.scaled_dynamic.loss": 0.38307349665924245,
+            "unique.scaled_myopic.excess": 0.030623608017817345,
+            "unique.scaled_myopic.loss": 0.3936525612472157,
+            "unique.scaled_posterior.excess": 0.030623608017817345,
+            "unique.scaled_posterior.loss": 0.3936525612472157
+          },
+          "n": 898,
+          "states": 1
+        },
+        "interior": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.22113988793118738,
+              0.31288300849390815
+            ],
+            "dynamic.excess": [
+              -0.09908385690816228,
+              -0.035978993145678054
+            ],
+            "dynamic.first_arm": [
+              0.7294946360187932,
+              0.7800644414234359
+            ],
+            "dynamic.loss": [
+              0.11109450379581667,
+              0.15976251210561307
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.052692607724260286,
+              0.06897501815991097
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.6249456791094541,
+              0.7213624751561909
+            ],
+            "human.loss": [
+              0.1718576195773081,
+              0.23501701720561877
+            ],
+            "human.posterior_cost": [
+              0.12835907057514878,
+              0.20882482604211627
+            ],
+            "human.scaled_cost": [
+              0.13164595510149874,
+              0.1861654617268527
+            ],
+            "myopic.different": [
+              0.2832095877051804,
+              0.356239437114078
+            ],
+            "myopic.excess": [
+              -0.18347167946855356,
+              -0.12526023818358406
+            ],
+            "myopic.first_arm": [
+              0.4765156835457055,
+              0.5353941975892819
+            ],
+            "myopic.loss": [
+              0.03599221789883268,
+              0.06658349524784718
+            ],
+            "myopic.posterior_cost": [
+              0.09198659464693186,
+              0.1260355833354156
+            ],
+            "myopic.scaled_cost": [
+              0.01270348494319629,
+              0.023455734466692895
+            ],
+            "posterior.different": [
+              0.39712605334853995,
+              0.42877003473272063
+            ],
+            "posterior.excess": [
+              -0.014302943439363364,
+              0.04486355358189246
+            ],
+            "posterior.first_arm": [
+              0.49892714163231777,
+              0.5273445527532604
+            ],
+            "posterior.loss": [
+              0.20317401510559024,
+              0.23460600104856286
+            ],
+            "posterior.posterior_cost": [
+              0.22277079834872393,
+              0.24545433891076623
+            ],
+            "posterior.scaled_cost": [
+              0.17512425287538738,
+              0.18273180488290955
+            ],
+            "scale_disagreement": [
+              0.15241273814490336,
+              0.1891859022288561
+            ],
+            "scaled_dynamic.different": [
+              0.2528454943222934,
+              0.33814953617144444
+            ],
+            "scaled_dynamic.excess": [
+              -0.17994938091957827,
+              -0.12030514414099426
+            ],
+            "scaled_dynamic.first_arm": [
+              0.5526475946752167,
+              0.6180499796085175
+            ],
+            "scaled_dynamic.loss": [
+              0.03516318568998838,
+              0.07627383916697317
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.046388152729180884,
+              0.05880766508127404
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.2832095877051804,
+              0.356239437114078
+            ],
+            "scaled_myopic.excess": [
+              -0.18347167946855356,
+              -0.12526023818358406
+            ],
+            "scaled_myopic.first_arm": [
+              0.4765156835457055,
+              0.5353941975892819
+            ],
+            "scaled_myopic.loss": [
+              0.03599221789883268,
+              0.06658349524784718
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.09198659464693186,
+              0.1260355833354156
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.01270348494319629,
+              0.023455734466692895
+            ],
+            "scaled_posterior.different": [
+              0.31588132908085864,
+              0.37536632284863986
+            ],
+            "scaled_posterior.excess": [
+              -0.14147380410352298,
+              -0.08326561029021898
+            ],
+            "scaled_posterior.first_arm": [
+              0.4861968368757572,
+              0.5358706363649585
+            ],
+            "scaled_posterior.loss": [
+              0.07636733624354972,
+              0.1086255729530411
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.11716485871746614,
+              0.14894898022766973
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.0507197540085759,
+              0.061040505182887526
+            ],
+            "true_tie": [
+              0.34399115554102966,
+              0.4053917944106485
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.2664071190211346,
+            "dynamic.excess": -0.06771412680756396,
+            "dynamic.first_arm": 0.7550055617352615,
+            "dynamic.loss": 0.13487208008898777,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.060812760559466945,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.675194660734149,
+            "human.loss": 0.2025862068965517,
+            "human.posterior_cost": 0.1663588440659327,
+            "human.scaled_cost": 0.1584423133867239,
+            "myopic.different": 0.319591212458287,
+            "myopic.excess": -0.1535734149054505,
+            "myopic.first_arm": 0.505353170189099,
+            "myopic.loss": 0.04901279199110122,
+            "myopic.posterior_cost": 0.10731667434929328,
+            "myopic.scaled_cost": 0.017336442637755033,
+            "posterior.different": 0.41269225296343115,
+            "posterior.excess": 0.01584227226195028,
+            "posterior.first_arm": 0.5130741411195574,
+            "posterior.loss": 0.21842847915850205,
+            "posterior.posterior_cost": 0.23303415762250396,
+            "posterior.scaled_cost": 0.1790502109336719,
+            "scale_disagreement": 0.17060622914349277,
+            "scaled_dynamic.different": 0.2940767519466073,
+            "scaled_dynamic.excess": -0.1496106785317019,
+            "scaled_dynamic.first_arm": 0.5843993325917687,
+            "scaled_dynamic.loss": 0.05297552836484983,
+            "scaled_dynamic.posterior_cost": 0.05249406243665522,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.319591212458287,
+            "scaled_myopic.excess": -0.1535734149054505,
+            "scaled_myopic.first_arm": 0.505353170189099,
+            "scaled_myopic.loss": 0.04901279199110122,
+            "scaled_myopic.posterior_cost": 0.10731667434929328,
+            "scaled_myopic.scaled_cost": 0.017336442637755033,
+            "scaled_posterior.different": 0.34532294575998607,
+            "scaled_posterior.excess": -0.11154422386135619,
+            "scaled_posterior.first_arm": 0.5107514018500385,
+            "scaled_posterior.loss": 0.09104198303519549,
+            "scaled_posterior.posterior_cost": 0.1314517825978865,
+            "scaled_posterior.scaled_cost": 0.055565556483577055,
+            "true_tie": 0.37513904338153503,
+            "unique.dynamic.excess": -0.13183395888467844,
+            "unique.dynamic.loss": 0.03441894636737152,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.16625290525204994,
+            "unique.myopic.excess": -0.15461213895496495,
+            "unique.myopic.loss": 0.01164076629708499,
+            "unique.posterior.excess": 0.004179764125985777,
+            "unique.posterior.loss": 0.17043266937803575,
+            "unique.scaled_dynamic.excess": -0.15554439521949498,
+            "unique.scaled_dynamic.loss": 0.010708510032555,
+            "unique.scaled_myopic.excess": -0.15461213895496495,
+            "unique.scaled_myopic.loss": 0.01164076629708499,
+            "unique.scaled_posterior.excess": -0.1273359414654761,
+            "unique.scaled_posterior.loss": 0.038916963786573874
+          },
+          "n": 7192,
+          "states": 3580
+        },
+        "last": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.19055555555555556,
+              0.28055555555555556
+            ],
+            "dynamic.excess": [
+              -0.1500138888888889,
+              -0.07222222222222222
+            ],
+            "dynamic.first_arm": [
+              0.46444444444444444,
+              0.5294444444444445
+            ],
+            "dynamic.loss": [
+              0.0044444444444444444,
+              0.030555555555555555
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.5211111111111111,
+              0.6344444444444445
+            ],
+            "human.loss": [
+              0.08555555555555555,
+              0.16666666666666666
+            ],
+            "human.posterior_cost": [
+              0.08223842592592592,
+              0.15179874338624336
+            ],
+            "human.scaled_cost": [
+              0.08223842592592592,
+              0.15179874338624336
+            ],
+            "myopic.different": [
+              0.19055555555555556,
+              0.28055555555555556
+            ],
+            "myopic.excess": [
+              -0.1500138888888889,
+              -0.07222222222222222
+            ],
+            "myopic.first_arm": [
+              0.46444444444444444,
+              0.5294444444444445
+            ],
+            "myopic.loss": [
+              0.0044444444444444444,
+              0.030555555555555555
+            ],
+            "myopic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "posterior.different": [
+              0.3338964552114372,
+              0.3776539923257338
+            ],
+            "posterior.excess": [
+              -0.009304403154324195,
+              0.06910356841840753
+            ],
+            "posterior.first_arm": [
+              0.5059178289564891,
+              0.5422084295022205
+            ],
+            "posterior.loss": [
+              0.1414670365551658,
+              0.17025416615456157
+            ],
+            "posterior.posterior_cost": [
+              0.13875120908336117,
+              0.15331689571805646
+            ],
+            "posterior.scaled_cost": [
+              0.1387512090833612,
+              0.15331689571805648
+            ],
+            "scale_disagreement": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.different": [
+              0.19055555555555556,
+              0.28055555555555556
+            ],
+            "scaled_dynamic.excess": [
+              -0.1500138888888889,
+              -0.07222222222222222
+            ],
+            "scaled_dynamic.first_arm": [
+              0.46444444444444444,
+              0.5294444444444445
+            ],
+            "scaled_dynamic.loss": [
+              0.0044444444444444444,
+              0.030555555555555555
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.19055555555555556,
+              0.28055555555555556
+            ],
+            "scaled_myopic.excess": [
+              -0.1500138888888889,
+              -0.07222222222222222
+            ],
+            "scaled_myopic.first_arm": [
+              0.46444444444444444,
+              0.5294444444444445
+            ],
+            "scaled_myopic.loss": [
+              0.0044444444444444444,
+              0.030555555555555555
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_posterior.different": [
+              0.23192325757278304,
+              0.30683971736868276
+            ],
+            "scaled_posterior.excess": [
+              -0.1271346859750277,
+              -0.04874310910569669
+            ],
+            "scaled_posterior.first_arm": [
+              0.48076449283510253,
+              0.5358643507011047
+            ],
+            "scaled_posterior.loss": [
+              0.026280287229131796,
+              0.05363176610618369
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.024321377865599788,
+              0.03155385323822275
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.024321377865599788,
+              0.03155385323822275
+            ],
+            "true_tie": [
+              0.34444444444444444,
+              0.40555555555555556
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.23555555555555555,
+            "dynamic.excess": -0.11,
+            "dynamic.first_arm": 0.49666666666666665,
+            "dynamic.loss": 0.014444444444444444,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.0,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.58,
+            "human.loss": 0.12444444444444444,
+            "human.posterior_cost": 0.11592724867724868,
+            "human.scaled_cost": 0.11592724867724868,
+            "myopic.different": 0.23555555555555555,
+            "myopic.excess": -0.11,
+            "myopic.first_arm": 0.49666666666666665,
+            "myopic.loss": 0.014444444444444444,
+            "myopic.posterior_cost": 0.0,
+            "myopic.scaled_cost": 0.0,
+            "posterior.different": 0.35588465860771484,
+            "posterior.excess": 0.03016341103114472,
+            "posterior.first_arm": 0.5239021603718926,
+            "posterior.loss": 0.15460785547558917,
+            "posterior.posterior_cost": 0.14625850082760164,
+            "posterior.scaled_cost": 0.14625850082760164,
+            "scale_disagreement": 0.0,
+            "scaled_dynamic.different": 0.23555555555555555,
+            "scaled_dynamic.excess": -0.11,
+            "scaled_dynamic.first_arm": 0.49666666666666665,
+            "scaled_dynamic.loss": 0.014444444444444444,
+            "scaled_dynamic.posterior_cost": 0.0,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.23555555555555555,
+            "scaled_myopic.excess": -0.11,
+            "scaled_myopic.first_arm": 0.49666666666666665,
+            "scaled_myopic.loss": 0.014444444444444444,
+            "scaled_myopic.posterior_cost": 0.0,
+            "scaled_myopic.scaled_cost": 0.0,
+            "scaled_posterior.different": 0.2692352234564317,
+            "scaled_posterior.excess": -0.0867605571277276,
+            "scaled_posterior.first_arm": 0.5078149523764511,
+            "scaled_posterior.loss": 0.03768388731671684,
+            "scaled_posterior.posterior_cost": 0.02783592894610949,
+            "scaled_posterior.scaled_cost": 0.02783592894610949,
+            "true_tie": 0.37555555555555553,
+            "unique.dynamic.excess": -0.11686253561253564,
+            "unique.dynamic.loss": 0.0063034188034188044,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.12316595441595445,
+            "unique.myopic.excess": -0.11686253561253564,
+            "unique.myopic.loss": 0.0063034188034188044,
+            "unique.posterior.excess": 0.013453165104976664,
+            "unique.posterior.loss": 0.13661911952093111,
+            "unique.scaled_dynamic.excess": -0.11686253561253564,
+            "unique.scaled_dynamic.loss": 0.0063034188034188044,
+            "unique.scaled_myopic.excess": -0.11686253561253564,
+            "unique.scaled_myopic.loss": 0.0063034188034188044,
+            "unique.scaled_posterior.excess": -0.09783761369936986,
+            "unique.scaled_posterior.loss": 0.025328340716584585
+          },
+          "n": 900,
+          "states": 780
+        },
+        "no_slow_game": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.2106733506680838,
+              0.29859629540321136
+            ],
+            "dynamic.excess": [
+              -0.09301112608126348,
+              -0.034692309374726615
+            ],
+            "dynamic.first_arm": [
+              0.7301784689717651,
+              0.7751409979949305
+            ],
+            "dynamic.loss": [
+              0.12601334346091056,
+              0.17203133081666572
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.042150492419561154,
+              0.05489607469322728
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.629648839695489,
+              0.7264880083757058
+            ],
+            "human.loss": [
+              0.18242978716972005,
+              0.24378499440089585
+            ],
+            "human.posterior_cost": [
+              0.12645016547382323,
+              0.204542475324766
+            ],
+            "human.scaled_cost": [
+              0.1197781262488957,
+              0.16986430551145884
+            ],
+            "myopic.different": [
+              0.2965362159899016,
+              0.36205624797996117
+            ],
+            "myopic.excess": [
+              -0.16059596399902823,
+              -0.10481245950792242
+            ],
+            "myopic.first_arm": [
+              0.47770947986682977,
+              0.5292275608517676
+            ],
+            "myopic.loss": [
+              0.06817641566038674,
+              0.09651313156562501
+            ],
+            "myopic.posterior_cost": [
+              0.130037262470346,
+              0.15748994328151467
+            ],
+            "myopic.scaled_cost": [
+              0.027987203076229775,
+              0.03664092578111172
+            ],
+            "posterior.different": [
+              0.4013653144162686,
+              0.43051701888622174
+            ],
+            "posterior.excess": [
+              -0.010095079613282317,
+              0.04641704896682636
+            ],
+            "posterior.first_arm": [
+              0.4997651606094121,
+              0.5254895413014304
+            ],
+            "posterior.loss": [
+              0.21513933354674353,
+              0.24738657520329632
+            ],
+            "posterior.posterior_cost": [
+              0.24928695779098503,
+              0.2676875944709491
+            ],
+            "posterior.scaled_cost": [
+              0.17235991782323956,
+              0.17935937582097444
+            ],
+            "scale_disagreement": [
+              0.12253489859881535,
+              0.1515881218409151
+            ],
+            "scaled_dynamic.different": [
+              0.23695132681705147,
+              0.31792649487847485
+            ],
+            "scaled_dynamic.excess": [
+              -0.15740211658186246,
+              -0.10297727801753967
+            ],
+            "scaled_dynamic.first_arm": [
+              0.587937301100236,
+              0.6447439232482309
+            ],
+            "scaled_dynamic.loss": [
+              0.06563883947099373,
+              0.1048377170577347
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.03727863323489452,
+              0.04717614096212314
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.2965362159899016,
+              0.36205624797996117
+            ],
+            "scaled_myopic.excess": [
+              -0.16059596399902823,
+              -0.10481245950792242
+            ],
+            "scaled_myopic.first_arm": [
+              0.47770947986682977,
+              0.5292275608517676
+            ],
+            "scaled_myopic.loss": [
+              0.06817641566038674,
+              0.09651313156562501
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.130037262470346,
+              0.15748994328151467
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.027987203076229775,
+              0.03664092578111172
+            ],
+            "scaled_posterior.different": [
+              0.3264921553534632,
+              0.38005567035679055
+            ],
+            "scaled_posterior.excess": [
+              -0.12465543637801128,
+              -0.06818930360128637
+            ],
+            "scaled_posterior.first_arm": [
+              0.48692149767034104,
+              0.5310129579399936
+            ],
+            "scaled_posterior.loss": [
+              0.10275049566268758,
+              0.13314190728308173
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.15270024311002572,
+              0.17847689975235242
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.06096964621343716,
+              0.06961895911828778
+            ],
+            "true_tie": [
+              0.3393057110862262,
+              0.4033947708444174
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.25387640449438204,
+            "dynamic.excess": -0.06382022471910112,
+            "dynamic.first_arm": 0.7527528089887641,
+            "dynamic.loss": 0.14820224719101124,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.04852901445155817,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.6804494382022472,
+            "human.loss": 0.21202247191011236,
+            "human.posterior_cost": 0.16390654725303078,
+            "human.scaled_cost": 0.1445057914754033,
+            "myopic.different": 0.32893258426966293,
+            "myopic.excess": -0.13157303370786516,
+            "myopic.first_arm": 0.5029775280898876,
+            "myopic.loss": 0.08044943820224719,
+            "myopic.posterior_cost": 0.14237825644742932,
+            "myopic.scaled_cost": 0.031689284927646756,
+            "posterior.different": 0.4156490755213495,
+            "posterior.excess": 0.018774165373515797,
+            "posterior.first_arm": 0.5124732688739884,
+            "posterior.loss": 0.2307966372836281,
+            "posterior.posterior_cost": 0.2577128615174471,
+            "posterior.scaled_cost": 0.17597483080643134,
+            "scale_disagreement": 0.13696629213483147,
+            "scaled_dynamic.different": 0.2757865168539326,
+            "scaled_dynamic.excess": -0.12955056179775282,
+            "scaled_dynamic.first_arm": 0.6157865168539326,
+            "scaled_dynamic.loss": 0.08247191011235955,
+            "scaled_dynamic.posterior_cost": 0.04216791024719836,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.32893258426966293,
+            "scaled_myopic.excess": -0.13157303370786516,
+            "scaled_myopic.first_arm": 0.5029775280898876,
+            "scaled_myopic.loss": 0.08044943820224719,
+            "scaled_myopic.posterior_cost": 0.14237825644742932,
+            "scaled_myopic.scaled_cost": 0.031689284927646756,
+            "scaled_posterior.different": 0.35289478515777345,
+            "scaled_posterior.excess": -0.09535807554876154,
+            "scaled_posterior.first_arm": 0.5087391583958106,
+            "scaled_posterior.loss": 0.11666439636135084,
+            "scaled_posterior.posterior_cost": 0.16436085460331504,
+            "scaled_posterior.scaled_cost": 0.06505932372335269,
+            "true_tie": 0.37191011235955057,
+            "unique.dynamic.excess": -0.12981506183227942,
+            "unique.dynamic.loss": 0.0298895322118393,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.1597045940441187,
+            "unique.myopic.excess": -0.1487997608182267,
+            "unique.myopic.loss": 0.010904833225891957,
+            "unique.posterior.excess": 0.005931950426097864,
+            "unique.posterior.loss": 0.16563654447021653,
+            "unique.scaled_dynamic.excess": -0.14959087910511848,
+            "unique.scaled_dynamic.loss": 0.010113714939000217,
+            "unique.scaled_myopic.excess": -0.1487997608182267,
+            "unique.scaled_myopic.loss": 0.010904833225891957,
+            "unique.scaled_posterior.excess": -0.122735555703882,
+            "unique.scaled_posterior.loss": 0.03696903834023673
+          },
+          "n": 8900,
+          "states": 4324
+        },
+        "paper_change": {
+          "draws": 5000,
+          "groups": 45,
+          "interval": {
+            "dynamic.different": [
+              0.3087131947057118,
+              0.51032210879134
+            ],
+            "dynamic.excess": [
+              0.14607493751550765,
+              0.28928323783640736
+            ],
+            "dynamic.explore": [
+              1.0,
+              1.0
+            ],
+            "dynamic.first_arm": [
+              1.0,
+              1.0
+            ],
+            "dynamic.loss": [
+              0.4442586607873071,
+              0.570242966751918
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.32993812781795695,
+              0.3740463663303898
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.explore": [
+              0.48967789120866,
+              0.6912868052942881
+            ],
+            "human.first_arm": [
+              0.48967789120866,
+              0.6912868052942881
+            ],
+            "human.loss": [
+              0.2348557277001214,
+              0.3511850747558551
+            ],
+            "human.posterior_cost": [
+              0.09234795288566905,
+              0.16659332713041722
+            ],
+            "human.scaled_cost": [
+              0.1568432894349826,
+              0.2214881432798003
+            ],
+            "myopic.different": [
+              0.48967789120866,
+              0.6912868052942881
+            ],
+            "myopic.excess": [
+              -0.3080104989757097,
+              -0.20320176704877266
+            ],
+            "myopic.explore": [
+              0.0,
+              0.0
+            ],
+            "myopic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "myopic.loss": [
+              0.020069735068027807,
+              0.05490585099699901
+            ],
+            "myopic.posterior_cost": [
+              0.3006049493739636,
+              0.32283643023158853
+            ],
+            "myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "posterior.different": [
+              0.4950896379069754,
+              0.5340976406540273
+            ],
+            "posterior.excess": [
+              -0.12573838824566008,
+              -0.0208400337469615
+            ],
+            "posterior.explore": [
+              0.39922505139214387,
+              0.4050701031308921
+            ],
+            "posterior.first_arm": [
+              0.39922505139214387,
+              0.4050701031308921
+            ],
+            "posterior.loss": [
+              0.19065956535726034,
+              0.24641891429582288
+            ],
+            "posterior.posterior_cost": [
+              0.17916511254669104,
+              0.19251843721506123
+            ],
+            "posterior.scaled_cost": [
+              0.12373234870881485,
+              0.13858421422939432
+            ],
+            "scale_disagreement": [
+              1.0,
+              1.0
+            ],
+            "scaled_dynamic.different": [
+              0.48967789120866,
+              0.6912868052942881
+            ],
+            "scaled_dynamic.excess": [
+              -0.3080104989757097,
+              -0.20320176704877266
+            ],
+            "scaled_dynamic.explore": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.loss": [
+              0.020069735068027807,
+              0.05490585099699901
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.3006049493739636,
+              0.32283643023158853
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.48967789120866,
+              0.6912868052942881
+            ],
+            "scaled_myopic.excess": [
+              -0.3080104989757097,
+              -0.20320176704877266
+            ],
+            "scaled_myopic.explore": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.first_arm": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.loss": [
+              0.020069735068027807,
+              0.05490585099699901
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.3006049493739636,
+              0.32283643023158853
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_posterior.different": [
+              0.4874274486916099,
+              0.596406664215466
+            ],
+            "scaled_posterior.excess": [
+              -0.2166738139716251,
+              -0.11516657413240575
+            ],
+            "scaled_posterior.explore": [
+              0.22004932629770999,
+              0.2332566390555355
+            ],
+            "scaled_posterior.first_arm": [
+              0.22004932629770999,
+              0.2332566390555355
+            ],
+            "scaled_posterior.loss": [
+              0.10593084969446821,
+              0.1479025106956147
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.23135816468361578,
+              0.2492148406895921
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.05499822676514472,
+              0.06065375565766497
+            ],
+            "true_tie": [
+              0.45233873114463174,
+              0.5679530201342282
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.4143920595533499,
+            "dynamic.excess": 0.21753515301902399,
+            "dynamic.explore": 1.0,
+            "dynamic.first_arm": 1.0,
+            "dynamic.loss": 0.5070306038047974,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.35196866558011203,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.explore": 0.5856079404466501,
+            "human.first_arm": 0.5856079404466501,
+            "human.loss": 0.2894954507857734,
+            "human.posterior_cost": 0.13045632853277936,
+            "human.scaled_cost": 0.1881859960140784,
+            "myopic.different": 0.5856079404466501,
+            "myopic.excess": -0.2531017369727047,
+            "myopic.explore": 0.0,
+            "myopic.first_arm": 0.0,
+            "myopic.loss": 0.036393713813068655,
+            "myopic.posterior_cost": 0.31195832054176775,
+            "myopic.scaled_cost": 0.0,
+            "posterior.different": 0.5138636157985171,
+            "posterior.excess": -0.07137007474609278,
+            "posterior.explore": 0.4021612570670818,
+            "posterior.first_arm": 0.4021612570670818,
+            "posterior.loss": 0.2181253760396806,
+            "posterior.posterior_cost": 0.18601602140153306,
+            "posterior.scaled_cost": 0.13127437762204255,
+            "scale_disagreement": 1.0,
+            "scaled_dynamic.different": 0.5856079404466501,
+            "scaled_dynamic.excess": -0.2531017369727047,
+            "scaled_dynamic.explore": 0.0,
+            "scaled_dynamic.first_arm": 0.0,
+            "scaled_dynamic.loss": 0.036393713813068655,
+            "scaled_dynamic.posterior_cost": 0.31195832054176775,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.5856079404466501,
+            "scaled_myopic.excess": -0.2531017369727047,
+            "scaled_myopic.explore": 0.0,
+            "scaled_myopic.first_arm": 0.0,
+            "scaled_myopic.loss": 0.036393713813068655,
+            "scaled_myopic.posterior_cost": 0.31195832054176775,
+            "scaled_myopic.scaled_cost": 0.0,
+            "scaled_posterior.different": 0.5395600007140857,
+            "scaled_posterior.excess": -0.16331106966563289,
+            "scaled_posterior.explore": 0.2265538748124371,
+            "scaled_posterior.first_arm": 0.2265538748124371,
+            "scaled_posterior.loss": 0.1261843811201405,
+            "scaled_posterior.posterior_cost": 0.2405868218242921,
+            "scaled_posterior.scaled_cost": 0.057887569844655394,
+            "true_tie": 0.5103391232423491,
+            "unique.dynamic.excess": 0.12429700405032935,
+            "unique.dynamic.explore": 1.0,
+            "unique.dynamic.loss": 0.2825502812869962,
+            "unique.human.excess": 0.0,
+            "unique.human.explore": 0.6663650932920113,
+            "unique.human.loss": 0.1582532772366668,
+            "unique.myopic.excess": -0.14589388268122347,
+            "unique.myopic.explore": 0.0,
+            "unique.myopic.loss": 0.012359394555443298,
+            "unique.posterior.excess": -0.0371383008840108,
+            "unique.posterior.explore": 0.4235034567824879,
+            "unique.posterior.loss": 0.12111497635265596,
+            "unique.scaled_dynamic.excess": -0.14589388268122347,
+            "unique.scaled_dynamic.explore": 0.0,
+            "unique.scaled_dynamic.loss": 0.012359394555443298,
+            "unique.scaled_myopic.excess": -0.14589388268122347,
+            "unique.scaled_myopic.explore": 0.0,
+            "unique.scaled_myopic.loss": 0.012359394555443298,
+            "unique.scaled_posterior.excess": -0.0850161685681594,
+            "unique.scaled_posterior.explore": 0.27713475410930805,
+            "unique.scaled_posterior.loss": 0.07323710866850738
+          },
+          "n": 1209,
+          "states": 302
+        },
+        "shared_change": {
+          "groups": 0,
+          "n": 0
+        }
+      },
+      "time": {
+        "empirical_scale": {
+          "clear": 3225,
+          "close": 1841,
+          "draws": 5000,
+          "groups": 45,
+          "interval": [
+            0.9636895167245734,
+            1.031165103409125
+          ],
+          "layers": 389,
+          "ratio": 0.9981074694648111
+        },
+        "published": {
+          "clear": 210,
+          "close": 1148,
+          "draws": 5000,
+          "groups": 33,
+          "interval": [
+            0.9322217580113373,
+            1.0820061748908867
+          ],
+          "layers": 126,
+          "ratio": 1.0045793283243836
+        }
+      }
+    },
+    "2": {
+      "actions": {
+        "all": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.1463622159090909,
+              0.18022869318181817
+            ],
+            "dynamic.excess": [
+              -0.3882159090909091,
+              -0.15795312500000003
+            ],
+            "dynamic.first_arm": [
+              0.4861335227272727,
+              0.5461363636363636
+            ],
+            "dynamic.loss": [
+              0.7487485795454546,
+              0.9704034090909089
+            ],
+            "dynamic.posterior_cost": [
+              1.002172902745099e-14,
+              1.010298221344867e-14
+            ],
+            "dynamic.scaled_cost": [
+              0.00840408349487745,
+              0.019426294565615256
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.47351988636363634,
+              0.5315909090909091
+            ],
+            "human.loss": [
+              1.0529545454545455,
+              1.2057954545454546
+            ],
+            "human.posterior_cost": [
+              0.32424031478981663,
+              0.45684965850660253
+            ],
+            "human.scaled_cost": [
+              0.37228440489315723,
+              0.5074343908461544
+            ],
+            "myopic.different": [
+              0.15102130681818182,
+              0.174375
+            ],
+            "myopic.excess": [
+              -0.5225568181818182,
+              -0.39204545454545453
+            ],
+            "myopic.first_arm": [
+              0.4766463068181818,
+              0.5405127840909091
+            ],
+            "myopic.loss": [
+              0.6153380681818182,
+              0.7301789772727272
+            ],
+            "myopic.posterior_cost": [
+              0.10655840514857362,
+              0.15859014049588002
+            ],
+            "myopic.scaled_cost": [
+              0.07481226368673376,
+              0.10867259529937326
+            ],
+            "posterior.different": [
+              0.21277920010304485,
+              0.23151401145471293
+            ],
+            "posterior.excess": [
+              -0.1635745174921533,
+              0.037110115398029844
+            ],
+            "posterior.first_arm": [
+              0.48289927803250243,
+              0.5338197290160185
+            ],
+            "posterior.loss": [
+              0.9749251372824791,
+              1.1658756528826326
+            ],
+            "posterior.posterior_cost": [
+              0.34220324751507697,
+              0.39788574862522674
+            ],
+            "posterior.scaled_cost": [
+              0.35793634390933554,
+              0.41324116496108876
+            ],
+            "scale_disagreement": [
+              0.013068181818181817,
+              0.023068181818181818
+            ],
+            "scaled_dynamic.different": [
+              0.14471448863636363,
+              0.17289914772727272
+            ],
+            "scaled_dynamic.excess": [
+              -0.4276150568181818,
+              -0.22624715909090914
+            ],
+            "scaled_dynamic.first_arm": [
+              0.48409090909090907,
+              0.546421875
+            ],
+            "scaled_dynamic.loss": [
+              0.715,
+              0.8998906249999999
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.005629778513130107,
+              0.011314446116789882
+            ],
+            "scaled_dynamic.scaled_cost": [
+              3.698076251789186e-15,
+              3.859513718719076e-15
+            ],
+            "scaled_myopic.different": [
+              0.15073863636363635,
+              0.17397727272727273
+            ],
+            "scaled_myopic.excess": [
+              -0.5226704545454546,
+              -0.392328125
+            ],
+            "scaled_myopic.first_arm": [
+              0.476875,
+              0.5405127840909091
+            ],
+            "scaled_myopic.loss": [
+              0.6153394886363637,
+              0.7300610795454545
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.10661145835398204,
+              0.15857884002925782
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.07475566835479527,
+              0.10857605796443341
+            ],
+            "scaled_posterior.different": [
+              0.17461148087314007,
+              0.19580742213377064
+            ],
+            "scaled_posterior.excess": [
+              -0.35891528342347684,
+              -0.17626492571931662
+            ],
+            "scaled_posterior.first_arm": [
+              0.48393817051588633,
+              0.5418269492323528
+            ],
+            "scaled_posterior.loss": [
+              0.77697080697032,
+              0.9524007483087082
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.182390088550162,
+              0.2369048495452178
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.17155919474772943,
+              0.22126161937492358
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.1630681818181818,
+            "dynamic.excess": -0.27761363636363634,
+            "dynamic.first_arm": 0.5168181818181818,
+            "dynamic.loss": 0.8504545454545455,
+            "dynamic.posterior_cost": 1.0060109311250574e-14,
+            "dynamic.scaled_cost": 0.013501415669801705,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5023863636363637,
+            "human.loss": 1.128068181818182,
+            "human.posterior_cost": 0.38887058448364753,
+            "human.scaled_cost": 0.4378253573315767,
+            "myopic.different": 0.16221590909090908,
+            "myopic.excess": -0.45636363636363636,
+            "myopic.first_arm": 0.5085795454545454,
+            "myopic.loss": 0.6717045454545455,
+            "myopic.posterior_cost": 0.13166956066414856,
+            "myopic.scaled_cost": 0.0909314326347891,
+            "posterior.different": 0.22192285366004738,
+            "posterior.excess": -0.06342105133075875,
+            "posterior.first_arm": 0.5084962281155906,
+            "posterior.loss": 1.0646471304874234,
+            "posterior.posterior_cost": 0.3691400329737923,
+            "posterior.scaled_cost": 0.3847579334427388,
+            "scale_disagreement": 0.01784090909090909,
+            "scaled_dynamic.different": 0.15863636363636363,
+            "scaled_dynamic.excess": -0.3277272727272727,
+            "scaled_dynamic.first_arm": 0.5157954545454545,
+            "scaled_dynamic.loss": 0.800340909090909,
+            "scaled_dynamic.posterior_cost": 0.008267929222173342,
+            "scaled_dynamic.scaled_cost": 3.774518576481579e-15,
+            "scaled_myopic.different": 0.161875,
+            "scaled_myopic.excess": -0.4565909090909091,
+            "scaled_myopic.first_arm": 0.5086931818181818,
+            "scaled_myopic.loss": 0.6714772727272728,
+            "scaled_myopic.posterior_cost": 0.1317164804589967,
+            "scaled_myopic.scaled_cost": 0.09086197713832046,
+            "scaled_posterior.different": 0.18491745391591163,
+            "scaled_posterior.excess": -0.26866583377779224,
+            "scaled_posterior.first_arm": 0.5130621421430298,
+            "scaled_posterior.loss": 0.8594023480403895,
+            "scaled_posterior.posterior_cost": 0.20856673021215538,
+            "scaled_posterior.scaled_cost": 0.19523134982442306,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": -0.2695493835958939,
+            "unique.dynamic.loss": 0.19350943354405076,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.46305881713994473,
+            "unique.myopic.excess": -0.3590228066723044,
+            "unique.myopic.loss": 0.10403601046764023,
+            "unique.posterior.excess": -0.03125251777959571,
+            "unique.posterior.loss": 0.43180629936034887,
+            "unique.scaled_dynamic.excess": -0.29534655148505445,
+            "unique.scaled_dynamic.loss": 0.16771226565489022,
+            "unique.scaled_myopic.excess": -0.3593284301441871,
+            "unique.scaled_myopic.loss": 0.1037303869957576,
+            "unique.scaled_posterior.excess": -0.2310224509608442,
+            "unique.scaled_posterior.loss": 0.23203636617910042
+          },
+          "n": 8800,
+          "states": 6544
+        },
+        "all_latencies": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.1463622159090909,
+              0.18022869318181817
+            ],
+            "dynamic.excess": [
+              -0.3882159090909091,
+              -0.15795312500000003
+            ],
+            "dynamic.first_arm": [
+              0.4861335227272727,
+              0.5461363636363636
+            ],
+            "dynamic.loss": [
+              0.7487485795454546,
+              0.9704034090909089
+            ],
+            "dynamic.posterior_cost": [
+              1.002172902745099e-14,
+              1.010298221344867e-14
+            ],
+            "dynamic.scaled_cost": [
+              0.00840408349487745,
+              0.019426294565615256
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.47351988636363634,
+              0.5315909090909091
+            ],
+            "human.loss": [
+              1.0529545454545455,
+              1.2057954545454546
+            ],
+            "human.posterior_cost": [
+              0.32424031478981663,
+              0.45684965850660253
+            ],
+            "human.scaled_cost": [
+              0.37228440489315723,
+              0.5074343908461544
+            ],
+            "myopic.different": [
+              0.15102130681818182,
+              0.174375
+            ],
+            "myopic.excess": [
+              -0.5225568181818182,
+              -0.39204545454545453
+            ],
+            "myopic.first_arm": [
+              0.4766463068181818,
+              0.5405127840909091
+            ],
+            "myopic.loss": [
+              0.6153380681818182,
+              0.7301789772727272
+            ],
+            "myopic.posterior_cost": [
+              0.10655840514857362,
+              0.15859014049588002
+            ],
+            "myopic.scaled_cost": [
+              0.07481226368673376,
+              0.10867259529937326
+            ],
+            "posterior.different": [
+              0.21277920010304485,
+              0.23151401145471293
+            ],
+            "posterior.excess": [
+              -0.1635745174921533,
+              0.037110115398029844
+            ],
+            "posterior.first_arm": [
+              0.48289927803250243,
+              0.5338197290160185
+            ],
+            "posterior.loss": [
+              0.9749251372824791,
+              1.1658756528826326
+            ],
+            "posterior.posterior_cost": [
+              0.34220324751507697,
+              0.39788574862522674
+            ],
+            "posterior.scaled_cost": [
+              0.35793634390933554,
+              0.41324116496108876
+            ],
+            "scale_disagreement": [
+              0.013068181818181817,
+              0.023068181818181818
+            ],
+            "scaled_dynamic.different": [
+              0.14471448863636363,
+              0.17289914772727272
+            ],
+            "scaled_dynamic.excess": [
+              -0.4276150568181818,
+              -0.22624715909090914
+            ],
+            "scaled_dynamic.first_arm": [
+              0.48409090909090907,
+              0.546421875
+            ],
+            "scaled_dynamic.loss": [
+              0.715,
+              0.8998906249999999
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.005629778513130107,
+              0.011314446116789882
+            ],
+            "scaled_dynamic.scaled_cost": [
+              3.698076251789186e-15,
+              3.859513718719076e-15
+            ],
+            "scaled_myopic.different": [
+              0.15073863636363635,
+              0.17397727272727273
+            ],
+            "scaled_myopic.excess": [
+              -0.5226704545454546,
+              -0.392328125
+            ],
+            "scaled_myopic.first_arm": [
+              0.476875,
+              0.5405127840909091
+            ],
+            "scaled_myopic.loss": [
+              0.6153394886363637,
+              0.7300610795454545
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.10661145835398204,
+              0.15857884002925782
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.07475566835479527,
+              0.10857605796443341
+            ],
+            "scaled_posterior.different": [
+              0.17461148087314007,
+              0.19580742213377064
+            ],
+            "scaled_posterior.excess": [
+              -0.35891528342347684,
+              -0.17626492571931662
+            ],
+            "scaled_posterior.first_arm": [
+              0.48393817051588633,
+              0.5418269492323528
+            ],
+            "scaled_posterior.loss": [
+              0.77697080697032,
+              0.9524007483087082
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.182390088550162,
+              0.2369048495452178
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.17155919474772943,
+              0.22126161937492358
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.1630681818181818,
+            "dynamic.excess": -0.27761363636363634,
+            "dynamic.first_arm": 0.5168181818181818,
+            "dynamic.loss": 0.8504545454545455,
+            "dynamic.posterior_cost": 1.0060109311250574e-14,
+            "dynamic.scaled_cost": 0.013501415669801705,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5023863636363637,
+            "human.loss": 1.128068181818182,
+            "human.posterior_cost": 0.38887058448364753,
+            "human.scaled_cost": 0.4378253573315767,
+            "myopic.different": 0.16221590909090908,
+            "myopic.excess": -0.45636363636363636,
+            "myopic.first_arm": 0.5085795454545454,
+            "myopic.loss": 0.6717045454545455,
+            "myopic.posterior_cost": 0.13166956066414856,
+            "myopic.scaled_cost": 0.0909314326347891,
+            "posterior.different": 0.22192285366004738,
+            "posterior.excess": -0.06342105133075875,
+            "posterior.first_arm": 0.5084962281155906,
+            "posterior.loss": 1.0646471304874234,
+            "posterior.posterior_cost": 0.3691400329737923,
+            "posterior.scaled_cost": 0.3847579334427388,
+            "scale_disagreement": 0.01784090909090909,
+            "scaled_dynamic.different": 0.15863636363636363,
+            "scaled_dynamic.excess": -0.3277272727272727,
+            "scaled_dynamic.first_arm": 0.5157954545454545,
+            "scaled_dynamic.loss": 0.800340909090909,
+            "scaled_dynamic.posterior_cost": 0.008267929222173342,
+            "scaled_dynamic.scaled_cost": 3.774518576481579e-15,
+            "scaled_myopic.different": 0.161875,
+            "scaled_myopic.excess": -0.4565909090909091,
+            "scaled_myopic.first_arm": 0.5086931818181818,
+            "scaled_myopic.loss": 0.6714772727272728,
+            "scaled_myopic.posterior_cost": 0.1317164804589967,
+            "scaled_myopic.scaled_cost": 0.09086197713832046,
+            "scaled_posterior.different": 0.18491745391591163,
+            "scaled_posterior.excess": -0.26866583377779224,
+            "scaled_posterior.first_arm": 0.5130621421430298,
+            "scaled_posterior.loss": 0.8594023480403895,
+            "scaled_posterior.posterior_cost": 0.20856673021215538,
+            "scaled_posterior.scaled_cost": 0.19523134982442306,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": -0.2695493835958939,
+            "unique.dynamic.loss": 0.19350943354405076,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.46305881713994473,
+            "unique.myopic.excess": -0.3590228066723044,
+            "unique.myopic.loss": 0.10403601046764023,
+            "unique.posterior.excess": -0.03125251777959571,
+            "unique.posterior.loss": 0.43180629936034887,
+            "unique.scaled_dynamic.excess": -0.29534655148505445,
+            "unique.scaled_dynamic.loss": 0.16771226565489022,
+            "unique.scaled_myopic.excess": -0.3593284301441871,
+            "unique.scaled_myopic.loss": 0.1037303869957576,
+            "unique.scaled_posterior.excess": -0.2310224509608442,
+            "unique.scaled_posterior.loss": 0.23203636617910042
+          },
+          "n": 8800,
+          "states": 6544
+        },
+        "disagreement": {
+          "draws": 5000,
+          "groups": 40,
+          "interval": {
+            "dynamic.different": [
+              0.4727272727272727,
+              0.7319931271477658
+            ],
+            "dynamic.excess": [
+              0.3566996349935241,
+              3.6934677718668807
+            ],
+            "dynamic.first_arm": [
+              0.399965034965035,
+              0.6562594126506023
+            ],
+            "dynamic.loss": [
+              2.1346962317354525,
+              5.211893240397151
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.5744826117290408,
+              0.9338405852179681
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.3467741935483871,
+              0.5793117131910236
+            ],
+            "human.loss": [
+              1.0352867647058825,
+              2.396677301113221
+            ],
+            "human.posterior_cost": [
+              0.17415456559890857,
+              0.37841106440953176
+            ],
+            "human.scaled_cost": [
+              0.13545909098451353,
+              0.281660610225744
+            ],
+            "myopic.different": [
+              0.27071633128896544,
+              0.5213768115942028
+            ],
+            "myopic.excess": [
+              -1.6728552532123961,
+              -0.2080881932123849
+            ],
+            "myopic.first_arm": [
+              0.3486792264752791,
+              0.5984251968503937
+            ],
+            "myopic.loss": [
+              0.33857399258916165,
+              1.296880661231884
+            ],
+            "myopic.posterior_cost": [
+              0.3884666372019738,
+              0.534773194472469
+            ],
+            "myopic.scaled_cost": [
+              0.0,
+              0.0034133210803858702
+            ],
+            "posterior.different": [
+              0.4285228496492,
+              0.5209594984169308
+            ],
+            "posterior.excess": [
+              -0.8488499549877844,
+              0.6524553387121735
+            ],
+            "posterior.first_arm": [
+              0.4533362657933217,
+              0.5354121741917668
+            ],
+            "posterior.loss": [
+              1.0721238782561455,
+              2.0775759042701747
+            ],
+            "posterior.posterior_cost": [
+              0.25612403970461023,
+              0.3691398039403948
+            ],
+            "posterior.scaled_cost": [
+              0.19117103893195417,
+              0.2845887254842618
+            ],
+            "scale_disagreement": [
+              1.0,
+              1.0
+            ],
+            "scaled_dynamic.different": [
+              0.2680068728522337,
+              0.5272727272727272
+            ],
+            "scaled_dynamic.excess": [
+              -1.683136511375948,
+              -0.22428860371042
+            ],
+            "scaled_dynamic.first_arm": [
+              0.3437405873493976,
+              0.6000349650349645
+            ],
+            "scaled_dynamic.loss": [
+              0.3231683864915572,
+              1.2875428921568621
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.3900542408970111,
+              0.5355776363186018
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.2680068728522337,
+              0.5272727272727272
+            ],
+            "scaled_myopic.excess": [
+              -1.683136511375948,
+              -0.22428860371042
+            ],
+            "scaled_myopic.first_arm": [
+              0.3437405873493976,
+              0.6000349650349645
+            ],
+            "scaled_myopic.loss": [
+              0.3231683864915572,
+              1.2875428921568621
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.3900542408970111,
+              0.5355776363186018
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_posterior.different": [
+              0.3778387451247755,
+              0.514981809458309
+            ],
+            "scaled_posterior.excess": [
+              -1.0777663620566946,
+              0.3719842062702467
+            ],
+            "scaled_posterior.first_arm": [
+              0.42078017873151424,
+              0.5667500166631257
+            ],
+            "scaled_posterior.loss": [
+              0.8846457654695234,
+              1.804557925772294
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.2964900030099492,
+              0.41627467656266987
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.12013320353279122,
+              0.18854638792471173
+            ],
+            "true_tie": [
+              0.09998538011695908,
+              0.3278731893485991
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.6242038216560509,
+            "dynamic.excess": 1.9363057324840764,
+            "dynamic.first_arm": 0.5286624203821656,
+            "dynamic.loss": 3.5859872611464967,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.7567672477338966,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.46496815286624205,
+            "human.loss": 1.6496815286624205,
+            "human.posterior_cost": 0.282831881867145,
+            "human.scaled_cost": 0.1950552268300612,
+            "myopic.different": 0.37579617834394907,
+            "myopic.excess": -0.8598726114649682,
+            "myopic.first_arm": 0.4713375796178344,
+            "myopic.loss": 0.7898089171974523,
+            "myopic.posterior_cost": 0.46207533648980903,
+            "myopic.scaled_cost": 0.0011455132561060276,
+            "posterior.different": 0.46898653232358656,
+            "posterior.excess": -0.08692406981140378,
+            "posterior.first_arm": 0.4954857845955891,
+            "posterior.loss": 1.562757458851017,
+            "posterior.posterior_cost": 0.3132690375270795,
+            "posterior.scaled_cost": 0.2391842331791172,
+            "scale_disagreement": 1.0,
+            "scaled_dynamic.different": 0.37579617834394907,
+            "scaled_dynamic.excess": -0.8726114649681529,
+            "scaled_dynamic.first_arm": 0.4713375796178344,
+            "scaled_dynamic.loss": 0.7770700636942676,
+            "scaled_dynamic.posterior_cost": 0.4634253321976873,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.37579617834394907,
+            "scaled_myopic.excess": -0.8726114649681529,
+            "scaled_myopic.first_arm": 0.4713375796178344,
+            "scaled_myopic.loss": 0.7770700636942676,
+            "scaled_myopic.posterior_cost": 0.4634253321976873,
+            "scaled_myopic.scaled_cost": 0.0,
+            "scaled_posterior.different": 0.43682983004717013,
+            "scaled_posterior.excess": -0.3082610943188578,
+            "scaled_posterior.first_arm": 0.4941024413487861,
+            "scaled_posterior.loss": 1.341420434343563,
+            "scaled_posterior.posterior_cost": 0.3573498969257836,
+            "scaled_posterior.scaled_cost": 0.1557060704372033,
+            "true_tie": 0.21019108280254778,
+            "unique.dynamic.excess": 1.11218487394958,
+            "unique.dynamic.loss": 2.0540616246498606,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.9418767507002804,
+            "unique.myopic.excess": -0.2896358543417368,
+            "unique.myopic.loss": 0.6522408963585438,
+            "unique.posterior.excess": 0.13109696370359109,
+            "unique.posterior.loss": 1.0729737144038716,
+            "unique.scaled_dynamic.excess": -0.3064425770308124,
+            "unique.scaled_dynamic.loss": 0.6354341736694681,
+            "unique.scaled_myopic.excess": -0.3064425770308124,
+            "unique.scaled_myopic.loss": 0.6354341736694681,
+            "unique.scaled_posterior.excess": 0.0021096573593299664,
+            "unique.scaled_posterior.loss": 0.9439864080596104
+          },
+          "n": 157,
+          "states": 119
+        },
+        "first": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.5,
+              0.5
+            ],
+            "dynamic.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "dynamic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "dynamic.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "dynamic.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "dynamic.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.4272443181818182,
+              0.5806818181818182
+            ],
+            "human.loss": [
+              3.5761363636363637,
+              4.462528409090909
+            ],
+            "human.posterior_cost": [
+              8.342417665765176e-14,
+              1.1395086894274498e-13
+            ],
+            "human.scaled_cost": [
+              3.035753466788678e-14,
+              4.1259924769705816e-14
+            ],
+            "myopic.different": [
+              0.5,
+              0.5
+            ],
+            "myopic.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "myopic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "myopic.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "myopic.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "myopic.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "posterior.different": [
+              0.5,
+              0.5
+            ],
+            "posterior.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "posterior.first_arm": [
+              0.5,
+              0.5
+            ],
+            "posterior.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "posterior.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "posterior.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "scale_disagreement": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.different": [
+              0.5,
+              0.5
+            ],
+            "scaled_dynamic.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "scaled_dynamic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "scaled_dynamic.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "scaled_dynamic.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "scaled_dynamic.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "scaled_myopic.different": [
+              0.5,
+              0.5
+            ],
+            "scaled_myopic.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "scaled_myopic.first_arm": [
+              0.5,
+              0.5
+            ],
+            "scaled_myopic.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "scaled_myopic.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "scaled_myopic.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "scaled_posterior.different": [
+              0.5,
+              0.5
+            ],
+            "scaled_posterior.excess": [
+              0.03409090909090909,
+              0.875
+            ],
+            "scaled_posterior.first_arm": [
+              0.5,
+              0.5
+            ],
+            "scaled_posterior.loss": [
+              4.227258522727273,
+              4.708536931818182
+            ],
+            "scaled_posterior.posterior_cost": [
+              9.947598300641403e-14,
+              9.947598300641403e-14
+            ],
+            "scaled_posterior.scaled_cost": [
+              3.552713678800501e-14,
+              3.552713678800501e-14
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.5,
+            "dynamic.excess": 0.44829545454545455,
+            "dynamic.first_arm": 0.5,
+            "dynamic.loss": 4.466477272727273,
+            "dynamic.posterior_cost": 9.947598300641403e-14,
+            "dynamic.scaled_cost": 3.552713678800501e-14,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5022727272727273,
+            "human.loss": 4.0181818181818185,
+            "human.posterior_cost": 9.902381944729396e-14,
+            "human.scaled_cost": 3.568862377340503e-14,
+            "myopic.different": 0.5,
+            "myopic.excess": 0.44829545454545455,
+            "myopic.first_arm": 0.5,
+            "myopic.loss": 4.466477272727273,
+            "myopic.posterior_cost": 9.947598300641403e-14,
+            "myopic.scaled_cost": 3.552713678800501e-14,
+            "posterior.different": 0.5,
+            "posterior.excess": 0.44829545454545455,
+            "posterior.first_arm": 0.5,
+            "posterior.loss": 4.466477272727273,
+            "posterior.posterior_cost": 9.947598300641403e-14,
+            "posterior.scaled_cost": 3.552713678800501e-14,
+            "scale_disagreement": 0.0,
+            "scaled_dynamic.different": 0.5,
+            "scaled_dynamic.excess": 0.44829545454545455,
+            "scaled_dynamic.first_arm": 0.5,
+            "scaled_dynamic.loss": 4.466477272727273,
+            "scaled_dynamic.posterior_cost": 9.947598300641403e-14,
+            "scaled_dynamic.scaled_cost": 3.552713678800501e-14,
+            "scaled_myopic.different": 0.5,
+            "scaled_myopic.excess": 0.44829545454545455,
+            "scaled_myopic.first_arm": 0.5,
+            "scaled_myopic.loss": 4.466477272727273,
+            "scaled_myopic.posterior_cost": 9.947598300641403e-14,
+            "scaled_myopic.scaled_cost": 3.552713678800501e-14,
+            "scaled_posterior.different": 0.5,
+            "scaled_posterior.excess": 0.44829545454545455,
+            "scaled_posterior.first_arm": 0.5,
+            "scaled_posterior.loss": 4.466477272727273,
+            "scaled_posterior.posterior_cost": 9.947598300641403e-14,
+            "scaled_posterior.scaled_cost": 3.552713678800501e-14,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": 0.4482954545454546,
+            "unique.dynamic.loss": 4.466477272727276,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 4.018181818181819,
+            "unique.myopic.excess": 0.4482954545454546,
+            "unique.myopic.loss": 4.466477272727276,
+            "unique.posterior.excess": 0.4482954545454546,
+            "unique.posterior.loss": 4.466477272727276,
+            "unique.scaled_dynamic.excess": 0.4482954545454546,
+            "unique.scaled_dynamic.loss": 4.466477272727276,
+            "unique.scaled_myopic.excess": 0.4482954545454546,
+            "unique.scaled_myopic.loss": 4.466477272727276,
+            "unique.scaled_posterior.excess": 0.4482954545454546,
+            "unique.scaled_posterior.loss": 4.466477272727276
+          },
+          "n": 880,
+          "states": 1
+        },
+        "interior": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.11533913352272727,
+              0.15553977272727273
+            ],
+            "dynamic.excess": [
+              -0.5120081676136363,
+              -0.2452308238636365
+            ],
+            "dynamic.first_arm": [
+              0.4857244318181818,
+              0.553057528409091
+            ],
+            "dynamic.loss": [
+              0.3849378551136364,
+              0.6286949573863636
+            ],
+            "dynamic.posterior_cost": [
+              9.266340851198475e-17,
+              1.9422989100908496e-16
+            ],
+            "dynamic.scaled_cost": [
+              0.010486946357904044,
+              0.02425180673448757
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.4700284090909091,
+              0.5328125
+            ],
+            "human.loss": [
+              0.7961576704545454,
+              0.9653515624999999
+            ],
+            "human.posterior_cost": [
+              0.38992669491782067,
+              0.5429164496135339
+            ],
+            "human.scaled_cost": [
+              0.4476863809804212,
+              0.6044730030884203
+            ],
+            "myopic.different": [
+              0.12095170454545455,
+              0.14801136363636364
+            ],
+            "myopic.excess": [
+              -0.6944620028409091,
+              -0.5205948153409091
+            ],
+            "myopic.first_arm": [
+              0.47436079545454546,
+              0.5449591619318181
+            ],
+            "myopic.loss": [
+              0.2213068181818182,
+              0.33217507102272725
+            ],
+            "myopic.posterior_cost": [
+              0.13319800643570465,
+              0.1982376756198376
+            ],
+            "myopic.scaled_cost": [
+              0.09349084484782189,
+              0.1358395198861826
+            ],
+            "posterior.different": [
+              0.1903983087227588,
+              0.21092217748180256
+            ],
+            "posterior.excess": [
+              -0.2581565353671659,
+              -0.03658502911537628
+            ],
+            "posterior.first_arm": [
+              0.4814387395505515,
+              0.5373458285652006
+            ],
+            "posterior.loss": [
+              0.6470366781913238,
+              0.8301160067408166
+            ],
+            "posterior.posterior_cost": [
+              0.40267999525470044,
+              0.46181703733743507
+            ],
+            "posterior.scaled_cost": [
+              0.4219065750563761,
+              0.48017248994553585
+            ],
+            "scale_disagreement": [
+              0.016335227272727272,
+              0.028551136363636365
+            ],
+            "scaled_dynamic.different": [
+              0.11349254261363637,
+              0.14637784090909092
+            ],
+            "scaled_dynamic.excess": [
+              -0.5603000710227273,
+              -0.3306072443181819
+            ],
+            "scaled_dynamic.first_arm": [
+              0.4838050426136364,
+              0.5523455255681818
+            ],
+            "scaled_dynamic.loss": [
+              0.340625,
+              0.540340909090909
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.007037223141400199,
+              0.014134845712882625
+            ],
+            "scaled_dynamic.scaled_cost": [
+              1.8170321623585522e-16,
+              3.835000498982181e-16
+            ],
+            "scaled_myopic.different": [
+              0.12080965909090909,
+              0.14765625
+            ],
+            "scaled_myopic.excess": [
+              -0.6943217329545455,
+              -0.5212304687500001
+            ],
+            "scaled_myopic.first_arm": [
+              0.47435901988636364,
+              0.5450284090909091
+            ],
+            "scaled_myopic.loss": [
+              0.2214470880681818,
+              0.3320330255681818
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.13326418003959334,
+              0.19821441002048046
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.09344458544348964,
+              0.13572007245553727
+            ],
+            "scaled_posterior.different": [
+              0.14847521375577766,
+              0.17205029138240618
+            ],
+            "scaled_posterior.excess": [
+              -0.4885901570966356,
+              -0.27985614528846386
+            ],
+            "scaled_posterior.first_arm": [
+              0.4826457141279509,
+              0.5462522982756386
+            ],
+            "scaled_posterior.loss": [
+              0.4172576034971894,
+              0.5850699046042731
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.22133629772629945,
+              0.2808297494261199
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.20762425029997128,
+              0.26065107489208456
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.13515625,
+            "dynamic.excess": -0.38125,
+            "dynamic.first_arm": 0.5200994318181819,
+            "dynamic.loss": 0.4978693181818182,
+            "dynamic.posterior_cost": 1.4063876326146515e-16,
+            "dynamic.scaled_cost": 0.016852284826656853,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5019886363636363,
+            "human.loss": 0.8791193181818182,
+            "human.posterior_cost": 0.46401288031197535,
+            "human.scaled_cost": 0.5246245098111583,
+            "myopic.different": 0.1340909090909091,
+            "myopic.excess": -0.6046875,
+            "myopic.first_arm": 0.5098011363636363,
+            "myopic.loss": 0.27443181818181817,
+            "myopic.posterior_cost": 0.16458695083017327,
+            "myopic.scaled_cost": 0.11363980603289106,
+            "posterior.different": 0.2003726123664362,
+            "posterior.excess": -0.14668516722412342,
+            "posterior.first_arm": 0.5095136165303508,
+            "posterior.loss": 0.7324341509576948,
+            "posterior.posterior_cost": 0.43128146232779707,
+            "posterior.scaled_cost": 0.4501796163799698,
+            "scale_disagreement": 0.02215909090909091,
+            "scaled_dynamic.different": 0.12975852272727273,
+            "scaled_dynamic.excess": -0.44375,
+            "scaled_dynamic.first_arm": 0.5186789772727273,
+            "scaled_dynamic.loss": 0.4353693181818182,
+            "scaled_dynamic.posterior_cost": 0.0103291954128332,
+            "scaled_dynamic.scaled_cost": 2.7725612210134766e-16,
+            "scaled_myopic.different": 0.1338068181818182,
+            "scaled_myopic.excess": -0.6048295454545455,
+            "scaled_myopic.first_arm": 0.5098011363636363,
+            "scaled_myopic.loss": 0.27428977272727273,
+            "scaled_myopic.posterior_cost": 0.1646398844588624,
+            "scaled_myopic.scaled_cost": 0.1135774714228961,
+            "scaled_posterior.different": 0.15999331761078564,
+            "scaled_posterior.excess": -0.3834911897713739,
+            "scaled_posterior.first_arm": 0.5146741966121536,
+            "scaled_posterior.loss": 0.49562812841044435,
+            "scaled_posterior.posterior_cost": 0.2497926448298067,
+            "scaled_posterior.scaled_cost": 0.2330267191331682,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": -0.28445690653471223,
+            "unique.dynamic.loss": 0.2142608609993892,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.49871776753410135,
+            "unique.myopic.excess": -0.38784982205864477,
+            "unique.myopic.loss": 0.11086794547545661,
+            "unique.posterior.excess": -0.05033076061299164,
+            "unique.posterior.loss": 0.44838700692110983,
+            "unique.scaled_dynamic.excess": -0.3140907872810774,
+            "unique.scaled_dynamic.loss": 0.18462698025302388,
+            "unique.scaled_myopic.excess": -0.3880264069076647,
+            "unique.scaled_myopic.loss": 0.11069136062643667,
+            "unique.scaled_posterior.excess": -0.25662685030694166,
+            "unique.scaled_posterior.loss": 0.2420909172271598
+          },
+          "n": 7040,
+          "states": 5663
+        },
+        "last": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.031818181818181815,
+              0.06931818181818182
+            ],
+            "dynamic.excess": [
+              -0.2897869318181818,
+              -0.0795312500000002
+            ],
+            "dynamic.first_arm": [
+              0.46988636363636366,
+              0.5454545454545454
+            ],
+            "dynamic.loss": [
+              0.010795454545454546,
+              0.11136363636363636
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.0,
+              0.0005876342541800674
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.4693181818181818,
+              0.5443181818181818
+            ],
+            "human.loss": [
+              0.12386363636363637,
+              0.3488636363636364
+            ],
+            "human.posterior_cost": [
+              0.07863197671765446,
+              0.29983990760983104
+            ],
+            "human.scaled_cost": [
+              0.08112209697684183,
+              0.3067094289393089
+            ],
+            "myopic.different": [
+              0.031818181818181815,
+              0.06931818181818182
+            ],
+            "myopic.excess": [
+              -0.2897869318181818,
+              -0.0795312500000002
+            ],
+            "myopic.first_arm": [
+              0.46988636363636366,
+              0.5454545454545454
+            ],
+            "myopic.loss": [
+              0.010795454545454546,
+              0.11136363636363636
+            ],
+            "myopic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "myopic.scaled_cost": [
+              0.0,
+              0.0005876342541800674
+            ],
+            "posterior.different": [
+              0.10031230277541539,
+              0.133364219778122
+            ],
+            "posterior.excess": [
+              -0.040745548590891516,
+              0.21000166764126524
+            ],
+            "posterior.first_arm": [
+              0.477308533662409,
+              0.540331415047672
+            ],
+            "posterior.loss": [
+              0.2383606395530771,
+              0.41649212251570905
+            ],
+            "posterior.posterior_cost": [
+              0.19756866765004824,
+              0.2878465185094034
+            ],
+            "posterior.scaled_cost": [
+              0.20205922164506943,
+              0.29357346035639464
+            ],
+            "scale_disagreement": [
+              0.0,
+              0.003409090909090909
+            ],
+            "scaled_dynamic.different": [
+              0.03125,
+              0.06761363636363636
+            ],
+            "scaled_dynamic.excess": [
+              -0.2909232954545454,
+              -0.08068181818181819
+            ],
+            "scaled_dynamic.first_arm": [
+              0.47102272727272726,
+              0.5465909090909091
+            ],
+            "scaled_dynamic.loss": [
+              0.010795454545454546,
+              0.10853693181818161
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.0,
+              0.00013718675690506675
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.03125,
+              0.06761363636363636
+            ],
+            "scaled_myopic.excess": [
+              -0.2909232954545454,
+              -0.08068181818181819
+            ],
+            "scaled_myopic.first_arm": [
+              0.47102272727272726,
+              0.5465909090909091
+            ],
+            "scaled_myopic.loss": [
+              0.010795454545454546,
+              0.10853693181818161
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.0,
+              0.00013718675690506675
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_posterior.different": [
+              0.05181316272610674,
+              0.08787965813463869
+            ],
+            "scaled_posterior.excess": [
+              -0.1920471279758751,
+              0.042317727367897434
+            ],
+            "scaled_posterior.first_arm": [
+              0.47766557209122434,
+              0.5481853014610709
+            ],
+            "scaled_posterior.loss": [
+              0.0883455880574059,
+              0.24966375600514765
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.05143408524625832,
+              0.12759640481622042
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.0518034080882158,
+              0.12895337081457206
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.04943181818181818,
+            "dynamic.excess": -0.1744318181818182,
+            "dynamic.first_arm": 0.5073863636363637,
+            "dynamic.loss": 0.055113636363636365,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.00019587808472668915,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5056818181818182,
+            "human.loss": 0.22954545454545455,
+            "human.posterior_cost": 0.17660280234057413,
+            "human.scaled_cost": 0.1812574948264645,
+            "myopic.different": 0.04943181818181818,
+            "myopic.excess": -0.1744318181818182,
+            "myopic.first_arm": 0.5073863636363637,
+            "myopic.loss": 0.055113636363636365,
+            "myopic.posterior_cost": 0.0,
+            "myopic.scaled_cost": 0.00019587808472668915,
+            "posterior.different": 0.11624763766898431,
+            "posterior.excess": 0.0909753699399454,
+            "posterior.first_arm": 0.508853348913099,
+            "posterior.loss": 0.3205208244853999,
+            "posterior.posterior_cost": 0.24114863111544685,
+            "posterior.scaled_cost": 0.246142403387593,
+            "scale_disagreement": 0.0011363636363636363,
+            "scaled_dynamic.different": 0.048295454545454544,
+            "scaled_dynamic.excess": -0.17556818181818182,
+            "scaled_dynamic.first_arm": 0.5085227272727273,
+            "scaled_dynamic.loss": 0.05397727272727273,
+            "scaled_dynamic.posterior_cost": 4.572891896835559e-05,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.048295454545454544,
+            "scaled_myopic.excess": -0.17556818181818182,
+            "scaled_myopic.first_arm": 0.5085227272727273,
+            "scaled_myopic.loss": 0.05397727272727273,
+            "scaled_myopic.posterior_cost": 4.572891896835559e-05,
+            "scaled_myopic.scaled_cost": 0.0,
+            "scaled_posterior.different": 0.06922799827283169,
+            "scaled_posterior.excess": -0.06702427415238568,
+            "scaled_posterior.first_arm": 0.5132278485330696,
+            "scaled_posterior.loss": 0.16252118039306887,
+            "scaled_posterior.posterior_cost": 0.0873261434830004,
+            "scaled_posterior.scaled_cost": 0.08809974517884908,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": -0.1744318181818182,
+            "unique.dynamic.loss": 0.055113636363636365,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.22954545454545455,
+            "unique.myopic.excess": -0.1744318181818182,
+            "unique.myopic.loss": 0.055113636363636365,
+            "unique.posterior.excess": 0.0909753699399454,
+            "unique.posterior.loss": 0.3205208244853999,
+            "unique.scaled_dynamic.excess": -0.17556818181818182,
+            "unique.scaled_dynamic.loss": 0.05397727272727273,
+            "unique.scaled_myopic.excess": -0.17556818181818182,
+            "unique.scaled_myopic.loss": 0.05397727272727273,
+            "unique.scaled_posterior.excess": -0.06702427415238568,
+            "unique.scaled_posterior.loss": 0.16252118039306887
+          },
+          "n": 880,
+          "states": 880
+        },
+        "no_slow_game": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.1463622159090909,
+              0.18022869318181817
+            ],
+            "dynamic.excess": [
+              -0.3882159090909091,
+              -0.15795312500000003
+            ],
+            "dynamic.first_arm": [
+              0.4861335227272727,
+              0.5461363636363636
+            ],
+            "dynamic.loss": [
+              0.7487485795454546,
+              0.9704034090909089
+            ],
+            "dynamic.posterior_cost": [
+              1.002172902745099e-14,
+              1.010298221344867e-14
+            ],
+            "dynamic.scaled_cost": [
+              0.00840408349487745,
+              0.019426294565615256
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.first_arm": [
+              0.47351988636363634,
+              0.5315909090909091
+            ],
+            "human.loss": [
+              1.0529545454545455,
+              1.2057954545454546
+            ],
+            "human.posterior_cost": [
+              0.32424031478981663,
+              0.45684965850660253
+            ],
+            "human.scaled_cost": [
+              0.37228440489315723,
+              0.5074343908461544
+            ],
+            "myopic.different": [
+              0.15102130681818182,
+              0.174375
+            ],
+            "myopic.excess": [
+              -0.5225568181818182,
+              -0.39204545454545453
+            ],
+            "myopic.first_arm": [
+              0.4766463068181818,
+              0.5405127840909091
+            ],
+            "myopic.loss": [
+              0.6153380681818182,
+              0.7301789772727272
+            ],
+            "myopic.posterior_cost": [
+              0.10655840514857362,
+              0.15859014049588002
+            ],
+            "myopic.scaled_cost": [
+              0.07481226368673376,
+              0.10867259529937326
+            ],
+            "posterior.different": [
+              0.21277920010304485,
+              0.23151401145471293
+            ],
+            "posterior.excess": [
+              -0.1635745174921533,
+              0.037110115398029844
+            ],
+            "posterior.first_arm": [
+              0.48289927803250243,
+              0.5338197290160185
+            ],
+            "posterior.loss": [
+              0.9749251372824791,
+              1.1658756528826326
+            ],
+            "posterior.posterior_cost": [
+              0.34220324751507697,
+              0.39788574862522674
+            ],
+            "posterior.scaled_cost": [
+              0.35793634390933554,
+              0.41324116496108876
+            ],
+            "scale_disagreement": [
+              0.013068181818181817,
+              0.023068181818181818
+            ],
+            "scaled_dynamic.different": [
+              0.14471448863636363,
+              0.17289914772727272
+            ],
+            "scaled_dynamic.excess": [
+              -0.4276150568181818,
+              -0.22624715909090914
+            ],
+            "scaled_dynamic.first_arm": [
+              0.48409090909090907,
+              0.546421875
+            ],
+            "scaled_dynamic.loss": [
+              0.715,
+              0.8998906249999999
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.005629778513130107,
+              0.011314446116789882
+            ],
+            "scaled_dynamic.scaled_cost": [
+              3.698076251789186e-15,
+              3.859513718719076e-15
+            ],
+            "scaled_myopic.different": [
+              0.15073863636363635,
+              0.17397727272727273
+            ],
+            "scaled_myopic.excess": [
+              -0.5226704545454546,
+              -0.392328125
+            ],
+            "scaled_myopic.first_arm": [
+              0.476875,
+              0.5405127840909091
+            ],
+            "scaled_myopic.loss": [
+              0.6153394886363637,
+              0.7300610795454545
+            ],
+            "scaled_myopic.posterior_cost": [
+              0.10661145835398204,
+              0.15857884002925782
+            ],
+            "scaled_myopic.scaled_cost": [
+              0.07475566835479527,
+              0.10857605796443341
+            ],
+            "scaled_posterior.different": [
+              0.17461148087314007,
+              0.19580742213377064
+            ],
+            "scaled_posterior.excess": [
+              -0.35891528342347684,
+              -0.17626492571931662
+            ],
+            "scaled_posterior.first_arm": [
+              0.48393817051588633,
+              0.5418269492323528
+            ],
+            "scaled_posterior.loss": [
+              0.77697080697032,
+              0.9524007483087082
+            ],
+            "scaled_posterior.posterior_cost": [
+              0.182390088550162,
+              0.2369048495452178
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.17155919474772943,
+              0.22126161937492358
+            ],
+            "true_tie": [
+              0.03068181818181818,
+              0.056818181818181816
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.1630681818181818,
+            "dynamic.excess": -0.27761363636363634,
+            "dynamic.first_arm": 0.5168181818181818,
+            "dynamic.loss": 0.8504545454545455,
+            "dynamic.posterior_cost": 1.0060109311250574e-14,
+            "dynamic.scaled_cost": 0.013501415669801705,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.first_arm": 0.5023863636363637,
+            "human.loss": 1.128068181818182,
+            "human.posterior_cost": 0.38887058448364753,
+            "human.scaled_cost": 0.4378253573315767,
+            "myopic.different": 0.16221590909090908,
+            "myopic.excess": -0.45636363636363636,
+            "myopic.first_arm": 0.5085795454545454,
+            "myopic.loss": 0.6717045454545455,
+            "myopic.posterior_cost": 0.13166956066414856,
+            "myopic.scaled_cost": 0.0909314326347891,
+            "posterior.different": 0.22192285366004738,
+            "posterior.excess": -0.06342105133075875,
+            "posterior.first_arm": 0.5084962281155906,
+            "posterior.loss": 1.0646471304874234,
+            "posterior.posterior_cost": 0.3691400329737923,
+            "posterior.scaled_cost": 0.3847579334427388,
+            "scale_disagreement": 0.01784090909090909,
+            "scaled_dynamic.different": 0.15863636363636363,
+            "scaled_dynamic.excess": -0.3277272727272727,
+            "scaled_dynamic.first_arm": 0.5157954545454545,
+            "scaled_dynamic.loss": 0.800340909090909,
+            "scaled_dynamic.posterior_cost": 0.008267929222173342,
+            "scaled_dynamic.scaled_cost": 3.774518576481579e-15,
+            "scaled_myopic.different": 0.161875,
+            "scaled_myopic.excess": -0.4565909090909091,
+            "scaled_myopic.first_arm": 0.5086931818181818,
+            "scaled_myopic.loss": 0.6714772727272728,
+            "scaled_myopic.posterior_cost": 0.1317164804589967,
+            "scaled_myopic.scaled_cost": 0.09086197713832046,
+            "scaled_posterior.different": 0.18491745391591163,
+            "scaled_posterior.excess": -0.26866583377779224,
+            "scaled_posterior.first_arm": 0.5130621421430298,
+            "scaled_posterior.loss": 0.8594023480403895,
+            "scaled_posterior.posterior_cost": 0.20856673021215538,
+            "scaled_posterior.scaled_cost": 0.19523134982442306,
+            "true_tie": 0.04318181818181818,
+            "unique.dynamic.excess": -0.2695493835958939,
+            "unique.dynamic.loss": 0.19350943354405076,
+            "unique.human.excess": 0.0,
+            "unique.human.loss": 0.46305881713994473,
+            "unique.myopic.excess": -0.3590228066723044,
+            "unique.myopic.loss": 0.10403601046764023,
+            "unique.posterior.excess": -0.03125251777959571,
+            "unique.posterior.loss": 0.43180629936034887,
+            "unique.scaled_dynamic.excess": -0.29534655148505445,
+            "unique.scaled_dynamic.loss": 0.16771226565489022,
+            "unique.scaled_myopic.excess": -0.3593284301441871,
+            "unique.scaled_myopic.loss": 0.1037303869957576,
+            "unique.scaled_posterior.excess": -0.2310224509608442,
+            "unique.scaled_posterior.loss": 0.23203636617910042
+          },
+          "n": 8800,
+          "states": 6544
+        },
+        "paper_change": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.38035460386002795,
+              0.6386522458811555
+            ],
+            "dynamic.excess": [
+              0.45221018231854143,
+              2.3512858301077517
+            ],
+            "dynamic.explore": [
+              1.0,
+              1.0
+            ],
+            "dynamic.first_arm": [
+              0.44532467924325886,
+              0.6683578320518618
+            ],
+            "dynamic.loss": [
+              3.543957288976657,
+              5.247668176041952
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.1432091786310185,
+              0.24920646502590887
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.explore": [
+              0.3613477541188443,
+              0.6196453961399718
+            ],
+            "human.first_arm": [
+              0.34436885583995963,
+              0.5445553948184193
+            ],
+            "human.loss": [
+              2.4190458580579426,
+              3.5741980016453
+            ],
+            "human.posterior_cost": [
+              0.6274999421244887,
+              1.1523549105228597
+            ],
+            "human.scaled_cost": [
+              0.4650336141460471,
+              0.7874229064460684
+            ],
+            "myopic.different": [
+              0.3613477541188443,
+              0.6196453961399718
+            ],
+            "myopic.excess": [
+              -1.8571789321789323,
+              -0.7492023589258024
+            ],
+            "myopic.explore": [
+              0.0,
+              0.0
+            ],
+            "myopic.first_arm": [
+              0.3316421679481381,
+              0.5546753207567411
+            ],
+            "myopic.loss": [
+              1.2984161251423596,
+              2.132010576047461
+            ],
+            "myopic.posterior_cost": [
+              1.7360204655634015,
+              1.9723784618442097
+            ],
+            "myopic.scaled_cost": [
+              1.1460568706312992,
+              1.377191586713487
+            ],
+            "posterior.different": [
+              0.45670282560146325,
+              0.531561624155724
+            ],
+            "posterior.excess": [
+              -0.9587076463411356,
+              0.15490927205254998
+            ],
+            "posterior.explore": [
+              0.36805283580651255,
+              0.38830467998897916
+            ],
+            "posterior.first_arm": [
+              0.4548262747567078,
+              0.5146199784184896
+            ],
+            "posterior.loss": [
+              2.224891317056383,
+              2.9761009103777254
+            ],
+            "posterior.posterior_cost": [
+              1.0632967909028554,
+              1.190318681909969
+            ],
+            "posterior.scaled_cost": [
+              0.7604215544969593,
+              0.8707354712851698
+            ],
+            "scale_disagreement": [
+              0.20712601386164944,
+              0.30224002536337913
+            ],
+            "scaled_dynamic.different": [
+              0.36228733133571084,
+              0.5217455055463469
+            ],
+            "scaled_dynamic.excess": [
+              -0.16576375041017744,
+              1.399710252600297
+            ],
+            "scaled_dynamic.explore": [
+              0.6977599746366208,
+              0.7928739861383506
+            ],
+            "scaled_dynamic.first_arm": [
+              0.4673196472189592,
+              0.6209694849865204
+            ],
+            "scaled_dynamic.loss": [
+              2.9775929130361547,
+              4.275224101848622
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.09901297035995445,
+              0.15135501444697555
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.36040179825191393,
+              0.6180868198151949
+            ],
+            "scaled_myopic.excess": [
+              -1.8626292335115864,
+              -0.754199101102771
+            ],
+            "scaled_myopic.explore": [
+              0.0,
+              0.005940594059405941
+            ],
+            "scaled_myopic.first_arm": [
+              0.3305483909168106,
+              0.5518883239402107
+            ],
+            "scaled_myopic.loss": [
+              1.2933887768817205,
+              2.1283560177705976
+            ],
+            "scaled_myopic.posterior_cost": [
+              1.7352913017297893,
+              1.9708413841524486
+            ],
+            "scaled_myopic.scaled_cost": [
+              1.145332261871738,
+              1.3761888943720624
+            ],
+            "scaled_posterior.different": [
+              0.43791728793847107,
+              0.5369061428107755
+            ],
+            "scaled_posterior.excess": [
+              -1.116383448907153,
+              -0.001284031554633632
+            ],
+            "scaled_posterior.explore": [
+              0.3098920270187388,
+              0.3318234969400676
+            ],
+            "scaled_posterior.first_arm": [
+              0.4384354418499115,
+              0.5232573504972292
+            ],
+            "scaled_posterior.loss": [
+              2.0862397957438104,
+              2.8012103682816623
+            ],
+            "scaled_posterior.posterior_cost": [
+              1.1338500618676504,
+              1.2625066008295163
+            ],
+            "scaled_posterior.scaled_cost": [
+              0.7770432611076764,
+              0.8938278860502729
+            ],
+            "true_tie": [
+              0.05681616698903933,
+              0.1420374042289938
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.5269565217391304,
+            "dynamic.excess": 1.4521739130434783,
+            "dynamic.explore": 1.0,
+            "dynamic.first_arm": 0.5617391304347826,
+            "dynamic.loss": 4.384347826086956,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.19977222207762116,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.explore": 0.47304347826086957,
+            "human.first_arm": 0.44173913043478263,
+            "human.loss": 2.9321739130434783,
+            "human.posterior_cost": 0.9272232655832208,
+            "human.scaled_cost": 0.6445185703372934,
+            "myopic.different": 0.47304347826086957,
+            "myopic.excess": -1.2295652173913043,
+            "myopic.explore": 0.0,
+            "myopic.first_arm": 0.43826086956521737,
+            "myopic.loss": 1.702608695652174,
+            "myopic.posterior_cost": 1.8536681038782128,
+            "myopic.scaled_cost": 1.2561675659727027,
+            "posterior.different": 0.48971710546633856,
+            "posterior.excess": -0.33901905558041867,
+            "posterior.explore": 0.3776898786073259,
+            "posterior.first_arm": 0.48387642048687995,
+            "posterior.loss": 2.59315485746306,
+            "posterior.posterior_cost": 1.1276398890333348,
+            "posterior.scaled_cost": 0.8139164182339007,
+            "scale_disagreement": 0.25565217391304346,
+            "scaled_dynamic.different": 0.45217391304347826,
+            "scaled_dynamic.excess": 0.6904347826086956,
+            "scaled_dynamic.explore": 0.7443478260869565,
+            "scaled_dynamic.first_arm": 0.5495652173913044,
+            "scaled_dynamic.loss": 3.6226086956521737,
+            "scaled_dynamic.posterior_cost": 0.1255828075532269,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.47130434782608693,
+            "scaled_myopic.excess": -1.2330434782608695,
+            "scaled_myopic.explore": 0.0017391304347826088,
+            "scaled_myopic.first_arm": 0.4365217391304348,
+            "scaled_myopic.loss": 1.6991304347826086,
+            "scaled_myopic.posterior_cost": 1.8526263587725254,
+            "scaled_myopic.scaled_cost": 1.2552990705589775,
+            "scaled_posterior.different": 0.4808575305120279,
+            "scaled_posterior.excess": -0.4917542993678204,
+            "scaled_posterior.explore": 0.32061466803156136,
+            "scaled_posterior.first_arm": 0.4794734723191008,
+            "scaled_posterior.loss": 2.440419613675657,
+            "scaled_posterior.posterior_cost": 1.1989387728446796,
+            "scaled_posterior.scaled_cost": 0.8338181125877596,
+            "true_tie": 0.09739130434782609,
+            "unique.dynamic.excess": 1.9587108825517456,
+            "unique.dynamic.explore": 1.0,
+            "unique.dynamic.loss": 3.5971396732024425,
+            "unique.human.excess": 0.0,
+            "unique.human.explore": 0.23933271945338289,
+            "unique.human.loss": 1.6384287906506982,
+            "unique.myopic.excess": -0.20725922828011828,
+            "unique.myopic.explore": 0.0,
+            "unique.myopic.loss": 1.4311695623705796,
+            "unique.posterior.excess": 0.5441507117885046,
+            "unique.posterior.explore": 0.3903213935014213,
+            "unique.posterior.loss": 2.182579502439203,
+            "unique.scaled_dynamic.excess": 1.3399919770791084,
+            "unique.scaled_dynamic.explore": 0.5932835820895522,
+            "unique.scaled_dynamic.loss": 2.9784207677298062,
+            "unique.scaled_myopic.excess": -0.21472191484728248,
+            "unique.scaled_myopic.explore": 0.0037313432835820886,
+            "unique.scaled_myopic.loss": 1.4237068758034153,
+            "unique.scaled_posterior.excess": 0.42852571563574793,
+            "unique.scaled_posterior.explore": 0.3213040988389733,
+            "unique.scaled_posterior.loss": 2.0669545062864465
+          },
+          "n": 575,
+          "states": 268
+        },
+        "shared_change": {
+          "draws": 5000,
+          "groups": 44,
+          "interval": {
+            "dynamic.different": [
+              0.3333333333333333,
+              0.6129032258064516
+            ],
+            "dynamic.excess": [
+              0.14942342140618003,
+              2.2259439555349694
+            ],
+            "dynamic.explore": [
+              1.0,
+              1.0
+            ],
+            "dynamic.first_arm": [
+              0.45237796123474516,
+              0.6919671193164477
+            ],
+            "dynamic.loss": [
+              3.842757082993399,
+              5.528880805505033
+            ],
+            "dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "human.different": [
+              0.0,
+              0.0
+            ],
+            "human.excess": [
+              0.0,
+              0.0
+            ],
+            "human.explore": [
+              0.3870967741935484,
+              0.6666666666666666
+            ],
+            "human.first_arm": [
+              0.33823351804489915,
+              0.55425053708201
+            ],
+            "human.loss": [
+              2.7276158367123786,
+              4.233437938388433
+            ],
+            "human.posterior_cost": [
+              0.7849255327617003,
+              1.4438404421030058
+            ],
+            "human.scaled_cost": [
+              0.5607966225494209,
+              1.014375829535579
+            ],
+            "myopic.different": [
+              0.3870967741935484,
+              0.6666666666666666
+            ],
+            "myopic.excess": [
+              -2.111711934350091,
+              -0.7781839622641527
+            ],
+            "myopic.explore": [
+              0.0,
+              0.0
+            ],
+            "myopic.first_arm": [
+              0.30803288068355206,
+              0.5476220387652548
+            ],
+            "myopic.loss": [
+              1.5213085447449122,
+              2.6147212957885193
+            ],
+            "myopic.posterior_cost": [
+              2.256029114448434,
+              2.4534829254717465
+            ],
+            "myopic.scaled_cost": [
+              1.6184547641402844,
+              1.8147319814456013
+            ],
+            "posterior.different": [
+              0.46767028161883983,
+              0.5388670031218742
+            ],
+            "posterior.excess": [
+              -1.1444441445144558,
+              0.12164330479491926
+            ],
+            "posterior.explore": [
+              0.37441838108551334,
+              0.3910926185932461
+            ],
+            "posterior.first_arm": [
+              0.450795184269295,
+              0.5100534892009277
+            ],
+            "posterior.loss": [
+              2.553875757426152,
+              3.3806187796076808
+            ],
+            "posterior.posterior_cost": [
+              1.377402932880402,
+              1.4630617716524854
+            ],
+            "posterior.scaled_cost": [
+              0.9810677106468799,
+              1.0717071904089168
+            ],
+            "scale_disagreement": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.different": [
+              0.3333333333333333,
+              0.6129032258064516
+            ],
+            "scaled_dynamic.excess": [
+              0.14942342140618003,
+              2.2259439555349694
+            ],
+            "scaled_dynamic.explore": [
+              1.0,
+              1.0
+            ],
+            "scaled_dynamic.first_arm": [
+              0.45237796123474516,
+              0.6919671193164477
+            ],
+            "scaled_dynamic.loss": [
+              3.842757082993399,
+              5.528880805505033
+            ],
+            "scaled_dynamic.posterior_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_dynamic.scaled_cost": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.different": [
+              0.3870967741935484,
+              0.6666666666666666
+            ],
+            "scaled_myopic.excess": [
+              -2.111711934350091,
+              -0.7781839622641527
+            ],
+            "scaled_myopic.explore": [
+              0.0,
+              0.0
+            ],
+            "scaled_myopic.first_arm": [
+              0.30803288068355206,
+              0.5476220387652548
+            ],
+            "scaled_myopic.loss": [
+              1.5213085447449122,
+              2.6147212957885193
+            ],
+            "scaled_myopic.posterior_cost": [
+              2.256029114448434,
+              2.4534829254717465
+            ],
+            "scaled_myopic.scaled_cost": [
+              1.6184547641402844,
+              1.8147319814456013
+            ],
+            "scaled_posterior.different": [
+              0.46001371678234737,
+              0.5534276647456903
+            ],
+            "scaled_posterior.excess": [
+              -1.2771998941794827,
+              -0.003414612791005601
+            ],
+            "scaled_posterior.explore": [
+              0.33344205825566486,
+              0.3546349759062798
+            ],
+            "scaled_posterior.first_arm": [
+              0.43605988576473115,
+              0.5137021715098048
+            ],
+            "scaled_posterior.loss": [
+              2.4265212530540747,
+              3.25129665966542
+            ],
+            "scaled_posterior.posterior_cost": [
+              1.4604177358087667,
+              1.542806654895959
+            ],
+            "scaled_posterior.scaled_cost": [
+              1.0385802190616331,
+              1.1282003797122546
+            ],
+            "true_tie": [
+              0.02758525695829771,
+              0.09780133173802213
+            ]
+          },
+          "mean": {
+            "dynamic.different": 0.4928571428571429,
+            "dynamic.excess": 1.2714285714285714,
+            "dynamic.explore": 1.0,
+            "dynamic.first_arm": 0.5785714285714286,
+            "dynamic.loss": 4.666666666666667,
+            "dynamic.posterior_cost": 0.0,
+            "dynamic.scaled_cost": 0.0,
+            "human.different": 0.0,
+            "human.excess": 0.0,
+            "human.explore": 0.5071428571428571,
+            "human.first_arm": 0.44285714285714284,
+            "human.loss": 3.395238095238095,
+            "human.posterior_cost": 1.163970825572544,
+            "human.scaled_cost": 0.8179999456569503,
+            "myopic.different": 0.5071428571428571,
+            "myopic.excess": -1.3642857142857143,
+            "myopic.explore": 0.0,
+            "myopic.first_arm": 0.42142857142857143,
+            "myopic.loss": 2.030952380952381,
+            "myopic.posterior_cost": 2.3566341476046704,
+            "myopic.scaled_cost": 1.7157319124628305,
+            "posterior.different": 0.49876629343881784,
+            "posterior.excess": -0.4319576620661802,
+            "posterior.explore": 0.3826931797142957,
+            "posterior.first_arm": 0.47918199101781994,
+            "posterior.loss": 2.963280433171915,
+            "posterior.posterior_cost": 1.4226705991307067,
+            "posterior.scaled_cost": 1.0265769677371313,
+            "scale_disagreement": 0.0,
+            "scaled_dynamic.different": 0.4928571428571429,
+            "scaled_dynamic.excess": 1.2714285714285714,
+            "scaled_dynamic.explore": 1.0,
+            "scaled_dynamic.first_arm": 0.5785714285714286,
+            "scaled_dynamic.loss": 4.666666666666667,
+            "scaled_dynamic.posterior_cost": 0.0,
+            "scaled_dynamic.scaled_cost": 0.0,
+            "scaled_myopic.different": 0.5071428571428571,
+            "scaled_myopic.excess": -1.3642857142857143,
+            "scaled_myopic.explore": 0.0,
+            "scaled_myopic.first_arm": 0.42142857142857143,
+            "scaled_myopic.loss": 2.030952380952381,
+            "scaled_myopic.posterior_cost": 2.3566341476046704,
+            "scaled_myopic.scaled_cost": 1.7157319124628305,
+            "scaled_posterior.different": 0.50087260700254,
+            "scaled_posterior.excess": -0.5583382148223286,
+            "scaled_posterior.explore": 0.3440004324426481,
+            "scaled_posterior.first_arm": 0.4731765184674932,
+            "scaled_posterior.loss": 2.8368998804157664,
+            "scaled_posterior.posterior_cost": 1.5041152433278397,
+            "scaled_posterior.scaled_cost": 1.0835817880974585,
+            "true_tie": 0.05952380952380952,
+            "unique.dynamic.excess": 2.6025297139728143,
+            "unique.dynamic.explore": 1.0,
+            "unique.dynamic.loss": 4.750658546611325,
+            "unique.human.excess": 0.0,
+            "unique.human.explore": 0.2049857597379822,
+            "unique.human.loss": 2.1481288326385113,
+            "unique.myopic.excess": -0.14525530600266473,
+            "unique.myopic.explore": 0.0,
+            "unique.myopic.loss": 2.002873526635846,
+            "unique.posterior.excess": 0.8559112632180693,
+            "unique.posterior.explore": 0.3877557135564512,
+            "unique.posterior.loss": 3.004040095856581,
+            "unique.scaled_dynamic.excess": 2.6025297139728143,
+            "unique.scaled_dynamic.explore": 1.0,
+            "unique.scaled_dynamic.loss": 4.750658546611325,
+            "unique.scaled_myopic.excess": -0.14525530600266473,
+            "unique.scaled_myopic.explore": 0.0,
+            "unique.scaled_myopic.loss": 2.002873526635846,
+            "unique.scaled_posterior.excess": 0.7529837017610416,
+            "unique.scaled_posterior.explore": 0.35664096497886444,
+            "unique.scaled_posterior.loss": 2.9011125343995534
+          },
+          "n": 420,
+          "states": 152
+        }
+      },
+      "time": {
+        "empirical_scale": {
+          "clear": 3104,
+          "close": 715,
+          "draws": 5000,
+          "groups": 44,
+          "interval": [
+            0.9465610985897606,
+            1.0417568764276905
+          ],
+          "layers": 244,
+          "ratio": 0.9946299606216685
+        },
+        "published": {
+          "clear": 3691,
+          "close": 1273,
+          "draws": 5000,
+          "groups": 44,
+          "interval": [
+            0.9820740491439586,
+            1.049741553109871
+          ],
+          "layers": 355,
+          "ratio": 1.0164160926403198
+        }
+      }
+    }
+  },
+  "inputs": {
+    "archive.json": "aa385e8193395398c48bb4b1dc4181bd5974d915e7d713c30cbe9f3986198b9c"
+  },
+  "seed": 74335992,
+  "sha256": "ba04a466a2edb03c14f94707050b1f8b17eaf630094c403ff23d7885d8b86db5",
+  "version": "points-v1"
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "ae4c87fbf9fb35a5682f0bc8e571183e348cbe39e977a71056602c9f02406452",
+      "domain": "disagreement",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "408c7dcd74c6965aefe7f3871815a8c080c308b070fdb2faf7e24e8f4c512a0b"
+    },
+    "inputs": "d38c5fd1540de80566adaee7c72be86506672b8fd9ef2d6de42cccc8efe6e847",
+    "queries": 10235,
+    "samples": 5943,
+    "tasks": "00ba0e39e3186083fcd7984167ef737147b9c00103f02e4a4f08723fe657edec"
+  },
+  "sha256": "5baeae91eccfdf8c16f636e601b6cb8a80c4cead693a1091d239dea2def9506c"
+}

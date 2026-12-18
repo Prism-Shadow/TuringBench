@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "anchored_at_end": 13,
+    "annotated": 500,
+    "disagreements_between_mark_and_null": 11,
+    "followup_records": 5597,
+    "followup_same_after_unescape": 5591,
+    "followup_versions": 1869,
+    "included": 413,
+    "incomplete": 1,
+    "marked": 10397,
+    "null": 788,
+    "null_with_text": 7,
+    "screened": 86,
+    "test_documents": 11334,
+    "verified": 500,
+    "worker_summaries": 7499
+  },
+  "files": {
+    "README.md": "2daee1c7d2845c1b7002a869703be44baf311e9707dc31398eca66a0134c65fd",
+    "eval_scores_xsum_summaries.csv": "f7b3d571173ca0dc47a8d72314ce402fb3db7cb54dc84439d35eb766d393fbe3",
+    "factuality_annotations_xsum_summaries.csv": "f0ace0a9b52cacaa632ded3d07a355b7991383ce28fdd9fcbbf08a8523695ecb",
+    "hallucination_annotations_xsum_summaries.csv": "fa7fb66a36cc0f32ede4135985d0d65591dc2a8d21103a0bacd0583d77d4c8ea",
+    "test.parquet": "224e9dbc6fed987759c1954603b43cb280b8d475d78893779130aa707d967ed7"
+  },
+  "private": "4bde8138da3b260db0cdabe9c041bceaf0ff9e14ab5f0a54c439856a53e3b7f9",
+  "published": "3d327e3e8eb05744fcca8f698e1bcb585a53d57b05896b1acf14bffee5270ffa"
+}

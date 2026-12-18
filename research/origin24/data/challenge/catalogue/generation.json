@@ -1,0 +1,19 @@
+{
+  "measurements": "e10d607c3e0f534d2f4375676862dfb1822aecb7fe9196b4703f4194d4945ff8",
+  "outputs": {
+    "glm9": "d60f6b47e075e5a32d959ed56d02e353fe58f3ee5f223ca6f241c26fe5ec0d93",
+    "ministral14": "4ab5d4ede3bb6ff7a4c0c63e62b2def4ff3d7bc911ff08f407be03e29306eee1",
+    "qwen9": "b352ee2b83cd73e87c884f5d50061052bd523019e9710b364235acc2d5cd47e9"
+  },
+  "overlap": "27d466ba8526b94d844c53079cd82adb3d5311c62a6dceeaf18f40216a324015",
+  "possible": 702,
+  "selection": "e9dc463a390d029e2f7507bbd55600c0b46e9109972b39bffed782a68fb2c877",
+  "sources": [
+    "original",
+    "glm9",
+    "ministral14",
+    "qwen9"
+  ],
+  "unique": 1760,
+  "version": "catalogue-2019-v1"
+}

@@ -1,0 +1,2779 @@
+{
+  "hazards": {
+    "A": {
+      "control": 21373,
+      "eligible": 3429,
+      "first": 3429,
+      "groups": 2693,
+      "intersections": 5867,
+      "measures": {
+        "common_sense": {
+          "control_events": 191,
+          "difference": 0.022708393800747087,
+          "first": 0.03237095363079615,
+          "first_events": 111,
+          "interval": [
+            0.008015505496934906,
+            0.03740128210455927
+          ],
+          "matched_human": 0.009662559830049067,
+          "opening_variance": 9.737713487293224e-06,
+          "overlap_variance": 9.78414456579757e-06,
+          "reader_variance": 4.6459938702895474e-05,
+          "se": 0.00749650933369583,
+          "subtracted_se": 0.006812745967991991
+        },
+        "contradicts_knowledge": {
+          "control_events": 98,
+          "difference": 0.006741734161760758,
+          "first": 0.011665208515602217,
+          "first_events": 40,
+          "interval": [
+            0.0008348009786808587,
+            0.012648667344840657
+          ],
+          "matched_human": 0.004923474353841459,
+          "opening_variance": 3.6439273505954657e-06,
+          "overlap_variance": 3.688701077148491e-06,
+          "reader_variance": 5.439043796044529e-06,
+          "se": 0.0030137967991621458,
+          "subtracted_se": 0.0023225567957515063
+        },
+        "contradicts_sentence": {
+          "control_events": 122,
+          "difference": 0.02079823516485231,
+          "first": 0.02741324001166521,
+          "first_events": 94,
+          "interval": [
+            0.006048726474400579,
+            0.03554774385530404
+          ],
+          "matched_human": 0.006615004846812897,
+          "opening_variance": 9.08859830950979e-06,
+          "overlap_variance": 8.446362294940744e-06,
+          "reader_variance": 4.7543013993027354e-05,
+          "se": 0.0075253978168956055,
+          "subtracted_se": 0.006941559623571377
+        },
+        "coreference": {
+          "control_events": 49,
+          "difference": 0.0031863714552539425,
+          "first": 0.0058326042578011085,
+          "first_events": 20,
+          "interval": [
+            -0.0011078376658222198,
+            0.007480580576330105
+          ],
+          "matched_human": 0.002646232802547166,
+          "opening_variance": 2.036968838603066e-06,
+          "overlap_variance": 1.9058096535389986e-06,
+          "reader_variance": 2.763351257552928e-06,
+          "se": 0.002190963280421649,
+          "subtracted_se": 0.001701326083564522
+        },
+        "generic": {
+          "control_events": 224,
+          "difference": 0.005056710489757636,
+          "first": 0.016622922134733157,
+          "first_events": 57,
+          "interval": [
+            -0.0013963224931605994,
+            0.011509743472675872
+          ],
+          "matched_human": 0.01156621164497552,
+          "opening_variance": 5.609590999619735e-06,
+          "overlap_variance": 5.509420865338357e-06,
+          "reader_variance": 5.230466546827239e-06,
+          "se": 0.003292424265863525,
+          "subtracted_se": 0.0023088171606059707
+        },
+        "grammar": {
+          "control_events": 255,
+          "difference": 0.008697860800950379,
+          "first": 0.019830854476523767,
+          "first_events": 68,
+          "interval": [
+            -0.00010533714496729386,
+            0.017501058746868053
+          ],
+          "matched_human": 0.011132993675573388,
+          "opening_variance": 6.241993386200475e-06,
+          "overlap_variance": 6.332324487321415e-06,
+          "reader_variance": 1.3931669196757034e-05,
+          "se": 0.004491510055978669,
+          "subtracted_se": 0.0037203948843686063
+        },
+        "irrelevant": {
+          "control_events": 384,
+          "difference": 0.05137149880184741,
+          "first": 0.07144940215806357,
+          "first_events": 245,
+          "interval": [
+            0.03065901032389517,
+            0.07208398727979964
+          ],
+          "matched_human": 0.020077903356216162,
+          "opening_variance": 2.269160400933451e-05,
+          "overlap_variance": 2.1185064447363348e-05,
+          "reader_variance": 8.898658882673649e-05,
+          "se": 0.010567790347848077,
+          "subtracted_se": 0.009512787624493025
+        },
+        "literal4": {
+          "control_events": 788,
+          "difference": -0.024207041475753553,
+          "first": 0.018081073199183437,
+          "first_events": 62,
+          "interval": [
+            -0.0359344371623751,
+            -0.012479645789132007
+          ],
+          "matched_human": 0.04228811467493699,
+          "opening_variance": 2.3369052861154303e-05,
+          "overlap_variance": 9.993409868389886e-06,
+          "reader_variance": 1.2432921339297661e-05,
+          "se": 0.005983475093994456,
+          "subtracted_se": 0.005080213020342954
+        },
+        "repetition": {
+          "control_events": 118,
+          "difference": 0.004950372766862537,
+          "first": 0.011665208515602217,
+          "first_events": 40,
+          "interval": [
+            -0.0020981370924004457,
+            0.011998882626125518
+          ],
+          "matched_human": 0.00671483574873968,
+          "opening_variance": 4.429104786851513e-06,
+          "overlap_variance": 3.891352766233056e-06,
+          "reader_variance": 8.503870302843808e-06,
+          "se": 0.003596244581462073,
+          "subtracted_se": 0.0030069290519502225
+        },
+        "stop": {
+          "control_events": 2243,
+          "difference": 0.21208719386050517,
+          "first": 0.3330417031204433,
+          "first_events": 1142,
+          "interval": [
+            0.12118494064198064,
+            0.3029894470790297
+          ],
+          "matched_human": 0.12095450925993811,
+          "opening_variance": 8.632600174919748e-05,
+          "overlap_variance": 7.400763613924921e-05,
+          "reader_variance": 0.0020647369214534124,
+          "se": 0.04637955285686366,
+          "subtracted_se": 0.04557472201849794
+        }
+      },
+      "readers": 141,
+      "strata": 36
+    },
+    "B": {
+      "control": 55040,
+      "eligible": 8829,
+      "first": 8829,
+      "groups": 4916,
+      "intersections": 13707,
+      "measures": {
+        "common_sense": {
+          "control_events": 709,
+          "difference": 0.056527646192888414,
+          "first": 0.07067618076792388,
+          "first_events": 624,
+          "interval": [
+            0.0364536632243138,
+            0.07660162916146303
+          ],
+          "matched_human": 0.014148534575035464,
+          "opening_variance": 8.963879581043243e-06,
+          "overlap_variance": 7.836501334776392e-06,
+          "reader_variance": 9.593501717448951e-05,
+          "se": 0.010242016244643081,
+          "subtracted_se": 0.009852024940120501
+        },
+        "contradicts_knowledge": {
+          "control_events": 485,
+          "difference": 0.0250532368936719,
+          "first": 0.03443198550232189,
+          "first_events": 304,
+          "interval": [
+            0.016212423847789474,
+            0.033894049939554326
+          ],
+          "matched_human": 0.009378748608649993,
+          "opening_variance": 4.594898805067258e-06,
+          "overlap_variance": 4.022023982369284e-06,
+          "reader_variance": 1.5751531798638114e-05,
+          "se": 0.004510701786164252,
+          "subtracted_se": 0.004040347339194502
+        },
+        "contradicts_sentence": {
+          "control_events": 456,
+          "difference": 0.031747813784875956,
+          "first": 0.04134103522482727,
+          "first_events": 365,
+          "interval": [
+            0.019618580165997285,
+            0.04387704740375463
+          ],
+          "matched_human": 0.009593221439951316,
+          "opening_variance": 5.180516722897847e-06,
+          "overlap_variance": 4.804503795621327e-06,
+          "reader_variance": 3.3116993428402786e-05,
+          "se": 0.0061884982145348185,
+          "subtracted_se": 0.005787314261009101
+        },
+        "coreference": {
+          "control_events": 163,
+          "difference": 0.008291904500310756,
+          "first": 0.011666100351115642,
+          "first_events": 103,
+          "interval": [
+            0.004151058571439727,
+            0.012432750429181783
+          ],
+          "matched_human": 0.003374195850804886,
+          "opening_variance": 1.7098417025741695e-06,
+          "overlap_variance": 1.4080663208556292e-06,
+          "reader_variance": 2.7537243037248393e-06,
+          "se": 0.0021127153159616677,
+          "subtracted_se": 0.0017479987658586547
+        },
+        "generic": {
+          "control_events": 493,
+          "difference": 0.011324064844648582,
+          "first": 0.022086306489976216,
+          "first_events": 195,
+          "interval": [
+            0.005061203231755092,
+            0.017586926457542073
+          ],
+          "matched_human": 0.010762241645327634,
+          "opening_variance": 2.694392033099418e-06,
+          "overlap_variance": 2.7712370617396325e-06,
+          "reader_variance": 7.5161653132285735e-06,
+          "se": 0.003195396273755102,
+          "subtracted_se": 0.0027275117386710472
+        },
+        "grammar": {
+          "control_events": 599,
+          "difference": 0.013499784336663953,
+          "first": 0.024125042473666328,
+          "first_events": 213,
+          "interval": [
+            0.006282338852527255,
+            0.02071722982080065
+          ],
+          "matched_human": 0.010625258137002375,
+          "opening_variance": 3.112213055909266e-06,
+          "overlap_variance": 2.928119926199446e-06,
+          "reader_variance": 1.0448135173223294e-05,
+          "se": 0.003682437810626618,
+          "subtracted_se": 0.00326070978514389
+        },
+        "irrelevant": {
+          "control_events": 1167,
+          "difference": 0.07665790741327472,
+          "first": 0.1018235360743006,
+          "first_events": 899,
+          "interval": [
+            0.054045647543808854,
+            0.09927016728274057
+          ],
+          "matched_human": 0.025165628661025875,
+          "opening_variance": 1.269355307183697e-05,
+          "overlap_variance": 1.1212949591866752e-05,
+          "reader_variance": 0.00012041064516914938,
+          "se": 0.011537079276878805,
+          "subtracted_se": 0.011040436977272214
+        },
+        "literal4": {
+          "control_events": 2051,
+          "difference": -0.018955244415389087,
+          "first": 0.023332200702231284,
+          "first_events": 206,
+          "interval": [
+            -0.02806369662317578,
+            -0.009846792207602394
+          ],
+          "matched_human": 0.04228744511762037,
+          "opening_variance": 1.7674176773137236e-05,
+          "overlap_variance": 4.119630613060012e-06,
+          "reader_variance": 3.922801222462711e-06,
+          "se": 0.0046472548881678465,
+          "subtracted_se": 0.004180591750283676
+        },
+        "repetition": {
+          "control_events": 227,
+          "difference": 0.007524404889304473,
+          "first": 0.012345679012345678,
+          "first_events": 109,
+          "interval": [
+            0.0032424667458226565,
+            0.01180634303278629
+          ],
+          "matched_human": 0.004821274123041205,
+          "opening_variance": 1.9633932037160763e-06,
+          "overlap_variance": 1.5119370909493253e-06,
+          "reader_variance": 2.8095316460397015e-06,
+          "se": 0.002184702462523393,
+          "subtracted_se": 0.0018058205223129048
+        },
+        "stop": {
+          "control_events": 4069,
+          "difference": 0.2074539446814152,
+          "first": 0.290519877675841,
+          "first_events": 2565,
+          "interval": [
+            0.16794156276583447,
+            0.24696632659699594
+          ],
+          "matched_human": 0.08306593299442577,
+          "opening_variance": 3.5198576608887526e-05,
+          "overlap_variance": 2.5881841811292533e-05,
+          "reader_variance": 0.00037121690186306665,
+          "se": 0.020159748968475628,
+          "subtracted_se": 0.019507271379171964
+        }
+      },
+      "readers": 103,
+      "strata": 36
+    },
+    "New York Times": {
+      "control": 11868,
+      "eligible": 1805,
+      "first": 1805,
+      "groups": 1019,
+      "intersections": 3062,
+      "measures": {
+        "common_sense": {
+          "control_events": 110,
+          "difference": 0.016239384411029498,
+          "first": 0.024930747922437674,
+          "first_events": 45,
+          "interval": [
+            0.0049740992348371645,
+            0.02750466958722183
+          ],
+          "matched_human": 0.008691363511408179,
+          "opening_variance": 1.457792406696875e-05,
+          "overlap_variance": 1.4275440200452216e-05,
+          "reader_variance": 1.8458132291955753e-05,
+          "se": 0.005747700092987151,
+          "subtracted_se": 0.004331352693844301
+        },
+        "contradicts_knowledge": {
+          "control_events": 81,
+          "difference": 0.010505800228227802,
+          "first": 0.017174515235457065,
+          "first_events": 31,
+          "interval": [
+            0.0012616554831637698,
+            0.019749944973291834
+          ],
+          "matched_human": 0.006668715007229263,
+          "opening_variance": 9.579968468305359e-06,
+          "overlap_variance": 9.993398108916758e-06,
+          "reader_variance": 1.2665281593298585e-05,
+          "se": 0.004716487046690995,
+          "subtracted_se": 0.003500264554671145
+        },
+        "contradicts_sentence": {
+          "control_events": 97,
+          "difference": 0.01277104912501044,
+          "first": 0.023822714681440444,
+          "first_events": 43,
+          "interval": [
+            0.0022263713133774156,
+            0.023315726936643466
+          ],
+          "matched_human": 0.011051665556430003,
+          "opening_variance": 1.5445051914663075e-05,
+          "overlap_variance": 1.5152912262404385e-05,
+          "reader_variance": 1.3499741024977137e-05,
+          "se": 0.0053800365184299825,
+          "subtracted_se": 0.003713742139303135
+        },
+        "coreference": {
+          "control_events": 50,
+          "difference": 0.0067995342912973745,
+          "first": 0.011634349030470914,
+          "first_events": 21,
+          "interval": [
+            -0.0001689009648000563,
+            0.013767969547394805
+          ],
+          "matched_human": 0.00483481473917354,
+          "opening_variance": 8.103287590761327e-06,
+          "overlap_variance": 6.983508405676554e-06,
+          "reader_variance": 4.537506489037607e-06,
+          "se": 0.0035553894413691074,
+          "subtracted_se": 0.002378504924132464
+        },
+        "generic": {
+          "control_events": 187,
+          "difference": 0.009813871837577877,
+          "first": 0.02548476454293629,
+          "first_events": 46,
+          "interval": [
+            -0.003056727711795479,
+            0.022684471386951233
+          ],
+          "matched_human": 0.015670892705358413,
+          "opening_variance": 1.4601268650480176e-05,
+          "overlap_variance": 1.5256955887300424e-05,
+          "reader_variance": 2.852097747850408e-05,
+          "se": 0.006566753088778674,
+          "subtracted_se": 0.0052787583996318525
+        },
+        "grammar": {
+          "control_events": 147,
+          "difference": 0.01280434625228383,
+          "first": 0.02548476454293629,
+          "first_events": 46,
+          "interval": [
+            0.0009736804556318545,
+            0.024635012048935805
+          ],
+          "matched_human": 0.01268041829065246,
+          "opening_variance": 1.7441376485190596e-05,
+          "overlap_variance": 1.5064649146467374e-05,
+          "reader_variance": 1.8993910140315997e-05,
+          "se": 0.006036164893830071,
+          "subtracted_se": 0.004622838681918202
+        },
+        "irrelevant": {
+          "control_events": 301,
+          "difference": 0.048411357898661536,
+          "first": 0.07756232686980609,
+          "first_events": 140,
+          "interval": [
+            0.010368798389290557,
+            0.08645391740803252
+          ],
+          "matched_human": 0.029150968971144553,
+          "opening_variance": 4.510526432069171e-05,
+          "overlap_variance": 4.419535657658958e-05,
+          "reader_variance": 0.00033163607317008155,
+          "se": 0.01940982579753804,
+          "subtracted_se": 0.018235843301426552
+        },
+        "literal4": {
+          "control_events": 473,
+          "difference": -0.012150256764572744,
+          "first": 0.03656509695290859,
+          "first_events": 66,
+          "interval": [
+            -0.03223877517806389,
+            0.0079382616489184
+          ],
+          "matched_human": 0.048715353717481334,
+          "opening_variance": 8.032617571154364e-05,
+          "overlap_variance": 2.9075617154006077e-05,
+          "reader_variance": 2.4724689307557227e-05,
+          "se": 0.010249432424241884,
+          "subtracted_se": 0.008716378139175399
+        },
+        "repetition": {
+          "control_events": 63,
+          "difference": 0.012759952517062204,
+          "first": 0.018282548476454295,
+          "first_events": 33,
+          "interval": [
+            0.0013755416634963023,
+            0.024144363370628107
+          ],
+          "matched_human": 0.005522595959392093,
+          "opening_variance": 1.8220709175010595e-05,
+          "overlap_variance": 1.0562804490128867e-05,
+          "reader_variance": 1.5517726282009462e-05,
+          "se": 0.00580847961664841,
+          "subtracted_se": 0.00481410749432241
+        },
+        "stop": {
+          "control_events": 1102,
+          "difference": 0.12390097129398332,
+          "first": 0.22770083102493074,
+          "first_events": 411,
+          "interval": [
+            0.07833862068375466,
+            0.16946332190421198
+          ],
+          "matched_human": 0.10379985973094742,
+          "opening_variance": 0.00012738202753408284,
+          "overlap_variance": 0.00010956896095753424,
+          "reader_variance": 0.00041301886963193154,
+          "se": 0.023246524410457884,
+          "subtracted_se": 0.02075649142337115
+        }
+      },
+      "readers": 156,
+      "strata": 18
+    },
+    "Presidential Speeches": {
+      "control": 19539,
+      "eligible": 3072,
+      "first": 3072,
+      "groups": 297,
+      "intersections": 4822,
+      "measures": {
+        "common_sense": {
+          "control_events": 229,
+          "difference": 0.05418436751011324,
+          "first": 0.06770833333333333,
+          "first_events": 208,
+          "interval": [
+            0.012636190255039696,
+            0.09573254476518678
+          ],
+          "matched_human": 0.013523965823220086,
+          "opening_variance": 2.9346416181316196e-05,
+          "overlap_variance": 2.1727771769773896e-05,
+          "reader_variance": 0.0004200274060550731,
+          "se": 0.021198439146229358,
+          "subtracted_se": 0.020679604698025912
+        },
+        "contradicts_knowledge": {
+          "control_events": 194,
+          "difference": 0.025553602908320303,
+          "first": 0.037109375,
+          "first_events": 114,
+          "interval": [
+            0.012139822988581059,
+            0.038967382828059546
+          ],
+          "matched_human": 0.0115557720916797,
+          "opening_variance": 1.6955287263196167e-05,
+          "overlap_variance": 1.2544055382552613e-05,
+          "reader_variance": 2.98835570752908e-05,
+          "se": 0.006843891023276668,
+          "subtracted_se": 0.00585617528391478
+        },
+        "contradicts_sentence": {
+          "control_events": 128,
+          "difference": 0.02415135777881841,
+          "first": 0.033854166666666664,
+          "first_events": 104,
+          "interval": [
+            0.012201842082354745,
+            0.036100873475282076
+          ],
+          "matched_human": 0.009702808887848255,
+          "opening_variance": 1.5611202018076286e-05,
+          "overlap_variance": 1.1629201931530125e-05,
+          "reader_variance": 2.1559813485411582e-05,
+          "se": 0.006096803712068142,
+          "subtracted_se": 0.005053890933919899
+        },
+        "coreference": {
+          "control_events": 52,
+          "difference": 0.010923786792334491,
+          "first": 0.014322916666666666,
+          "first_events": 44,
+          "interval": [
+            0.002692819706847517,
+            0.019154753877821465
+          ],
+          "matched_human": 0.0033991298743321755,
+          "opening_variance": 8.595908270310108e-06,
+          "overlap_variance": 4.890494107068331e-06,
+          "reader_variance": 9.040313364399026e-06,
+          "se": 0.004199550170519354,
+          "subtracted_se": 0.003570115898348512
+        },
+        "generic": {
+          "control_events": 231,
+          "difference": 0.018167771851203277,
+          "first": 0.0341796875,
+          "first_events": 105,
+          "interval": [
+            0.0028660640123935877,
+            0.03346947969001297
+          ],
+          "matched_human": 0.016011915648796723,
+          "opening_variance": 1.2470938228297495e-05,
+          "overlap_variance": 1.2228729960369625e-05,
+          "reader_variance": 4.8480453863413666e-05,
+          "se": 0.007807137253290169,
+          "subtracted_se": 0.006980162041911458
+        },
+        "grammar": {
+          "control_events": 166,
+          "difference": 0.012950676565939347,
+          "first": 0.021484375,
+          "first_events": 66,
+          "interval": [
+            -0.0016954476083092043,
+            0.0275968007401879
+          ],
+          "matched_human": 0.008533698434060653,
+          "opening_variance": 8.81631665999215e-06,
+          "overlap_variance": 7.515701797390156e-06,
+          "reader_variance": 4.702417606426608e-05,
+          "se": 0.007472649645491098,
+          "subtracted_se": 0.006951603478829045
+        },
+        "irrelevant": {
+          "control_events": 352,
+          "difference": 0.06116246254936565,
+          "first": 0.0869140625,
+          "first_events": 267,
+          "interval": [
+            0.024860570369938523,
+            0.09746435472879278
+          ],
+          "matched_human": 0.025751599950634353,
+          "opening_variance": 3.460517264790191e-05,
+          "overlap_variance": 2.8406598116016786e-05,
+          "reader_variance": 0.00030844871321117676,
+          "se": 0.01852171390177158,
+          "subtracted_se": 0.01773830002404576
+        },
+        "literal4": {
+          "control_events": 1221,
+          "difference": -0.04662449773653879,
+          "first": 0.018229166666666668,
+          "first_events": 56,
+          "interval": [
+            -0.07231128620630667,
+            -0.020937709266770906
+          ],
+          "matched_human": 0.06485366440320546,
+          "opening_variance": 0.00016071458819422014,
+          "overlap_variance": 1.264135177535157e-05,
+          "reader_variance": 1.1045967544700202e-05,
+          "se": 0.013105745142452616,
+          "subtracted_se": 0.01261424607194456
+        },
+        "repetition": {
+          "control_events": 135,
+          "difference": 0.004181882302616017,
+          "first": 0.013997395833333334,
+          "first_events": 43,
+          "interval": [
+            -0.005432089586486997,
+            0.013795854191719031
+          ],
+          "matched_human": 0.009815513530717317,
+          "opening_variance": 6.650870403045764e-06,
+          "overlap_variance": 5.449874249593638e-06,
+          "reader_variance": 1.7409899163595545e-05,
+          "se": 0.004905177832315696,
+          "subtracted_se": 0.004314034691219771
+        },
+        "stop": {
+          "control_events": 1519,
+          "difference": 0.19264819628025454,
+          "first": 0.2926432291666667,
+          "first_events": 899,
+          "interval": [
+            0.11766112567610544,
+            0.26763526688440364
+          ],
+          "matched_human": 0.09999503288641214,
+          "opening_variance": 0.00015853307728812315,
+          "overlap_variance": 7.647061464707567e-05,
+          "reader_variance": 0.0013052495689034596,
+          "se": 0.038259412517596014,
+          "subtracted_se": 0.037246637855577074
+        }
+      },
+      "readers": 141,
+      "strata": 18
+    },
+    "Recipes": {
+      "control": 26768,
+      "eligible": 5222,
+      "first": 5222,
+      "groups": 3426,
+      "intersections": 7620,
+      "measures": {
+        "common_sense": {
+          "control_events": 368,
+          "difference": 0.060693931446086445,
+          "first": 0.07583301417081578,
+          "first_events": 396,
+          "interval": [
+            0.034300439283853165,
+            0.08708742360831973
+          ],
+          "matched_human": 0.015139082724729339,
+          "opening_variance": 1.463879849007092e-05,
+          "overlap_variance": 1.4167377912798703e-05,
+          "reader_variance": 0.00016670283786046432,
+          "se": 0.013466314876406805,
+          "subtracted_se": 0.012929588486790156
+        },
+        "contradicts_knowledge": {
+          "control_events": 140,
+          "difference": 0.011258553739730674,
+          "first": 0.01685178092684795,
+          "first_events": 88,
+          "interval": [
+            0.00399385063836454,
+            0.018523256841096805
+          ],
+          "matched_human": 0.005593227187117276,
+          "opening_variance": 3.4498752100362393e-06,
+          "overlap_variance": 3.4487214648030135e-06,
+          "reader_variance": 1.0288632376376594e-05,
+          "se": 0.0037065492828792703,
+          "subtracted_se": 0.0032077696490879484
+        },
+        "contradicts_sentence": {
+          "control_events": 158,
+          "difference": 0.039702532913205545,
+          "first": 0.046150900038299504,
+          "first_events": 241,
+          "interval": [
+            0.019318169640904347,
+            0.06008689618550674
+          ],
+          "matched_human": 0.006448367125093957,
+          "opening_variance": 8.861253822350694e-06,
+          "overlap_variance": 8.741128237488936e-06,
+          "reader_variance": 9.930657652863564e-05,
+          "se": 0.010400376452368748,
+          "subtracted_se": 0.009971293903676563
+        },
+        "coreference": {
+          "control_events": 46,
+          "difference": 0.002979141005371103,
+          "first": 0.00497893527384144,
+          "first_events": 26,
+          "interval": [
+            0.0001570154461166106,
+            0.005801266564625596
+          ],
+          "matched_human": 0.001999794268470337,
+          "opening_variance": 1.0452126739434421e-06,
+          "overlap_variance": 1.0518836741860562e-06,
+          "reader_variance": 1.028060278845461e-06,
+          "se": 0.0014398864374626573,
+          "subtracted_se": 0.0010106380551922864
+        },
+        "generic": {
+          "control_events": 159,
+          "difference": 0.00495756289499175,
+          "first": 0.011681348142474148,
+          "first_events": 61,
+          "interval": [
+            0.0003506193902242478,
+            0.009564506399759254
+          ],
+          "matched_human": 0.006723785247482398,
+          "opening_variance": 2.5576019245085964e-06,
+          "overlap_variance": 2.5458076361751956e-06,
+          "reader_variance": 2.9673638363594235e-06,
+          "se": 0.002350524571424009,
+          "subtracted_se": 0.0017260237903032577
+        },
+        "grammar": {
+          "control_events": 294,
+          "difference": 0.003552719616522367,
+          "first": 0.014553810800459595,
+          "first_events": 76,
+          "interval": [
+            -0.0018278331389131215,
+            0.008933272371957856
+          ],
+          "matched_human": 0.011001091183937228,
+          "opening_variance": 3.2034756800250842e-06,
+          "overlap_variance": 3.231865846393225e-06,
+          "reader_variance": 4.332814387193003e-06,
+          "se": 0.0027452304215162134,
+          "subtracted_se": 0.0020747106354441
+        },
+        "irrelevant": {
+          "control_events": 293,
+          "difference": 0.07022488541618478,
+          "first": 0.08310991957104558,
+          "first_events": 434,
+          "interval": [
+            0.0470088007638472,
+            0.09344097006852237
+          ],
+          "matched_human": 0.012885034154860798,
+          "opening_variance": 1.7798434681299762e-05,
+          "overlap_variance": 1.5291072734580552e-05,
+          "reader_variance": 0.0001225093524752248,
+          "se": 0.011845158806724567,
+          "subtracted_se": 0.011181087354186265
+        },
+        "literal4": {
+          "control_events": 799,
+          "difference": -0.01363447922182915,
+          "first": 0.020873228648027577,
+          "first_events": 109,
+          "interval": [
+            -0.02233130494170539,
+            -0.004937653501952912
+          ],
+          "matched_human": 0.03450770786985673,
+          "opening_variance": 1.2892633660481321e-05,
+          "overlap_variance": 6.027134246163288e-06,
+          "reader_variance": 6.796443102349681e-06,
+          "se": 0.004437237514809299,
+          "subtracted_se": 0.0036962065035205643
+        },
+        "repetition": {
+          "control_events": 91,
+          "difference": 0.0046315866567162075,
+          "first": 0.008425890463423975,
+          "first_events": 44,
+          "interval": [
+            0.0006691934601473779,
+            0.008593979853285038
+          ],
+          "matched_human": 0.0037943038067077676,
+          "opening_variance": 1.8305798222531925e-06,
+          "overlap_variance": 1.774402850142024e-06,
+          "reader_variance": 2.2565549296892913e-06,
+          "se": 0.002021666330516113,
+          "subtracted_se": 0.0015207668795053566
+        },
+        "stop": {
+          "control_events": 2044,
+          "difference": 0.24225772020864872,
+          "first": 0.3253542703944849,
+          "first_events": 1699,
+          "interval": [
+            0.18187959351378646,
+            0.302635846903511
+          ],
+          "matched_human": 0.08309655018583616,
+          "opening_variance": 5.43702315091082e-05,
+          "overlap_variance": 4.5852320454622616e-05,
+          "reader_variance": 0.0008946229383622584,
+          "se": 0.03080573274362041,
+          "subtracted_se": 0.030052301898802095
+        }
+      },
+      "readers": 181,
+      "strata": 18
+    },
+    "Short Stories": {
+      "control": 18238,
+      "eligible": 2159,
+      "first": 2159,
+      "groups": 1568,
+      "intersections": 4070,
+      "measures": {
+        "common_sense": {
+          "control_events": 193,
+          "difference": 0.029754281943183934,
+          "first": 0.03983325613710051,
+          "first_events": 86,
+          "interval": [
+            0.01604177784602369,
+            0.04346678604034418
+          ],
+          "matched_human": 0.010078974193916573,
+          "opening_variance": 1.9084726343581146e-05,
+          "overlap_variance": 1.8745637800316495e-05,
+          "reader_variance": 2.9863544975037447e-05,
+          "se": 0.0069963041185056125,
+          "subtracted_se": 0.005495692269250717
+        },
+        "contradicts_knowledge": {
+          "control_events": 168,
+          "difference": 0.04078584057421128,
+          "first": 0.05141269106067624,
+          "first_events": 111,
+          "interval": [
+            0.018626499222686305,
+            0.06294518192573625
+          ],
+          "matched_human": 0.010626850486464959,
+          "opening_variance": 2.574373324101743e-05,
+          "overlap_variance": 2.3850964739370015e-05,
+          "reader_variance": 0.00010208177057231718,
+          "se": 0.011305994154134993,
+          "subtracted_se": 0.010196790626170795
+        },
+        "contradicts_sentence": {
+          "control_events": 195,
+          "difference": 0.02179122494072027,
+          "first": 0.03288559518295507,
+          "first_events": 71,
+          "interval": [
+            0.007753794021476175,
+            0.035828655859964365
+          ],
+          "matched_human": 0.011094370242234803,
+          "opening_variance": 1.7798974572993085e-05,
+          "overlap_variance": 1.6232219553050155e-05,
+          "reader_variance": 3.349650352793961e-05,
+          "se": 0.007162086155648555,
+          "subtracted_se": 0.005921423692650488
+        },
+        "coreference": {
+          "control_events": 64,
+          "difference": 0.010535982307280322,
+          "first": 0.014821676702176934,
+          "first_events": 32,
+          "interval": [
+            0.002622396203012441,
+            0.018449568411548205
+          ],
+          "matched_human": 0.0042856943948966116,
+          "opening_variance": 7.273501554369821e-06,
+          "overlap_variance": 7.398196413553823e-06,
+          "reader_variance": 9.028858552238284e-06,
+          "se": 0.004037618122929422,
+          "subtracted_se": 0.0029839845329783935
+        },
+        "generic": {
+          "control_events": 140,
+          "difference": 0.008293562552760455,
+          "first": 0.018527095877721167,
+          "first_events": 40,
+          "interval": [
+            -0.0006374638942186935,
+            0.017224588999739603
+          ],
+          "matched_human": 0.010233533324960712,
+          "opening_variance": 9.789854445814208e-06,
+          "overlap_variance": 9.83636583085141e-06,
+          "reader_variance": 1.0973932729764144e-05,
+          "se": 0.004556729877398742,
+          "subtracted_se": 0.0033056650381923067
+        },
+        "grammar": {
+          "control_events": 247,
+          "difference": 0.031295014062736035,
+          "first": 0.04307549791570171,
+          "first_events": 93,
+          "interval": [
+            0.014561556194300003,
+            0.048028471931172066
+          ],
+          "matched_human": 0.011780483852965677,
+          "opening_variance": 2.013829717152741e-05,
+          "overlap_variance": 2.0063371588977566e-05,
+          "reader_variance": 5.2752920801786245e-05,
+          "se": 0.008537635385357801,
+          "subtracted_se": 0.0072682767135226825
+        },
+        "irrelevant": {
+          "control_events": 605,
+          "difference": 0.09772005388665359,
+          "first": 0.14034275127373785,
+          "first_events": 303,
+          "interval": [
+            0.06647931496776457,
+            0.1289607928055426
+          ],
+          "matched_human": 0.04262269738708426,
+          "opening_variance": 6.882211251942357e-05,
+          "overlap_variance": 6.285719629904131e-05,
+          "reader_variance": 0.00018524380716205651,
+          "se": 0.015939445400686942,
+          "subtracted_se": 0.013827824246150904
+        },
+        "literal4": {
+          "control_events": 346,
+          "difference": -0.006484889838229018,
+          "first": 0.01713756368689208,
+          "first_events": 37,
+          "interval": [
+            -0.018843843579995023,
+            0.005874063903536989
+          ],
+          "matched_human": 0.023622453525121098,
+          "opening_variance": 2.8704928404659765e-05,
+          "overlap_variance": 1.2492578313585544e-05,
+          "reader_variance": 1.1056980995038622e-05,
+          "se": 0.006305704512558323,
+          "subtracted_se": 0.005222004508434749
+        },
+        "repetition": {
+          "control_events": 56,
+          "difference": 0.010812041100942617,
+          "first": 0.013432144511347846,
+          "first_events": 29,
+          "interval": [
+            0.0032298540766002295,
+            0.018394228125285003
+          ],
+          "matched_human": 0.0026201034104052293,
+          "opening_variance": 8.37454610953173e-06,
+          "overlap_variance": 6.286464544853688e-06,
+          "reader_variance": 6.591008060255809e-06,
+          "se": 0.0038685338527389857,
+          "subtracted_se": 0.002946029467764002
+        },
+        "stop": {
+          "control_events": 1647,
+          "difference": 0.22155235676319673,
+          "first": 0.3232978230662344,
+          "first_events": 698,
+          "interval": [
+            0.1699941155396954,
+            0.27311059798669807
+          ],
+          "matched_human": 0.10174546630303766,
+          "opening_variance": 0.00013684407332032557,
+          "overlap_variance": 0.00011614134987906464,
+          "reader_variance": 0.0005551462257141506,
+          "se": 0.026305708487597824,
+          "subtracted_se": 0.023996852901066245
+        }
+      },
+      "readers": 178,
+      "strata": 18
+    },
+    "primary": {
+      "control": 76413,
+      "eligible": 12258,
+      "first": 12258,
+      "groups": 6310,
+      "intersections": 19574,
+      "measures": {
+        "common_sense": {
+          "control_events": 900,
+          "difference": 0.047067194532531706,
+          "first": 0.059960841899167894,
+          "first_events": 735,
+          "holm": 4.8997603790873626e-08,
+          "interval": [
+            0.03119845560615668,
+            0.06293593345890673
+          ],
+          "matched_human": 0.01289364736663619,
+          "opening_variance": 5.475458899369981e-06,
+          "overlap_variance": 4.852997855116466e-06,
+          "p": 6.124700473859203e-09,
+          "reader_variance": 6.007694888823935e-05,
+          "se": 0.008096444144660625,
+          "subtracted_se": 0.007790982603785793
+        },
+        "contradicts_knowledge": {
+          "control_events": 583,
+          "difference": 0.01993085617351174,
+          "first": 0.028063305596345244,
+          "first_events": 344,
+          "holm": 1.3667169779284744e-07,
+          "interval": [
+            0.012942021826415058,
+            0.02691969052060842
+          ],
+          "matched_human": 0.008132449422833504,
+          "opening_variance": 2.7253796026392436e-06,
+          "overlap_variance": 2.382215010373085e-06,
+          "p": 2.2778616298807907e-08,
+          "reader_variance": 9.98953101101471e-06,
+          "se": 0.003565797332105956,
+          "subtracted_se": 0.0032144510578450045
+        },
+        "contradicts_sentence": {
+          "control_events": 578,
+          "difference": 0.028684825933019124,
+          "first": 0.037444933920704845,
+          "first_events": 459,
+          "holm": 9.510025830031138e-08,
+          "interval": [
+            0.018784159825189193,
+            0.03858549204084906
+          ],
+          "matched_human": 0.008760107987685723,
+          "opening_variance": 3.5057273002110434e-06,
+          "overlap_variance": 3.1559190280569813e-06,
+          "p": 1.3585751185758769e-08,
+          "reader_variance": 2.2011450926632524e-05,
+          "se": 0.005051453080732669,
+          "subtracted_se": 0.004728769311225341
+        },
+        "coreference": {
+          "control_events": 212,
+          "difference": 0.0068637047277948626,
+          "first": 0.010034263338228096,
+          "first_events": 123,
+          "holm": 0.0001760830285096692,
+          "interval": [
+            0.0035568399540969204,
+            0.010170569501492805
+          ],
+          "matched_human": 0.0031705586104332334,
+          "opening_variance": 1.1349698945158016e-06,
+          "overlap_variance": 8.800806624349048e-07,
+          "p": 4.7400655667874154e-05,
+          "reader_variance": 1.711697255113673e-06,
+          "se": 0.001687206907770791,
+          "subtracted_se": 0.0014023503439563774
+        },
+        "generic": {
+          "control_events": 717,
+          "difference": 0.009570862194712128,
+          "first": 0.020558002936857563,
+          "first_events": 252,
+          "holm": 0.0003595509842645549,
+          "interval": [
+            0.004563057360388037,
+            0.014578667029036218
+          ],
+          "matched_human": 0.010987140742145435,
+          "opening_variance": 1.8831644786821408e-06,
+          "overlap_variance": 1.8693414114610223e-06,
+          "p": 0.00017977549213227744,
+          "reader_variance": 4.6451130401559494e-06,
+          "se": 0.002555049416124489,
+          "subtracted_se": 0.002158456881055785
+        },
+        "grammar": {
+          "control_events": 854,
+          "difference": 0.01215651497755465,
+          "first": 0.022923804862130852,
+          "first_events": 281,
+          "holm": 0.0001760830285096692,
+          "interval": [
+            0.006324297567496726,
+            0.017988732387612574
+          ],
+          "matched_human": 0.010767289884576202,
+          "opening_variance": 2.1548594863237704e-06,
+          "overlap_variance": 2.014904636533615e-06,
+          "p": 4.40207571274173e-05,
+          "reader_variance": 6.699787018005162e-06,
+          "se": 0.0029756758063218063,
+          "subtracted_se": 0.002615290016001154
+        },
+        "irrelevant": {
+          "control_events": 1551,
+          "difference": 0.06958439663430718,
+          "first": 0.09332680698319465,
+          "first_events": 1144,
+          "holm": 2.1375122022365603e-13,
+          "interval": [
+            0.051706318866224996,
+            0.08746247440238937
+          ],
+          "matched_human": 0.02374241034888747,
+          "opening_variance": 8.583263571671635e-06,
+          "overlap_variance": 7.487604509231381e-06,
+          "p": 2.3750135580406226e-14,
+          "reader_variance": 7.462097721304167e-05,
+          "se": 0.009121635861221018,
+          "subtracted_se": 0.008701530685774884
+        },
+        "literal4": {
+          "control_events": 2839,
+          "difference": -0.020424359452098955,
+          "first": 0.02186327296459455,
+          "first_events": 268,
+          "holm": 7.258964519914093e-06,
+          "interval": [
+            -0.02873341054547922,
+            -0.012115308358718688
+          ],
+          "matched_human": 0.042287632416693505,
+          "opening_variance": 1.5118350746299031e-05,
+          "overlap_variance": 2.9192588041994244e-06,
+          "p": 1.4517929039828187e-06,
+          "reader_variance": 2.8540741305420866e-06,
+          "se": 0.004239389682117123,
+          "subtracted_se": 0.0038798409854840306
+        },
+        "repetition": {
+          "control_events": 345,
+          "difference": 0.006804356255934147,
+          "first": 0.0121553271333007,
+          "first_events": 149,
+          "holm": 0.0003595509842645549,
+          "interval": [
+            0.0030749226567231727,
+            0.010533789855145121
+          ],
+          "matched_human": 0.005350970877366554,
+          "opening_variance": 1.403059291540042e-06,
+          "overlap_variance": 1.0888861011368404e-06,
+          "p": 0.00034894936284667576,
+          "reader_variance": 2.2176159831751323e-06,
+          "se": 0.0019028072090243862,
+          "subtracted_se": 0.00159115969455562
+        },
+        "stop": {
+          "control_events": 6312,
+          "difference": 0.2087500298042003,
+          "first": 0.3024147495513134,
+          "first_events": 3707,
+          "holm": 1.8195043452455194e-25,
+          "interval": [
+            0.17031858260376598,
+            0.2471814770046346
+          ],
+          "matched_human": 0.09366471974711313,
+          "opening_variance": 2.7276198470567086e-05,
+          "overlap_variance": 1.9219995293495167e-05,
+          "p": 1.8195043452455194e-26,
+          "reader_variance": 0.000357206937457698,
+          "se": 0.019608241530750917,
+          "subtracted_se": 0.019111858638938547
+        }
+      },
+      "readers": 241,
+      "strata": 72
+    },
+    "pure_human": {
+      "control": 17051,
+      "eligible": 12258,
+      "first": 12258,
+      "groups": 5720,
+      "intersections": 14828,
+      "measures": {
+        "common_sense": {
+          "control_events": 182,
+          "difference": 0.04943112032083169,
+          "first": 0.059960841899167894,
+          "first_events": 735,
+          "interval": [
+            0.033329997213661616,
+            0.06553224342800176
+          ],
+          "matched_human": 0.0105297215783362,
+          "opening_variance": 5.8272683198259436e-06,
+          "overlap_variance": 5.276084825114616e-06,
+          "reader_variance": 6.165911573710435e-05,
+          "se": 0.008215009680878672,
+          "subtracted_se": 0.007887350583802882
+        },
+        "contradicts_knowledge": {
+          "control_events": 126,
+          "difference": 0.020672461749315654,
+          "first": 0.028063305596345244,
+          "first_events": 344,
+          "interval": [
+            0.013314053344282466,
+            0.028030870154348842
+          ],
+          "matched_human": 0.007390843847029591,
+          "opening_variance": 3.0931607582974543e-06,
+          "overlap_variance": 2.7079434184751454e-06,
+          "reader_variance": 1.1002050665960177e-05,
+          "se": 0.0037543589897954125,
+          "subtracted_se": 0.0033745026308750277
+        },
+        "contradicts_sentence": {
+          "control_events": 151,
+          "difference": 0.028812648803128754,
+          "first": 0.037444933920704845,
+          "first_events": 459,
+          "interval": [
+            0.018561896305739345,
+            0.039063401300518164
+          ],
+          "matched_human": 0.008632285117576091,
+          "opening_variance": 3.856608948884997e-06,
+          "overlap_variance": 3.4875262182245502e-06,
+          "reader_variance": 2.349704279317596e-05,
+          "se": 0.005230071867772083,
+          "subtracted_se": 0.004885296871617569
+        },
+        "coreference": {
+          "control_events": 52,
+          "difference": 0.006995882835642099,
+          "first": 0.010034263338228096,
+          "first_events": 123,
+          "interval": [
+            0.0034757095072094884,
+            0.01051605616407471
+          ],
+          "matched_human": 0.003038380502585997,
+          "opening_variance": 1.2583449960793584e-06,
+          "overlap_variance": 1.003291374477682e-06,
+          "reader_variance": 1.9674139774267667e-06,
+          "se": 0.001796039802873568,
+          "subtracted_se": 0.0014907942846108723
+        },
+        "generic": {
+          "control_events": 178,
+          "difference": 0.010005793816319969,
+          "first": 0.020558002936857563,
+          "first_events": 252,
+          "interval": [
+            0.004714858888997962,
+            0.015296728743641977
+          ],
+          "matched_human": 0.010552209120537594,
+          "opening_variance": 2.4704748126635876e-06,
+          "overlap_variance": 2.3106778433499897e-06,
+          "reader_variance": 4.816858909189929e-06,
+          "se": 0.0026995061996323544,
+          "subtracted_se": 0.0022308419662772005
+        },
+        "grammar": {
+          "control_events": 201,
+          "difference": 0.011517880560209585,
+          "first": 0.022923804862130852,
+          "first_events": 281,
+          "interval": [
+            0.005551230278090972,
+            0.0174845308423282
+          ],
+          "matched_human": 0.011405924301921267,
+          "opening_variance": 2.7634433679329335e-06,
+          "overlap_variance": 2.5754102564939306e-06,
+          "reader_variance": 6.504107646104306e-06,
+          "se": 0.0030442652667002,
+          "subtracted_se": 0.0025869172305165293
+        },
+        "irrelevant": {
+          "control_events": 441,
+          "difference": 0.06906480262364545,
+          "first": 0.09332680698319465,
+          "first_events": 1144,
+          "interval": [
+            0.05109142440811675,
+            0.08703818083917414
+          ],
+          "matched_human": 0.024262004359549207,
+          "opening_variance": 9.456153945471504e-06,
+          "overlap_variance": 8.29358077901798e-06,
+          "reader_variance": 7.463750410396454e-05,
+          "se": 0.009170259431959166,
+          "subtracted_se": 0.008706323981475653
+        },
+        "literal4": {
+          "control_events": 687,
+          "difference": -0.018878438249979982,
+          "first": 0.02186327296459455,
+          "first_events": 268,
+          "interval": [
+            -0.029648068974559162,
+            -0.008108807525400804
+          ],
+          "matched_human": 0.04074171121457453,
+          "opening_variance": 2.5319562069758916e-05,
+          "overlap_variance": 5.084152370687651e-06,
+          "reader_variance": 4.873380600609787e-06,
+          "se": 0.005494810521789509,
+          "subtracted_se": 0.005010867220320356
+        },
+        "repetition": {
+          "control_events": 95,
+          "difference": 0.006120825072601786,
+          "first": 0.0121553271333007,
+          "first_events": 149,
+          "interval": [
+            0.0020415007569908224,
+            0.010200149388212749
+          ],
+          "matched_human": 0.006034502060698915,
+          "opening_variance": 1.8418660914212187e-06,
+          "overlap_variance": 1.3889633248036298e-06,
+          "reader_variance": 2.4900524969779573e-06,
+          "se": 0.002081326160984668,
+          "subtracted_se": 0.0017155043758602152
+        },
+        "stop": {
+          "control_events": 1559,
+          "difference": 0.21066648851253023,
+          "first": 0.3024147495513134,
+          "first_events": 3707,
+          "interval": [
+            0.17133452809837024,
+            0.2499984489266902
+          ],
+          "matched_human": 0.09174826103878318,
+          "opening_variance": 3.056629794780327e-05,
+          "overlap_variance": 2.2367776271282814e-05,
+          "reader_variance": 0.0003721461043529235,
+          "se": 0.02006769549053221,
+          "subtracted_se": 0.019502426157518044
+        }
+      },
+      "readers": 238,
+      "strata": 72
+    },
+    "splice": {
+      "control": 7768,
+      "eligible": 68,
+      "first": 68,
+      "groups": 775,
+      "measures": {
+        "common_sense": {
+          "control_events": 87,
+          "difference": 0.0026666726332962958,
+          "first": 0.014705882352941176,
+          "first_events": 1,
+          "matched_human": 0.01203920971964488,
+          "opening_variance": 0.0002197509631678217
+        },
+        "contradicts_knowledge": {
+          "control_events": 66,
+          "difference": 0.021052673195394903,
+          "first": 0.029411764705882353,
+          "first_events": 2,
+          "matched_human": 0.008359091510487448,
+          "opening_variance": 0.0004290819077277974
+        },
+        "contradicts_sentence": {
+          "control_events": 75,
+          "difference": 0.004742442021749251,
+          "first": 0.014705882352941176,
+          "first_events": 1,
+          "matched_human": 0.009963440331191925,
+          "opening_variance": 0.0001979868130747823
+        },
+        "coreference": {
+          "control_events": 34,
+          "difference": 0.011193091603886533,
+          "first": 0.014705882352941176,
+          "first_events": 1,
+          "matched_human": 0.003512790749054644,
+          "opening_variance": 0.0002052869774687433
+        },
+        "generic": {
+          "control_events": 118,
+          "difference": 0.015906540968213943,
+          "first": 0.029411764705882353,
+          "first_events": 2,
+          "matched_human": 0.013505223737668411,
+          "opening_variance": 0.0003804291543273222
+        },
+        "grammar": {
+          "control_events": 98,
+          "difference": 0.031595385980011687,
+          "first": 0.04411764705882353,
+          "first_events": 3,
+          "matched_human": 0.012522261078811842,
+          "opening_variance": 0.0005956190468025755
+        },
+        "irrelevant": {
+          "control_events": 179,
+          "difference": 0.4760546129181404,
+          "first": 0.5,
+          "first_events": 34,
+          "matched_human": 0.023945387081859632,
+          "opening_variance": 0.0034725810078985566
+        },
+        "literal4": {
+          "control_events": 314,
+          "difference": -0.036598299759961615,
+          "first": 0.0,
+          "first_events": 0,
+          "matched_human": 0.036598299759961615,
+          "opening_variance": 2.854865583687702e-05
+        },
+        "repetition": {
+          "control_events": 39,
+          "difference": -0.003922745942832711,
+          "first": 0.0,
+          "first_events": 0,
+          "matched_human": 0.003922745942832711,
+          "opening_variance": 1.017824834105949e-06
+        },
+        "stop": {
+          "control_events": 653,
+          "difference": 0.535066553334229,
+          "first": 0.6176470588235294,
+          "first_events": 42,
+          "matched_human": 0.0825805054893004,
+          "opening_variance": 0.002642877400147609
+        }
+      },
+      "strata": 9
+    }
+  },
+  "raw": {
+    "all-human": {
+      "counts": {
+        "clear": 1023,
+        "false": 1559
+      },
+      "displays": 1034,
+      "judgments": 2582,
+      "per_display": {
+        "clear": 0.41039007930419585,
+        "false": 0.5896099206958042
+      },
+      "prompts": 1034,
+      "stops": {
+        "false": {
+          "common_sense": 182,
+          "contradicts_knowledge": 126,
+          "contradicts_sentence": 151,
+          "coreference": 52,
+          "generic": 178,
+          "grammar": 201,
+          "irrelevant": 441,
+          "literal4": 77,
+          "other": 11,
+          "repetition": 95,
+          "reported_and_literal": 14,
+          "stops": 1559,
+          "with_reason": 1345
+        }
+      }
+    },
+    "all-human/New York Times": {
+      "counts": {
+        "clear": 155,
+        "false": 275
+      },
+      "displays": 141,
+      "judgments": 430,
+      "per_display": {
+        "clear": 0.37192671394799054,
+        "false": 0.6280732860520095
+      },
+      "prompts": 141,
+      "stops": {
+        "false": {
+          "common_sense": 26,
+          "contradicts_knowledge": 13,
+          "contradicts_sentence": 25,
+          "coreference": 10,
+          "generic": 48,
+          "grammar": 37,
+          "irrelevant": 85,
+          "literal4": 14,
+          "other": 1,
+          "repetition": 14,
+          "reported_and_literal": 0,
+          "stops": 275,
+          "with_reason": 246
+        }
+      }
+    },
+    "all-human/New York Times/human": {
+      "counts": {
+        "clear": 155,
+        "false": 275
+      },
+      "displays": 141,
+      "judgments": 430,
+      "per_display": {
+        "clear": 0.37192671394799054,
+        "false": 0.6280732860520095
+      },
+      "prompts": 141,
+      "stops": {
+        "false": {
+          "common_sense": 26,
+          "contradicts_knowledge": 13,
+          "contradicts_sentence": 25,
+          "coreference": 10,
+          "generic": 48,
+          "grammar": 37,
+          "irrelevant": 85,
+          "literal4": 14,
+          "other": 1,
+          "repetition": 14,
+          "reported_and_literal": 0,
+          "stops": 275,
+          "with_reason": 246
+        }
+      }
+    },
+    "all-human/Presidential Speeches": {
+      "counts": {
+        "clear": 231,
+        "false": 349
+      },
+      "displays": 39,
+      "judgments": 580,
+      "per_display": {
+        "clear": 0.4010197582555649,
+        "false": 0.5989802417444351
+      },
+      "prompts": 39,
+      "stops": {
+        "false": {
+          "common_sense": 37,
+          "contradicts_knowledge": 41,
+          "contradicts_sentence": 35,
+          "coreference": 9,
+          "generic": 53,
+          "grammar": 30,
+          "irrelevant": 92,
+          "literal4": 35,
+          "other": 2,
+          "repetition": 46,
+          "reported_and_literal": 10,
+          "stops": 349,
+          "with_reason": 320
+        }
+      }
+    },
+    "all-human/Presidential Speeches/human": {
+      "counts": {
+        "clear": 231,
+        "false": 349
+      },
+      "displays": 39,
+      "judgments": 580,
+      "per_display": {
+        "clear": 0.4010197582555649,
+        "false": 0.5989802417444351
+      },
+      "prompts": 39,
+      "stops": {
+        "false": {
+          "common_sense": 37,
+          "contradicts_knowledge": 41,
+          "contradicts_sentence": 35,
+          "coreference": 9,
+          "generic": 53,
+          "grammar": 30,
+          "irrelevant": 92,
+          "literal4": 35,
+          "other": 2,
+          "repetition": 46,
+          "reported_and_literal": 10,
+          "stops": 349,
+          "with_reason": 320
+        }
+      }
+    },
+    "all-human/Recipes": {
+      "counts": {
+        "clear": 371,
+        "false": 470
+      },
+      "displays": 567,
+      "judgments": 841,
+      "per_display": {
+        "clear": 0.4366549088771311,
+        "false": 0.5633450911228689
+      },
+      "prompts": 567,
+      "stops": {
+        "false": {
+          "common_sense": 68,
+          "contradicts_knowledge": 29,
+          "contradicts_sentence": 38,
+          "coreference": 12,
+          "generic": 35,
+          "grammar": 73,
+          "irrelevant": 73,
+          "literal4": 18,
+          "other": 6,
+          "repetition": 24,
+          "reported_and_literal": 3,
+          "stops": 470,
+          "with_reason": 334
+        }
+      }
+    },
+    "all-human/Recipes/human": {
+      "counts": {
+        "clear": 371,
+        "false": 470
+      },
+      "displays": 567,
+      "judgments": 841,
+      "per_display": {
+        "clear": 0.4366549088771311,
+        "false": 0.5633450911228689
+      },
+      "prompts": 567,
+      "stops": {
+        "false": {
+          "common_sense": 68,
+          "contradicts_knowledge": 29,
+          "contradicts_sentence": 38,
+          "coreference": 12,
+          "generic": 35,
+          "grammar": 73,
+          "irrelevant": 73,
+          "literal4": 18,
+          "other": 6,
+          "repetition": 24,
+          "reported_and_literal": 3,
+          "stops": 470,
+          "with_reason": 334
+        }
+      }
+    },
+    "all-human/Short Stories": {
+      "counts": {
+        "clear": 266,
+        "false": 465
+      },
+      "displays": 287,
+      "judgments": 731,
+      "per_display": {
+        "clear": 0.3786709805873569,
+        "false": 0.6213290194126432
+      },
+      "prompts": 287,
+      "stops": {
+        "false": {
+          "common_sense": 51,
+          "contradicts_knowledge": 43,
+          "contradicts_sentence": 53,
+          "coreference": 21,
+          "generic": 42,
+          "grammar": 61,
+          "irrelevant": 191,
+          "literal4": 10,
+          "other": 2,
+          "repetition": 11,
+          "reported_and_literal": 1,
+          "stops": 465,
+          "with_reason": 445
+        }
+      }
+    },
+    "all-human/Short Stories/human": {
+      "counts": {
+        "clear": 266,
+        "false": 465
+      },
+      "displays": 287,
+      "judgments": 731,
+      "per_display": {
+        "clear": 0.3786709805873569,
+        "false": 0.6213290194126432
+      },
+      "prompts": 287,
+      "stops": {
+        "false": {
+          "common_sense": 51,
+          "contradicts_knowledge": 43,
+          "contradicts_sentence": 53,
+          "coreference": 21,
+          "generic": 42,
+          "grammar": 61,
+          "irrelevant": 191,
+          "literal4": 10,
+          "other": 2,
+          "repetition": 11,
+          "reported_and_literal": 1,
+          "stops": 465,
+          "with_reason": 445
+        }
+      }
+    },
+    "machine": {
+      "counts": {
+        "early": 4753,
+        "late": 5149,
+        "none": 3402,
+        "on": 3707
+      },
+      "displays": 5463,
+      "judgments": 17011,
+      "per_display": {
+        "early": 0.27664943080993,
+        "late": 0.2936766483540648,
+        "none": 0.208393476783619,
+        "on": 0.2212804440523862
+      },
+      "prompts": 5276,
+      "stops": {
+        "early": {
+          "common_sense": 718,
+          "contradicts_knowledge": 457,
+          "contradicts_sentence": 427,
+          "coreference": 160,
+          "generic": 539,
+          "grammar": 653,
+          "irrelevant": 1110,
+          "literal4": 201,
+          "other": 36,
+          "repetition": 250,
+          "reported_and_literal": 34,
+          "stops": 4753,
+          "with_reason": 4075
+        },
+        "late": {
+          "common_sense": 828,
+          "contradicts_knowledge": 497,
+          "contradicts_sentence": 590,
+          "coreference": 212,
+          "generic": 586,
+          "grammar": 432,
+          "irrelevant": 1530,
+          "literal4": 103,
+          "other": 31,
+          "repetition": 250,
+          "reported_and_literal": 25,
+          "stops": 5149,
+          "with_reason": 4603
+        },
+        "on": {
+          "common_sense": 735,
+          "contradicts_knowledge": 344,
+          "contradicts_sentence": 459,
+          "coreference": 123,
+          "generic": 252,
+          "grammar": 281,
+          "irrelevant": 1144,
+          "literal4": 106,
+          "other": 31,
+          "repetition": 149,
+          "reported_and_literal": 42,
+          "stops": 3707,
+          "with_reason": 3175
+        }
+      }
+    },
+    "machine/New York Times": {
+      "counts": {
+        "early": 827,
+        "late": 829,
+        "none": 565,
+        "on": 411
+      },
+      "displays": 878,
+      "judgments": 2632,
+      "per_display": {
+        "early": 0.31769443540514153,
+        "late": 0.30995227248074625,
+        "none": 0.21563889792819177,
+        "on": 0.1567143941859204
+      },
+      "prompts": 878,
+      "stops": {
+        "early": {
+          "common_sense": 84,
+          "contradicts_knowledge": 68,
+          "contradicts_sentence": 72,
+          "coreference": 40,
+          "generic": 139,
+          "grammar": 110,
+          "irrelevant": 216,
+          "literal4": 46,
+          "other": 6,
+          "repetition": 49,
+          "reported_and_literal": 15,
+          "stops": 827,
+          "with_reason": 731
+        },
+        "late": {
+          "common_sense": 75,
+          "contradicts_knowledge": 60,
+          "contradicts_sentence": 77,
+          "coreference": 33,
+          "generic": 148,
+          "grammar": 91,
+          "irrelevant": 244,
+          "literal4": 31,
+          "other": 4,
+          "repetition": 48,
+          "reported_and_literal": 11,
+          "stops": 829,
+          "with_reason": 730
+        },
+        "on": {
+          "common_sense": 45,
+          "contradicts_knowledge": 31,
+          "contradicts_sentence": 43,
+          "coreference": 21,
+          "generic": 46,
+          "grammar": 46,
+          "irrelevant": 140,
+          "literal4": 33,
+          "other": 3,
+          "repetition": 33,
+          "reported_and_literal": 19,
+          "stops": 411,
+          "with_reason": 373
+        }
+      }
+    },
+    "machine/New York Times/gpt2-xl": {
+      "counts": {
+        "early": 827,
+        "late": 829,
+        "none": 565,
+        "on": 411
+      },
+      "displays": 878,
+      "judgments": 2632,
+      "per_display": {
+        "early": 0.31769443540514153,
+        "late": 0.30995227248074625,
+        "none": 0.21563889792819177,
+        "on": 0.1567143941859204
+      },
+      "prompts": 878,
+      "stops": {
+        "early": {
+          "common_sense": 84,
+          "contradicts_knowledge": 68,
+          "contradicts_sentence": 72,
+          "coreference": 40,
+          "generic": 139,
+          "grammar": 110,
+          "irrelevant": 216,
+          "literal4": 46,
+          "other": 6,
+          "repetition": 49,
+          "reported_and_literal": 15,
+          "stops": 827,
+          "with_reason": 731
+        },
+        "late": {
+          "common_sense": 75,
+          "contradicts_knowledge": 60,
+          "contradicts_sentence": 77,
+          "coreference": 33,
+          "generic": 148,
+          "grammar": 91,
+          "irrelevant": 244,
+          "literal4": 31,
+          "other": 4,
+          "repetition": 48,
+          "reported_and_literal": 11,
+          "stops": 829,
+          "with_reason": 730
+        },
+        "on": {
+          "common_sense": 45,
+          "contradicts_knowledge": 31,
+          "contradicts_sentence": 43,
+          "coreference": 21,
+          "generic": 46,
+          "grammar": 46,
+          "irrelevant": 140,
+          "literal4": 33,
+          "other": 3,
+          "repetition": 33,
+          "reported_and_literal": 19,
+          "stops": 411,
+          "with_reason": 373
+        }
+      }
+    },
+    "machine/Presidential Speeches": {
+      "counts": {
+        "early": 1170,
+        "late": 1424,
+        "none": 749,
+        "on": 899
+      },
+      "displays": 258,
+      "judgments": 4242,
+      "per_display": {
+        "early": 0.2759694815074933,
+        "late": 0.3368892818610886,
+        "none": 0.17721942359673734,
+        "on": 0.20992181303468074
+      },
+      "prompts": 258,
+      "stops": {
+        "early": {
+          "common_sense": 192,
+          "contradicts_knowledge": 153,
+          "contradicts_sentence": 93,
+          "coreference": 43,
+          "generic": 178,
+          "grammar": 136,
+          "irrelevant": 260,
+          "literal4": 63,
+          "other": 7,
+          "repetition": 89,
+          "reported_and_literal": 7,
+          "stops": 1170,
+          "with_reason": 1068
+        },
+        "late": {
+          "common_sense": 251,
+          "contradicts_knowledge": 221,
+          "contradicts_sentence": 164,
+          "coreference": 66,
+          "generic": 204,
+          "grammar": 88,
+          "irrelevant": 368,
+          "literal4": 11,
+          "other": 12,
+          "repetition": 77,
+          "reported_and_literal": 1,
+          "stops": 1424,
+          "with_reason": 1327
+        },
+        "on": {
+          "common_sense": 208,
+          "contradicts_knowledge": 114,
+          "contradicts_sentence": 104,
+          "coreference": 44,
+          "generic": 105,
+          "grammar": 66,
+          "irrelevant": 267,
+          "literal4": 23,
+          "other": 13,
+          "repetition": 43,
+          "reported_and_literal": 5,
+          "stops": 899,
+          "with_reason": 862
+        }
+      }
+    },
+    "machine/Presidential Speeches/ctrl-Politics": {
+      "counts": {
+        "early": 689,
+        "late": 884,
+        "none": 481,
+        "on": 563
+      },
+      "displays": 159,
+      "judgments": 2617,
+      "per_display": {
+        "early": 0.2652283720057704,
+        "late": 0.33670595372468065,
+        "none": 0.18582996553139694,
+        "on": 0.212235708738152
+      },
+      "prompts": 159,
+      "stops": {
+        "early": {
+          "common_sense": 120,
+          "contradicts_knowledge": 81,
+          "contradicts_sentence": 55,
+          "coreference": 26,
+          "generic": 111,
+          "grammar": 79,
+          "irrelevant": 154,
+          "literal4": 39,
+          "other": 5,
+          "repetition": 55,
+          "reported_and_literal": 5,
+          "stops": 689,
+          "with_reason": 628
+        },
+        "late": {
+          "common_sense": 154,
+          "contradicts_knowledge": 135,
+          "contradicts_sentence": 109,
+          "coreference": 40,
+          "generic": 138,
+          "grammar": 52,
+          "irrelevant": 215,
+          "literal4": 2,
+          "other": 8,
+          "repetition": 48,
+          "reported_and_literal": 1,
+          "stops": 884,
+          "with_reason": 823
+        },
+        "on": {
+          "common_sense": 135,
+          "contradicts_knowledge": 70,
+          "contradicts_sentence": 66,
+          "coreference": 29,
+          "generic": 62,
+          "grammar": 35,
+          "irrelevant": 167,
+          "literal4": 23,
+          "other": 8,
+          "repetition": 24,
+          "reported_and_literal": 5,
+          "stops": 563,
+          "with_reason": 538
+        }
+      }
+    },
+    "machine/Presidential Speeches/ctrl-nocode": {
+      "counts": {
+        "early": 481,
+        "late": 540,
+        "none": 268,
+        "on": 336
+      },
+      "displays": 99,
+      "judgments": 1625,
+      "per_display": {
+        "early": 0.2932203543435937,
+        "late": 0.33718371795895585,
+        "none": 0.16339037139864773,
+        "on": 0.20620555629880266
+      },
+      "prompts": 99,
+      "stops": {
+        "early": {
+          "common_sense": 72,
+          "contradicts_knowledge": 72,
+          "contradicts_sentence": 38,
+          "coreference": 17,
+          "generic": 67,
+          "grammar": 57,
+          "irrelevant": 106,
+          "literal4": 24,
+          "other": 2,
+          "repetition": 34,
+          "reported_and_literal": 2,
+          "stops": 481,
+          "with_reason": 440
+        },
+        "late": {
+          "common_sense": 97,
+          "contradicts_knowledge": 86,
+          "contradicts_sentence": 55,
+          "coreference": 26,
+          "generic": 66,
+          "grammar": 36,
+          "irrelevant": 153,
+          "literal4": 9,
+          "other": 4,
+          "repetition": 29,
+          "reported_and_literal": 0,
+          "stops": 540,
+          "with_reason": 504
+        },
+        "on": {
+          "common_sense": 73,
+          "contradicts_knowledge": 44,
+          "contradicts_sentence": 38,
+          "coreference": 15,
+          "generic": 43,
+          "grammar": 31,
+          "irrelevant": 100,
+          "literal4": 0,
+          "other": 5,
+          "repetition": 19,
+          "reported_and_literal": 0,
+          "stops": 336,
+          "with_reason": 324
+        }
+      }
+    },
+    "machine/Recipes": {
+      "counts": {
+        "early": 1574,
+        "late": 1995,
+        "none": 1528,
+        "on": 1699
+      },
+      "displays": 2996,
+      "judgments": 6796,
+      "per_display": {
+        "early": 0.2303126390743213,
+        "late": 0.29673453493546953,
+        "none": 0.22627948375611925,
+        "on": 0.24667334223408988
+      },
+      "prompts": 2859,
+      "stops": {
+        "early": {
+          "common_sense": 300,
+          "contradicts_knowledge": 111,
+          "contradicts_sentence": 120,
+          "coreference": 34,
+          "generic": 124,
+          "grammar": 221,
+          "irrelevant": 220,
+          "literal4": 54,
+          "other": 19,
+          "repetition": 67,
+          "reported_and_literal": 5,
+          "stops": 1574,
+          "with_reason": 1155
+        },
+        "late": {
+          "common_sense": 408,
+          "contradicts_knowledge": 132,
+          "contradicts_sentence": 268,
+          "coreference": 46,
+          "generic": 147,
+          "grammar": 138,
+          "irrelevant": 514,
+          "literal4": 57,
+          "other": 12,
+          "repetition": 98,
+          "reported_and_literal": 12,
+          "stops": 1995,
+          "with_reason": 1682
+        },
+        "on": {
+          "common_sense": 396,
+          "contradicts_knowledge": 88,
+          "contradicts_sentence": 241,
+          "coreference": 26,
+          "generic": 61,
+          "grammar": 76,
+          "irrelevant": 434,
+          "literal4": 31,
+          "other": 13,
+          "repetition": 44,
+          "reported_and_literal": 4,
+          "stops": 1699,
+          "with_reason": 1272
+        }
+      }
+    },
+    "machine/Recipes/finetuned": {
+      "counts": {
+        "early": 1296,
+        "late": 1450,
+        "none": 1072,
+        "on": 1289
+      },
+      "displays": 2247,
+      "judgments": 5107,
+      "per_display": {
+        "early": 0.25272214804925086,
+        "late": 0.2869010532561934,
+        "none": 0.21073282895712803,
+        "on": 0.2496439697374277
+      },
+      "prompts": 2247,
+      "stops": {
+        "early": {
+          "common_sense": 252,
+          "contradicts_knowledge": 89,
+          "contradicts_sentence": 95,
+          "coreference": 29,
+          "generic": 100,
+          "grammar": 187,
+          "irrelevant": 179,
+          "literal4": 45,
+          "other": 14,
+          "repetition": 56,
+          "reported_and_literal": 4,
+          "stops": 1296,
+          "with_reason": 950
+        },
+        "late": {
+          "common_sense": 296,
+          "contradicts_knowledge": 88,
+          "contradicts_sentence": 195,
+          "coreference": 26,
+          "generic": 120,
+          "grammar": 101,
+          "irrelevant": 402,
+          "literal4": 48,
+          "other": 5,
+          "repetition": 70,
+          "reported_and_literal": 11,
+          "stops": 1450,
+          "with_reason": 1247
+        },
+        "on": {
+          "common_sense": 296,
+          "contradicts_knowledge": 64,
+          "contradicts_sentence": 176,
+          "coreference": 21,
+          "generic": 50,
+          "grammar": 59,
+          "irrelevant": 341,
+          "literal4": 21,
+          "other": 7,
+          "repetition": 31,
+          "reported_and_literal": 1,
+          "stops": 1289,
+          "with_reason": 972
+        }
+      }
+    },
+    "machine/Recipes/gpt2-xl": {
+      "counts": {
+        "early": 278,
+        "late": 545,
+        "none": 456,
+        "on": 410
+      },
+      "displays": 749,
+      "judgments": 1689,
+      "per_display": {
+        "early": 0.1630841121495327,
+        "late": 0.3262349799732977,
+        "none": 0.272919448153093,
+        "on": 0.23776145972407656
+      },
+      "prompts": 749,
+      "stops": {
+        "early": {
+          "common_sense": 48,
+          "contradicts_knowledge": 22,
+          "contradicts_sentence": 25,
+          "coreference": 5,
+          "generic": 24,
+          "grammar": 34,
+          "irrelevant": 41,
+          "literal4": 9,
+          "other": 5,
+          "repetition": 11,
+          "reported_and_literal": 1,
+          "stops": 278,
+          "with_reason": 205
+        },
+        "late": {
+          "common_sense": 112,
+          "contradicts_knowledge": 44,
+          "contradicts_sentence": 73,
+          "coreference": 20,
+          "generic": 27,
+          "grammar": 37,
+          "irrelevant": 112,
+          "literal4": 9,
+          "other": 7,
+          "repetition": 28,
+          "reported_and_literal": 1,
+          "stops": 545,
+          "with_reason": 435
+        },
+        "on": {
+          "common_sense": 100,
+          "contradicts_knowledge": 24,
+          "contradicts_sentence": 65,
+          "coreference": 5,
+          "generic": 11,
+          "grammar": 17,
+          "irrelevant": 93,
+          "literal4": 10,
+          "other": 6,
+          "repetition": 13,
+          "reported_and_literal": 3,
+          "stops": 410,
+          "with_reason": 300
+        }
+      }
+    },
+    "machine/Short Stories": {
+      "counts": {
+        "early": 1182,
+        "late": 901,
+        "none": 560,
+        "on": 698
+      },
+      "displays": 1331,
+      "judgments": 3341,
+      "per_display": {
+        "early": 0.3540070122714751,
+        "late": 0.26768094164788375,
+        "none": 0.16939644377660906,
+        "on": 0.20891560230403206
+      },
+      "prompts": 1281,
+      "stops": {
+        "early": {
+          "common_sense": 142,
+          "contradicts_knowledge": 125,
+          "contradicts_sentence": 142,
+          "coreference": 43,
+          "generic": 98,
+          "grammar": 186,
+          "irrelevant": 414,
+          "literal4": 38,
+          "other": 4,
+          "repetition": 45,
+          "reported_and_literal": 7,
+          "stops": 1182,
+          "with_reason": 1121
+        },
+        "late": {
+          "common_sense": 94,
+          "contradicts_knowledge": 84,
+          "contradicts_sentence": 81,
+          "coreference": 67,
+          "generic": 87,
+          "grammar": 115,
+          "irrelevant": 404,
+          "literal4": 4,
+          "other": 3,
+          "repetition": 27,
+          "reported_and_literal": 1,
+          "stops": 901,
+          "with_reason": 864
+        },
+        "on": {
+          "common_sense": 86,
+          "contradicts_knowledge": 111,
+          "contradicts_sentence": 71,
+          "coreference": 32,
+          "generic": 40,
+          "grammar": 93,
+          "irrelevant": 303,
+          "literal4": 19,
+          "other": 2,
+          "repetition": 29,
+          "reported_and_literal": 14,
+          "stops": 698,
+          "with_reason": 668
+        }
+      }
+    },
+    "machine/Short Stories/davinci": {
+      "counts": {
+        "early": 6,
+        "late": 10,
+        "none": 6,
+        "on": 5
+      },
+      "displays": 7,
+      "judgments": 27,
+      "per_display": {
+        "early": 0.2261904761904762,
+        "late": 0.34285714285714286,
+        "none": 0.22380952380952382,
+        "on": 0.20714285714285713
+      },
+      "prompts": 7,
+      "stops": {
+        "early": {
+          "common_sense": 2,
+          "contradicts_knowledge": 0,
+          "contradicts_sentence": 0,
+          "coreference": 0,
+          "generic": 0,
+          "grammar": 1,
+          "irrelevant": 3,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 0,
+          "reported_and_literal": 0,
+          "stops": 6,
+          "with_reason": 6
+        },
+        "late": {
+          "common_sense": 1,
+          "contradicts_knowledge": 1,
+          "contradicts_sentence": 1,
+          "coreference": 0,
+          "generic": 0,
+          "grammar": 1,
+          "irrelevant": 5,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 1,
+          "reported_and_literal": 0,
+          "stops": 10,
+          "with_reason": 10
+        },
+        "on": {
+          "common_sense": 0,
+          "contradicts_knowledge": 0,
+          "contradicts_sentence": 1,
+          "coreference": 0,
+          "generic": 0,
+          "grammar": 0,
+          "irrelevant": 4,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 0,
+          "reported_and_literal": 0,
+          "stops": 5,
+          "with_reason": 5
+        }
+      }
+    },
+    "machine/Short Stories/gpt2": {
+      "counts": {
+        "early": 907,
+        "late": 609,
+        "none": 304,
+        "on": 565
+      },
+      "displays": 956,
+      "judgments": 2385,
+      "per_display": {
+        "early": 0.3745641562064156,
+        "late": 0.2576359832635983,
+        "none": 0.12838214783821478,
+        "on": 0.23941771269177126
+      },
+      "prompts": 956,
+      "stops": {
+        "early": {
+          "common_sense": 109,
+          "contradicts_knowledge": 99,
+          "contradicts_sentence": 107,
+          "coreference": 37,
+          "generic": 73,
+          "grammar": 136,
+          "irrelevant": 315,
+          "literal4": 29,
+          "other": 4,
+          "repetition": 34,
+          "reported_and_literal": 6,
+          "stops": 907,
+          "with_reason": 857
+        },
+        "late": {
+          "common_sense": 55,
+          "contradicts_knowledge": 52,
+          "contradicts_sentence": 55,
+          "coreference": 44,
+          "generic": 62,
+          "grammar": 91,
+          "irrelevant": 286,
+          "literal4": 0,
+          "other": 2,
+          "repetition": 14,
+          "reported_and_literal": 0,
+          "stops": 609,
+          "with_reason": 585
+        },
+        "on": {
+          "common_sense": 71,
+          "contradicts_knowledge": 92,
+          "contradicts_sentence": 55,
+          "coreference": 24,
+          "generic": 30,
+          "grammar": 79,
+          "irrelevant": 250,
+          "literal4": 15,
+          "other": 1,
+          "repetition": 23,
+          "reported_and_literal": 12,
+          "stops": 565,
+          "with_reason": 542
+        }
+      }
+    },
+    "machine/Short Stories/gpt2-xl": {
+      "counts": {
+        "early": 269,
+        "late": 282,
+        "none": 250,
+        "on": 128
+      },
+      "displays": 368,
+      "judgments": 929,
+      "per_display": {
+        "early": 0.30303442028985506,
+        "late": 0.2923460144927536,
+        "none": 0.2749094202898551,
+        "on": 0.12971014492753624
+      },
+      "prompts": 368,
+      "stops": {
+        "early": {
+          "common_sense": 31,
+          "contradicts_knowledge": 26,
+          "contradicts_sentence": 35,
+          "coreference": 6,
+          "generic": 25,
+          "grammar": 49,
+          "irrelevant": 96,
+          "literal4": 9,
+          "other": 0,
+          "repetition": 11,
+          "reported_and_literal": 1,
+          "stops": 269,
+          "with_reason": 258
+        },
+        "late": {
+          "common_sense": 38,
+          "contradicts_knowledge": 31,
+          "contradicts_sentence": 25,
+          "coreference": 23,
+          "generic": 25,
+          "grammar": 23,
+          "irrelevant": 113,
+          "literal4": 4,
+          "other": 1,
+          "repetition": 12,
+          "reported_and_literal": 1,
+          "stops": 282,
+          "with_reason": 269
+        },
+        "on": {
+          "common_sense": 15,
+          "contradicts_knowledge": 19,
+          "contradicts_sentence": 15,
+          "coreference": 8,
+          "generic": 10,
+          "grammar": 14,
+          "irrelevant": 49,
+          "literal4": 4,
+          "other": 1,
+          "repetition": 6,
+          "reported_and_literal": 2,
+          "stops": 128,
+          "with_reason": 121
+        }
+      }
+    },
+    "splice": {
+      "counts": {
+        "early": 23,
+        "late": 19,
+        "none": 7,
+        "on": 42
+      },
+      "displays": 29,
+      "judgments": 91,
+      "per_display": {
+        "early": 0.2735632183908046,
+        "late": 0.17298850574712643,
+        "none": 0.06896551724137931,
+        "on": 0.4844827586206896
+      },
+      "prompts": 29,
+      "stops": {
+        "early": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 4,
+          "coreference": 0,
+          "generic": 4,
+          "grammar": 4,
+          "irrelevant": 6,
+          "literal4": 3,
+          "other": 0,
+          "repetition": 3,
+          "reported_and_literal": 3,
+          "stops": 23,
+          "with_reason": 23
+        },
+        "late": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 6,
+          "grammar": 2,
+          "irrelevant": 8,
+          "literal4": 2,
+          "other": 0,
+          "repetition": 1,
+          "reported_and_literal": 1,
+          "stops": 19,
+          "with_reason": 19
+        },
+        "on": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 2,
+          "grammar": 3,
+          "irrelevant": 34,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 0,
+          "reported_and_literal": 0,
+          "stops": 42,
+          "with_reason": 42
+        }
+      }
+    },
+    "splice/New York Times": {
+      "counts": {
+        "early": 23,
+        "late": 19,
+        "none": 7,
+        "on": 42
+      },
+      "displays": 29,
+      "judgments": 91,
+      "per_display": {
+        "early": 0.2735632183908046,
+        "late": 0.17298850574712643,
+        "none": 0.06896551724137931,
+        "on": 0.4844827586206896
+      },
+      "prompts": 29,
+      "stops": {
+        "early": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 4,
+          "coreference": 0,
+          "generic": 4,
+          "grammar": 4,
+          "irrelevant": 6,
+          "literal4": 3,
+          "other": 0,
+          "repetition": 3,
+          "reported_and_literal": 3,
+          "stops": 23,
+          "with_reason": 23
+        },
+        "late": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 6,
+          "grammar": 2,
+          "irrelevant": 8,
+          "literal4": 2,
+          "other": 0,
+          "repetition": 1,
+          "reported_and_literal": 1,
+          "stops": 19,
+          "with_reason": 19
+        },
+        "on": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 2,
+          "grammar": 3,
+          "irrelevant": 34,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 0,
+          "reported_and_literal": 0,
+          "stops": 42,
+          "with_reason": 42
+        }
+      }
+    },
+    "splice/New York Times/baseline": {
+      "counts": {
+        "early": 23,
+        "late": 19,
+        "none": 7,
+        "on": 42
+      },
+      "displays": 29,
+      "judgments": 91,
+      "per_display": {
+        "early": 0.2735632183908046,
+        "late": 0.17298850574712643,
+        "none": 0.06896551724137931,
+        "on": 0.4844827586206896
+      },
+      "prompts": 29,
+      "stops": {
+        "early": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 4,
+          "coreference": 0,
+          "generic": 4,
+          "grammar": 4,
+          "irrelevant": 6,
+          "literal4": 3,
+          "other": 0,
+          "repetition": 3,
+          "reported_and_literal": 3,
+          "stops": 23,
+          "with_reason": 23
+        },
+        "late": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 6,
+          "grammar": 2,
+          "irrelevant": 8,
+          "literal4": 2,
+          "other": 0,
+          "repetition": 1,
+          "reported_and_literal": 1,
+          "stops": 19,
+          "with_reason": 19
+        },
+        "on": {
+          "common_sense": 1,
+          "contradicts_knowledge": 2,
+          "contradicts_sentence": 1,
+          "coreference": 1,
+          "generic": 2,
+          "grammar": 3,
+          "irrelevant": 34,
+          "literal4": 0,
+          "other": 0,
+          "repetition": 0,
+          "reported_and_literal": 0,
+          "stops": 42,
+          "with_reason": 42
+        }
+      }
+    }
+  },
+  "sample": "30f3cfbc81872619d93205bb0ec9ec92f46bec4db6ed8020d5b306647e840db2",
+  "variance": "09d39409f55838329ac8d01e8a8372c6cd47319fe91b5a8792bac1f6f690ace7"
+}

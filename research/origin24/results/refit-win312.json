@@ -1,0 +1,210 @@
+{
+  "domains": {
+    "abstract": {
+      "refit": {
+        "max_curve": 4.440892098500626e-16,
+        "max_threshold": 2.220446049250313e-16
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 2.220446049250313e-16,
+          "n": 3056,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "architecture": {
+      "refit": {
+        "max_curve": 8.881784197001252e-16,
+        "max_threshold": 5.551115123125783e-17
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 2.220446049250313e-16,
+          "n": 7648,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "banter": {
+      "refit": {
+        "max_curve": 2.6756374893466273e-14,
+        "max_threshold": 1.3322676295501878e-15
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 5.10702591327572e-15,
+          "n": 11216,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "context-recall": {
+      "refit": {
+        "max_curve": 4.6093771161048736e-15,
+        "max_threshold": 2.220446049250313e-16
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 1.1102230246251565e-15,
+          "n": 7056,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "copywriting": {
+      "refit": {
+        "max_curve": 1.7429924170642153e-10,
+        "max_threshold": 3.7004260766693164e-11
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 7.316436345661259e-11,
+          "n": 8288,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "disagreement": {
+      "refit": {
+        "max_curve": 2.7732593999019173e-11,
+        "max_threshold": 2.067346294154504e-12
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 7.543854430025476e-12,
+          "n": 11440,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "empathy": {
+      "refit": {
+        "max_curve": 5.773159728050814e-15,
+        "max_threshold": 1.1102230246251565e-16
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 1.3322676295501878e-15,
+          "n": 13296,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "fiction": {
+      "refit": {
+        "max_curve": 2.220446049250313e-16,
+        "max_threshold": 0.0
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 2.7755575615628914e-16,
+          "n": 14496,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "localization": {
+      "refit": {
+        "max_curve": 6.661338147750939e-16,
+        "max_threshold": 5.551115123125783e-17
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 2.220446049250313e-16,
+          "n": 9968,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "open-qa": {
+      "refit": {
+        "max_curve": 1.4654943925052066e-14,
+        "max_threshold": 4.163336342344337e-17
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 3.552713678800501e-15,
+          "n": 17424,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "personal-essay": {
+      "refit": {
+        "max_curve": 4.440892098500626e-15,
+        "max_threshold": 2.220446049250313e-16
+      },
+      "splits": {
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 1.3322676295501878e-15,
+          "n": 6880,
+          "raw_boundary": 0
+        }
+      }
+    },
+    "technical-blog": {
+      "refit": {
+        "max_curve": 1.1657341758564144e-15,
+        "max_threshold": 2.7755575615628914e-17
+      },
+      "splits": {
+        "external": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 3.885780586188048e-16,
+          "n": 3696,
+          "raw_boundary": 0
+        },
+        "test": {
+          "by_view": {},
+          "changes": 0,
+          "max_probability_change": 5.551115123125783e-16,
+          "n": 6592,
+          "raw_boundary": 0
+        }
+      }
+    }
+  },
+  "numpy": "2.5.5",
+  "python": "3.12.13",
+  "scipy": "1.18.1",
+  "total": {
+    "changes": 0,
+    "max_probability_change": 7.316436345661259e-11,
+    "n": 121056,
+    "raw_boundary": 0
+  },
+  "views": [
+    "native",
+    "first12",
+    "first24",
+    "first48",
+    "first96",
+    "middle48",
+    "stripped",
+    "equal"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "eligible_questions": 3312,
+  "kept": 3312,
+  "names": [
+    "yes",
+    "no",
+    "conditional",
+    "uncertain",
+    "other"
+  ],
+  "questions": "5b5e7f12326da6ccbe7e72f63eb6a8f3d2d7af02f41ed8f35b3b740fb8bc8431",
+  "revision": "circa-read-v1",
+  "rows": 34268,
+  "scenes": {
+    "apartment": 345,
+    "books": 338,
+    "cafe": 326,
+    "colleagues": 339,
+    "food": 308,
+    "job": 345,
+    "music": 342,
+    "neighbours": 309,
+    "travel": 336,
+    "weekends": 324
+  },
+  "source": "98454df6b716dd7ff5f83a3db298849f05414688e81c2ee21b8e5a548ed897aa",
+  "votes": "e533f1b09bb30eb61fbf953ea56cd5713c7ce519724bc0113e6b4cc2190afeb8",
+  "votes_per_row": {
+    "4": 20,
+    "5": 34248
+  }
+}

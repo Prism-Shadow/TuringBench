@@ -3,6 +3,8 @@
 *.png binary
 *.mp4 binary
 *.pdf binary
+research/origin24/**/*.gz binary
+research/origin24/**/*.safetensors binary
 # Evidence hashes bind the original bytes, including newlines.
 validation/model-smoke/** -text -whitespace
 validation/pipeline-ai-review-fiction-001/** -text -whitespace

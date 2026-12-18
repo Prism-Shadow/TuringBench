@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "personal-essay",
+  "run": "table-evidence-743359",
+  "sha256": "eb51596e49cb8e6ccbfaa9feaeb70bf0e42e4180c0a41e6b1dbfcc03d64e7af3",
+  "source": "3ce9e6a033febe3090c4c3a83c8d978c12a2424b1cb374bf78d8cf71e077ce46",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

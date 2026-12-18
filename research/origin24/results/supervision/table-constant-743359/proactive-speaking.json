@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "proactive-speaking",
+  "run": "table-constant-743359",
+  "sha256": "cf6a6df4d89552a3fa94b165ba6b8803c9d8a22e0d09e562118b5a38e8a8314e",
+  "source": "7d39b97df17a2cb37be807e2bc9488657e4531d3abc6966697ac27b5149aa6cb",
+  "weights": "dbb4cab3b8f996b5d9e2ca13d6c1cb7626fb230bf1e344bcd81b542ec025c73c"
+}

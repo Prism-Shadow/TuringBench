@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "domain": "architecture",
+    "engine": "direct",
+    "observations": {
+      "measurement_sha256": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+      "novel_phrases": 268,
+      "pairs": 478,
+      "sha256": "403b3d544e73ec95036836698153c0170401c8f90f780f365255751de3f34d8b"
+    },
+    "ref": "1e31da3c3861a21c7104db3d13e0b7fe739eeb32d461e7f1bce49d28303b276d"
+  },
+  "sha256": "f74d94a3300719a329fd07878320de76fa084efc5de61dec77cd440b9c3985d0"
+}

@@ -1,0 +1,18 @@
+{
+  "deps": {
+    "adapter": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+    "domain": "banter",
+    "reference": "67fce94126b5ccc9be7d77265aa3a69fd784cfd60677e70dd403bf639c8fea4c",
+    "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10"
+  },
+  "direct": {
+    "blockers": [],
+    "calibration_fpr": 0.04849279161205767,
+    "calibration_tpr": 0.8505897771952818,
+    "dev_auc": 0.9661845909367092,
+    "high": 0.6359410951630512,
+    "low": 0.29679004382920865,
+    "offset": 0.05049711774529336,
+    "slope": 0.8116690281888097
+  }
+}

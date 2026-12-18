@@ -1,0 +1,12 @@
+{
+  "distinct": 192,
+  "input": {
+    "adapter": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "main": "7746469e137285826b294f01a8b34a8bf0713e3d9da3d146f69969545d5707fc",
+    "method": "remove-centered-term-1",
+    "reference": "4bb179fbd2e8d5f07d1b1be1fc004218c9bbf2980416820f95143c4865d4e3cf",
+    "schema": "6b397819460e9b0f19dae433e4035c72cc5643fb8b4ddc9b63634a76d1c638f7",
+    "version": "paired-evidence-v1"
+  },
+  "sha256": "ca192d28031cdabc1cbf66cdc637946dcff2b8680d573bc8880284c057fcef37"
+}

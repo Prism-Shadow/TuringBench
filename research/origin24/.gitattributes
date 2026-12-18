@@ -1,0 +1,13 @@
+*.gz binary
+*.npy binary
+*.html text eol=lf
+*.npz binary
+*.safetensors binary
+*.json text eol=lf
+*.jsonl text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.cmd -text -whitespace
+*.txt text eol=lf
+# Preserve the whitespace of the upstream Swift license notice verbatim.
+data/readable/notices/swift.txt -whitespace

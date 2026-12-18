@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "empathy",
+  "run": "table-evidence-743359",
+  "sha256": "f53392c0beb3596fe9ee5806b311cfad8780f5d7e64ac09be0d0b6d16b2e76d3",
+  "source": "57e88e3fb29b1e2db70ba65d15d3c3858abfd23856a997f9cee2f964500de267",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

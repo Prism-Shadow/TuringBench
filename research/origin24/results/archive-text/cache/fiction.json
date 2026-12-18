@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+      "domain": "fiction",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "1dfbb5e92bd680c2f1586196159e4c3c6d5f1deb67b8c8be12478b3945727629"
+    },
+    "inputs": "bc5554a179472b072604435afe1cd9696670529d2bb3447b4eb42017fd1a07a1",
+    "queries": 25381,
+    "samples": 6076,
+    "tasks": "b66a4b6c25b32e3954cc29d3def6917506d839af21c9d4a0338d473072e60e6a"
+  },
+  "sha256": "6b5271b1f318a073590a7d8afda218ef16184455229e9e38da3b286dcc1c60cf"
+}

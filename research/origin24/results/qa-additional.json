@@ -1,0 +1,1959 @@
+{
+  "anchors": "6d454a357898f0a9eb64bb97d5e05e1e8d569b57dde14fd5e0d786cd3a13d0f1",
+  "coverage": {
+    "answer_alnum": {
+      "all": {
+        "all": {
+          "n": 7429,
+          "remaining": 479,
+          "stages": {
+            "category": {
+              "added": 60,
+              "cumulative": 6947,
+              "flags": {
+                "answer_alnum": 533,
+                "answer_equal": 533,
+                "title_equal": 0,
+                "title_in_query": 620
+              },
+              "paired": 533
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 6887,
+              "flags": {
+                "answer_alnum": 1221,
+                "answer_equal": 1221,
+                "title_equal": 0,
+                "title_in_query": 1221
+              },
+              "paired": 1221
+            },
+            "first": {
+              "added": 6887,
+              "cumulative": 6887,
+              "flags": {
+                "answer_alnum": 6887,
+                "answer_equal": 6887,
+                "title_equal": 1371,
+                "title_in_query": 6912
+              },
+              "paired": 6887
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 6947,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 3,
+              "cumulative": 6950,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 629
+              },
+              "paired": 537
+            }
+          },
+          "verified": 6950
+        },
+        "cal": {
+          "n": 1158,
+          "remaining": 64,
+          "stages": {
+            "category": {
+              "added": 15,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 95,
+                "answer_equal": 95,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 1079,
+              "flags": {
+                "answer_alnum": 191,
+                "answer_equal": 191,
+                "title_equal": 0,
+                "title_in_query": 191
+              },
+              "paired": 191
+            },
+            "first": {
+              "added": 1079,
+              "cumulative": 1079,
+              "flags": {
+                "answer_alnum": 1079,
+                "answer_equal": 1079,
+                "title_equal": 223,
+                "title_in_query": 1081
+              },
+              "paired": 1079
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            }
+          },
+          "verified": 1094
+        },
+        "dev": {
+          "n": 761,
+          "remaining": 56,
+          "stages": {
+            "category": {
+              "added": 3,
+              "cumulative": 704,
+              "flags": {
+                "answer_alnum": 55,
+                "answer_equal": 55,
+                "title_equal": 0,
+                "title_in_query": 65
+              },
+              "paired": 55
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 701,
+              "flags": {
+                "answer_alnum": 136,
+                "answer_equal": 136,
+                "title_equal": 0,
+                "title_in_query": 136
+              },
+              "paired": 136
+            },
+            "first": {
+              "added": 701,
+              "cumulative": 701,
+              "flags": {
+                "answer_alnum": 701,
+                "answer_equal": 701,
+                "title_equal": 144,
+                "title_in_query": 705
+              },
+              "paired": 701
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 704,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 1,
+              "cumulative": 705,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 66
+              },
+              "paired": 56
+            }
+          },
+          "verified": 705
+        },
+        "test": {
+          "n": 1089,
+          "remaining": 72,
+          "stages": {
+            "category": {
+              "added": 6,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 67,
+                "answer_equal": 67,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 1011,
+              "flags": {
+                "answer_alnum": 185,
+                "answer_equal": 185,
+                "title_equal": 0,
+                "title_in_query": 185
+              },
+              "paired": 185
+            },
+            "first": {
+              "added": 1011,
+              "cumulative": 1011,
+              "flags": {
+                "answer_alnum": 1011,
+                "answer_equal": 1011,
+                "title_equal": 198,
+                "title_in_query": 1015
+              },
+              "paired": 1011
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            }
+          },
+          "verified": 1017
+        },
+        "train": {
+          "n": 4421,
+          "remaining": 287,
+          "stages": {
+            "category": {
+              "added": 36,
+              "cumulative": 4132,
+              "flags": {
+                "answer_alnum": 316,
+                "answer_equal": 316,
+                "title_equal": 0,
+                "title_in_query": 370
+              },
+              "paired": 316
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 4096,
+              "flags": {
+                "answer_alnum": 709,
+                "answer_equal": 709,
+                "title_equal": 0,
+                "title_in_query": 709
+              },
+              "paired": 709
+            },
+            "first": {
+              "added": 4096,
+              "cumulative": 4096,
+              "flags": {
+                "answer_alnum": 4096,
+                "answer_equal": 4096,
+                "title_equal": 806,
+                "title_in_query": 4111
+              },
+              "paired": 4096
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 4132,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 2,
+              "cumulative": 4134,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 378
+              },
+              "paired": 319
+            }
+          },
+          "verified": 4134
+        }
+      },
+      "eli5": {
+        "all": {
+          "n": 4569,
+          "remaining": 479,
+          "stages": {
+            "category": {
+              "added": 60,
+              "cumulative": 4087,
+              "flags": {
+                "answer_alnum": 533,
+                "answer_equal": 533,
+                "title_equal": 0,
+                "title_in_query": 620
+              },
+              "paired": 533
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 4027,
+              "flags": {
+                "answer_alnum": 1221,
+                "answer_equal": 1221,
+                "title_equal": 0,
+                "title_in_query": 1221
+              },
+              "paired": 1221
+            },
+            "first": {
+              "added": 4027,
+              "cumulative": 4027,
+              "flags": {
+                "answer_alnum": 4027,
+                "answer_equal": 4027,
+                "title_equal": 0,
+                "title_in_query": 4052
+              },
+              "paired": 4027
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 4087,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 3,
+              "cumulative": 4090,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 629
+              },
+              "paired": 537
+            }
+          },
+          "verified": 4090
+        },
+        "cal": {
+          "n": 698,
+          "remaining": 64,
+          "stages": {
+            "category": {
+              "added": 15,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 95,
+                "answer_equal": 95,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 619,
+              "flags": {
+                "answer_alnum": 191,
+                "answer_equal": 191,
+                "title_equal": 0,
+                "title_in_query": 191
+              },
+              "paired": 191
+            },
+            "first": {
+              "added": 619,
+              "cumulative": 619,
+              "flags": {
+                "answer_alnum": 619,
+                "answer_equal": 619,
+                "title_equal": 0,
+                "title_in_query": 621
+              },
+              "paired": 619
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            }
+          },
+          "verified": 634
+        },
+        "dev": {
+          "n": 476,
+          "remaining": 56,
+          "stages": {
+            "category": {
+              "added": 3,
+              "cumulative": 419,
+              "flags": {
+                "answer_alnum": 55,
+                "answer_equal": 55,
+                "title_equal": 0,
+                "title_in_query": 65
+              },
+              "paired": 55
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 416,
+              "flags": {
+                "answer_alnum": 136,
+                "answer_equal": 136,
+                "title_equal": 0,
+                "title_in_query": 136
+              },
+              "paired": 136
+            },
+            "first": {
+              "added": 416,
+              "cumulative": 416,
+              "flags": {
+                "answer_alnum": 416,
+                "answer_equal": 416,
+                "title_equal": 0,
+                "title_in_query": 420
+              },
+              "paired": 416
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 419,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 1,
+              "cumulative": 420,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 66
+              },
+              "paired": 56
+            }
+          },
+          "verified": 420
+        },
+        "test": {
+          "n": 663,
+          "remaining": 72,
+          "stages": {
+            "category": {
+              "added": 6,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 67,
+                "answer_equal": 67,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 585,
+              "flags": {
+                "answer_alnum": 185,
+                "answer_equal": 185,
+                "title_equal": 0,
+                "title_in_query": 185
+              },
+              "paired": 185
+            },
+            "first": {
+              "added": 585,
+              "cumulative": 585,
+              "flags": {
+                "answer_alnum": 585,
+                "answer_equal": 585,
+                "title_equal": 0,
+                "title_in_query": 589
+              },
+              "paired": 585
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            }
+          },
+          "verified": 591
+        },
+        "train": {
+          "n": 2732,
+          "remaining": 287,
+          "stages": {
+            "category": {
+              "added": 36,
+              "cumulative": 2443,
+              "flags": {
+                "answer_alnum": 316,
+                "answer_equal": 316,
+                "title_equal": 0,
+                "title_in_query": 370
+              },
+              "paired": 316
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 2407,
+              "flags": {
+                "answer_alnum": 709,
+                "answer_equal": 709,
+                "title_equal": 0,
+                "title_in_query": 709
+              },
+              "paired": 709
+            },
+            "first": {
+              "added": 2407,
+              "cumulative": 2407,
+              "flags": {
+                "answer_alnum": 2407,
+                "answer_equal": 2407,
+                "title_equal": 0,
+                "title_in_query": 2422
+              },
+              "paired": 2407
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 2443,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 2,
+              "cumulative": 2445,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 378
+              },
+              "paired": 319
+            }
+          },
+          "verified": 2445
+        }
+      }
+    },
+    "answer_equal": {
+      "all": {
+        "all": {
+          "n": 7429,
+          "remaining": 479,
+          "stages": {
+            "category": {
+              "added": 60,
+              "cumulative": 6947,
+              "flags": {
+                "answer_alnum": 533,
+                "answer_equal": 533,
+                "title_equal": 0,
+                "title_in_query": 620
+              },
+              "paired": 533
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 6887,
+              "flags": {
+                "answer_alnum": 1221,
+                "answer_equal": 1221,
+                "title_equal": 0,
+                "title_in_query": 1221
+              },
+              "paired": 1221
+            },
+            "first": {
+              "added": 6887,
+              "cumulative": 6887,
+              "flags": {
+                "answer_alnum": 6887,
+                "answer_equal": 6887,
+                "title_equal": 1371,
+                "title_in_query": 6912
+              },
+              "paired": 6887
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 6947,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 3,
+              "cumulative": 6950,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 629
+              },
+              "paired": 529
+            }
+          },
+          "verified": 6950
+        },
+        "cal": {
+          "n": 1158,
+          "remaining": 64,
+          "stages": {
+            "category": {
+              "added": 15,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 95,
+                "answer_equal": 95,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 1079,
+              "flags": {
+                "answer_alnum": 191,
+                "answer_equal": 191,
+                "title_equal": 0,
+                "title_in_query": 191
+              },
+              "paired": 191
+            },
+            "first": {
+              "added": 1079,
+              "cumulative": 1079,
+              "flags": {
+                "answer_alnum": 1079,
+                "answer_equal": 1079,
+                "title_equal": 223,
+                "title_in_query": 1081
+              },
+              "paired": 1079
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 1094,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 92
+            }
+          },
+          "verified": 1094
+        },
+        "dev": {
+          "n": 761,
+          "remaining": 56,
+          "stages": {
+            "category": {
+              "added": 3,
+              "cumulative": 704,
+              "flags": {
+                "answer_alnum": 55,
+                "answer_equal": 55,
+                "title_equal": 0,
+                "title_in_query": 65
+              },
+              "paired": 55
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 701,
+              "flags": {
+                "answer_alnum": 136,
+                "answer_equal": 136,
+                "title_equal": 0,
+                "title_in_query": 136
+              },
+              "paired": 136
+            },
+            "first": {
+              "added": 701,
+              "cumulative": 701,
+              "flags": {
+                "answer_alnum": 701,
+                "answer_equal": 701,
+                "title_equal": 144,
+                "title_in_query": 705
+              },
+              "paired": 701
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 704,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 1,
+              "cumulative": 705,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 66
+              },
+              "paired": 56
+            }
+          },
+          "verified": 705
+        },
+        "test": {
+          "n": 1089,
+          "remaining": 72,
+          "stages": {
+            "category": {
+              "added": 6,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 67,
+                "answer_equal": 67,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 1011,
+              "flags": {
+                "answer_alnum": 185,
+                "answer_equal": 185,
+                "title_equal": 0,
+                "title_in_query": 185
+              },
+              "paired": 185
+            },
+            "first": {
+              "added": 1011,
+              "cumulative": 1011,
+              "flags": {
+                "answer_alnum": 1011,
+                "answer_equal": 1011,
+                "title_equal": 198,
+                "title_in_query": 1015
+              },
+              "paired": 1011
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 1017,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 66
+            }
+          },
+          "verified": 1017
+        },
+        "train": {
+          "n": 4421,
+          "remaining": 287,
+          "stages": {
+            "category": {
+              "added": 36,
+              "cumulative": 4132,
+              "flags": {
+                "answer_alnum": 316,
+                "answer_equal": 316,
+                "title_equal": 0,
+                "title_in_query": 370
+              },
+              "paired": 316
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 4096,
+              "flags": {
+                "answer_alnum": 709,
+                "answer_equal": 709,
+                "title_equal": 0,
+                "title_in_query": 709
+              },
+              "paired": 709
+            },
+            "first": {
+              "added": 4096,
+              "cumulative": 4096,
+              "flags": {
+                "answer_alnum": 4096,
+                "answer_equal": 4096,
+                "title_equal": 806,
+                "title_in_query": 4111
+              },
+              "paired": 4096
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 4132,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 2,
+              "cumulative": 4134,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 378
+              },
+              "paired": 315
+            }
+          },
+          "verified": 4134
+        }
+      },
+      "eli5": {
+        "all": {
+          "n": 4569,
+          "remaining": 479,
+          "stages": {
+            "category": {
+              "added": 60,
+              "cumulative": 4087,
+              "flags": {
+                "answer_alnum": 533,
+                "answer_equal": 533,
+                "title_equal": 0,
+                "title_in_query": 620
+              },
+              "paired": 533
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 4027,
+              "flags": {
+                "answer_alnum": 1221,
+                "answer_equal": 1221,
+                "title_equal": 0,
+                "title_in_query": 1221
+              },
+              "paired": 1221
+            },
+            "first": {
+              "added": 4027,
+              "cumulative": 4027,
+              "flags": {
+                "answer_alnum": 4027,
+                "answer_equal": 4027,
+                "title_equal": 0,
+                "title_in_query": 4052
+              },
+              "paired": 4027
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 4087,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 3,
+              "cumulative": 4090,
+              "flags": {
+                "answer_alnum": 605,
+                "answer_equal": 595,
+                "title_equal": 0,
+                "title_in_query": 629
+              },
+              "paired": 529
+            }
+          },
+          "verified": 4090
+        },
+        "cal": {
+          "n": 698,
+          "remaining": 64,
+          "stages": {
+            "category": {
+              "added": 15,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 95,
+                "answer_equal": 95,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 95
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 619,
+              "flags": {
+                "answer_alnum": 191,
+                "answer_equal": 191,
+                "title_equal": 0,
+                "title_in_query": 191
+              },
+              "paired": 191
+            },
+            "first": {
+              "added": 619,
+              "cumulative": 619,
+              "flags": {
+                "answer_alnum": 619,
+                "answer_equal": 619,
+                "title_equal": 0,
+                "title_in_query": 621
+              },
+              "paired": 619
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 634,
+              "flags": {
+                "answer_alnum": 101,
+                "answer_equal": 97,
+                "title_equal": 0,
+                "title_in_query": 108
+              },
+              "paired": 92
+            }
+          },
+          "verified": 634
+        },
+        "dev": {
+          "n": 476,
+          "remaining": 56,
+          "stages": {
+            "category": {
+              "added": 3,
+              "cumulative": 419,
+              "flags": {
+                "answer_alnum": 55,
+                "answer_equal": 55,
+                "title_equal": 0,
+                "title_in_query": 65
+              },
+              "paired": 55
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 416,
+              "flags": {
+                "answer_alnum": 136,
+                "answer_equal": 136,
+                "title_equal": 0,
+                "title_in_query": 136
+              },
+              "paired": 136
+            },
+            "first": {
+              "added": 416,
+              "cumulative": 416,
+              "flags": {
+                "answer_alnum": 416,
+                "answer_equal": 416,
+                "title_equal": 0,
+                "title_in_query": 420
+              },
+              "paired": 416
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 419,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 1,
+              "cumulative": 420,
+              "flags": {
+                "answer_alnum": 62,
+                "answer_equal": 62,
+                "title_equal": 0,
+                "title_in_query": 66
+              },
+              "paired": 56
+            }
+          },
+          "verified": 420
+        },
+        "test": {
+          "n": 663,
+          "remaining": 72,
+          "stages": {
+            "category": {
+              "added": 6,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 67,
+                "answer_equal": 67,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 67
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 585,
+              "flags": {
+                "answer_alnum": 185,
+                "answer_equal": 185,
+                "title_equal": 0,
+                "title_in_query": 185
+              },
+              "paired": 185
+            },
+            "first": {
+              "added": 585,
+              "cumulative": 585,
+              "flags": {
+                "answer_alnum": 585,
+                "answer_equal": 585,
+                "title_equal": 0,
+                "title_in_query": 589
+              },
+              "paired": 585
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 0
+              },
+              "paired": 0
+            },
+            "tag_removed": {
+              "added": 0,
+              "cumulative": 591,
+              "flags": {
+                "answer_alnum": 80,
+                "answer_equal": 79,
+                "title_equal": 0,
+                "title_in_query": 77
+              },
+              "paired": 66
+            }
+          },
+          "verified": 591
+        },
+        "train": {
+          "n": 2732,
+          "remaining": 287,
+          "stages": {
+            "category": {
+              "added": 36,
+              "cumulative": 2443,
+              "flags": {
+                "answer_alnum": 316,
+                "answer_equal": 316,
+                "title_equal": 0,
+                "title_in_query": 370
+              },
+              "paired": 316
+            },
+            "embedding": {
+              "added": 0,
+              "cumulative": 2407,
+              "flags": {
+                "answer_alnum": 709,
+                "answer_equal": 709,
+                "title_equal": 0,
+                "title_in_query": 709
+              },
+              "paired": 709
+            },
+            "first": {
+              "added": 2407,
+              "cumulative": 2407,
+              "flags": {
+                "answer_alnum": 2407,
+                "answer_equal": 2407,
+                "title_equal": 0,
+                "title_in_query": 2422
+              },
+              "paired": 2407
+            },
+            "monthly": {
+              "added": 0,
+              "cumulative": 2443,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 3
+              },
+              "paired": 3
+            },
+            "tag_removed": {
+              "added": 2,
+              "cumulative": 2445,
+              "flags": {
+                "answer_alnum": 362,
+                "answer_equal": 357,
+                "title_equal": 0,
+                "title_in_query": 378
+              },
+              "paired": 315
+            }
+          },
+          "verified": 2445
+        }
+      }
+    }
+  },
+  "more": "081e546ea89cec73e718ddb47ff82f76e3e457e9c295804001543246932c8add",
+  "revisions": "d7df229f67b29b827f0d70efeb5178625dc2c4113fca663020e278146bc15899",
+  "test": {
+    "all": {
+      "all": {
+        "accepted": 1911,
+        "auc": 0.9997470320535685,
+        "brier": 0.00600474461742344,
+        "coverage": 0.8774104683195593,
+        "ece": 0.020389509605149642,
+        "errors": 1,
+        "errors_per_input": 0.0004591368227731864,
+        "fpr": 0.0,
+        "fpr50": 0.0073461891643709825,
+        "groups": 1089,
+        "human_as_human": 0.7722681359044995,
+        "interval": {
+          "auc": [
+            0.9993928136865777,
+            0.9999578386755947
+          ],
+          "brier": [
+            0.004406543492865058,
+            0.00780607286258527
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9788797061524335,
+            0.992653810835629
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8650137741046832,
+            0.8902662993572085
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0013774104683195593
+          ],
+          "human_as_human": [
+            0.7474747474747475,
+            0.797979797979798
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9724517906336089,
+            0.9889807162534435
+          ],
+          "model_as_human": [
+            0.0,
+            0.0027548209366391185
+          ]
+        },
+        "issued_tpr": 0.9816345270890725,
+        "mean_human": 0.041749469071012395,
+        "mean_model": 0.9888853021412379,
+        "model_as_human": 0.0009182736455463728,
+        "n": 2178,
+        "pairs": 1089,
+        "real": 1089,
+        "selective_error": 0.0005232862375719519,
+        "synthetic": 1089,
+        "tpr": 0.9862258953168044,
+        "tpr50": 0.9935720844811754
+      },
+      "corroborated": {
+        "accepted": 1788,
+        "auc": 0.9997379842577848,
+        "brier": 0.006014443299642854,
+        "coverage": 0.8790560471976401,
+        "ece": 0.020745630899830444,
+        "errors": 1,
+        "errors_per_input": 0.0004916420845624386,
+        "fpr": 0.0,
+        "fpr50": 0.007866273352999017,
+        "groups": 1017,
+        "human_as_human": 0.7748279252704031,
+        "interval": {
+          "auc": [
+            0.9993483446116124,
+            0.9999623896222429
+          ],
+          "brier": [
+            0.004440281440823441,
+            0.008021971642882682
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9803343166175025,
+            0.9931170108161259
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8647984267453294,
+            0.8918387413962635
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0014872173058013654
+          ],
+          "human_as_human": [
+            0.7482792527040315,
+            0.7994346116027531
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9744346116027532,
+            0.9901671583087512
+          ],
+          "model_as_human": [
+            0.0,
+            0.002974434611602731
+          ]
+        },
+        "issued_tpr": 0.9823008849557522,
+        "mean_human": 0.04247505099744838,
+        "mean_model": 0.9892564685046108,
+        "model_as_human": 0.0009832841691248771,
+        "n": 2034,
+        "pairs": 1017,
+        "real": 1017,
+        "selective_error": 0.0005592841163310962,
+        "synthetic": 1017,
+        "tpr": 0.9872173058013766,
+        "tpr50": 0.9941002949852508
+      },
+      "other": {
+        "accepted": 123,
+        "auc": 0.9998070987654321,
+        "brier": 0.0058677507310742165,
+        "coverage": 0.8541666666666666,
+        "ece": 0.023929023550753888,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.0,
+        "groups": 72,
+        "human_as_human": 0.7361111111111112,
+        "interval": {
+          "auc": [
+            0.9988425925925926,
+            1.0
+          ],
+          "brier": [
+            0.0012454770426809703,
+            0.013086338191646806
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9305555555555556,
+            1.0
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7984375,
+            0.9097222222222222
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.6388888888888888,
+            0.8333333333333334
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9305555555555556,
+            1.0
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9722222222222222,
+        "mean_human": 0.03150062436010411,
+        "mean_model": 0.9836425772585966,
+        "model_as_human": 0.0,
+        "n": 144,
+        "pairs": 72,
+        "real": 72,
+        "selective_error": 0.0,
+        "synthetic": 72,
+        "tpr": 0.9722222222222222,
+        "tpr50": 0.9861111111111112
+      }
+    },
+    "baike": {
+      "all": {
+        "accepted": 213,
+        "auc": 0.9968341907400079,
+        "brier": 0.017534155979569286,
+        "coverage": 0.8007518796992481,
+        "ece": 0.044806056368457386,
+        "errors": 1,
+        "errors_per_input": 0.0037593984962406013,
+        "fpr": 0.0,
+        "fpr50": 0.022556390977443608,
+        "groups": 133,
+        "human_as_human": 0.631578947368421,
+        "interval": {
+          "auc": [
+            0.9905534512974165,
+            1.0
+          ],
+          "brier": [
+            0.010077499899079733,
+            0.026673865002096078
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7556390977443609,
+            0.8458646616541353
+          ],
+          "errors_per_input": [
+            0.0,
+            0.011278195488721804
+          ],
+          "human_as_human": [
+            0.5413533834586466,
+            0.7142857142857143
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ],
+          "model_as_human": [
+            0.0,
+            0.022556390977443608
+          ]
+        },
+        "issued_tpr": 0.9624060150375939,
+        "mean_human": 0.09291874062757927,
+        "mean_model": 0.979667424621587,
+        "model_as_human": 0.007518796992481203,
+        "n": 266,
+        "pairs": 133,
+        "real": 133,
+        "selective_error": 0.004694835680751174,
+        "synthetic": 133,
+        "tpr": 0.9624060150375939,
+        "tpr50": 0.9924812030075187
+      },
+      "corroborated": {
+        "accepted": 213,
+        "auc": 0.9968341907400079,
+        "brier": 0.017534155979569286,
+        "coverage": 0.8007518796992481,
+        "ece": 0.044806056368457386,
+        "errors": 1,
+        "errors_per_input": 0.0037593984962406013,
+        "fpr": 0.0,
+        "fpr50": 0.022556390977443608,
+        "groups": 133,
+        "human_as_human": 0.631578947368421,
+        "interval": {
+          "auc": [
+            0.9905534512974165,
+            1.0
+          ],
+          "brier": [
+            0.010077499899079733,
+            0.026673865002096078
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7556390977443609,
+            0.8458646616541353
+          ],
+          "errors_per_input": [
+            0.0,
+            0.011278195488721804
+          ],
+          "human_as_human": [
+            0.5413533834586466,
+            0.7142857142857143
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ],
+          "model_as_human": [
+            0.0,
+            0.022556390977443608
+          ]
+        },
+        "issued_tpr": 0.9624060150375939,
+        "mean_human": 0.09291874062757927,
+        "mean_model": 0.979667424621587,
+        "model_as_human": 0.007518796992481203,
+        "n": 266,
+        "pairs": 133,
+        "real": 133,
+        "selective_error": 0.004694835680751174,
+        "synthetic": 133,
+        "tpr": 0.9624060150375939,
+        "tpr50": 0.9924812030075187
+      }
+    },
+    "eli5": {
+      "all": {
+        "accepted": 1172,
+        "auc": 0.9999408511519238,
+        "brier": 0.003604456420492425,
+        "coverage": 0.8838612368024132,
+        "ece": 0.013685587163451127,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.004524886877828055,
+        "groups": 663,
+        "human_as_human": 0.7812971342383107,
+        "interval": {
+          "auc": [
+            0.999827103367162,
+            1.0
+          ],
+          "brier": [
+            0.002133488090437248,
+            0.005401920218914991
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9864253393665159,
+            0.9984917043740573
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8687594268476622,
+            0.9012066365007542
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7526395173453997,
+            0.8145173453996983
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9773755656108597,
+            0.9939668174962293
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9864253393665159,
+        "mean_human": 0.026524170863366794,
+        "mean_model": 0.9923018448364035,
+        "model_as_human": 0.0,
+        "n": 1326,
+        "pairs": 663,
+        "real": 663,
+        "selective_error": 0.0,
+        "synthetic": 663,
+        "tpr": 0.9924585218702866,
+        "tpr50": 0.995475113122172
+      },
+      "corroborated": {
+        "accepted": 1049,
+        "auc": 0.999951328586439,
+        "brier": 0.0033287251339240856,
+        "coverage": 0.8874788494077834,
+        "ece": 0.01348168351013147,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.005076142131979695,
+        "groups": 591,
+        "human_as_human": 0.7868020304568528,
+        "interval": {
+          "auc": [
+            0.9998510511593817,
+            1.0
+          ],
+          "brier": [
+            0.0018091181980239121,
+            0.005074805616961727
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9898477157360406,
+            1.0
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8697123519458545,
+            0.9035744500846024
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7529610829103215,
+            0.8189509306260575
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9796954314720813,
+            0.9949238578680203
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.988155668358714,
+        "mean_human": 0.02591790241706377,
+        "mean_model": 0.9933567809880144,
+        "model_as_human": 0.0,
+        "n": 1182,
+        "pairs": 591,
+        "real": 591,
+        "selective_error": 0.0,
+        "synthetic": 591,
+        "tpr": 0.9949238578680203,
+        "tpr50": 0.9966159052453468
+      },
+      "other": {
+        "accepted": 123,
+        "auc": 0.9998070987654321,
+        "brier": 0.0058677507310742165,
+        "coverage": 0.8541666666666666,
+        "ece": 0.023929023550753888,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.0,
+        "groups": 72,
+        "human_as_human": 0.7361111111111112,
+        "interval": {
+          "auc": [
+            0.9988425925925926,
+            1.0
+          ],
+          "brier": [
+            0.0012454770426809703,
+            0.013086338191646806
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9305555555555556,
+            1.0
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7984375,
+            0.9097222222222222
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.6388888888888888,
+            0.8333333333333334
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9305555555555556,
+            1.0
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9722222222222222,
+        "mean_human": 0.03150062436010411,
+        "mean_model": 0.9836425772585966,
+        "model_as_human": 0.0,
+        "n": 144,
+        "pairs": 72,
+        "real": 72,
+        "selective_error": 0.0,
+        "synthetic": 72,
+        "tpr": 0.9722222222222222,
+        "tpr50": 0.9861111111111112
+      }
+    },
+    "webtext": {
+      "all": {
+        "accepted": 526,
+        "auc": 0.9999068131253713,
+        "brier": 0.006202626403771102,
+        "coverage": 0.8976109215017065,
+        "ece": 0.02936760416828441,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.006825938566552901,
+        "groups": 293,
+        "human_as_human": 0.8156996587030717,
+        "interval": {
+          "auc": [
+            0.9997204393761139,
+            1.0
+          ],
+          "brier": [
+            0.003521661165116099,
+            0.009127195984150259
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9692832764505119,
+            0.9965870307167235
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8737201365187713,
+            0.9197952218430034
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7679180887372014,
+            0.8600682593856656
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.962457337883959,
+            0.9931740614334471
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9795221843003413,
+        "mean_human": 0.05297424584454702,
+        "mean_model": 0.9853385782614389,
+        "model_as_human": 0.0,
+        "n": 586,
+        "pairs": 293,
+        "real": 293,
+        "selective_error": 0.0,
+        "synthetic": 293,
+        "tpr": 0.9829351535836177,
+        "tpr50": 0.9897610921501706
+      },
+      "corroborated": {
+        "accepted": 526,
+        "auc": 0.9999068131253713,
+        "brier": 0.006202626403771102,
+        "coverage": 0.8976109215017065,
+        "ece": 0.02936760416828441,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.006825938566552901,
+        "groups": 293,
+        "human_as_human": 0.8156996587030717,
+        "interval": {
+          "auc": [
+            0.9997204393761139,
+            1.0
+          ],
+          "brier": [
+            0.003521661165116099,
+            0.009127195984150259
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9692832764505119,
+            0.9965870307167235
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8737201365187713,
+            0.9197952218430034
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7679180887372014,
+            0.8600682593856656
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.962457337883959,
+            0.9931740614334471
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9795221843003413,
+        "mean_human": 0.05297424584454702,
+        "mean_model": 0.9853385782614389,
+        "model_as_human": 0.0,
+        "n": 586,
+        "pairs": 293,
+        "real": 293,
+        "selective_error": 0.0,
+        "synthetic": 293,
+        "tpr": 0.9829351535836177,
+        "tpr50": 0.9897610921501706
+      }
+    }
+  }
+}

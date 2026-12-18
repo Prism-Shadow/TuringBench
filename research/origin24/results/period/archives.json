@@ -1,0 +1,46 @@
+{
+  "blogs": {
+    "files": {
+      "identical": 2489
+    },
+    "pairs": 2489,
+    "proof": "period/blogs-2019.zip"
+  },
+  "daily": {
+    "comparison_lines": 13118,
+    "full_train": 11118,
+    "line_matches": 11117,
+    "pairs": 3054,
+    "proof": "period/daily.txt",
+    "selected_matches": 3054
+  },
+  "registries": {
+    "ed.tgz": {
+      "pairs": 3099,
+      "proof": "period/empathetic_dialogues.json",
+      "sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+      "size": 28022709
+    },
+    "mbpp.jsonl": {
+      "pairs": 912,
+      "proof": "period/mbpp.json",
+      "sha256": "0b7004a79cd62d9ec7ecdd5a6e5f0ef1210ff00b286df3c5d5b57bf38c58e19a",
+      "size": 563537
+    },
+    "wmt18.tgz": {
+      "md5": "f996c245ecffea23d0006fa4c34e9064",
+      "pairs": 1051,
+      "proof": "period/sacrebleu.py.txt"
+    },
+    "wmt19.tgz": {
+      "md5": "84de7162d158e28403103b01aeefc39a",
+      "pairs": 1458,
+      "proof": "period/sacrebleu.py.txt"
+    },
+    "wmt20.tgz": {
+      "md5": "3b1f777cfd2fb15ccf66e9bfdb2b1699",
+      "pairs": 1040,
+      "proof": "period/sacrebleu.py.txt"
+    }
+  }
+}

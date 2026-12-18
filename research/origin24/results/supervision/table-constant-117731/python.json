@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "python",
+  "run": "table-constant-117731",
+  "sha256": "0795c9e3c857ffc3d578bcd4c88eeb31e53f7aeb9b9035280fed86216010abec",
+  "source": "72e7674bae1f34687f8bcaa3213e5a892c025c13aba1108119f9dcdcf3d95370",
+  "weights": "93d01528f45ec36f134dcb41756bab18a3ba9d3df05d89e7e43324684361d940"
+}

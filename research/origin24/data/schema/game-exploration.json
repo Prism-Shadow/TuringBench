@@ -1,0 +1,58 @@
+{
+  "checks": {
+    "search_edge": "边界选点占比",
+    "search_repeat": "重复采样格点比例",
+    "search_stay": "原地再次采样占比",
+    "search_step": "平均格点步长"
+  },
+  "columns": [
+    "n_events",
+    "search_area",
+    "search_axis",
+    "search_bend",
+    "search_corner",
+    "search_edge",
+    "search_far",
+    "search_finish",
+    "search_late",
+    "search_near",
+    "search_repeat",
+    "search_spread",
+    "search_stay",
+    "search_step"
+  ],
+  "counts": {
+    "cal": 128,
+    "dev": 48,
+    "test": 96,
+    "train": 368
+  },
+  "description": {
+    "n_events": "记录步数",
+    "search_area": "采样范围占整张地图面积比",
+    "search_axis": "只沿一个坐标轴移动的比例",
+    "search_bend": "折返移动占比",
+    "search_corner": "角落选点占比",
+    "search_edge": "边界选点占比",
+    "search_far": "超过五格的移动占比",
+    "search_finish": "首尾选点距离",
+    "search_late": "后半段与前半段平均步长差",
+    "search_near": "相邻一格移动占比",
+    "search_repeat": "重复采样格点比例",
+    "search_spread": "格点步长标准差",
+    "search_stay": "原地再次采样占比",
+    "search_step": "平均格点步长"
+  },
+  "domain": "game-exploration",
+  "family": "behavior",
+  "groups": {
+    "cal": 16,
+    "dev": 6,
+    "test": 12,
+    "train": 46
+  },
+  "label": "游戏探索",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "6b397819460e9b0f19dae433e4035c72cc5643fb8b4ddc9b63634a76d1c638f7"
+}

@@ -1,0 +1,2298 @@
+{
+  "anchors": {
+    "corrected": {
+      "percent": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.0009635900612567968,
+            "interval": [
+              2.6000305894815813e-05,
+              0.0034959372093019006
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            },
+            "translator-B": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -3.441393075917119e-05,
+            "interval": [
+              -0.0001248549003322106,
+              -9.285823533862831e-07
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 0,
+            "new": 1
+          },
+          "Borderline": {
+            "missed": 0,
+            "new": 1
+          },
+          "Facebook-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "HappyNewYear": {
+            "missed": 0,
+            "new": 1
+          },
+          "HuaweiTSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "ICL": {
+            "missed": 0,
+            "new": 1
+          },
+          "Lan-Bridge-MT": {
+            "missed": 0,
+            "new": 2
+          },
+          "Machine_Translation": {
+            "missed": 0,
+            "new": 1
+          },
+          "MiSS": {
+            "missed": 0,
+            "new": 1
+          },
+          "NJUSC_TSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "NiuTrans": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-A": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-Y": {
+            "missed": 0,
+            "new": 0
+          },
+          "P3AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "SMU": {
+            "missed": 0,
+            "new": 1
+          },
+          "UF": {
+            "missed": 0,
+            "new": 1
+          },
+          "WeChat-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 1
+          },
+          "bjtu_nmt": {
+            "missed": 0,
+            "new": 1
+          },
+          "capitalmarvel": {
+            "missed": 0,
+            "new": 1
+          },
+          "ephemeraler": {
+            "missed": 0,
+            "new": 1
+          },
+          "happypoet": {
+            "missed": 0,
+            "new": 1
+          },
+          "movelikeajaguar": {
+            "missed": 1,
+            "new": 1
+          },
+          "nuclear_trans": {
+            "missed": 4,
+            "new": 1
+          },
+          "translator-A": {
+            "missed": 1,
+            "new": 1
+          },
+          "translator-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "windfall": {
+            "missed": 0,
+            "new": 1
+          },
+          "yyds": {
+            "missed": 0,
+            "new": 1
+          }
+        },
+        "missing": {
+          "groups": 7,
+          "human": {
+            "translator-A": {
+              "estimate": 0.08333333333333333,
+              "interval": [
+                0.0026684537209375756,
+                0.26584500392557586
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "items": 12,
+          "model": {
+            "estimate": 0.017241379310344827,
+            "interval": [
+              0.008295232723919707,
+              0.033164941274716656
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -0.06609195402298851,
+              "interval": [
+                -0.24786812584892526,
+                0.017699683062855947
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.017241379310344827,
+              "interval": [
+                0.008295232723919707,
+                0.033164941274716656
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.024425287356321837,
+            "interval": [
+              -0.11467190456664737,
+              0.021899681537849384
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 15
+      },
+      "year": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00499001996007984,
+              "interval": [
+                0.0017068392353237255,
+                0.01031365520567493
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.005230917475394039,
+            "interval": [
+              0.0025616405628941393,
+              0.009115935587200901
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.005230917475394039,
+              "interval": [
+                0.0025616405628941393,
+                0.009115935587200901
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00024089751531419876,
+              "interval": [
+                -0.002824166497922037,
+                0.0029532475638771737
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": 0.002735907495354119,
+            "interval": [
+              0.0007571584672379215,
+              0.005186874621872637
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 2,
+            "new": 4
+          },
+          "Borderline": {
+            "missed": 1,
+            "new": 9
+          },
+          "Facebook-AI": {
+            "missed": 2,
+            "new": 3
+          },
+          "HappyNewYear": {
+            "missed": 2,
+            "new": 3
+          },
+          "HuaweiTSC": {
+            "missed": 2,
+            "new": 4
+          },
+          "ICL": {
+            "missed": 2,
+            "new": 10
+          },
+          "Lan-Bridge-MT": {
+            "missed": 2,
+            "new": 3
+          },
+          "Machine_Translation": {
+            "missed": 2,
+            "new": 2
+          },
+          "MiSS": {
+            "missed": 2,
+            "new": 4
+          },
+          "NJUSC_TSC": {
+            "missed": 2,
+            "new": 4
+          },
+          "NiuTrans": {
+            "missed": 2,
+            "new": 4
+          },
+          "Online-A": {
+            "missed": 3,
+            "new": 3
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 1,
+            "new": 4
+          },
+          "Online-Y": {
+            "missed": 3,
+            "new": 2
+          },
+          "P3AI": {
+            "missed": 2,
+            "new": 22
+          },
+          "SMU": {
+            "missed": 2,
+            "new": 10
+          },
+          "UF": {
+            "missed": 1,
+            "new": 4
+          },
+          "WeChat-AI": {
+            "missed": 2,
+            "new": 4
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 4
+          },
+          "bjtu_nmt": {
+            "missed": 2,
+            "new": 11
+          },
+          "capitalmarvel": {
+            "missed": 3,
+            "new": 11
+          },
+          "ephemeraler": {
+            "missed": 3,
+            "new": 4
+          },
+          "happypoet": {
+            "missed": 2,
+            "new": 3
+          },
+          "movelikeajaguar": {
+            "missed": 4,
+            "new": 2
+          },
+          "nuclear_trans": {
+            "missed": 4,
+            "new": 4
+          },
+          "translator-A": {
+            "missed": 2,
+            "new": 0
+          },
+          "translator-B": {
+            "missed": 3,
+            "new": 5
+          },
+          "windfall": {
+            "missed": 2,
+            "new": 10
+          },
+          "yyds": {
+            "missed": 2,
+            "new": 2
+          }
+        },
+        "missing": {
+          "groups": 24,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0625,
+              "interval": [
+                0.007896925981961952,
+                0.1688913392455402
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.09375,
+              "interval": [
+                0.02038336096809658,
+                0.21898603623345494
+              ]
+            }
+          },
+          "items": 32,
+          "model": {
+            "estimate": 0.06357758620689655,
+            "interval": [
+              0.015569488595322211,
+              0.15618915129324548
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.001077586206896547,
+              "interval": [
+                -0.01252430232486587,
+                0.010878536797578492
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.030172413793103453,
+              "interval": [
+                -0.11448099042752038,
+                0.004657516775037535
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.014547413793103453,
+            "interval": [
+              -0.05807405116512616,
+              0.006191514301162756
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 33
+      }
+    },
+    "extended": {
+      "percent": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.0009635900612567968,
+            "interval": [
+              2.6000305894815813e-05,
+              0.0034959372093019006
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            },
+            "translator-B": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -3.441393075917119e-05,
+            "interval": [
+              -0.0001248549003322106,
+              -9.285823533862831e-07
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 0,
+            "new": 1
+          },
+          "Borderline": {
+            "missed": 0,
+            "new": 1
+          },
+          "Facebook-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "HappyNewYear": {
+            "missed": 0,
+            "new": 1
+          },
+          "HuaweiTSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "ICL": {
+            "missed": 0,
+            "new": 1
+          },
+          "Lan-Bridge-MT": {
+            "missed": 0,
+            "new": 2
+          },
+          "Machine_Translation": {
+            "missed": 0,
+            "new": 1
+          },
+          "MiSS": {
+            "missed": 0,
+            "new": 1
+          },
+          "NJUSC_TSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "NiuTrans": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-A": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-Y": {
+            "missed": 0,
+            "new": 0
+          },
+          "P3AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "SMU": {
+            "missed": 0,
+            "new": 1
+          },
+          "UF": {
+            "missed": 0,
+            "new": 1
+          },
+          "WeChat-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 1
+          },
+          "bjtu_nmt": {
+            "missed": 0,
+            "new": 1
+          },
+          "capitalmarvel": {
+            "missed": 0,
+            "new": 1
+          },
+          "ephemeraler": {
+            "missed": 0,
+            "new": 1
+          },
+          "happypoet": {
+            "missed": 0,
+            "new": 1
+          },
+          "movelikeajaguar": {
+            "missed": 1,
+            "new": 1
+          },
+          "nuclear_trans": {
+            "missed": 0,
+            "new": 1
+          },
+          "translator-A": {
+            "missed": 1,
+            "new": 1
+          },
+          "translator-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "windfall": {
+            "missed": 0,
+            "new": 1
+          },
+          "yyds": {
+            "missed": 0,
+            "new": 1
+          }
+        },
+        "missing": {
+          "groups": 7,
+          "human": {
+            "translator-A": {
+              "estimate": 0.08333333333333333,
+              "interval": [
+                0.0026684537209375756,
+                0.26584500392557586
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "items": 12,
+          "model": {
+            "estimate": 0.011494252873563218,
+            "interval": [
+              0.0022958420350528454,
+              0.029331506621027147
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -0.07183908045977011,
+              "interval": [
+                -0.2584245718583954,
+                0.0146275956009994
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.011494252873563218,
+              "interval": [
+                0.0022958420350528454,
+                0.029331506621027147
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.030172413793103446,
+            "interval": [
+              -0.12538398302202014,
+              0.01878051247591333
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 15
+      },
+      "year": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00499001996007984,
+              "interval": [
+                0.0017068392353237255,
+                0.01031365520567493
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.005230917475394039,
+            "interval": [
+              0.0025616405628941393,
+              0.009115935587200901
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.005230917475394039,
+              "interval": [
+                0.0025616405628941393,
+                0.009115935587200901
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00024089751531419876,
+              "interval": [
+                -0.002824166497922037,
+                0.0029532475638771737
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": 0.002735907495354119,
+            "interval": [
+              0.0007571584672379215,
+              0.005186874621872637
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 2,
+            "new": 4
+          },
+          "Borderline": {
+            "missed": 1,
+            "new": 9
+          },
+          "Facebook-AI": {
+            "missed": 2,
+            "new": 3
+          },
+          "HappyNewYear": {
+            "missed": 2,
+            "new": 3
+          },
+          "HuaweiTSC": {
+            "missed": 2,
+            "new": 4
+          },
+          "ICL": {
+            "missed": 2,
+            "new": 10
+          },
+          "Lan-Bridge-MT": {
+            "missed": 2,
+            "new": 3
+          },
+          "Machine_Translation": {
+            "missed": 2,
+            "new": 2
+          },
+          "MiSS": {
+            "missed": 2,
+            "new": 4
+          },
+          "NJUSC_TSC": {
+            "missed": 2,
+            "new": 4
+          },
+          "NiuTrans": {
+            "missed": 2,
+            "new": 4
+          },
+          "Online-A": {
+            "missed": 3,
+            "new": 3
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 1,
+            "new": 4
+          },
+          "Online-Y": {
+            "missed": 3,
+            "new": 2
+          },
+          "P3AI": {
+            "missed": 2,
+            "new": 22
+          },
+          "SMU": {
+            "missed": 2,
+            "new": 10
+          },
+          "UF": {
+            "missed": 1,
+            "new": 4
+          },
+          "WeChat-AI": {
+            "missed": 2,
+            "new": 4
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 4
+          },
+          "bjtu_nmt": {
+            "missed": 2,
+            "new": 11
+          },
+          "capitalmarvel": {
+            "missed": 3,
+            "new": 11
+          },
+          "ephemeraler": {
+            "missed": 3,
+            "new": 4
+          },
+          "happypoet": {
+            "missed": 2,
+            "new": 3
+          },
+          "movelikeajaguar": {
+            "missed": 4,
+            "new": 2
+          },
+          "nuclear_trans": {
+            "missed": 3,
+            "new": 4
+          },
+          "translator-A": {
+            "missed": 2,
+            "new": 0
+          },
+          "translator-B": {
+            "missed": 3,
+            "new": 5
+          },
+          "windfall": {
+            "missed": 2,
+            "new": 10
+          },
+          "yyds": {
+            "missed": 2,
+            "new": 2
+          }
+        },
+        "missing": {
+          "groups": 24,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0625,
+              "interval": [
+                0.007896925981961952,
+                0.1688913392455402
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.09375,
+              "interval": [
+                0.02038336096809658,
+                0.21898603623345494
+              ]
+            }
+          },
+          "items": 32,
+          "model": {
+            "estimate": 0.0625,
+            "interval": [
+              0.014354885272372277,
+              0.15514384818692056
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.0,
+              "interval": [
+                -0.013730069253332727,
+                0.00976044334221006
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.03125,
+              "interval": [
+                -0.11576810423715955,
+                0.0033846830949368664
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.015625,
+            "interval": [
+              -0.06020716301258199,
+              0.005071452003801349
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 33
+      }
+    },
+    "relaxed": {
+      "percent": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.0009635900612567968,
+            "interval": [
+              2.6000305894815813e-05,
+              0.0034959372093019006
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            },
+            "translator-B": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -3.441393075917119e-05,
+            "interval": [
+              -0.0001248549003322106,
+              -9.285823533862831e-07
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 0,
+            "new": 1
+          },
+          "Borderline": {
+            "missed": 0,
+            "new": 1
+          },
+          "Facebook-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "HappyNewYear": {
+            "missed": 0,
+            "new": 1
+          },
+          "HuaweiTSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "ICL": {
+            "missed": 0,
+            "new": 1
+          },
+          "Lan-Bridge-MT": {
+            "missed": 1,
+            "new": 2
+          },
+          "Machine_Translation": {
+            "missed": 0,
+            "new": 1
+          },
+          "MiSS": {
+            "missed": 0,
+            "new": 1
+          },
+          "NJUSC_TSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "NiuTrans": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-A": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-Y": {
+            "missed": 0,
+            "new": 0
+          },
+          "P3AI": {
+            "missed": 1,
+            "new": 1
+          },
+          "SMU": {
+            "missed": 0,
+            "new": 1
+          },
+          "UF": {
+            "missed": 0,
+            "new": 1
+          },
+          "WeChat-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 1
+          },
+          "bjtu_nmt": {
+            "missed": 0,
+            "new": 1
+          },
+          "capitalmarvel": {
+            "missed": 0,
+            "new": 1
+          },
+          "ephemeraler": {
+            "missed": 0,
+            "new": 1
+          },
+          "happypoet": {
+            "missed": 0,
+            "new": 1
+          },
+          "movelikeajaguar": {
+            "missed": 1,
+            "new": 1
+          },
+          "nuclear_trans": {
+            "missed": 0,
+            "new": 1
+          },
+          "translator-A": {
+            "missed": 3,
+            "new": 1
+          },
+          "translator-B": {
+            "missed": 1,
+            "new": 1
+          },
+          "windfall": {
+            "missed": 0,
+            "new": 1
+          },
+          "yyds": {
+            "missed": 0,
+            "new": 1
+          }
+        },
+        "missing": {
+          "groups": 7,
+          "human": {
+            "translator-A": {
+              "estimate": 0.25,
+              "interval": [
+                0.05785565364607291,
+                0.4936236473227837
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.08333333333333333,
+              "interval": [
+                0.002584547947790783,
+                0.26690675977258105
+              ]
+            }
+          },
+          "items": 12,
+          "model": {
+            "estimate": 0.017241379310344827,
+            "interval": [
+              0.0046486173466309625,
+              0.03454945234648933
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -0.23275862068965517,
+              "interval": [
+                -0.46176313803215874,
+                -0.0487141731319954
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.06609195402298851,
+              "interval": [
+                -0.242532769445095,
+                0.015844561880096007
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.14942528735632182,
+            "interval": [
+              -0.3044201344474602,
+              -0.029605368938859934
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 15
+      },
+      "year": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00499001996007984,
+              "interval": [
+                0.0017068392353237255,
+                0.01031365520567493
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.005230917475394039,
+            "interval": [
+              0.0025616405628941393,
+              0.009115935587200901
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.005230917475394039,
+              "interval": [
+                0.0025616405628941393,
+                0.009115935587200901
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00024089751531419876,
+              "interval": [
+                -0.002824166497922037,
+                0.0029532475638771737
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": 0.002735907495354119,
+            "interval": [
+              0.0007571584672379215,
+              0.005186874621872637
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 2,
+            "new": 4
+          },
+          "Borderline": {
+            "missed": 5,
+            "new": 9
+          },
+          "Facebook-AI": {
+            "missed": 2,
+            "new": 3
+          },
+          "HappyNewYear": {
+            "missed": 4,
+            "new": 3
+          },
+          "HuaweiTSC": {
+            "missed": 4,
+            "new": 4
+          },
+          "ICL": {
+            "missed": 4,
+            "new": 10
+          },
+          "Lan-Bridge-MT": {
+            "missed": 4,
+            "new": 3
+          },
+          "Machine_Translation": {
+            "missed": 4,
+            "new": 2
+          },
+          "MiSS": {
+            "missed": 4,
+            "new": 4
+          },
+          "NJUSC_TSC": {
+            "missed": 4,
+            "new": 4
+          },
+          "NiuTrans": {
+            "missed": 6,
+            "new": 4
+          },
+          "Online-A": {
+            "missed": 4,
+            "new": 3
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 3,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 4,
+            "new": 4
+          },
+          "Online-Y": {
+            "missed": 5,
+            "new": 2
+          },
+          "P3AI": {
+            "missed": 5,
+            "new": 22
+          },
+          "SMU": {
+            "missed": 6,
+            "new": 10
+          },
+          "UF": {
+            "missed": 3,
+            "new": 4
+          },
+          "WeChat-AI": {
+            "missed": 4,
+            "new": 4
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 4
+          },
+          "bjtu_nmt": {
+            "missed": 3,
+            "new": 11
+          },
+          "capitalmarvel": {
+            "missed": 3,
+            "new": 11
+          },
+          "ephemeraler": {
+            "missed": 3,
+            "new": 4
+          },
+          "happypoet": {
+            "missed": 4,
+            "new": 3
+          },
+          "movelikeajaguar": {
+            "missed": 4,
+            "new": 2
+          },
+          "nuclear_trans": {
+            "missed": 3,
+            "new": 4
+          },
+          "translator-A": {
+            "missed": 3,
+            "new": 0
+          },
+          "translator-B": {
+            "missed": 6,
+            "new": 5
+          },
+          "windfall": {
+            "missed": 2,
+            "new": 10
+          },
+          "yyds": {
+            "missed": 4,
+            "new": 2
+          }
+        },
+        "missing": {
+          "groups": 24,
+          "human": {
+            "translator-A": {
+              "estimate": 0.09375,
+              "interval": [
+                0.019239258870820366,
+                0.22120008829883878
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.1875,
+              "interval": [
+                0.059866696893693165,
+                0.38017271631998284
+              ]
+            }
+          },
+          "items": 32,
+          "model": {
+            "estimate": 0.11045258620689655,
+            "interval": [
+              0.04622368197173524,
+              0.20872644375014715
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.016702586206896547,
+              "interval": [
+                -0.07996041214838108,
+                0.08468213173644897
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.07704741379310345,
+              "interval": [
+                -0.23202284578219132,
+                0.021537296823662164
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.030172413793103453,
+            "interval": [
+              -0.11302254543421845,
+              0.036964977963872554
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 33
+      }
+    },
+    "strict": {
+      "percent": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.000998003992015968,
+              "interval": [
+                2.6928888248202093e-05,
+                0.0036207921096341115
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.0009635900612567968,
+            "interval": [
+              2.6000305894815813e-05,
+              0.0034959372093019006
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            },
+            "translator-B": {
+              "estimate": -3.441393075917119e-05,
+              "interval": [
+                -0.0001248549003322106,
+                -9.285823533862831e-07
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -3.441393075917119e-05,
+            "interval": [
+              -0.0001248549003322106,
+              -9.285823533862831e-07
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 0,
+            "new": 1
+          },
+          "Borderline": {
+            "missed": 0,
+            "new": 1
+          },
+          "Facebook-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "HappyNewYear": {
+            "missed": 0,
+            "new": 1
+          },
+          "HuaweiTSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "ICL": {
+            "missed": 0,
+            "new": 1
+          },
+          "Lan-Bridge-MT": {
+            "missed": 1,
+            "new": 2
+          },
+          "Machine_Translation": {
+            "missed": 0,
+            "new": 1
+          },
+          "MiSS": {
+            "missed": 0,
+            "new": 1
+          },
+          "NJUSC_TSC": {
+            "missed": 0,
+            "new": 1
+          },
+          "NiuTrans": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-A": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 2,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-Y": {
+            "missed": 0,
+            "new": 0
+          },
+          "P3AI": {
+            "missed": 1,
+            "new": 1
+          },
+          "SMU": {
+            "missed": 0,
+            "new": 1
+          },
+          "UF": {
+            "missed": 0,
+            "new": 1
+          },
+          "WeChat-AI": {
+            "missed": 0,
+            "new": 1
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 1
+          },
+          "bjtu_nmt": {
+            "missed": 0,
+            "new": 1
+          },
+          "capitalmarvel": {
+            "missed": 0,
+            "new": 1
+          },
+          "ephemeraler": {
+            "missed": 0,
+            "new": 1
+          },
+          "happypoet": {
+            "missed": 0,
+            "new": 1
+          },
+          "movelikeajaguar": {
+            "missed": 1,
+            "new": 1
+          },
+          "nuclear_trans": {
+            "missed": 4,
+            "new": 1
+          },
+          "translator-A": {
+            "missed": 3,
+            "new": 1
+          },
+          "translator-B": {
+            "missed": 1,
+            "new": 1
+          },
+          "windfall": {
+            "missed": 0,
+            "new": 1
+          },
+          "yyds": {
+            "missed": 0,
+            "new": 1
+          }
+        },
+        "missing": {
+          "groups": 7,
+          "human": {
+            "translator-A": {
+              "estimate": 0.25,
+              "interval": [
+                0.05785565364607291,
+                0.4936236473227837
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.08333333333333333,
+              "interval": [
+                0.002584547947790783,
+                0.26690675977258105
+              ]
+            }
+          },
+          "items": 12,
+          "model": {
+            "estimate": 0.022988505747126436,
+            "interval": [
+              0.012759391289443874,
+              0.03714850221280739
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": -0.22701149425287356,
+              "interval": [
+                -0.45837174079000653,
+                -0.04352903626037127
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.06034482758620689,
+              "interval": [
+                -0.23845337456495774,
+                0.02150474919390817
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.14367816091954022,
+            "interval": [
+              -0.301553887776669,
+              -0.024157898234283198
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 15
+      },
+      "year": {
+        "any_new": {
+          "groups": 68,
+          "human": {
+            "translator-A": {
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.0
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00499001996007984,
+              "interval": [
+                0.0017068392353237255,
+                0.01031365520567493
+              ]
+            }
+          },
+          "items": 1002,
+          "model": {
+            "estimate": 0.005230917475394039,
+            "interval": [
+              0.0025616405628941393,
+              0.009115935587200901
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.005230917475394039,
+              "interval": [
+                0.0025616405628941393,
+                0.009115935587200901
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.00024089751531419876,
+              "interval": [
+                -0.002824166497922037,
+                0.0029532475638771737
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": 0.002735907495354119,
+            "interval": [
+              0.0007571584672379215,
+              0.005186874621872637
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "counts": {
+          "BUPT_rush": {
+            "missed": 2,
+            "new": 4
+          },
+          "Borderline": {
+            "missed": 5,
+            "new": 9
+          },
+          "Facebook-AI": {
+            "missed": 2,
+            "new": 3
+          },
+          "HappyNewYear": {
+            "missed": 4,
+            "new": 3
+          },
+          "HuaweiTSC": {
+            "missed": 4,
+            "new": 4
+          },
+          "ICL": {
+            "missed": 4,
+            "new": 10
+          },
+          "Lan-Bridge-MT": {
+            "missed": 4,
+            "new": 3
+          },
+          "Machine_Translation": {
+            "missed": 4,
+            "new": 2
+          },
+          "MiSS": {
+            "missed": 4,
+            "new": 4
+          },
+          "NJUSC_TSC": {
+            "missed": 4,
+            "new": 4
+          },
+          "NiuTrans": {
+            "missed": 6,
+            "new": 4
+          },
+          "Online-A": {
+            "missed": 4,
+            "new": 3
+          },
+          "Online-B": {
+            "missed": 0,
+            "new": 1
+          },
+          "Online-G": {
+            "missed": 3,
+            "new": 1
+          },
+          "Online-W": {
+            "missed": 4,
+            "new": 4
+          },
+          "Online-Y": {
+            "missed": 5,
+            "new": 2
+          },
+          "P3AI": {
+            "missed": 5,
+            "new": 22
+          },
+          "SMU": {
+            "missed": 6,
+            "new": 10
+          },
+          "UF": {
+            "missed": 3,
+            "new": 4
+          },
+          "WeChat-AI": {
+            "missed": 4,
+            "new": 4
+          },
+          "ZengHuiMT": {
+            "missed": 1,
+            "new": 4
+          },
+          "bjtu_nmt": {
+            "missed": 3,
+            "new": 11
+          },
+          "capitalmarvel": {
+            "missed": 3,
+            "new": 11
+          },
+          "ephemeraler": {
+            "missed": 3,
+            "new": 4
+          },
+          "happypoet": {
+            "missed": 4,
+            "new": 3
+          },
+          "movelikeajaguar": {
+            "missed": 4,
+            "new": 2
+          },
+          "nuclear_trans": {
+            "missed": 4,
+            "new": 4
+          },
+          "translator-A": {
+            "missed": 3,
+            "new": 0
+          },
+          "translator-B": {
+            "missed": 6,
+            "new": 5
+          },
+          "windfall": {
+            "missed": 2,
+            "new": 10
+          },
+          "yyds": {
+            "missed": 4,
+            "new": 2
+          }
+        },
+        "missing": {
+          "groups": 24,
+          "human": {
+            "translator-A": {
+              "estimate": 0.09375,
+              "interval": [
+                0.019239258870820366,
+                0.22120008829883878
+              ]
+            },
+            "translator-B": {
+              "estimate": 0.1875,
+              "interval": [
+                0.059866696893693165,
+                0.38017271631998284
+              ]
+            }
+          },
+          "items": 32,
+          "model": {
+            "estimate": 0.1115301724137931,
+            "interval": [
+              0.04723377638644581,
+              0.20917726033102202
+            ]
+          },
+          "model_minus_human": {
+            "translator-A": {
+              "estimate": 0.017780172413793094,
+              "interval": [
+                -0.0792502093224378,
+                0.0850453845475303
+              ]
+            },
+            "translator-B": {
+              "estimate": -0.0759698275862069,
+              "interval": [
+                -0.23085865568878192,
+                0.021737991107255644
+              ]
+            }
+          },
+          "model_minus_mean": {
+            "estimate": -0.029094827586206906,
+            "interval": [
+              -0.11092281431234613,
+              0.03796734434834821
+            ]
+          },
+          "system_count": {
+            "estimate": 29.0,
+            "interval": [
+              28.999999999999993,
+              29.000000000000007
+            ]
+          }
+        },
+        "original_values": 33
+      }
+    }
+  },
+  "draws": 2000,
+  "groups": 68,
+  "identical": {
+    "exact": {
+      "translator-A": {
+        "at_least_one": 7,
+        "between_humans": 0,
+        "histogram": {
+          "0": 995,
+          "1": 4,
+          "10": 1,
+          "11": 1,
+          "4": 1
+        },
+        "matched_models": 29
+      },
+      "translator-B": {
+        "at_least_one": 2,
+        "between_humans": 0,
+        "histogram": {
+          "0": 1000,
+          "15": 1,
+          "6": 1
+        },
+        "matched_models": 21
+      }
+    },
+    "same": {
+      "translator-A": {
+        "at_least_one": 9,
+        "between_humans": 0,
+        "histogram": {
+          "0": 993,
+          "1": 5,
+          "10": 1,
+          "11": 1,
+          "2": 1,
+          "5": 1
+        },
+        "matched_models": 33
+      },
+      "translator-B": {
+        "at_least_one": 2,
+        "between_humans": 0,
+        "histogram": {
+          "0": 1000,
+          "15": 1,
+          "7": 1
+        },
+        "matched_models": 22
+      }
+    }
+  },
+  "items": 1002,
+  "ratings": {
+    "all": {
+      "groups": 49,
+      "human": {
+        "translator-A": {
+          "estimate": 0.17214709508458853,
+          "interval": [
+            0.03705728527653389,
+            0.2823112322661786
+          ]
+        },
+        "translator-B": {
+          "estimate": 0.18233825763341258,
+          "interval": [
+            0.07274611584029891,
+            0.28217307243149164
+          ]
+        }
+      },
+      "items": 701,
+      "model": {
+        "estimate": 0.0028828034115838466,
+        "interval": [
+          -0.07126290337233192,
+          0.06590695274598878
+        ]
+      },
+      "model_minus_human": {
+        "translator-A": {
+          "estimate": -0.1692642916730047,
+          "interval": [
+            -0.28045354650205034,
+            -0.047683564493588855
+          ]
+        },
+        "translator-B": {
+          "estimate": -0.17945545422182874,
+          "interval": [
+            -0.2658426100014258,
+            -0.08548845383837754
+          ]
+        }
+      },
+      "model_minus_mean": {
+        "estimate": -0.1743598729474167,
+        "interval": [
+          -0.24663511292394666,
+          -0.10011817137975043
+        ]
+      },
+      "system_count": {
+        "estimate": 26.860199714693294,
+        "interval": [
+          26.411975058409787,
+          27.234773381340663
+        ]
+      }
+    },
+    "all_raw": {
+      "groups": 49,
+      "human": {
+        "translator-A": {
+          "estimate": 81.13260817879221,
+          "interval": [
+            78.45588002253648,
+            83.55203625362249
+          ]
+        },
+        "translator-B": {
+          "estimate": 82.47735378031383,
+          "interval": [
+            79.97309059120154,
+            84.82765771284689
+          ]
+        }
+      },
+      "items": 701,
+      "model": {
+        "estimate": 78.45180504131967,
+        "interval": [
+          77.47235642558273,
+          79.25831594144067
+        ]
+      },
+      "model_minus_human": {
+        "translator-A": {
+          "estimate": -2.6808031374725374,
+          "interval": [
+            -5.162008056416234,
+            0.19470123740985856
+          ]
+        },
+        "translator-B": {
+          "estimate": -4.025548738994161,
+          "interval": [
+            -6.417209126616201,
+            -1.4435140015757355
+          ]
+        }
+      },
+      "model_minus_mean": {
+        "estimate": -3.353175938233349,
+        "interval": [
+          -5.332999792223252,
+          -1.4462228610074082
+        ]
+      },
+      "system_count": {
+        "estimate": 26.860199714693294,
+        "interval": [
+          26.411975058409787,
+          27.234773381340663
+        ]
+      }
+    },
+    "raw": {
+      "groups": 48,
+      "human": {
+        "translator-A": {
+          "estimate": 81.7582609744332,
+          "interval": [
+            78.89712880595829,
+            84.32498444023113
+          ]
+        },
+        "translator-B": {
+          "estimate": 82.58387602508442,
+          "interval": [
+            80.07124364526098,
+            84.95911085303605
+          ]
+        }
+      },
+      "items": 691,
+      "model": {
+        "estimate": 78.85412495515443,
+        "interval": [
+          77.86752388233289,
+          79.66945274852583
+        ]
+      },
+      "model_minus_human": {
+        "translator-A": {
+          "estimate": -2.9041360192787664,
+          "interval": [
+            -5.554956379804731,
+            0.022563637674095024
+          ]
+        },
+        "translator-B": {
+          "estimate": -3.729751069929989,
+          "interval": [
+            -6.164238088200214,
+            -1.1374785961317901
+          ]
+        }
+      },
+      "model_minus_mean": {
+        "estimate": -3.3169435446043707,
+        "interval": [
+          -5.381386432481864,
+          -1.3077543942109577
+        ]
+      },
+      "system_count": {
+        "estimate": 26.62373371924747,
+        "interval": [
+          26.185348686710526,
+          27.004979101383725
+        ]
+      }
+    },
+    "two": {
+      "groups": 32,
+      "human": {
+        "translator-A": {
+          "estimate": 0.226838117396426,
+          "interval": [
+            0.08574053609882062,
+            0.34614065321179716
+          ]
+        },
+        "translator-B": {
+          "estimate": 0.18212302095443783,
+          "interval": [
+            0.03682764079728885,
+            0.3064277078514614
+          ]
+        }
+      },
+      "items": 469,
+      "model": {
+        "estimate": -0.010853541846645985,
+        "interval": [
+          -0.11396044168618366,
+          0.07554563791693908
+        ]
+      },
+      "model_minus_human": {
+        "translator-A": {
+          "estimate": -0.237691659243072,
+          "interval": [
+            -0.353946497478466,
+            -0.11596357555779514
+          ]
+        },
+        "translator-B": {
+          "estimate": -0.19297656280108383,
+          "interval": [
+            -0.301100551539307,
+            -0.06478360033565793
+          ]
+        }
+      },
+      "model_minus_mean": {
+        "estimate": -0.21533411102207792,
+        "interval": [
+          -0.29076514481075394,
+          -0.13751950339921806
+        ]
+      },
+      "system_count": {
+        "estimate": 21.33901918976546,
+        "interval": [
+          20.509443660111764,
+          22.239408741822352
+        ]
+      }
+    },
+    "verified": {
+      "groups": 48,
+      "human": {
+        "translator-A": {
+          "estimate": 0.18310656489451468,
+          "interval": [
+            0.04701238292024428,
+            0.2947633158175023
+          ]
+        },
+        "translator-B": {
+          "estimate": 0.176480969295029,
+          "interval": [
+            0.0678099256136924,
+            0.2789114308556644
+          ]
+        }
+      },
+      "items": 691,
+      "model": {
+        "estimate": 0.013578847573676514,
+        "interval": [
+          -0.06006719618215845,
+          0.07742880827097005
+        ]
+      },
+      "model_minus_human": {
+        "translator-A": {
+          "estimate": -0.16952771732083816,
+          "interval": [
+            -0.28181798464733643,
+            -0.0456443168902246
+          ]
+        },
+        "translator-B": {
+          "estimate": -0.1629021217213525,
+          "interval": [
+            -0.2515418190688001,
+            -0.07106131089022504
+          ]
+        }
+      },
+      "model_minus_mean": {
+        "estimate": -0.16621491952109535,
+        "interval": [
+          -0.2394517603463329,
+          -0.09195430527960902
+        ]
+      },
+      "system_count": {
+        "estimate": 26.62373371924747,
+        "interval": [
+          26.185348686710526,
+          27.004979101383725
+        ]
+      }
+    }
+  },
+  "selection": "00051ca074750105773e957db6b7d8477633a531d5a41464094c93aefe28fe2a"
+}
