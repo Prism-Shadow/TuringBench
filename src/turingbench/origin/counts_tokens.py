@@ -12,6 +12,7 @@ PROJECT = 384
 
 
 class Chinese:
+    prompt_limit = BOUND
     pad_left = Codec.pad_left
 
     def __init__(self, tok):

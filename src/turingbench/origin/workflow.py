@@ -585,6 +585,7 @@ def steps():
             "early_links collect",
             "early_links summary",
             "early_links assess",
+            "historical_outcomes",
         ],
         "archive-text": [
             "archive_fit prepare",

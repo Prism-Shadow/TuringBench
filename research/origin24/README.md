@@ -1,7 +1,7 @@
 
 # Origin24 · 人类与模型作品对照研究
 
-[中文研究报告](REPORT.md) · [PDF](output/pdf/Origin24-report-zh.pdf) · [Excel](output/Origin24-results-zh.xlsx) · [逐题结论](FINDINGS.md) · [覆盖范围](COVERAGE.md) · [分析自己的材料](#试一份材料) · [模型与权重](MODEL.md) · [复算](REPRODUCE.md) · [逐文件核对](REPLICATION.md)
+[中文研究报告](REPORT.md) · [PDF](output/pdf/Origin24-report-zh.pdf) · [Excel](output/Origin24-results-zh.xlsx) · [逐题结论](FINDINGS.md) · [年代与稳健性](HISTORICAL.md) · [覆盖范围](COVERAGE.md) · [分析自己的材料](#试一份材料) · [模型与权重](MODEL.md) · [复算](REPRODUCE.md) · [逐文件核对](REPLICATION.md)
 
 **这份作品哪里值得复核？有多少根据怀疑它由模型生成？** 前者看任务有没有做好，后者看来源线索和历史对照。读者可以先[盲看成对作品](explorer.html)，再[复查误判](evidence.html)，也可以在本机分析新材料。下载 HTML 原文件后用浏览器打开，离线页面只重放已保存的结果。
 
@@ -20,6 +20,8 @@
 [逐题结论](FINDINGS.md)按工作簿的顺序，列出每个问题的两项历史对照、解读和对一件作品的复核建议。[完整结果表](results/outcomes.csv)列出全部 197 项主要比较，包含无明确差异和模型表现更好的情形。只有任务目标能支持的差异才作为缺点讨论。**来源分数不能代替质量判断。**
 
 ## 对照和领域
+
+**需要只取年代证据较强的材料，建议使用 [archive-plus 的 161,082 对](EARLY_LINKS.md#逐对核查和导出)。** [用这批材料重算](HISTORICAL.md)，197 项主要指标中有 118 项在多重比较校正后显示差异。结合三版资料、每组等权与逐组剔除，按更保守的标准有 92 项通过。它们也包括模型做得更好和暂时不能评价优劣的项。
 
 人类对照要求有 2022 年之前的历史依据。一对是共享任务、素材或匹配条件的一份历史对照和一份模型产物。同一个人或作品可能提供多个窗口。
 
@@ -123,7 +125,7 @@ python -m turingbench.origin --sample personal-essay --side ai --replay --brief
 | 何时采取行动 | [接话与检索](BEHAVIOR.md) · [调整选项顺序](ORDER.md) · [四人会议](MEETINGS.md) · [文档切换](RESUME.md) · [有限步数下的试探](CHOICES.md) · [双人协作与争道](TEAMS.md) |
 | 回答是否贴合语境 | [对话与协写](WRITING.md) · [双关语评价](PUNS.md) · [整段对话](FED.md) · [同一句指向谁](COREFERENCE.md) · [另批中文咨询](SERVICE.md) · [间接拒绝](INDIRECT.md) · [建议与反馈](SUPPORT.md) |
 | 写作质量和事实 | [商品表格与换色](CATALOGUE.md) · [中文观影短评](MOVIE.md) · [技术文档的具体约束](TECHNICAL.md) · [中文新闻](NEWS.md) · [英文新闻导语](LEADS.md) · [新闻译文](NEWS_TRANSLATION.md) · [数字勘误](ANCHORS.md) · [中文七言续写](VERSE.md) · [独立中文散文与小说](WRITERS.md) |
-| 读者能否发现变化 | [换成机器续写](BOUNDARY.md) · [真实二稿和模型润色](DRAFTS.md) · [论文连续编辑](EDITING.md) · [误报与改写](TRANSFER.md) |
+| 读者能否发现变化 | [换成机器续写](BOUNDARY.md) · [真实二稿和模型润色](DRAFTS.md) · [论文连续编辑](EDITING.md) · [误报与改写](TRANSFER.md) · [历史英语作业](LEARNER.md) |
 | 多媒体成果 | [视觉与剪辑](VISUAL.md) · [图表读数](CHART_READERS.md) · [PDF 版面检查](PLACEMENTS.md) · [照片转码](PHOTO_GUARD.md) · [海报读者选择](POSTER_PREF.md) · [网页点击](LINKS.md) · [眼动位置](GAZE.md) · [原声与重建声](VOICE.md) · [四声部合唱](CHORALES.md) |
 | 能否按答案查错 | [资料问答与弃答](GROUNDING.md) · [算式与末答](ARITHMETIC.md) · [编程反例](PROGRAMMING.md) · [用来源分数挑错的局限](SCREENING.md) |
 | 原件年代与版本 | [小说早期存档](BOOKS.md) · [逐题答复核验](QA_HISTORY.md) · [历史版本选择](PERIOD.md) |

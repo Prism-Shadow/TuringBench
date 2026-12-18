@@ -40,6 +40,7 @@ python -m turingbench.origin --sample personal-essay --replay --json
 python -m turingbench.origin.replicate --list
 python -m turingbench.origin.replicate pairing chronology books qa-history qa-additional qa-cache scope quality
 python -m turingbench.origin.replicate page-history period period-scores languages
+python -m turingbench.origin.replicate early-links linked-scores historical-outcomes
 python -m turingbench.origin.replicate archive-selection archive-supervision archive-reader
 python -m turingbench.origin.replicate cross text length uncertainty
 python -m turingbench.origin.replicate service service-trace form catalogue writers writer-phrases
@@ -218,7 +219,7 @@ uv run --python 3.12 research/origin24/print_report.py --fonts "$env:WINDIR\Font
 
 [纠错与网格](ORDER.md)已有选择记录时，可用 `python -m turingbench.origin.replicate choice-order` 复算排列、得分和共享前缀核对。
 
-[旧网址补查](EARLY_LINKS.md)在原始 `period` 组之后执行，需补取 `early-links` 的 70 份副本。仅从公开标记核查可运行 `python -m turingbench.origin.replicate early-links linked-scores`。同一组命令不会重写首轮的日期结论或重新训练。
+[旧网址补查](EARLY_LINKS.md)在原始 `period` 组之后执行，需补取 `early-links` 的 70 份副本。[历史子集的任务比较](HISTORICAL.md)同时需要原版主表和译文数字勘误。先验证主表，再分别重算两版并检查每个来源组的影响。仅从公开标记核查可运行 `python -m turingbench.origin.replicate early-links linked-scores`。同一组命令不会重写首轮的日期结论或重新训练。
 
 ## 不借助统计模块核查读者结果
 

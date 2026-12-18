@@ -57,6 +57,7 @@ def load_adapter(base=None, device="cuda", adapter=ADAPTER):
 
 
 class Codec:
+    prompt_limit = 512
     allowed = staticmethod(eligible_codes)
     weights = (1, 1, 1, 1, 3, 0.25)
 
@@ -97,7 +98,7 @@ class Codec:
         import torch
 
         size = max(map(len, seqs))
-        if size > 512:
+        if size > self.prompt_limit:
             raise ValueError("Unexpected evidence prompt length")
         padded = [[self.pad] * (size - len(s)) + list(s) for s in seqs]
         inputs = torch.tensor(padded, dtype=torch.long, device=device)

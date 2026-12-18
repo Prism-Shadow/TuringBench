@@ -500,6 +500,7 @@
       <p>${labelText(ctx.summary)}</p>
       ${rows.human?table(["来源","份数","组数","判模型","不确定","判人类"],[row("人类",rows.human),row("模型",rows.model)]):""}
       ${ctx.warning?`<p><strong>${labelText(ctx.warning)}</strong></p>`:""}
+      ${ctx.coursework?`<p>${labelText(ctx.coursework)}</p>`:""}
       <p class="hint">包含各分数段，按两类各半的先验判定。字母与汉字的比例只用于粗分，夹杂多种语言时可能分错。</p>
     </details>`;
   }

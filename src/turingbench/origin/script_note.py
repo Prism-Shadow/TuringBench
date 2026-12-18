@@ -52,6 +52,25 @@ def describe(stats, script, auto):
     return dict(label=title, automatic=auto, rows=stats, summary=desc, warning=warning)
 
 
+@lru_cache(maxsize=2)
+def coursework(auto):
+    # Separate external negative control. It has no AI arm and is never pooled
+    # with the same-domain comparison or used to calibrate this input.
+    report = load_json(RESULTS / "learner" / "summary.json")
+    view = report["views"]["auto" if auto else "fixed"]
+    summary = view["first"]["all"]["measures"]
+    model, unsure, ever = (summary[k] for k in ("model", "uncertain", "ever"))
+    if model["n"] != report["cohort"]["kept"] or ever["n"] != report["cohort"]["writers"]:
+        raise ValueError("Unexpected coursework sample size")
+    method = "自动选域，合并所有选中领域" if auto else "统一指定为生活随笔"
+    return (
+        f"另用 PELIC 的 {model['n']:,} 份历史英语作业首稿作负对照。{method}，"
+        f"误报 {int(model['total']):,} 份，证据不足 {int(unsure['total']):,} 份。"
+        f"{ever['n']:,} 位作者中有 {int(ever['total']):,} 位至少遇到一次误报。"
+        "该组没有生成稿，不能估计检出率。请勿用于学业处分或个人归因。"
+    )
+
+
 def context(r):
     b = r.get("score_band")
     if not b or b.get("reader") != r["engine"] or b.get("script") not in LABELS or not SOURCE.is_file():
@@ -60,10 +79,14 @@ def context(r):
     table = domain.get(r["engine"], {}).get(b["routing"])
     if table is None:
         return None
-    return describe(table.get(b["script"]), b["script"], b["routing"] == "auto")
+    auto = b["routing"] == "auto"
+    info = describe(table.get(b["script"]), b["script"], auto)
+    if b["script"] == "en" and r["engine"] == "review" and (auto or r["domain"] == "personal-essay"):
+        info["coursework"] = coursework(auto)
+    return info
 
 
 def lines(info):
     if not info:
         return []
-    return [info["summary"]] + ([info["warning"]] if info["warning"] else [])
+    return [info[k] for k in ("summary", "warning", "coursework") if info.get(k)]

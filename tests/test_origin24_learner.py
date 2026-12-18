@@ -75,3 +75,63 @@ def test_grouped_alerts_preserve_same_text_and_author_denominators():
     assert risks == sorted(risks)
     assert all(v["n"] == 30 for v in metrics["multiple"].values())
     assert all("h-" not in str(k) and "t-" not in str(k) for k in metrics.values())
+
+
+def test_json_escaping_may_expand_a_bounded_prompt_without_changing_readable_input():
+    pytest.importorskip("torch")
+    from turingbench.origin import decoder, direct, segments
+
+    assert segments.BUDGET == 300
+    plain = object.__new__(decoder.Codec)
+    quoted = object.__new__(direct.PassageCodec)
+    plain.pad = quoted.pad = 0
+    long_prompt = [9] * 647
+    tokens, mask = quoted.pad_left([[3], long_prompt], "cpu")
+    assert tokens.shape == (2, 647)
+    assert mask.sum(dim=1).tolist() == [1, 647]
+    assert tokens[1].tolist() == long_prompt and tokens[0, -1].item() == 3
+    with pytest.raises(ValueError, match="prompt length"):
+        plain.pad_left([long_prompt], "cpu")
+    with pytest.raises(ValueError, match="prompt length"):
+        quoted.pad_left([[1] * 1025], "cpu")
+
+
+def test_public_files_contain_aggregates_and_consistent_denominators_only():
+    assert {p.name for p in s.FOLDER.iterdir()} == {"totals.json", "summary.json"}
+    facts, result = s.load_json(s.FACTS), s.load_json(s.SUMMARY)
+
+    def check_aggregate(obj):
+        if isinstance(obj, dict):
+            assert not obj.keys() & {"case", "text", "editions", "routes_by_writer", "writer_id", "prompt"}
+            if {"total", "n", "writer"} <= obj.keys():
+                assert s.MIN_WRITERS <= obj["writer"]["groups"] <= obj["n"]
+            for value in obj.values():
+                check_aggregate(value)
+        elif isinstance(obj, list):
+            assert len(obj) == 2 and all(isinstance(t, (float, int)) for t in obj)
+        else:
+            assert obj is None or isinstance(obj, (float, int)) or obj in {"rate", "change"}
+
+    check_aggregate(facts["facts"])
+    check_aggregate(result["views"])
+    cohort = result["cohort"]
+    assert cohort == facts["cohort"]
+    assert cohort["writers"] == 1056 and cohort["tasks"] == 802
+    assert max(map(int, cohort["years"])) < 2022
+    assert sum(cohort["versions"].values()) == cohort["kept"] == 7599
+    assert sum(int(k) * v for k, v in cohort["versions"].items()) == sum(cohort["years"].values())
+    for view in ("auto", "fixed", "prefix"):
+        report = result["views"][view]
+        first = report["first"]["all"]
+        measured = first["measures"]
+        assert sum(measured[k]["total"] for k in ("model", "uncertain", "human")) == first["records"]
+        assert measured["low_route"]["total"] <= measured["uncertain"]["total"]
+        assert measured["ever"]["total"] <= measured["model"]["total"]
+        edits = report["edits"]["all"]
+        events = edits["measures"]
+        assert sum(edits["transitions"].values()) == events["new"]["n"]
+        assert events["new"]["total"] - events["lost"]["total"] == events["model_change"]["total"]
+        if view != "prefix":
+            assert first["records"] == cohort["kept"]
+            assert measured["ever"]["n"] == cohort["writers"]
+            assert events["new"]["n"] == cohort["versions"]["2"] + cohort["versions"]["3"]

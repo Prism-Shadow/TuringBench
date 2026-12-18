@@ -1544,6 +1544,35 @@
         "sha256": "599ea27008ae28a4bcc7da58a16e030130015d6c82d041917e74d8bd9c2cc101"
       }
     },
+    "historical-outcomes": {
+      "results/period/outcome-checks.csv": {
+        "delta": 0.0,
+        "recomputed": "a0ebd41351857a1e26a2b346d470dab087b27b057265a32e9dfee7701d72215d",
+        "sha256": "a0ebd41351857a1e26a2b346d470dab087b27b057265a32e9dfee7701d72215d"
+      },
+      "results/period/outcome-checks.json": {
+        "delta": 0.0,
+        "recomputed": "5c42c0fa1beedd0bb4a6a99449685f7cefd7927626f83d03d9f45c09e86e95e3",
+        "sha256": "5c42c0fa1beedd0bb4a6a99449685f7cefd7927626f83d03d9f45c09e86e95e3"
+      },
+      "results/period/outcomes-archive-plus.csv": {
+        "delta": 0.0,
+        "recomputed": "972157fb257f9417d1fe64e9f70b761bbef18de3e5bf82799a9e9789c0c07b47",
+        "sha256": "972157fb257f9417d1fe64e9f70b761bbef18de3e5bf82799a9e9789c0c07b47"
+      },
+      "results/period/outcomes-archive.csv": {
+        "delta": 0.0,
+        "recomputed": "3b8a99c5182cc3debea9fbd7e26a3b4f625a0edf8d2741ae8c2030567e61d12d",
+        "sha256": "3b8a99c5182cc3debea9fbd7e26a3b4f625a0edf8d2741ae8c2030567e61d12d"
+      }
+    },
+    "indirect": {
+      "results/indirect/interpretations.json": {
+        "delta": 0.0,
+        "recomputed": "f0114c22d8a15fe17923607049a3f3a087265ef2a1ebee5fdbc84e58fb97b739",
+        "sha256": "f0114c22d8a15fe17923607049a3f3a087265ef2a1ebee5fdbc84e58fb97b739"
+      }
+    },
     "languages": {
       "results/languages/by-language.json": {
         "delta": 1.6653345369377348e-16,
@@ -1566,6 +1595,13 @@
         "delta": 0.0,
         "recomputed": "dff41d7d10d255dcacbfcb36296b45c8cc891c79d280ab546cef6649f2459551",
         "sha256": "dff41d7d10d255dcacbfcb36296b45c8cc891c79d280ab546cef6649f2459551"
+      }
+    },
+    "learner": {
+      "results/learner/summary.json": {
+        "delta": 0.0,
+        "recomputed": "ae559a599943e60f0baf2183fbf2094ff5b8de95d3fa7cd113b9fb924798b78d",
+        "sha256": "ae559a599943e60f0baf2183fbf2094ff5b8de95d3fa7cd113b9fb924798b78d"
       }
     },
     "length": {

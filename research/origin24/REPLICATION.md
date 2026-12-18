@@ -1,6 +1,6 @@
 # 独立目录复算记录
 
-用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 134 / 151 项统计分析，共 **520 个结果文件**。271 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
+用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 137 / 152 项统计分析，共 **526 个结果文件**。277 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
 
 [逐文件记录](results/replication.json)存放发布版和复算版的两个摘要及最大绝对差。统计程序在独立的离线目录执行，每项启动前移除相应输出，再从发布的输入重建。各项用原版中间表，避免前一项的舍入差异传入后一项。汇总时再次从落盘文件计算摘要、比较内容并核对运行记录。
 
@@ -10,7 +10,7 @@ JSON 的对象键、数组长度、类型和非浮点值必须一致。CSV 比�
 
 按[运行说明](REPRODUCE.md)准备 Python 环境。使用新的输出目录。
 
-本次未核对 17 项。这些项目不计入上述统计。`arithmetic`、`choices`、`counts-devices`、`indirect`、`learner`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`referents`、`support-choices`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`
+本次未核对 15 项。这些项目不计入上述统计。`arithmetic`、`choices`、`counts-devices`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`referents`、`support-choices`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`
 
 ```sh
 python -m turingbench.origin.replicate --available --output ../origin24-check
@@ -34,6 +34,7 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `period-scores` | [period_eval](../../src/turingbench/origin/period_eval.py) | 1 | 0 | 1 | 5.421e-19 |
 | `early-links` | [early_links](../../src/turingbench/origin/early_links.py) | 1 | 1 | 0 | 0 |
 | `linked-scores` | [early_links](../../src/turingbench/origin/early_links.py) | 1 | 0 | 1 | 3.469e-18 |
+| `historical-outcomes` | [historical_outcomes](../../src/turingbench/origin/historical_outcomes.py) | 4 | 4 | 0 | 0 |
 | `archive-selection` | [archive_set](../../src/turingbench/origin/archive_set.py) | 1 | 1 | 0 | 0 |
 | `archive-supervision` | [archive_supervision](../../src/turingbench/origin/archive_supervision.py) | 1 | 1 | 0 | 0 |
 | `archive-reader` | [archive_study](../../src/turingbench/origin/archive_study.py) | 14 | 3 | 11 | 1.11e-15 |
@@ -119,8 +120,10 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `ending` | [ending_study](../../src/turingbench/origin/ending_study.py) | 1 | 0 | 1 | 1.11e-16 |
 | `word-checks` | [word_study](../../src/turingbench/origin/word_study.py) | 1 | 1 | 0 | 0 |
 | `cinema` | [cinema](../../src/turingbench/origin/cinema.py) | 3 | 3 | 0 | 0 |
+| `learner` | [learner_study](../../src/turingbench/origin/learner_study.py) | 1 | 1 | 0 | 0 |
 | `wordplay` | [puns_study](../../src/turingbench/origin/puns_study.py) | 1 | 1 | 0 | 0 |
 | `pun-selection` | [pun_selection](../../src/turingbench/origin/pun_selection.py) | 1 | 1 | 0 | 0 |
+| `indirect` | [indirect_study](../../src/turingbench/origin/indirect_study.py) | 1 | 1 | 0 | 0 |
 | `support` | [support_human](../../src/turingbench/origin/support_human.py) | 1 | 1 | 0 | 0 |
 | `typicality` | [typical_fit](../../src/turingbench/origin/typical_fit.py) | 67 | 67 | 0 | 0 |
 | `typical-transfer` | [typical_study](../../src/turingbench/origin/typical_study.py) | 1 | 1 | 0 | 0 |

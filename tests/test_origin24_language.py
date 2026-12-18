@@ -49,9 +49,16 @@ def test_observed_script_and_route_context_never_reclassifies_text():
     assert script_note.context(item("auto", "unknown")) is None
     assert script_note.context(item("known", "en", "passages")) is None
     assert script_note.describe(None, "en", False)["rows"] == {}
+    assert "coursework" not in auto and "coursework" not in known
+    en_auto = script_note.context(item("auto", "en"))
+    assert "误报 37 份" in en_auto["coursework"] and "33 位" in en_auto["coursework"]
+    assert en_auto["coursework"] in script_note.lines(en_auto)
     original = item("known", "en")
+    fixed = script_note.context(original)
+    assert "误报 28 份" in fixed["coursework"] and "26 位" in fixed["coursework"]
     original.update(domain="fiction")
     assert "集中" in script_note.context(original)["warning"]
+    assert "coursework" not in script_note.context(original)
 
 
 def test_cross_language_order_includes_half_points_and_keeps_direction():

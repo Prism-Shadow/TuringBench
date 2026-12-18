@@ -6,6 +6,8 @@
 
 [比较约定](TECHNICAL_PLAN.md) · [入组清单](data/technical/manifest.json) · [逐题数字](data/technical/observations.jsonl.gz) · [汇总](results/technical.json) · [测量程序](../../src/turingbench/origin/technical.py) · [独立复算](../../src/turingbench/origin/technical_study.py)
 
+[收紧年代核验](HISTORICAL.md)后科技博客有 356 个留出题。条件词的模型减人类差值由每百单元 −0.158 变为 −0.146，校正后的 q 从 0.0144 到 0.0606。文内重复的差异也没有继续达到原阈值。文内任务和不同文档之间的措辞复用须分开看。
+
 ## 同一文档中还能找到这些词吗
 
 从[加严年代](PERIOD.md)且用于留出测试的 478 道架构题、305 道博客题开始。上文里已有的词不计。首项只收录同一篇文档的其他已核实片段中出现、在同库所选对照文章中缺席的低频词或代码式标识符。普通词用至少三个字母的英文词、两个相邻汉字，要求在同档案其余文档中出现的比例不高于 10%。标识符包括缩写、大小写混合、命名空间、函数式拼写等形式。命中只能说明有文字联系。

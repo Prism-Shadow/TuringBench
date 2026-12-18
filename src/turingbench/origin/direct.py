@@ -14,6 +14,9 @@ from .writing import TEXT_DOMAINS
 
 
 class PassageCodec(Codec):
+    # The 300-token material limit is imposed before JSON quoting. Repeated
+    # backslashes can expand the serialization, including on ablation inputs.
+    prompt_limit = 1024
     weights = (0.35, 0.35, 0.35, 0.35, 3, 0.25)
     selected = staticmethod(segments.signed)
     allowed = staticmethod(segments.available)

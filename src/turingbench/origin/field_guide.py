@@ -228,7 +228,38 @@ def assemble():
     return items
 
 
+FOLLOWUPS = {
+    9: "[整页布局复核](PLACEMENTS.md)",
+    10: "[独立小说和散文](WRITERS.md) · [续写接缝](BOUNDARY.md)",
+    11: "[多人聊天](BEHAVIOR.md)",
+    14: "[抄写错误修复](BEHAVIOR.md)",
+    15: "[过滤等待记录](TEAMS.md#把记录条数和覆盖时间分开看)",
+    16: "[剩余步数不同的两选游戏](CHOICES.md)",
+    17: "[会议插话时机](MEETINGS.md)",
+    18: "[整段对话反馈](FED.md)",
+    19: "[中文咨询](SERVICE.md)",
+    20: "[原对话中的拒绝表达](WRITING.md)",
+    21: "[对话整体评价](FED.md)",
+    22: "[群聊中的提示变化](BEHAVIOR.md)",
+    23: "[图表生成核查](VISUAL.md)",
+    24: "[恢复镜头顺序](VISUAL.md)",
+    25: "[历史读者对改版的选择](POSTER_PREF.md) · [文字位置](PLACEMENTS.md)",
+    26: "[分镜复原](VISUAL.md)",
+    27: "[读者的注视位置](GAZE.md)",
+    29: "[换色和属性检查](CATALOGUE.md)",
+    30: "[数字与单位](ANCHORS.md)",
+    31: "[独立散文](WRITERS.md) · [英语学习稿误报](LEARNER.md)",
+    32: "[补查历史版本](EARLY_LINKS.md) · [多种生成器](CONSISTENCY.md)",
+}
+
+
 def render(items):
+    with (RESULTS / "period" / "outcomes-archive-plus.csv").open(encoding="utf-8-sig") as f:
+        revised = {(r["domain"], r["key"]): r for r in csv.DictReader(f)}
+    with (RESULTS / "period" / "outcome-checks.csv").open(encoding="utf-8-sig") as f:
+        checked = {(r["domain"], r["key"]): r for r in csv.DictReader(f)}
+    if len(checked) != 197 or checked.keys() != revised.keys():
+        raise ValueError("Missing historical comparisons")
     doc = [
         "# 原表 24 个问题，各能回答到哪一步",
         "",
@@ -241,6 +272,9 @@ def render(items):
         "没有改变原有的检验或另挑模型。数值按**历史人类 → 主任务模型**排列。各项的分母和分组数单列。"
         "q 是主研究 197 项比较一起校正后的值。q 较大时不能把当前数据当作两边相同的证明，较小时也要看差距是否有实际影响。",
         "",
+        "表中“历史版”指补查旧网址后的 archive-plus。“三版”一栏按[年代、分组与多重比较检查](HISTORICAL.md)标记。"
+        "通过表示差异较稳，未通过不能推断没有差异。该标记不代表质量好坏或来源识别能力。",
+        "",
     ]
     for d, v in items.items():
         doc.extend(
@@ -251,16 +285,38 @@ def render(items):
                 "",
                 f"**{v['summary']}**",
                 "",
-                "| 对照指标 | 人类 → 模型 | 有效对 / 组 | q |",
-                "|---|---:|---:|---:|",
+                "| 对照指标 | 原版人类 → 模型 | 有效对 / 组 | 原版 q | 历史版 q | 三版 |",
+                "|---|---:|---:|---:|---:|---|",
             ]
         )
         for r in v["comparison"]:
-            doc.append(f"| {r['name']} | {r['values']} | {r['n']:,} / {r['groups']:,} | {r['adjusted']} |")
+            key = (d, r["key"])
+            result = "通过" if int(checked[key]["conservative"]) else "未通过"
+            updated = line(revised[key])
+            doc.append(
+                f"| {r['name']} | {r['values']} | {r['n']:,} / {r['groups']:,} | {r['adjusted']} | "
+                f"{updated['adjusted']} | {result} |"
+            )
+        for r in v["comparison"]:
+            updated = line(revised[d, r["key"]])
+            if updated["n"] != r["n"]:
+                note = ""
+                if r["q"] < 0.05 <= updated["q"]:
+                    note = "收紧年代筛选后，差异未达到原有的多重比较标准。"
+                doc.extend(
+                    [
+                        "",
+                        f"历史版“{r['name']}”保留 {updated['n']:,} 对、{updated['groups']:,} 组，"
+                        f"人类 → 模型为 {updated['values']}。{note}",
+                    ]
+                )
+        extra = FOLLOWUPS.get(v["row"])
         doc.extend(
             [
                 "",
-                f"**拿到一份作品时**　{v['review']} [相关实验]({v['more']}) · [逐项测量](data/schema/{d}.json)",
+                f"**拿到一份作品时**　{v['review']}",
+                "",
+                f"[相关实验]({v['more']}) · [逐项测量](data/schema/{d}.json)" + (f" · {extra}" if extra else ""),
                 "",
             ]
         )

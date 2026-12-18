@@ -48,6 +48,15 @@ def plan():
         "period-scores": ("period_eval", ["period/scores.json"]),
         "early-links": ("early_links summary", ["period/early-links.json"]),
         "linked-scores": ("early_links assess", ["period/linked-scores.json"]),
+        "historical-outcomes": (
+            "historical_outcomes",
+            [
+                "period/outcomes-archive.csv",
+                "period/outcomes-archive-plus.csv",
+                "period/outcome-checks.csv",
+                "period/outcome-checks.json",
+            ],
+        ),
         "archive-selection": ("archive_set", ["#archive-text/selection.json"]),
         "archive-supervision": ("archive_supervision", ["#archive-text/index.json"]),
         "archive-reader": (

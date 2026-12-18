@@ -1,11 +1,12 @@
 """Leave-one-out comparisons must never count a reader as part of their own reference."""
 
 import itertools
+import math
 
 import pytest
 
 from turingbench.origin.catalog import load_json, sha256
-from turingbench.origin.common import RELEASE, read
+from turingbench.origin.common import RELEASE, read, rng
 
 HOME = RELEASE / "data/indirect"
 
@@ -87,3 +88,36 @@ def test_human_agreement_and_constant_comparison():
     out = st.intervals(deltas, den, draws=48)
     assert out["contrasts"]["q25"] == out["contrasts"]["phi"]
     assert out["contrasts"]["phi"]["no_as_yes"]["diff"] == pytest.approx(1 - 127 / 5707)
+
+
+def test_every_leave_one_out_matrix_from_anonymous_votes_and_ten_presentations():
+    """Independent scalar check, including ties and changes when option order is reversed."""
+    summary = load_json(RELEASE / "results/indirect/interpretations.json")
+    for name, reported in summary["models"].items():
+        matrix = [[0] * 5 for _ in range(5)]
+        changed = 0
+        for ballot, output in zip(read(HOME / "votes.jsonl.gz"), read(HOME / f"{name}.jsonl.gz"), strict=True):
+            assert output["case"] == ballot["case"] and output["goal"] == "interpret"
+            ids = list(range(5))
+            rng("circa-read-v1", ballot["case"]).shuffle(ids)
+            orderings = [items[i:] + items[:i] for items in (ids, ids[::-1]) for i in range(5)]
+            rows = [
+                [scores[order.index(k)] for k in range(5)]
+                for scores, order in zip(output["scores"], orderings, strict=True)
+            ]
+
+            def winner(values):
+                sums = [math.fsum(column) for column in zip(*values, strict=True)]
+                return sums.index(max(sums))
+
+            selected = winner(rows)
+            changed += winner(rows[:5]) != winner(rows[5:])
+            choices = [k for k, count in enumerate(ballot["votes"]) for _ in range(count)]
+            for omit in range(5):
+                rest = choices[:omit] + choices[omit + 1:]
+                for k in set(rest):
+                    if rest.count(k) >= 3:
+                        matrix[k][selected] += 1
+        assert changed == reported["checks"]["direction_changed"]
+        assert matrix == reported["matrix"]
+        assert [sum(matrix[i][i] for i in range(5)), matrix[1][0], matrix[2][0]] == reported["hits"]

@@ -20,6 +20,8 @@ python -m turingbench.origin.period export --policy archive --out outputs/archiv
 
 导出写入新的独立目录。每个领域在 `index/` 下有一份逐对依据，`data/` 下有对应顺序的测量值和更新分母后的字段字典，`sft/` 下有通过筛选的可发布训练行和权重说明。最后写出的 `selection.json` 记录校验值。只需要索引时加 `--index-only`。保留原版权说明和来源限制。不要把依据字段、分组、文件路径、同题另一侧、已知标签或行号送给判别模型。
 
+[三版任务结果](HISTORICAL.md)按领域列出补查后的分母和全部 197 项比较，也记录改成来源组等权以及拿掉任意一组后的影响。
+
 ## 分母怎样变化
 
 | `--policy` | 全部 | 原 24 域 | 训练 | 开发 | 校准 | 测试 | 外部 |
