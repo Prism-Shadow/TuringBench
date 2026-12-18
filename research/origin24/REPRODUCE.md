@@ -219,3 +219,9 @@ uv run --python 3.12 research/origin24/print_report.py --fonts "$env:WINDIR\Font
 [纠错与网格](ORDER.md)已有选择记录时，可用 `python -m turingbench.origin.replicate choice-order` 复算排列、得分和共享前缀核对。
 
 [旧网址补查](EARLY_LINKS.md)在原始 `period` 组之后执行，需补取 `early-links` 的 70 份副本。仅从公开标记核查可运行 `python -m turingbench.origin.replicate early-links linked-scores`。同一组命令不会重写首轮的日期结论或重新训练。
+
+## 不借助统计模块核查读者结果
+
+运行 `python -m pytest -q tests/test_origin24_recommendations.py` 可单独核查[读图](CHART_READERS.md)和[双关](PUNS.md)。测试只需基础开发环境。它按题号重新构造排列，把 37,608 次模型选择的各选项读数还原到原始顺序，核对两种轮换和总选择。再从匿名问卷重建各选择对应的正确率、用时和评分均值，不调用两项研究的统计模块。检查的资料与主程序来自同一档案，未独立组织读者研究。
+
+[词句核对](WORD_CHECK.md)的公开文件用 `python -m turingbench.origin.replicate word-checks` 重算。[等待记录的过滤](TEAMS.md#把记录条数和覆盖时间分开看)用 `python -m turingbench.origin.replicate team-gaps`。两项均保留分母与首次读数，用再读同一材料得到的差异检查判别稳定性。

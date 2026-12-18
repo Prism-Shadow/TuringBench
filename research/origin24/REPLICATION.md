@@ -1,6 +1,6 @@
 # 独立目录复算记录
 
-用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 130 / 151 项统计分析，共 **516 个结果文件**。267 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
+用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 134 / 151 项统计分析，共 **520 个结果文件**。271 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
 
 [逐文件记录](results/replication.json)存放发布版和复算版的两个摘要及最大绝对差。统计程序在独立的离线目录执行，每项启动前移除相应输出，再从发布的输入重建。各项用原版中间表，避免前一项的舍入差异传入后一项。汇总时再次从落盘文件计算摘要、比较内容并核对运行记录。
 
@@ -10,7 +10,7 @@ JSON 的对象键、数组长度、类型和非浮点值必须一致。CSV 比�
 
 按[运行说明](REPRODUCE.md)准备 Python 环境。使用新的输出目录。
 
-本次未核对 21 项。这些项目不计入上述统计。`arithmetic`、`chart-readers`、`choices`、`counts-devices`、`indirect`、`learner`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`pun-selection`、`referents`、`support-choices`、`team-gaps`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`、`word-checks`
+本次未核对 17 项。这些项目不计入上述统计。`arithmetic`、`choices`、`counts-devices`、`indirect`、`learner`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`referents`、`support-choices`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`
 
 ```sh
 python -m turingbench.origin.replicate --available --output ../origin24-check
@@ -117,8 +117,10 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `writer-phrases` | [writer_echo](../../src/turingbench/origin/writer_echo.py) | 1 | 1 | 0 | 0 |
 | `length-budget` | [budget](../../src/turingbench/origin/budget.py) | 1 | 0 | 1 | 5.551e-17 |
 | `ending` | [ending_study](../../src/turingbench/origin/ending_study.py) | 1 | 0 | 1 | 1.11e-16 |
+| `word-checks` | [word_study](../../src/turingbench/origin/word_study.py) | 1 | 1 | 0 | 0 |
 | `cinema` | [cinema](../../src/turingbench/origin/cinema.py) | 3 | 3 | 0 | 0 |
 | `wordplay` | [puns_study](../../src/turingbench/origin/puns_study.py) | 1 | 1 | 0 | 0 |
+| `pun-selection` | [pun_selection](../../src/turingbench/origin/pun_selection.py) | 1 | 1 | 0 | 0 |
 | `support` | [support_human](../../src/turingbench/origin/support_human.py) | 1 | 1 | 0 | 0 |
 | `typicality` | [typical_fit](../../src/turingbench/origin/typical_fit.py) | 67 | 67 | 0 | 0 |
 | `typical-transfer` | [typical_study](../../src/turingbench/origin/typical_study.py) | 1 | 1 | 0 | 0 |
@@ -140,6 +142,8 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `technical` | [technical_study](../../src/turingbench/origin/technical_study.py) | 1 | 1 | 0 | 0 |
 | `movie-published` | [movie_study](../../src/turingbench/origin/movie_study.py) | 1 | 1 | 0 | 0 |
 | `movie-continuous` | [movie_reuse](../../src/turingbench/origin/movie_reuse.py) | 1 | 1 | 0 | 0 |
+| `chart-readers` | [chart_choice_study](../../src/turingbench/origin/chart_choice_study.py) | 1 | 1 | 0 | 0 |
+| `team-gaps` | [team_gaps](../../src/turingbench/origin/team_gaps.py) | 1 | 1 | 0 | 0 |
 | `teams` | [team_study](../../src/turingbench/origin/team_study.py) | 1 | 1 | 0 | 0 |
 | `team-detection` | [team_study](../../src/turingbench/origin/team_study.py) | 1 | 1 | 0 | 0 |
 | `news` | [public_review](../../src/turingbench/origin/public_review.py) | 1 | 0 | 1 | 8.327e-17 |

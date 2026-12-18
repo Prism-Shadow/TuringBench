@@ -124,8 +124,8 @@ python -m turingbench.origin --sample personal-essay --side ai --replay --brief
 | 回答是否贴合语境 | [对话与协写](WRITING.md) · [双关语评价](PUNS.md) · [整段对话](FED.md) · [同一句指向谁](COREFERENCE.md) · [另批中文咨询](SERVICE.md) · [间接拒绝](INDIRECT.md) · [建议与反馈](SUPPORT.md) |
 | 写作质量和事实 | [商品表格与换色](CATALOGUE.md) · [中文观影短评](MOVIE.md) · [技术文档的具体约束](TECHNICAL.md) · [中文新闻](NEWS.md) · [英文新闻导语](LEADS.md) · [新闻译文](NEWS_TRANSLATION.md) · [数字勘误](ANCHORS.md) · [中文七言续写](VERSE.md) · [独立中文散文与小说](WRITERS.md) |
 | 读者能否发现变化 | [换成机器续写](BOUNDARY.md) · [真实二稿和模型润色](DRAFTS.md) · [论文连续编辑](EDITING.md) · [误报与改写](TRANSFER.md) |
-| 多媒体成果 | [视觉与剪辑](VISUAL.md) · [PDF 版面检查](PLACEMENTS.md) · [照片转码](PHOTO_GUARD.md) · [海报读者选择](POSTER_PREF.md) · [网页点击](LINKS.md) · [眼动位置](GAZE.md) · [原声与重建声](VOICE.md) · [四声部合唱](CHORALES.md) |
+| 多媒体成果 | [视觉与剪辑](VISUAL.md) · [图表读数](CHART_READERS.md) · [PDF 版面检查](PLACEMENTS.md) · [照片转码](PHOTO_GUARD.md) · [海报读者选择](POSTER_PREF.md) · [网页点击](LINKS.md) · [眼动位置](GAZE.md) · [原声与重建声](VOICE.md) · [四声部合唱](CHORALES.md) |
 | 能否按答案查错 | [资料问答与弃答](GROUNDING.md) · [算式与末答](ARITHMETIC.md) · [编程反例](PROGRAMMING.md) · [用来源分数挑错的局限](SCREENING.md) |
 | 原件年代与版本 | [小说早期存档](BOOKS.md) · [逐题答复核验](QA_HISTORY.md) · [历史版本选择](PERIOD.md) |
-| 一条依据有多稳 | [线索能否跨生成器重现](CUE_TRANSFER.md) · [训练时先选依据](SUPERVISION.md) · [句号](ENDING.md) · [截断](BUDGET.md) · [测量分布距离](TYPICALITY.md) |
+| 一条依据有多稳 | [删一个词和另删等长文字](WORD_CHECK.md) · [线索能否跨生成器重现](CUE_TRANSFER.md) · [训练时先选依据](SUPERVISION.md) · [句号](ENDING.md) · [截断](BUDGET.md) · [测量分布距离](TYPICALITY.md) |
 | 误判有哪些风险 | [格式捷径](FORM.md) · [同组反复检查](GROUP_ALERTS.md) · [选用不同模型对误报的影响](SELECTION.md) · [同档分数](SCORE_SHIFT.md) · [同题多稿](MATCHED.md) · [不同模型的共性](CONSISTENCY.md) · [已有研究](CONTEXT.md) |

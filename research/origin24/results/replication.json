@@ -364,6 +364,13 @@
         "sha256": "27e42b269cbe3773a5c0a10c0511988ac38b0a852310c41f0061def664608101"
       }
     },
+    "chart-readers": {
+      "results/chart-readers/choices.json": {
+        "delta": 0.0,
+        "recomputed": "953f438c28e00b246f4c415ae340515803fbae551515a655d910547052fdd4a4",
+        "sha256": "953f438c28e00b246f4c415ae340515803fbae551515a655d910547052fdd4a4"
+      }
+    },
     "chinese-history": {
       "results/zh-provenance.json": {
         "delta": 0.0,
@@ -2054,6 +2061,13 @@
         "sha256": "5b071bbd260394f2950f68726178abb52fb41bf8b1e3688a8d0ea4eae220c978"
       }
     },
+    "pun-selection": {
+      "results/wordplay/selection.json": {
+        "delta": 0.0,
+        "recomputed": "264077917cf34078545ee906184e3842c23cb935d13bbbe1bb5b27aed52e426c",
+        "sha256": "264077917cf34078545ee906184e3842c23cb935d13bbbe1bb5b27aed52e426c"
+      }
+    },
     "qa-additional": {
       "results/qa-additional.json": {
         "delta": 1.3877787807814457e-17,
@@ -2224,6 +2238,13 @@
         "delta": 0.0,
         "recomputed": "755e81a91a16a7df0137d10ed3f630813e70226e1341afd8977f9c9c860a88c3",
         "sha256": "755e81a91a16a7df0137d10ed3f630813e70226e1341afd8977f9c9c860a88c3"
+      }
+    },
+    "team-gaps": {
+      "results/teams/gaps.json": {
+        "delta": 0.0,
+        "recomputed": "998d706d0868ada2e0e78f269874a7d18b4983005e5646aedf82554000701702",
+        "sha256": "998d706d0868ada2e0e78f269874a7d18b4983005e5646aedf82554000701702"
       }
     },
     "teams": {
@@ -2817,6 +2838,13 @@
         "delta": 0.0,
         "recomputed": "cef67f0b135a3447cb073d38b77604c3cd9e488c0b620585fabe23045e8ad436",
         "sha256": "cef67f0b135a3447cb073d38b77604c3cd9e488c0b620585fabe23045e8ad436"
+      }
+    },
+    "word-checks": {
+      "results/word-checks/summary.json": {
+        "delta": 0.0,
+        "recomputed": "6ec482db9c78088a6846192ecb8940584c17ddac0c7d315b8b47a571d5b1f7eb",
+        "sha256": "6ec482db9c78088a6846192ecb8940584c17ddac0c7d315b8b47a571d5b1f7eb"
       }
     },
     "wordplay": {

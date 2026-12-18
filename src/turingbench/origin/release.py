@@ -322,6 +322,10 @@ def verify_deep():
     training(True, archive=True)
     counts_check.verify()
     counts_board.main(verify=True)
+    if ready["verse-fit"] or (RELEASE / "verse.html").exists():
+        from . import verse_page
+
+        verse_page.main(verify=True)
     verify_tables()
     verify_anchors()
 

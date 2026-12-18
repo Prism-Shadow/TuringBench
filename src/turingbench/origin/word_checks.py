@@ -37,10 +37,10 @@ EN = re.compile(rf"{LETTER}(?:\s+{LETTER}){{0,3}}")
 ZH = re.compile(r"[\u3400-\u9fff]{2,4}")
 DIRECTIONS = {"model": 1, "human": -1}
 CRITERIA = {
-    "target": "试删目标没有达到同向门槛",
-    "control": "相对对照没有达到同向门槛",
-    "fragment": "整段试删没有达到同向门槛",
-    "replay": "原分重放存在分歧",
+    "target": "单独删词",
+    "control": "与另删对照比较",
+    "fragment": "删除整段",
+    "replay": "以首次读数复核删词和删段",
 }
 NOTE = (
     "候选由同领域、相近文字系统和篇幅的训练材料选出。比例指含有这一类措辞的材料，"
@@ -177,7 +177,7 @@ def select(problem, stats):
             boundary_mismatches=other["boundary_mismatches"],
         )
 
-        def change(start, end):
+        def change(start, end, index=index, text=text):
             parts = problem["parts"].copy()
             parts[index] = cut(text, start, end)
             return dict(problem, parts=parts)
@@ -212,7 +212,27 @@ def assessment(sign, original, base, readings, old_drop=None):
     replay = min(sign * (original - target), sign * (original - old_drop))
     changes = dict(target=cue, control=comparison, fragment=paragraph, replay=replay)
     failures = [k for k, v in changes.items() if v < segments.MIN_CHANGE]
-    return dict(passed=not failures, failures=failures, changes=changes, repeated_difference=base - original)
+    stable = abs(base - original) < segments.MIN_CHANGE
+    return dict(
+        passed=not failures,
+        highlight=not failures and stable,
+        stable=stable,
+        failures=failures,
+        changes=changes,
+        repeated_difference=base - original,
+    )
+
+
+def status(outcome):
+    if outcome["passed"]:
+        result = "通过四项删改核对"
+    else:
+        failed = "、".join(CRITERIA[k] for k in outcome["failures"])
+        reason = "试删目标后的变化与预期相反。" if outcome["changes"]["target"] < 0 else ""
+        result = reason + failed + "未达到预期的变化幅度"
+    if not outcome["stable"]:
+        result += "。未删原稿的两次读数相差较大，不列为主要线索"
+    return result
 
 
 def inspect(items, original, base, runs, codes, baseline_drops, cal, prior):
@@ -234,9 +254,7 @@ def inspect(items, original, base, runs, codes, baseline_drops, cal, prior):
                 suggested=(letter, z) in segments.signed(codes),
                 without=calibrated(values[0], cal, prior),
                 placebo=calibrated(values[1], cal, prior),
-                status="通过本次核对"
-                if outcome["passed"]
-                else "，".join(CRITERIA[k] for k in outcome["failures"]),
+                status=status(outcome),
             )
         )
     return dict(

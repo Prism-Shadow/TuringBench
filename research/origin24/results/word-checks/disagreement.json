@@ -1,0 +1,52 @@
+{
+  "info": {
+    "deps": {
+      "archive": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+      "categories": {
+        "advice": "\\b(?:should|you could|have you tried|why don't you|you can|i suggest|you need to|recommend|make sure)\\b|(?:建议|应该|可以试试|你可以|要不|最好|不妨|记得|试着|一定要)",
+        "affect": "\\b(?:happy|sad|hate|love|worr(?:y|ied)|afraid|sorry|upset|feel|feeling|emotions?|angry|terrible|tough|excited)\\b|(?:高兴|开心|伤心|难过|心情|喜欢|害怕|焦虑|担心|生气|快乐|太棒|爱|恨)",
+        "apology": "\\b(?:sorry|apologize|can imagine|i understand|that sounds|that must|that's hard|i hope|here for you)\\b|(?:抱歉|对不起|理解你|我懂|能体会|希望你|别担心|加油|没事的|心疼|抱抱|辛苦了)",
+        "conclusion": "\\b(?:in short|in sum|in conclusion|overall|ultimately|to sum up|in summary|all in all)\\b|(?:总之|综上所述|总体而言|总的来说|归根结底|由此可见|说到底|最终)",
+        "condition": "\\b(?:if|unless|otherwise|whenever|provided that|except|whether)\\b|(?:如果|只要|要是|否则|除非|一旦|即使|倘若|若|当)",
+        "emphasis": "\\b(?:very|really|absolutely|incredibly|clearly|definitely|indeed|totally|truly|even)\\b|(?:真的|非常|特别|完全|简直|绝对|尤其|十分|太|很)",
+        "filler": "\\b(?:oh|wow|well|uh|um|yeah|okay|ok|hey|hmm|ah|kinda|gonna|wanna|yep|nah|oops|anyway)\\b|(?:哎呀|哎哟|嗯|哦|哎|唉|喂|哈哈|嘿嘿|额|啊|哇|呃|咋|嘛|啦)",
+        "generic": "\\b(?:important|essential|crucial|significant|effective|innovative|excellent|highly|unique|amazing|powerful|seamless|great|perfect|various|key role)\\b|(?:至关重要|不容忽视|重要|独特|有效|高效|极具|完美|精致|百搭|时尚|轻松|优雅|舒适|打造|彰显|提升|呈现|展现)",
+        "hedge": "\\b(?:might|may|possibly|probably|seem(?:s|ed)?|perhaps|maybe|suppose|likely)\\b|(?:可能|大概|也许|或许|似乎|感觉|好像|估计)",
+        "humor": "\\b(?:lol|lmao|haha+|ha ha|hehe|hahaha+)\\b|(?:哈{2,}|嘿{2,}|笑死|233+|笑哭|笑喷)",
+        "opposition": "\\b(?:but|however|though|although|instead|nevertheless|yet|whereas)\\b|(?:但是|不过|然而|尽管|而是|虽然|却|可是|但)",
+        "reason": "\\b(?:because|since|thus|therefore|consequently|hence|as a result|so that)\\b|(?:因为|所以|因此|从而|于是|导致|由此|由于)",
+        "refusal": "\\b(?:no|never|not|cannot|can't|isn't|shouldn't|won't|don't|disagree|refuse|rather not|unfortunately)\\b|(?:不行|不是|不同意|不可能|不要|不想|不太|算了|没有|拒绝|不|没|别)",
+        "self_mark": "\\b(?:as an? (?:ai|language model)|i am an? ai|i'm an? ai|i cannot provide)\\b|作为(?:一个|一名)?(?:人工智能|AI|语言模型)|我是(?:一个)?(?:人工智能|语言模型)",
+        "sense": "\\b(?:saw|see|heard|hear|walk(?:ed)?|smell(?:ed)?|touch(?:ed)?|sound(?:ed)?|stood|hands?|face|eyes?|said|asked|look(?:ed)?|turned)\\b|(?:看见|听见|闻到|眼睛|声音|走|说|问|看|听|手|脸|转身|站|坐|跑|笑)",
+        "specific": "\\b(?:for example|for instance|such as|e\\.g\\.|consider|example|specifically)\\b|(?:比如|譬如|例如|举例|具体来说|具体而言|以.+?为例)",
+        "structure": "\\b(?:firstly|secondly|in addition|furthermore|additionally|finally|moreover|on the other hand|notably|in fact)\\b|(?:首先|其次|最后|此外|值得注意|与此同时|另一方面|实际上|不仅如此)"
+      },
+      "cut": 0.05,
+      "direct": "direct-fragments-v1",
+      "peers": [
+        30,
+        10,
+        5
+      ],
+      "source": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "disagreement",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "ae4c87fbf9fb35a5682f0bc8e571183e348cbe39e977a71056602c9f02406452",
+          "novel_phrases": 328,
+          "pairs": 715,
+          "sha256": "408c7dcd74c6965aefe7f3871815a8c080c308b070fdb2faf7e24e8f4c512a0b"
+        },
+        "ref": "e1d3af0ea95c99e263336cad0b1f954ca6d1e122512007a5aab40081e87d7dc4"
+      },
+      "threshold": 0.08,
+      "version": "word-check-v1"
+    },
+    "inputs": "67aee1e994a5d1e94be4e70a939576ccbd949e3121c1cb1a5cab4f3f77226d9e",
+    "queries": 3773,
+    "samples": 3575,
+    "tasks": "5580882bc22add38006ea8b2af84db9a1d2e9ceb9e10c573566b1e5cd1312c74"
+  },
+  "sha256": "e0f02e8abb1c97c5f5524bd4ea5fab429b39889f3e179f1694219387f0e8f965"
+}

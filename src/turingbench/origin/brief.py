@@ -69,7 +69,7 @@ def highlights(r):
         from .word_checks import LABELS
 
         for test in study["tests"]:
-            if not test["passed"]:
+            if not test.get("highlight", test["passed"]):
                 continue
             name = LABELS[test["category"]]
             side = "偏模型" if test["direction"] == "model" else "偏人类"

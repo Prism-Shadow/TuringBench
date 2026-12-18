@@ -17,6 +17,8 @@ DRAWS = 1000
 PAPER = (
     "eligible",
     "two_directions",
+    "highlight",
+    "both_highlight",
     "suggested",
     "passed",
     "both_passed",
@@ -25,6 +27,7 @@ PAPER = (
     "human_pass",
 )
 TERMS = (
+    "highlight",
     "passed",
     "suggested",
     "target",
@@ -55,6 +58,7 @@ def check_values(meta, old, probe, prior=None):
     alternative = sign * (base - values[1])
     return dict(
         passed=ok,
+        highlight=result["highlight"],
         suggested=supported,
         target=effect["target"] >= cutoff,
         higher_than_control=effect["control"] >= cutoff,
@@ -118,6 +122,8 @@ def material(d):
                 domain=d,
                 probes=items,
                 eligible=bool(items),
+                highlight=any(x["highlight"] for x in items),
+                both_highlight=len(items) == 2 and all(x["highlight"] for x in items),
                 two_directions=len(items) == 2,
                 passed=bool(surviving),
                 suggested=any(x["suggested"] for x in items),
@@ -148,7 +154,11 @@ def summary_for(items, fields, tag, sig=()):
 
 
 def terms(probes, name, ci=True):
-    keys = ("passed", "target", "higher_than_control", "controls_agree", "whole_segment") if ci else ()
+    keys = (
+        ("passed", "highlight", "target", "higher_than_control", "controls_agree", "whole_segment")
+        if ci
+        else ()
+    )
     stats = summary_for(probes, TERMS, name, keys)
     if probes:
         stats["mean"] = {k: float(np.mean([z[k] for z in probes])) for k in AVERAGES}
@@ -160,7 +170,7 @@ def report(rows, label, extended=False):
     name = uid(wc.TAG, label)
     probes = [v for r in rows for v in r["probes"]]
     out = dict(
-        materials=summary_for(rows, PAPER, name, ("eligible", "passed", "both_passed")),
+        materials=summary_for(rows, PAPER, name, ("eligible", "passed", "both_passed", "highlight")),
         probes=terms(probes, name),
     )
     if extended:

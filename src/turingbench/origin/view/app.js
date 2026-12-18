@@ -446,6 +446,7 @@
     const check=(report.engine==="agreement"?report.readers.review:report).word_check;
     if(!check)return "";
     const tests=check.tests,passed=tests.filter(x=>x.passed).length;
+    const kept=tests.filter(t=>t.highlight).length;
     const figure=(label,value,text="")=>`<div><span>${label}</span><strong>${pct(value)}</strong>${text?`<q>${labelText(text)}</q>`:""}</div>`;
     const range=(name,count,n)=>`<div class="word-freq">
       <span>${name}</span><i><b style="width:${pct(count/n,3)}"></b></i>
@@ -455,18 +456,19 @@
       const c=t.cohort, v=t.changes,side=t.direction==="model"?"模型":"人类";
       return `<article class="word-trial">
         <div class="row"><strong>片段 ${labelText(t.fragment)} · ${labelText(t.title)}</strong>
-        <span class="${t.passed?"positive":"muted"}">${t.passed?"通过核对":"未通过"}</span></div>
+        <span class="${t.highlight?"positive":"muted"}">${t.passed?(t.stable?"通过核对":"重读有变化"):"未通过"}</span></div>
         <p>在 ${number(c.groups)} 组相近训练稿中，${side}一侧更常出现这类表达。</p>
         ${range("模型",c.model,c.pairs)}${range("人类",c.human,c.pairs)}
         <div class="word-readings">${figure("重读原稿",check.base)}
           ${figure("试删目标",t.without,t.target)}${figure("另删对照",t.placebo,t.control)}</div>
-        <p class="hint">两处各 ${number(t.units)} 个字词单元。按训练差异方向换算，试删目标的原分变化为 ${signed(v.target)}，减去对照变化后为 ${signed(v.control)}，整段试删变化为 ${signed(v.fragment)}。</p>
-        ${t.passed?"":`<p class="word-miss">${labelText(t.status)}，不作为本次判断理由。</p>`}
+        <p class="hint">两处各 ${number(t.units)} 个字词单元。按训练差异方向换算，试删目标的原分变化为 ${signed(v.target)}，减去对照变化后为 ${signed(v.control)}，整段试删变化为 ${signed(v.fragment)}，按首次读数复核取较小值 ${signed(v.replay)}。未删文字时两次原分相差 ${fmt(Math.abs(t.repeated_difference))}。</p>
+        ${t.highlight?"":`<p class="word-miss">${labelText(t.status)}。</p>`}
       </article>`;
     };
     return `<details class="word-panel" ${passed?"open":""}>
       <summary>词句与同段对照 · ${passed} / ${tests.length} 通过</summary>
-      <p class="hint">每次显示模型来源条件估计。目标词在试删前选定。各项同向的原分变化均须达到 ${fmt(check.threshold,2)}，还要与首次分析相符。</p>
+      <p>${kept?`有 ${kept} 项同时通过删改核对和原稿重读检查，列入主要线索。`:"没有同时通过删改核对和原稿重读检查的词句。下列读数仅供复查。"}</p>
+      <p class="hint">百分数为模型来源估计。试删前先选词。删掉支持某方的词，预期分数会偏向另一方。下列四项原分变化按此方向计为正值，每项须达到 ${fmt(check.threshold,2)}。</p>
       ${tests.map(panel).join("")}<p class="hint">${labelText(check.note)}</p>
     </details>`;
   }

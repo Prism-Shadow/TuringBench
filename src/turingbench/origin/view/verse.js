@@ -79,7 +79,15 @@ if(typeof document!=="undefined")(function(){
   const decimals=(n,d=3)=>Number(n).toFixed(d);
   const count=n=>Number(n).toLocaleString("en-US");
   const pct=(n,d=1)=>decimals(n*100,d)+"%";
-  const sign=v=>(v>=0?"+":"")+decimals(v);
+  function estimate(n){
+    return n<0.0001?"低于 0.01%":n>0.9999?"高于 99.99%":pct(n,2);
+  }
+  function reading(k,v,digits=3){
+    if([15,16,20].includes(k))return v?"是":"否";
+    if([1,4,7].includes(k))return pct(v,2);
+    return k>=9?String(v):decimals(v,digits);
+  }
+  const sign=v=>v===0?"0":(v>0?"+":"−")+(Math.abs(v)<0.0005?Math.abs(v).toExponential(1):decimals(Math.abs(v)));
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
   const html=(key,s)=>{$(key).innerHTML=s;};
   const text=(key,s)=>{$(key).textContent=s;};
@@ -188,14 +196,14 @@ if(typeof document!=="undefined")(function(){
       if(!p){
         html("report",body+"<h3>保留来源判断</h3><p>起句见于训练、开发或校准。可以查韵，不能将它当作留出题。</p>");return;
       }
-      body+='<h3>本题条件下的续写估计</h3><div class="mini-stat"><strong class="estimate">'+pct(p.probability,2)+"</strong><b>"+esc(labels[p.direction])+"</b></div>"+
+      body+='<h3>本题条件下的续写估计</h3><div class="mini-stat"><strong class="estimate">'+estimate(p.probability)+"</strong><b>"+esc(labels[p.direction])+"</b></div>"+
         '<p class="minor">两类先验各半。历史组的高分尾部占 '+pct(p.human_tail,2)+"，模型组的低分尾部占 "+pct(p.model_tail,2)+"。量值只比较续句，引用原文或换提示都可能改变含义。</p>";
       for(const [dir,title,mul]of [["model","偏模型",1],["human","偏历史",-1]]){
         const order=p.terms.map((v,j)=>[v*mul,j]).filter(([v])=>v>0).sort((a,b)=>b[0]-a[0]).slice(0,2);
-        body+='<div class="signal '+dir+'"><b>'+title+"</b>"+(order.length?order.map(([v,j])=>"<p>"+esc(data.features[j])+"为 "+decimals(p.x[j])+"，贡献 "+sign(p.terms[j])+"</p>").join(""):"<p>无同向贡献。</p>")+"</div>";
+        body+='<div class="signal '+dir+'"><b>'+title+"</b>"+(order.length?order.map(([v,j])=>"<p>"+esc(data.features[j])+" · "+reading(j,p.x[j])+"，贡献 "+sign(p.terms[j])+"</p>").join(""):"<p>无同向贡献。</p>")+"</div>";
       }
       body+='<p class="minor">贡献按训练均值居中，正值增加原分，负值降低原分。次数比是平滑后模型频次除以历史频次。仅作统计对照。</p>';
-      body+="<details><summary>全部 "+data.features.length+" 项和计算方式</summary>"+table(["指标","本次值","分差贡献"],data.features.map((v,j)=>[v,decimals(p.x[j],4),sign(p.terms[j])]))+
+      body+="<details><summary>全部 "+data.features.length+" 项和计算方式</summary>"+table(["指标","本次值","分差贡献"],data.features.map((v,j)=>[v,reading(j,p.x[j],4),sign(p.terms[j])]))+
         "<p>截距 "+decimals(data.reader.fit.offset,4)+" 加全部贡献，得到原分 "+decimals(p.raw,4)+"。乘 "+decimals(data.reader.calibration.slope,4)+"，再加 "+decimals(data.reader.calibration.offset,4)+"，最后取逻辑函数。展示有舍入。</p></details>";
       html("report",body);
     }catch(err){

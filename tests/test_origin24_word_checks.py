@@ -54,6 +54,17 @@ def test_a_comparable_removal_or_weak_segment_invalidates_the_claim():
     assert "replay" in check.assessment(1, 1, 1, [0.6, 0.9, 0.5], 1.1)["failures"]
 
 
+def test_opposite_response_is_not_confused_with_instability():
+    reversed_effect = check.assessment(1, 0, 0, [1, 0, 2])
+    assert reversed_effect["stable"] and not reversed_effect["passed"]
+    reason = check.status(reversed_effect)
+    assert "与预期相反" in reason and "两次读数相差" not in reason
+    shortfall = check.assessment(1, 0, 0, [-0.02, 0, -0.1])
+    assert "未达到" in check.status(shortfall) and "相反" not in check.status(shortfall)
+    stable = check.assessment(-1, 0, 0, [1, 0, 2])
+    assert stable["highlight"] and "通过四项" in check.status(stable)
+
+
 def test_brief_shows_only_supported_categories_and_does_not_quote_text():
     p = dict(
         parts=["A very bright idea could work, however other people may object.", "文中因此提到门前的小路。"],
@@ -84,3 +95,46 @@ def test_published_numerical_recomputation_matches_online_decision():
     rows = [dict(reading, group=i) for i in range(18)]
     points = study.terms(rows, "trial")
     assert points["interval"]["passed"] == [1, 1]
+
+
+def test_passing_probe_with_volatile_replay_is_kept_for_review_only():
+    items = check.select(
+        dict(
+            parts=[
+                "A very bright idea could work, however other people may object.",
+                "The reader asks about an example.",
+            ],
+            clipped=False,
+        ),
+        dict(opposition=stats()),
+    )
+    assert len(items) == 1
+    info = check.inspect(items, 1, 1.2, [[0.6, 0.95, 0.5]], "AXXX", [0.5], {"slope": 1, "offset": 0}, 0.5)
+    (row,) = info["tests"]
+    assert row["passed"] and not row["stable"] and not row["highlight"]
+    assert "不列为主要线索" in row["status"]
+    displayed = highlights(
+        dict(word_check=info, evidence=dict(for_model=[], against_model=[]), engine="review")
+    )
+    assert "转折用语" not in "".join(displayed)
+
+
+def test_published_word_checks_do_not_confuse_probe_and_document_counts():
+    pytest.importorskip("scipy")
+    from turingbench.origin import word_study as study
+    from turingbench.origin.catalog import load_json
+
+    r = load_json(study.DEST)
+    for values in r["pooled"].values():
+        papers = values["materials"]
+        terms = values["probes"]
+        p = papers["counts"]
+        q = terms["counts"]
+        assert papers["n"] == 7335
+        assert p["eligible"] + p["two_directions"] == terms["n"]
+        assert p["highlight"] <= p["passed"] <= p["eligible"]
+        assert p["none_passed"] + p["passed"] == p["eligible"]
+        assert p["both_highlight"] + p["highlight"] == q["highlight"]
+        assert p["both_passed"] + p["passed"] == q["passed"]
+        assert q["passed"] <= q["controls_agree"] <= q["target"]
+        assert q["highlight"] + q["drift_over_threshold"] <= terms["n"]

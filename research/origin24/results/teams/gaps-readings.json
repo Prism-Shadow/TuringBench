@@ -1,0 +1,15 @@
+{
+  "batch": 32,
+  "device": "cuda",
+  "n": 4968,
+  "sha256": "44b1577da0b697ea682377f21ba445bec77a3e70eb5d55b705f6d2e14e300eee",
+  "sources": {
+    "adapter": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "data": "9adf3415a613251b62497dc452e71093565086af27e42de6afb39d6cb02898de",
+    "design": "censored-waits-v1",
+    "domain": "59525680e93cb0a67f7cf6746ee45f3973c302dbfd0cb07133934065d6a3b54e",
+    "reference": "f19ad340959585f296d954029ff7a6d9c3062dc15b2ad76b881e1e32e5b35a27",
+    "treatment": "8ea6478b31ef2c157c1f06990f34757e57edcc216e022e5e3586f46df961a218",
+    "version": "paired-evidence-v1"
+  }
+}
