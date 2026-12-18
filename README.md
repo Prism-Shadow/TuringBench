@@ -11,9 +11,13 @@
 
 [Origin24 研究与本机分析工具](research/origin24/README.md)覆盖[领域清单](01_domains/domains.xlsx)的 24 个领域，另含照片、微型图像、语音、Python、学术摘要和开放问答。主研究共 162,252 对历史与模型材料。另有[六类英文写作](research/origin24/GENRES.md)，包括 7,417 份年代可核的历史对照。原选题和人工审核状态保持不变。
 
+优先查年代时，建议使用[加严历史证据的 161,082 对材料](research/origin24/HISTORICAL.md)和[逐对导出方法](research/origin24/EARLY_LINKS.md#逐对核查和导出)。[四组生成器的同题复查](research/origin24/COMMON.md)区分了换模型后仍重复出现的问题和仅见于特定条件的差异。[复算记录](research/origin24/REPLICATION.md)列出各项分析和文件校验值。
+
 可从[原表 24 题的结论与复核方法](research/origin24/FINDINGS.md)、[21 页中文报告](research/origin24/output/pdf/Origin24-report-zh.pdf)、[Excel 结果表](research/origin24/output/Origin24-results-zh.xlsx)、[主要发现](research/origin24/REPORT.md)、[按领域看数据](research/origin24/DATA.md)、[微调集](research/origin24/sft/README.md)或[模型卡](research/origin24/MODEL.md)开始。下载 [explorer.html](research/origin24/explorer.html) 可以离线盲看同题作品和[检查不同生成器的误判](research/origin24/MATCHED.md)。在本机[分析一份素材](research/origin24/INPUTS.md)可查看正反线索、来源条件估计和拒判理由。
 
 [离线复查页](research/origin24/evidence.html)可以查看中文计数说明版 36 个领域的留出测试。按[复查步骤](research/origin24/EVIDENCE_BOARD.md)查看误报、相反证据、[更换模型时的反例](research/origin24/CUE_TRANSFER.md)和来源比例假设对判断的影响。该版用 [51,516 条中文说明记录](research/origin24/sft/counts.jsonl.gz)微调。原表 24 域等权 AUC 为 0.7519，26.97% 有明确判定。部分生成器的[开放问答明显漏判](research/origin24/SCORE_SHIFT.md)，请结合[误报区间](research/origin24/COUNT_ALERTS.md)阅读。
+
+下载[七言续写页](research/origin24/verse.html)可在本机试一首四句七言，核对[历史稿被误报和模型逐字复现原诗的情形](research/origin24/VERSE.md)。另可查阅[观影短评](research/origin24/MOVIE.md)、[应用题验算](research/origin24/ARITHMETIC.md)、[版面偏好](research/origin24/POSTER_PREF.md)和[四人会议](research/origin24/MEETINGS.md)的专题结果。
 
 ## 直接查阅
 

@@ -52,9 +52,10 @@
         <label for="input"><strong>四句正文</strong>　去掉题名和署名</label>
         <textarea id="input" rows="5" maxlength="140" spellcheck="false" placeholder="每句一行，或用标点隔开" lang="zh-Hans"></textarea>
         <div class="actions"><button id="run" class="primary">核对这首</button><button id="example">载入留出示例</button></div>
-        <p class="minor">已收录作品按原档案单字简化。其他繁体异体字可能查不到，建议先转为简体。此页不上传或保存输入。</p>
+        <div class="actions"><button id="false-positive">看历史误报</button><button id="verbatim">看原文复现</button></div>
+        <p class="minor">可反复点选，逐首查看误报或模型原样返回的作品。已收录作品按原档案单字简化。其他繁体异体字可能查不到，建议先转为简体。此页不上传或保存输入。</p>
       </section>
-      <section id="report" aria-live="polite"><h2>等你放入四句诗</h2><p>程序会查第二、四句的最后一个字，列出用韵依据，以及对分数贡献最大的正反两组线索。</p></section>
+      <section id="report" tabindex="-1" aria-live="polite"><h2>等你放入四句诗</h2><p>程序会查第二、四句的最后一个字，列出用韵依据，以及对分数贡献最大的正反两组线索。</p></section>
     </div>
   </div>
   <section class="results" id="results">

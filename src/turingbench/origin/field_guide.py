@@ -232,6 +232,8 @@ FOLLOWUPS = {
     9: "[整页布局复核](PLACEMENTS.md)",
     10: "[独立小说和散文](WRITERS.md) · [续写接缝](BOUNDARY.md)",
     11: "[多人聊天](BEHAVIOR.md)",
+    12: "[各策略的到达率](results/actions-outcomes.csv)",
+    13: "[切换文档前是否保存](BEHAVIOR.md)",
     14: "[抄写错误修复](BEHAVIOR.md)",
     15: "[过滤等待记录](TEAMS.md#把记录条数和覆盖时间分开看)",
     16: "[剩余步数不同的两选游戏](CHOICES.md)",
@@ -246,10 +248,11 @@ FOLLOWUPS = {
     25: "[历史读者对改版的选择](POSTER_PREF.md) · [文字位置](PLACEMENTS.md)",
     26: "[分镜复原](VISUAL.md)",
     27: "[读者的注视位置](GAZE.md)",
-    29: "[换色和属性检查](CATALOGUE.md)",
+    28: "[同题换模型和年代筛选](COMMON.md)",
+    29: "[换色和属性检查](CATALOGUE.md) · [跨条件复核](COMMON.md)",
     30: "[数字与单位](ANCHORS.md)",
-    31: "[独立散文](WRITERS.md) · [英语学习稿误报](LEARNER.md)",
-    32: "[补查历史版本](EARLY_LINKS.md) · [多种生成器](CONSISTENCY.md)",
+    31: "[独立散文](WRITERS.md) · [中文观影短评](MOVIE.md) · [英语学习稿误报](LEARNER.md)",
+    32: "[补查历史版本](EARLY_LINKS.md) · [重复率与题组权重](COMMON.md)",
 }
 
 

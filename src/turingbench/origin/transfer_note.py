@@ -124,6 +124,43 @@ def service_followup():
         yield dict(key="service-" + key, label=f"CrossWOZ 另一批咨询 · 要求尽量在 {limit} 字以内", rows=rows)
 
 
+def movie_followup(engine):
+    """Compare the fixed personal-essay route on matched Chinese movie reviews, separately from prose."""
+    if engine not in ("review", "counts"):
+        raise ValueError("No movie study for this reader")
+    study = load_json(RESULTS / "movie-opinions" / "detector.json")
+    panel = study["panels"]["controlled"]
+    n, groups = panel["unique_cases"], panel["groups"]
+    if study["domain"] != "personal-essay" or set(panel["systems"]) != set(LABELS):
+        raise ValueError("Unmatched movie reader")
+    rows = []
+    for model, label in LABELS.items():
+        result = panel["systems"][model]["native"][engine]
+        if result["pairs"] != n or result["groups"] != groups:
+            raise ValueError("Check movie denominators")
+        info = dict(result, real=n, interval={"auc": result["auc_interval"]})
+        rows.append(reading(label, info))
+    if len({r["issued_fpr"] for r in rows}) != 1:
+        raise ValueError("Historical movie reviews were not shared")
+    detected = [v["issued_tpr"] for v in rows]
+    if engine == "review":
+        note = (
+            f"另用 {groups} 部电影的 {n} 份历史短评，三款模型按星级和篇幅要求各写一份对应稿，"
+            f"原长检出率为 {min(detected):.1%} 至 {max(detected):.1%}。"
+            "年代、写作要求和用语都可能提供捷径，无法推断普通随笔的检出率。"
+        )
+    else:
+        short = panel["equal_systems"]["equal"][engine]
+        if any(s["equal"][engine]["pairs"] != n for s in panel["systems"].values()):
+            raise ValueError("Missing equal-prefix movie comparisons")
+        note = (
+            f"中文观影短评外测，手动指定生活随笔、先验各半。{n} 份历史稿的原长误报率为 "
+            f"{rows[0]['issued_fpr']:.1%}，各对取等长开头（最多 48 个字词单元），"
+            f"三款生成器等权的误报率为 {short['issued_fpr']:.1%}。请勿据此给短评归因。"
+        )
+    return dict(key="opinion", label="中文观影短评 · 同片与星级条件，按原长读入", rows=rows), note
+
+
 def writer_followup(domain):
     """One historical continuation per parsed byline. All three generators see the same context."""
     label = {"personal-essay": "散文", "fiction": "小说"}[domain]
@@ -234,6 +271,10 @@ def study(domain, engine):
         f"在{corpus}上换用三种生成器后，排序 AUC 为 {min(auc):.3f} 至 {max(auc):.3f}，"
         f"模型稿检出率为 {min(detected):.1%} 至 {max(detected):.1%}。"
     )
+    if (domain, engine) == ("personal-essay", "review"):
+        extra, note = movie_followup(engine)
+        comparisons.append(extra)
+        summary += note
     if engine == "review" and domain in ("personal-essay", "fiction"):
         extra, note = writer_followup(domain)
         comparisons.append(extra)

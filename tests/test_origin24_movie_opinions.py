@@ -132,3 +132,18 @@ def test_resampling_is_matched_at_movie_level():
     assert result["hit"]["change"] == pytest.approx(-0.5)
     assert result["repeat"]["change"] == pytest.approx(0.3)
     assert result["repeat"]["higher"] == 3
+
+
+def test_movie_warning_uses_shared_native_controls_and_separate_equal_prefix_estimate():
+    from turingbench.origin import transfer_note
+
+    extra, note = transfer_note.movie_followup("review")
+    assert "510 份历史短评" in note and "48.6%" in note and "91.2%" in note
+    assert {r["n"] for r in extra["rows"]} == {510}
+    assert all(r["groups"] == 27 and r["issued_fpr"] == 0 for r in extra["rows"])
+    assert extra in transfer_note.study("personal-essay", "review")["archives"]
+    assert all(r["key"] != "opinion" for r in transfer_note.study("personal-essay", "direct")["archives"])
+    _, risk = transfer_note.movie_followup("counts")
+    assert "4.7%" in risk and "24.4%" in risk and "等长开头" in risk
+    with pytest.raises(ValueError):
+        transfer_note.movie_followup("direct")

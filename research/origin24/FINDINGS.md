@@ -70,7 +70,7 @@
 
 **拿到一份作品时**　从第一次走远的页面开始追踪。检查当时是否可见通向目标的链接，以及接下来是否利用新页面排除了错误路线。
 
-[相关实验](BEHAVIOR.md) · [逐项测量](data/schema/browser-exploration.json)
+[相关实验](BEHAVIOR.md) · [逐项测量](data/schema/browser-exploration.json) · [各策略的到达率](results/actions-outcomes.csv)
 
 ## 第 13 行 · 桌面工作流
 
@@ -85,7 +85,7 @@
 
 **拿到一份作品时**　对齐文件名、关闭、保存和编辑的时点。看任务恢复时能否回到仍可编辑的目标文档，并保留此前的改动。
 
-[相关实验](RESUME.md) · [逐项测量](data/schema/desktop-workflow.json)
+[相关实验](RESUME.md) · [逐项测量](data/schema/desktop-workflow.json) · [切换文档前是否保存](BEHAVIOR.md)
 
 ## 第 14 行 · 操作纠错
 
@@ -310,7 +310,7 @@
 
 **拿到一份作品时**　任选一项声称的取舍，找到它的适用条件、失败后果和替代方案。回看提案是否真的给了判断所需的数据。
 
-[相关实验](TECHNICAL.md) · [逐项测量](data/schema/architecture.json)
+[相关实验](TECHNICAL.md) · [逐项测量](data/schema/architecture.json) · [同题换模型和年代筛选](COMMON.md)
 
 ## 第 29 行 · 品牌与产品文案
 
@@ -325,7 +325,7 @@
 
 **拿到一份作品时**　删掉属性表原有的词，再换成另一件同类商品。标出仍能原封不动照用的卖点，并向产品资料核对材质和效果。
 
-[相关实验](BRIEFS.md) · [逐项测量](data/schema/copywriting.json) · [换色和属性检查](CATALOGUE.md)
+[相关实验](BRIEFS.md) · [逐项测量](data/schema/copywriting.json) · [换色和属性检查](CATALOGUE.md) · [跨条件复核](COMMON.md)
 
 ## 第 30 行 · 翻译与本地化
 
@@ -359,7 +359,7 @@
 
 **拿到一份作品时**　挑一个具体物件，追踪它何时出现、主人如何处置、后面产生什么影响。单看末句有没有感悟容易漏掉这些联系。
 
-[相关实验](WRITING.md) · [逐项测量](data/schema/personal-essay.json) · [独立散文](WRITERS.md) · [英语学习稿误报](LEARNER.md)
+[相关实验](WRITING.md) · [逐项测量](data/schema/personal-essay.json) · [独立散文](WRITERS.md) · [中文观影短评](MOVIE.md) · [英语学习稿误报](LEARNER.md)
 
 ## 第 32 行 · 科技博客
 
@@ -378,4 +378,4 @@
 
 **拿到一份作品时**　核对例子所需版本、输入、预期输出和一个失败条件。只在可信的隔离环境中验证有权运行的例子。
 
-[相关实验](TECHNICAL.md) · [逐项测量](data/schema/technical-blog.json) · [补查历史版本](EARLY_LINKS.md) · [多种生成器](CONSISTENCY.md)
+[相关实验](TECHNICAL.md) · [逐项测量](data/schema/technical-blog.json) · [补查历史版本](EARLY_LINKS.md) · [重复率与题组权重](COMMON.md)

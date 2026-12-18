@@ -34,13 +34,14 @@ python -m turingbench.origin --sample personal-essay --replay --json
 
 [逐项核对记录](REPLICATION.md)给出独立运行环境、各项结果摘要和对比方法。运行 `python -m turingbench.origin.replay_audit ../origin24-verification` 可对保留的复算文件做第二次核查。部分运行传 `--partial`，只有维护者为更新报告时才需要 `--publish`。
 
-`--list` 标出每项预期输出是否齐全。正在扩充的版本可用 `python -m turingbench.origin.replicate --available --output ../origin24-present` 比对已有结果，未验证的项目列在 `not_verified`。此选项只检查预期输出是否就绪，任一计算错误仍会报错。正式全量核查请省略 `--available`。
+`--list` 标出每项预期输出是否齐全。只想核查已有完整文件的项目时，可用 `python -m turingbench.origin.replicate --available --output ../origin24-present` 比对已有结果，未验证的项目列在 `not_verified`。此选项只检查预期输出是否就绪，任一计算错误仍会报错。正式全量核查请省略 `--available`。
 
 ```sh
 python -m turingbench.origin.replicate --list
 python -m turingbench.origin.replicate pairing chronology books qa-history qa-additional qa-cache scope quality
 python -m turingbench.origin.replicate page-history period period-scores languages
 python -m turingbench.origin.replicate early-links linked-scores historical-outcomes
+python -m turingbench.origin.replicate consistency common-directions
 python -m turingbench.origin.replicate archive-selection archive-supervision archive-reader
 python -m turingbench.origin.replicate cross text length uncertainty
 python -m turingbench.origin.replicate service service-trace form catalogue writers writer-phrases
@@ -207,17 +208,19 @@ uv run --python 3.12 research/origin24/print_report.py --fonts "$env:WINDIR\Font
 
 [部署抽查](PORTABILITY.md)中的计数说明版可以用 `python -m turingbench.origin.replicate counts-devices` 从保存的 CPU 单份、GPU 单份和批量记录，重新生成所有差异和逐件判定变动。不需要下载模型。重跑单件推断时先按上文准备好基础权重，在独立研究副本依次执行 `python -m turingbench.origin.counts_devices cpu`、`python -m turingbench.origin.counts_devices cuda` 和 `python -m turingbench.origin.counts_devices summary`。
 
-[七言续写](VERSE.md)统计的历史部分用 `python -m turingbench.origin.replicate verse-history`。完整重建前另装 `.[curation]` 以固定 OpenCC 版本，按 `python -m turingbench.origin.fetch --study verse` 下载 60 个快照文件。`verse` 工作流先处理底本，再使用三款固定的量化生成器。已发布的数字复算不需要再次取用 GitHub 或维基文库。
+用 `python -m turingbench.origin.replicate verse-history verse verse-fit verse-control` 可重算[七言续写](VERSE.md)的历史对照、续作表现、来源估计、打乱标签对照和双方都押韵的子集。用 `python -m turingbench.origin.verse_page` 可从这些结果重建[离线七言续写页](verse.html)。完整重建前另装 `.[curation]` 以固定 OpenCC 版本，按 `python -m turingbench.origin.fetch --study verse` 下载 60 个快照文件。`verse` 工作流先处理底本，再使用三款固定的量化生成器。已发布的数字复算不需要再次取用 GitHub 或维基文库。另装 `.[curation]` 后也可从命令行运行 `python -m turingbench.origin.verse_fit --text "床头锦衾班复班，架上朱衣殷复殷。空庭朗月闲复闲，夜长路远山复山。"`，核对历史档案中一份被误报的作品。
 
 ### 四人会议
 
-[AMI 数据说明](data/meetings/README.md)列出字段和许可。`python -m turingbench.origin.fetch --study meetings` 获取人工标注包。`meetings` 工作流重建历史机会、保存在本地的转录输入及各模型的二选一分数。只用公开标签和分数可运行 `python -m turingbench.origin.replicate meetings-history meetings`。
+[四人会议](MEETINGS.md)使用的字段和许可见 [AMI 数据说明](data/meetings/README.md)。`python -m turingbench.origin.fetch --study meetings` 获取人工标注包。`meetings` 工作流重建历史机会、保存在本地的转录输入及各模型的二选一分数。只用公开标签和分数可运行 `python -m turingbench.origin.replicate meetings-history meetings`。
 
 ### 历史版面与选项顺序
 
 [三块文字的位置](PLACEMENTS.md)用 `python -m turingbench.origin.replicate placements-fit placements-later placements-earlier` 从数值线框重新训练小型分类器、校准、重算新旧两批测试。完整重建先完成 `conference` 工作流，下载 `python -m turingbench.origin.fetch --study earlier-layouts`，再执行 `placements` 工作流。`layout_fit` 只读取较早批次的目录与作者编号来排除在两个年代都出现的作者。下载文件的许可见[较早会议档案](data/earlier-layouts/README.md)。
 
 [纠错与网格](ORDER.md)已有选择记录时，可用 `python -m turingbench.origin.replicate choice-order` 复算排列、得分和共享前缀核对。
+
+[四组同题的年代与长度复核](COMMON.md)同时需要 `consistency` 和 `historical_outcomes` 的结果。从头生成时请先完成四组同题比较，复算公开表则已提供两项输入。
 
 [旧网址补查](EARLY_LINKS.md)在原始 `period` 组之后执行，需补取 `early-links` 的 70 份副本。[历史子集的任务比较](HISTORICAL.md)同时需要原版主表和译文数字勘误。先验证主表，再分别重算两版并检查每个来源组的影响。仅从公开标记核查可运行 `python -m turingbench.origin.replicate early-links linked-scores`。同一组命令不会重写首轮的日期结论或重新训练。
 
@@ -226,3 +229,5 @@ uv run --python 3.12 research/origin24/print_report.py --fonts "$env:WINDIR\Font
 运行 `python -m pytest -q tests/test_origin24_recommendations.py` 可单独核查[读图](CHART_READERS.md)和[双关](PUNS.md)。测试只需基础开发环境。它按题号重新构造排列，把 37,608 次模型选择的各选项读数还原到原始顺序，核对两种轮换和总选择。再从匿名问卷重建各选择对应的正确率、用时和评分均值，不调用两项研究的统计模块。检查的资料与主程序来自同一档案，未独立组织读者研究。
 
 [词句核对](WORD_CHECK.md)的公开文件用 `python -m turingbench.origin.replicate word-checks` 重算。[等待记录的过滤](TEAMS.md#把记录条数和覆盖时间分开看)用 `python -m turingbench.origin.replicate team-gaps`。两项均保留分母与首次读数，用再读同一材料得到的差异检查判别稳定性。
+
+[对话指代和成对语句](COREFERENCE.md)的选择数可运行 `python -m pytest -q tests/test_origin24_pronoun_replay.py` 独立复核。这个测试只读取匿名标签、选项分数和发布统计。它直接对照两次相反排列，在 60,690 次对话题和 130,368 次成对句呈现中重算单题与整对结果，检查没有前文时是否真的共用同一输出。无需下载原始对话。

@@ -192,12 +192,17 @@ if(typeof document!=="undefined")(function(){
         const found=Object.values(match.answers).filter(z=>z&&z.every((v,j)=>v===lines[j+1])).length;
         body+="<p>"+esc(exact?"全文与本次收录的历史稿一致。":"起句见于本次历史档案。")+esc(match.author)+"《"+esc(match.title)+"》"+
           (found?"　另有 "+found+" 份模型返回的三句与本次输入完全一致。":"")+"</p>";
+        if(exact&&found){
+          body+='<div class="signal model"><b>同一份文字有两次来源记录</b>古籍和模型回答里的文字相同。仅凭这四句，无法判断是从哪里取得的。</div>';
+        }else if(exact&&p?.direction==="model"){
+          body+='<div class="signal model"><b>这是一次历史稿误报</b>以下估计只依据用字和形式。这首诗已见于 2021 年的档案，不能据此推断它是模型原创。</div>';
+        }
       }
       if(!p){
-        html("report",body+"<h3>保留来源判断</h3><p>起句见于训练、开发或校准。可以查韵，不能将它当作留出题。</p>");return;
+        html("report",body+"<h3>暂不估计来源</h3><p>起句见于训练、开发或校准。可以查韵，不能将它当作留出题。</p>");return;
       }
       body+='<h3>本题条件下的续写估计</h3><div class="mini-stat"><strong class="estimate">'+estimate(p.probability)+"</strong><b>"+esc(labels[p.direction])+"</b></div>"+
-        '<p class="minor">两类先验各半。历史组的高分尾部占 '+pct(p.human_tail,2)+"，模型组的低分尾部占 "+pct(p.model_tail,2)+"。量值只比较续句，引用原文或换提示都可能改变含义。</p>";
+        '<p class="minor">两类先验各半。历史组的高分尾部占 '+pct(p.human_tail,2)+"，模型组的低分尾部占 "+pct(p.model_tail,2)+"。用字容易带出年代差异。未测试当代人按同一题续写的情况。</p>";
       for(const [dir,title,mul]of [["model","偏模型",1],["human","偏历史",-1]]){
         const order=p.terms.map((v,j)=>[v*mul,j]).filter(([v])=>v>0).sort((a,b)=>b[0]-a[0]).slice(0,2);
         body+='<div class="signal '+dir+'"><b>'+title+"</b>"+(order.length?order.map(([v,j])=>"<p>"+esc(data.features[j])+" · "+reading(j,p.x[j])+"，贡献 "+sign(p.terms[j])+"</p>").join(""):"<p>无同向贡献。</p>")+"</div>";
@@ -246,6 +251,22 @@ if(typeof document!=="undefined")(function(){
     $("run").onclick=display;
     $("input").oninput=()=>{if(inspected){inspected=null;text("report","正文有变动，请重新核对。");}};
     $("example").onclick=()=>use(data.rows.find(r=>r.split==="test"&&allValid(r)).lines);
+    const test=data.rows.filter(r=>r.split==="test"&&allValid(r));
+    function examples(id,rows){
+      let cursor=0;
+      const button=$(id);
+      button.hidden=!rows.length;
+      button.onclick=()=>{
+        use(rows[cursor].lines);
+        cursor=(cursor+1)%rows.length;
+        $("report").focus({preventScroll:true});
+        if(window.innerWidth<760)$("report").scrollIntoView({block:"start"});
+      };
+    }
+    examples("false-positive",test.filter(r=>lib.predict(r.lines).direction==="model"));
+    examples("verbatim",data.rows.filter(r=>Object.values(r.answers).some(
+      z=>z&&z.every((line,j)=>line===r.lines[j+1])
+    )));
     $("compare").onclick=()=>menu("blind");
     $("inspect").onclick=()=>menu("single");
     refresh();

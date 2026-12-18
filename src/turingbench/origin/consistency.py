@@ -98,7 +98,7 @@ def joint_items(r):
         yield key, values
 
 
-def collect(d):
+def collect(d, *, omit=frozenset()):
     original = {r["case"]: r.get("audit", {}) for r in matrix(d, {"test"})}
     samples = defaultdict(list)
     n = uncapped = 0
@@ -106,6 +106,8 @@ def collect(d):
         if r["split"] != "test":
             continue
         audit = original.pop(r["case"])
+        if r["case"] in omit:
+            continue
         primary = (
             None if d in {"open-qa", "abstract"} else audit["clipped" if d == "python" else "ai_clipped"]
         )
@@ -114,7 +116,7 @@ def collect(d):
         uncapped += int(keep)
         for key, values in joint_items(r):
             samples[key].append((r["group"], keep, values))
-    if original or not n:
+    if original or (not n and not omit):
         raise ValueError("Unmatched test problems")
     sizes = dict(test=n, retained=uncapped, unknown_primary_cap=d in {"open-qa", "abstract"})
     return sizes, samples

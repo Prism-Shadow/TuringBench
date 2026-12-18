@@ -1,6 +1,6 @@
 # 独立目录复算记录
 
-用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 137 / 152 项统计分析，共 **526 个结果文件**。277 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
+用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 153 / 153 项统计分析，共 **545 个结果文件**。289 个文件的 SHA-256 完全相同。另外 256 个文件逐项比较通过，最大数值绝对差为 7.105e-15。
 
 [逐文件记录](results/replication.json)存放发布版和复算版的两个摘要及最大绝对差。统计程序在独立的离线目录执行，每项启动前移除相应输出，再从发布的输入重建。各项用原版中间表，避免前一项的舍入差异传入后一项。汇总时再次从落盘文件计算摘要、比较内容并核对运行记录。
 
@@ -10,11 +10,9 @@ JSON 的对象键、数组长度、类型和非浮点值必须一致。CSV 比�
 
 按[运行说明](REPRODUCE.md)准备 Python 环境。使用新的输出目录。
 
-本次未核对 15 项。这些项目不计入上述统计。`arithmetic`、`choices`、`counts-devices`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`referents`、`support-choices`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`
-
 ```sh
-python -m turingbench.origin.replicate --available --output ../origin24-check
-python -m turingbench.origin.replay_audit ../origin24-check --partial
+python -m turingbench.origin.replicate --output ../origin24-check
+python -m turingbench.origin.replay_audit ../origin24-check
 ```
 
 表内的文件数只统计复算目标。最后一列为该项所有文件的最大数值绝对差。分析名可以作为 `replicate` 的参数单独运行。
@@ -91,6 +89,7 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `photo-ranks` | [photo_ranks](../../src/turingbench/origin/photo_ranks.py) | 1 | 1 | 0 | 0 |
 | `challenge` | [challenge_eval](../../src/turingbench/origin/challenge_eval.py) | 3 | 2 | 1 | 1.388e-17 |
 | `consistency` | [consistency](../../src/turingbench/origin/consistency.py) | 2 | 2 | 0 | 0 |
+| `common-directions` | [common_directions](../../src/turingbench/origin/common_directions.py) | 3 | 3 | 0 | 0 |
 | `screening` | [screening](../../src/turingbench/origin/screening.py) | 2 | 2 | 0 | 0 |
 | `briefs` | [briefs](../../src/turingbench/origin/briefs.py) | 1 | 1 | 0 | 0 |
 | `grounded` | [grounded_review](../../src/turingbench/origin/grounded_review.py) | 1 | 1 | 0 | 0 |
@@ -125,26 +124,41 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `pun-selection` | [pun_selection](../../src/turingbench/origin/pun_selection.py) | 1 | 1 | 0 | 0 |
 | `indirect` | [indirect_study](../../src/turingbench/origin/indirect_study.py) | 1 | 1 | 0 | 0 |
 | `support` | [support_human](../../src/turingbench/origin/support_human.py) | 1 | 1 | 0 | 0 |
+| `support-choices` | [support_choice](../../src/turingbench/origin/support_choice.py) | 1 | 1 | 0 | 0 |
 | `typicality` | [typical_fit](../../src/turingbench/origin/typical_fit.py) | 67 | 67 | 0 | 0 |
 | `typical-transfer` | [typical_study](../../src/turingbench/origin/typical_study.py) | 1 | 1 | 0 | 0 |
 | `typical-limits` | [typical_limits](../../src/turingbench/origin/typical_limits.py) | 1 | 1 | 0 | 0 |
 | `referents-baseline` | [referent_study](../../src/turingbench/origin/referent_study.py) | 1 | 1 | 0 | 0 |
+| `referents` | [referent_study](../../src/turingbench/origin/referent_study.py) | 1 | 0 | 1 | 3.331e-16 |
 | `counts-alerts` | [counts_alerts](../../src/turingbench/origin/counts_alerts.py) | 1 | 0 | 1 | 2.109e-15 |
+| `counts-devices` | [counts_devices](../../src/turingbench/origin/counts_devices.py) | 1 | 1 | 0 | 0 |
 | `placements-fit` | [layout_fit](../../src/turingbench/origin/layout_fit.py) | 1 | 0 | 1 | 1.776e-15 |
 | `placements-later` | [layout_study](../../src/turingbench/origin/layout_study.py) | 1 | 0 | 1 | 5.551e-17 |
+| `placements-earlier` | [layout_study](../../src/turingbench/origin/layout_study.py) | 1 | 0 | 1 | 8.327e-17 |
 | `meetings-history` | [meeting_study](../../src/turingbench/origin/meeting_study.py) | 1 | 1 | 0 | 0 |
+| `meetings` | [meeting_study](../../src/turingbench/origin/meeting_study.py) | 1 | 1 | 0 | 0 |
+| `verse-control` | [verse_control](../../src/turingbench/origin/verse_control.py) | 1 | 1 | 0 | 0 |
 | `verse-history` | [verse_study](../../src/turingbench/origin/verse_study.py) | 1 | 1 | 0 | 0 |
+| `verse` | [verse_study](../../src/turingbench/origin/verse_study.py) | 1 | 1 | 0 | 0 |
+| `verse-fit` | [verse_fit](../../src/turingbench/origin/verse_fit.py) | 2 | 0 | 2 | 7.105e-15 |
 | `arithmetic-history` | [sum_study](../../src/turingbench/origin/sum_study.py) | 1 | 1 | 0 | 0 |
+| `arithmetic` | [sum_study](../../src/turingbench/origin/sum_study.py) | 1 | 1 | 0 | 0 |
+| `twins` | [twin_study](../../src/turingbench/origin/twin_study.py) | 1 | 0 | 1 | 4.441e-16 |
 | `choices-baseline` | [choice_study](../../src/turingbench/origin/choice_study.py) | 1 | 1 | 0 | 0 |
+| `choices` | [choice_study](../../src/turingbench/origin/choice_study.py) | 1 | 1 | 0 | 0 |
 | `chorale-boundaries` | [chorale_boundaries](../../src/turingbench/origin/chorale_boundaries.py) | 1 | 1 | 0 | 0 |
 | `chorale-measures` | [chorale_measure](../../src/turingbench/origin/chorale_measure.py) | 1 | 1 | 0 | 0 |
 | `chorale` | [chorale_study](../../src/turingbench/origin/chorale_study.py) | 2 | 2 | 0 | 0 |
 | `webpage-baseline` | [gaze_study](../../src/turingbench/origin/gaze_study.py) | 1 | 1 | 0 | 0 |
+| `webpage-gaze` | [gaze_study](../../src/turingbench/origin/gaze_study.py) | 1 | 1 | 0 | 0 |
 | `poster-votes` | [poster_preference](../../src/turingbench/origin/poster_preference.py) | 1 | 0 | 1 | 2.22e-16 |
+| `poster-review` | [poster_judges](../../src/turingbench/origin/poster_judges.py) | 1 | 0 | 1 | 1.665e-16 |
 | `genres` | [genres_study](../../src/turingbench/origin/genres_study.py) | 1 | 1 | 0 | 0 |
 | `technical` | [technical_study](../../src/turingbench/origin/technical_study.py) | 1 | 1 | 0 | 0 |
 | `movie-published` | [movie_study](../../src/turingbench/origin/movie_study.py) | 1 | 1 | 0 | 0 |
 | `movie-continuous` | [movie_reuse](../../src/turingbench/origin/movie_reuse.py) | 1 | 1 | 0 | 0 |
+| `movie-controlled` | [movie_study](../../src/turingbench/origin/movie_study.py) | 1 | 1 | 0 | 0 |
+| `movie-detector` | [movie_detector](../../src/turingbench/origin/movie_detector.py) | 1 | 0 | 1 | 2.22e-16 |
 | `chart-readers` | [chart_choice_study](../../src/turingbench/origin/chart_choice_study.py) | 1 | 1 | 0 | 0 |
 | `team-gaps` | [team_gaps](../../src/turingbench/origin/team_gaps.py) | 1 | 1 | 0 | 0 |
 | `teams` | [team_study](../../src/turingbench/origin/team_study.py) | 1 | 1 | 0 | 0 |

@@ -156,6 +156,10 @@ def plan():
             ["challenge-scores.csv", "challenge-outcomes.csv", "challenge-summary.json"],
         ),
         "consistency": ("consistency", ["consistency.csv", "consistency.json"]),
+        "common-directions": (
+            "common_directions",
+            ["period/common-directions.json", "period/common-directions.csv", "period/common-cells.csv"],
+        ),
         "screening": ("screening", ["screening.json", "screening.csv"]),
         "briefs": ("briefs summary", ["briefs.json"]),
         "grounded": ("grounded_review summary", ["grounded.json"]),

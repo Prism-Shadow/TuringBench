@@ -13,3 +13,7 @@
 - 每次排除刚说话的角色，其余按 ID、ME、PM、UI 次序重新编号 0、1、2。这些数字只在一行内可比。`addressed` 为单一被问者，`recent` 为历史中最近发言过的听众，`visible` 限于显示的前文，`first` 指 4 秒内接下一个实质发言的人。均以 −1 表示无满足定义的人。`lag` 是符合条件的间隔毫秒数，否则留空。`extracted` 和 `linked` 表示这一接话段是否被选中和是否进入逐段摘要链接。两者在无人接话时均为假。
 - [选项计分程序](../../../../src/turingbench/origin/meeting_tasks.py)用 `tags` 生成每位候选者每项任务的散列编号。每款模型按编号排序。`scores` 第一行对应等候、开口，第二行颠倒语义。每个数为未对两个选项重新归一化的字母对数概率。下一段的标签和转录均不进入提示。指定对象时使用单列对象信息。`masked` 会拿走这行。
 - 研究只比较匿名的分组结果。历史中一个人先说，不代表其他人意愿不强或必须等候。切勿把团队平均结果作为个人评价或会议发言的筛选工具。
+
+## 逐项分数
+
+[Qwen2.5-1.5B-Instruct](q25.jsonl.gz) · [Qwen3-4B-Instruct-2507](q4.jsonl.gz) · [Phi-4-mini-instruct](phi.jsonl.gz)。各有 11,553 条记录，每条保留两种摆法。用 `python -m turingbench.origin.replicate meetings` 可据此重建[全部表格用数](../../results/meetings/results.json)。另有[独立核对程序](../../../../tests/test_origin24_verse_meeting_replay.py)，直接从压缩文件重建匿名身份、每组三个人的选择、最高分、顺序稳定性和建议人数差。

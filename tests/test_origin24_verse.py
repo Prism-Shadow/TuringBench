@@ -14,7 +14,7 @@ def test_source_selection_and_no_shared_lines():
     rows, letters, body = s.source()
     assert len(rows) == 2307 and len({r["group"] for r in rows}) == 926
     assert sum(r["target"] is not None for r in rows) == 1734
-    assert len({l for r in rows for l in r["lines"]}) == 9228
+    assert len({line for r in rows for line in r["lines"]}) == 9228
     assert "下平声一先" in letters["先"] and "下平声一先" not in body.get("先", [])
     assert len(letters) == 3501 and len(a.load_json(a.TABLE)) == 30
     assert sum(any(ord(c) > 65535 for c in "".join(r["lines"])) for r in rows) == 31
@@ -37,6 +37,30 @@ def test_variants_differ_by_the_candidate_list_but_share_no_answer_fields():
     assert hint == a.task(modified, "hint")
     with pytest.raises(ValueError):
         a.task(next(t for t in rows if not t["target"]), "hint")
+
+
+@pytest.mark.parametrize("tag", ["<think>", "</think>"])
+def test_tagged_verse_is_counted_as_a_failure_without_storing_text(tag):
+    from turingbench.origin import challenge_generate as g
+
+    r = a.task(s.source()[0][0], "plain")
+
+    def chat(_):
+        choice = dict(message=dict(content=tag + "ABC"), finish_reason="length")
+        return dict(choices=[choice], usage=dict(completion_tokens=88, prompt_tokens=133))
+
+    result = g.predict_one(chat, "qwen9", r)
+    assert result["non_answer"] and not result["answer"] and "ABC" not in repr(result)
+    record = dict(lines=[], segments=[], characters=0, nonhan=0, echo=False, **result)
+    assert s.valid_metadata(record)
+    assert not s.valid_metadata(dict(record, segments=[21]))
+    missing = dict(record, tokens=None, clipped=None)
+    original = dict(missing, request="ac0c06fb876decf1585736a7")
+    assert s.valid_metadata(original)
+    assert not s.valid_metadata(missing)
+    assert not s.valid_metadata(dict(original, non_answer=False))
+    with pytest.raises(RuntimeError, match="Unexpected non-answer"):
+        g.predict_one(chat, "qwen9", dict(r, task="arithmetic"))
 
 
 def test_malformed_and_echoed_continuations_never_repaired():

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from collections import Counter
+from math import fsum
 from statistics import mean
 
 from . import verse_fit as fit
@@ -66,6 +67,42 @@ def retained(rows):
     return keep, dict(training_lines=len(used), flagged={k: flagged[k] for k in study.FIXED})
 
 
+def components(raw):
+    """Partial, uncalibrated scores for ranking. Keep the trained coefficients fixed."""
+    terms = raw["terms"]
+    if len(terms) != 22 or fit.f.LABELS[15] != "按本题要求押韵":
+        raise ValueError("Changed verse feature definitions")
+    return dict(
+        full=raw["raw"],
+        lexical=fsum(terms[:9]),
+        repetition=fsum(terms[9:15]),
+        rhyme=fsum(terms[15:]),
+        without_lexical=fsum(terms[9:]),
+    )
+
+
+def diagnostics(rows, recipe, lookup):
+    pairs = [
+        [fit.f.predict(recipe, line, lookup) for line in versions] for versions in fit.books(rows, MODELS)
+    ]
+    result = {}
+    for j, model in enumerate(MODELS, start=1):
+        tables = {}
+        for key in ("all", "both_pass"):
+            kept = [
+                (r["group"], components(p[0]), components(p[j]))
+                for r, p in zip(rows, pairs, strict=True)
+                if key == "all" or (p[0]["x"][15] and p[j]["x"][15])
+            ]
+            auc = {}
+            y = [0] * len(kept) + [1] * len(kept)
+            for part in kept[0][1] if kept else []:
+                auc[part] = roc(y, [a[part] for _, a, _ in kept] + [b[part] for _, _, b in kept])
+            tables[key] = dict(n=len(kept), groups=len({r[0] for r in kept}), auc=auc)
+        result[model] = tables
+    return result
+
+
 def main():
     from threadpoolctl import threadpool_limits
 
@@ -95,6 +132,7 @@ def main():
         no_overlap=fit.describe(keep),
         overlap=stat,
         estimates=estimates,
+        exploratory=diagnostics(keep, frozen, lookup),
         permutations=permuted,
     )
     for k in ("raw", "probability"):

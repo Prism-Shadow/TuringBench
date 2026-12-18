@@ -155,8 +155,12 @@ def fit_reader(text):
     from .common import read
     from .verse_study import OUT
 
-    if any(r["lines"][0] == lines[0] and r["split"] != "test" for r in read(a.HISTORY)):
-        print("起句见于训练、开发或校准，保留来源判断。")
+    known = next((r for r in read(a.HISTORY) if r["lines"][0] == lines[0]), None)
+    exact = known is not None and known["lines"] == lines
+    if exact:
+        print(f"与 2021 年档案所载{known['author']}《{known['title']}》文字相同。")
+    if known and known["split"] != "test":
+        print("起句见于训练、开发或校准，暂不估计来源。")
         return
     recipe = load_json(OUT / "reader.json")["deploy"]
     lookup = a.letters(load_json(a.TABLE))
@@ -164,7 +168,11 @@ def fit_reader(text):
     print("七言续写参考 · 每句七字，给定第一句，先验各半")
     print(" / ".join(lines))
     names = {"model": "疑似模型续写", "human": "更像历史续句", "uncertain": "证据不足"}
-    print(names[x["direction"]], f"本次对照下的条件估计 {x['probability']:.2%}")
+    if exact and x["direction"] == "model":
+        print("这是历史稿误报。以下统计估计不能推翻档案记录。")
+    p = x["probability"]
+    estimate = "低于 0.01%" if p < 0.0001 else "高于 99.99%" if p > 0.9999 else f"{p:.2%}"
+    print(names[x["direction"]], "本次对照下的条件估计", estimate)
     for label, sign in [("偏模型", 1), ("偏历史", -1)]:
         best = sorted((sign * v, j) for j, v in enumerate(x["terms"]) if sign * v > 0)
         if not best:

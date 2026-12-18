@@ -196,6 +196,10 @@ def review(observation, prior, *, detector=None, record=None):
         notes.append("本领域测试不足 30 个来源组，区间可能不稳定。")
     if extra := transfer(d):
         notes.insert(0, extra)
+    if d == "personal-essay":
+        from .transfer_note import movie_followup
+
+        notes.append(movie_followup("counts")[1])
     if main["direction"] != simple["direction"]:
         notes.append("微调模型与同表简易加总未给出相同方向，请核对参照条件。")
     verified = messages["full"][1].removesuffix("\n来源判断　")

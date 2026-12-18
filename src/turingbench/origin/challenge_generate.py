@@ -98,10 +98,12 @@ def predict_one(chat, name, r):
         raise RuntimeError(f"Request {r['case']} failed with HTTP {raw['status']}")
     choice = raw["choices"][0]
     content = choice["message"].get("content") or ""
-    if "<think>" in content or "</think>" in content:
+    non_answer = "<think>" in content or "</think>" in content
+    if non_answer and r["task"] != "verse":
         raise RuntimeError("Unexpected non-answer tokens")
-    y = process(r, content)
-    return dict(
+    # A tagged verse completion fails the format test. Never retain or extract its text.
+    y = "" if non_answer else process(r, content)
+    record = dict(
         case=r["case"],
         model=name,
         answer=y,
@@ -110,6 +112,9 @@ def predict_one(chat, name, r):
         tokens=raw["usage"]["completion_tokens"],
         input_tokens=raw["usage"]["prompt_tokens"],
     )
+    if non_answer:
+        record["non_answer"] = True
+    return record
 
 
 def read_existing(name, todo, folder=OUTPUT):

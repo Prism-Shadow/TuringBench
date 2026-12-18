@@ -510,7 +510,7 @@
     const rows=extra.archives.map(a=>`<h3>${labelText(a.label)}</h3>${table(
       ["生成器","对 / 组","排序 AUC","模型检出","人类误报","模型判成人类"],
       a.rows.map(v=>tr([labelText(v.generator),number(v.n)+" / "+number(v.groups),
-        fmt(v.auc),pct(v.issued_tpr),pct(v.issued_fpr),pct(v.model_as_human)]))
+        fmt(v.auc, a.key==="opinion" ? 4 : 3),pct(v.issued_tpr),pct(v.issued_fpr),pct(v.model_as_human)]))
     )}`).join("");
     return `<details id="transfer-cohorts"><summary>换模型和材料来源，表现如何？</summary>
       <p>${labelText(extra.summary)}</p>${rows}

@@ -261,8 +261,11 @@ def package():
             for mode in modes(r):
                 key = task(r, mode)["case"]
                 response = pool[key]
+                if response.get("non_answer") and response["answer"]:
+                    raise ValueError("A suppressed generation must not contain text")
                 records[mode] = dict(
                     **parse(response["answer"], r["lines"][0]),
+                    non_answer=response.get("non_answer", False),
                     request=response["request"],
                     tokens=response["tokens"],
                     clipped=response["clipped"],

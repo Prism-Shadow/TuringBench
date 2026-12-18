@@ -1,0 +1,10 @@
+{
+  "measurements": "df4a0bee4e6041ca270e77107ab0d0b36ca14c08e6f0a99084ecb580cf322b8d",
+  "model_outputs": {
+    "glm9": "865b06f9e08212936b4bf5ab16b6b38c5db99e866188c57c77c745af2b0914c9",
+    "ministral14": "0bc4eeb2e7e83128cadf54b685ab70682aecbb90d56e3e4d04d14043d9cbe9d9",
+    "qwen9": "77f06a8eddba842f368de84a5becc3e6b93eec1d787e8f8d572c3d6a953d73d1"
+  },
+  "reference": "d9e84ea99254b5e942ebfef8a65fcca03168f552dd4139cc7bbbd6daf53b9843",
+  "selection": "592b199e3dee7615754c98ceaca2256131434140ef2d449860bebb2a4089f179"
+}

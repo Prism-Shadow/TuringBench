@@ -54,6 +54,21 @@ def source():
     return rows, keys, a.letters(table, "body")
 
 
+def valid_metadata(item):
+    """Keep the interrupted request as a failed answer with unknown usage."""
+    if type(item["non_answer"]) is not bool:
+        return False
+    if item["non_answer"] and (
+        item["segments"] or item["lines"] or item["characters"] or item["nonhan"] or item["echo"]
+    ):
+        return False
+    if item["tokens"] is None:
+        return (
+            item["request"] == "ac0c06fb876decf1585736a7" and item["non_answer"] and item["clipped"] is None
+        )
+    return type(item["tokens"]) is int and 0 <= item["tokens"] <= 88 and type(item["clipped"]) is bool
+
+
 def answers(rows):
     from .challenge_generate import fingerprint
 
@@ -68,7 +83,7 @@ def answers(rows):
                 text = item["lines"]
                 if (
                     item["request"] != fingerprint(a.task(r, mode), m)
-                    or not 0 <= item["tokens"] <= 88
+                    or not valid_metadata(item)
                     or len(text) not in (0, 3)
                     or sum(item["segments"]) != item["characters"] + item["nonhan"]
                     or (item["characters"] == 21 and not item["nonhan"]) != bool(text)
