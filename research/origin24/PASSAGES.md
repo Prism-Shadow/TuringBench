@@ -84,3 +84,5 @@ python -m turingbench.origin.replicate passage-edits passage-news
 [研究约定](PASSAGES_PLAN.md) · [训练记录](model/training-passages.json) · [段落选择](results/passages/selection.json) · [公开监督](sft/README.md) · [按段估计](../../src/turingbench/origin/passages.py) · [分段验证](../../src/turingbench/origin/passage_study.py) · [论文定位结果](results/passages/edits.json) · [外部核对程序](../../src/turingbench/origin/passage_external.py)
 
 另见[真实读者寻找混写交界](BOUNDARY.md)。同篇中有的句子令人怀疑，也可能因为来源相同的两段文字接得不好。
+
+[换成模型续写的历史短篇](BOUNDARY.md)另用 1,323 份可读入的混合稿做定位。取相邻句分差涨得最多的位置，命中 11.79%。另用其余开头的故事拟合位置和句长，再增加逐句模型分差，未见稳定的改进。请勿把某一段贡献高解释为那一段的作者已经确定。

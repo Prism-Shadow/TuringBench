@@ -49,6 +49,7 @@ COLLECTIONS = {
     "qa-history": "older-qa/",
     "period": "period/",
     "page-history": "page-anchors/",
+    "early-links": "tech-pages/",
     "writers": "writer-cc/ writer-ia/",
     "teams": "teams/",
     "chart-readers": "chart-history/",

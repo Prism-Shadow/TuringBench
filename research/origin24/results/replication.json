@@ -141,6 +141,13 @@
         "sha256": "40db70760a9394c2802f520752791dbf348e2c21a64db5d6504fb9c671cba2bf"
       }
     },
+    "audio": {
+      "results/voice-controls.json": {
+        "delta": 0.0,
+        "recomputed": "1a6b570df3e90e7e6e49e8a87e53405389e07261a74267635f8603004cb8a21c",
+        "sha256": "1a6b570df3e90e7e6e49e8a87e53405389e07261a74267635f8603004cb8a21c"
+      }
+    },
     "bands": {
       "results/score-bands/abstract.json": {
         "delta": 2.7755575615628914e-17,
@@ -317,6 +324,13 @@
         "delta": 0.0,
         "recomputed": "9d973a46d8bde89a2c8a3f857a85f6088203e86692c7c192e32398dc858546d7",
         "sha256": "9d973a46d8bde89a2c8a3f857a85f6088203e86692c7c192e32398dc858546d7"
+      }
+    },
+    "boundary-stories": {
+      "results/boundary/stories.json": {
+        "delta": 0.0,
+        "recomputed": "7a597dcc017becdb66209feb58a42f11660dbdbb8e6705eaf6e749b603cebd9b",
+        "sha256": "7a597dcc017becdb66209feb58a42f11660dbdbb8e6705eaf6e749b603cebd9b"
       }
     },
     "briefs": {
@@ -1289,6 +1303,13 @@
         "sha256": "31e6400d5e9a0672a416dcaa0a47b4b35929f29f9d89959fef9395b2a32bea7b"
       }
     },
+    "early-links": {
+      "results/period/early-links.json": {
+        "delta": 0.0,
+        "recomputed": "eca6418a4e74571ea14a69c21147f536b112cd8221a07fd7a2a782cbc9fcc4e3",
+        "sha256": "eca6418a4e74571ea14a69c21147f536b112cd8221a07fd7a2a782cbc9fcc4e3"
+      }
+    },
     "edits": {
       "results/public-audit/edits.json": {
         "delta": 5.551115123125783e-17,
@@ -1619,6 +1640,13 @@
         "delta": 0.0,
         "recomputed": "c15f2537d5715ff641a21f9dfeb5edaa7e05194883e2795cfdbcbd62da428893",
         "sha256": "c15f2537d5715ff641a21f9dfeb5edaa7e05194883e2795cfdbcbd62da428893"
+      }
+    },
+    "linked-scores": {
+      "results/period/linked-scores.json": {
+        "delta": 3.469446951953614e-18,
+        "recomputed": "dc99637c4be47413b0e81004a82f03235e88c7131d5acaa723340a80379ad7e9",
+        "sha256": "1e17647255e605f1e46cb9772fbba9c733be10fa8391cbfe6a72b4055f0bcb5f"
       }
     },
     "matched-counts": {
@@ -2083,6 +2111,20 @@
         "sha256": "cca3522a0a3f1c6451f8790e0a00ae0e0e63af42c17789d142a523ff7ea272bc"
       }
     },
+    "revision-values": {
+      "results/drafts/values.json": {
+        "delta": 2.7755575615628914e-17,
+        "recomputed": "068aaadc2f743e53d6795c052294c3ba50f69aec52df926095c47109070efa93",
+        "sha256": "8ed7d940c1f73f50eafca5a4586cf94d698b128ec5efb3bf16c19435f2b49778"
+      }
+    },
+    "revisions": {
+      "results/drafts/summary.json": {
+        "delta": 2.7755575615628914e-17,
+        "recomputed": "b1010f303ccba88d99f6bd7ed943de53f32e7b8f3067543ff3d95d0b4509029d",
+        "sha256": "89b6cf106be9178ba0e9e730595644bd9c90b76c691b443c6c76016fd1e0f571"
+      }
+    },
     "routing": {
       "results/automatic.json": {
         "delta": 1.3877787807814457e-17,
@@ -2156,6 +2198,18 @@
         "delta": 8.881784197001252e-16,
         "recomputed": "0e18d59aa42d1ce864802b8644466675c5211b78ad3abdddab4f6433ee3061a7",
         "sha256": "a51c5ce8ddbdfed8142557a05fec78d5a3508d6e602193bf393a1e24d423c08e"
+      }
+    },
+    "story-location": {
+      "results/boundary/location.json": {
+        "delta": 0.0,
+        "recomputed": "af64c5cf5361439f1e30fe715abdd3eacd03dc68c3434957a69ac236a432ed3d",
+        "sha256": "af64c5cf5361439f1e30fe715abdd3eacd03dc68c3434957a69ac236a432ed3d"
+      },
+      "results/boundary/positions.json": {
+        "delta": 0.0,
+        "recomputed": "ecf7e20c27f9874b7e5ef9141c5a028d0031c1c0eefc1a0dabefd5aa8bf18f28",
+        "sha256": "ecf7e20c27f9874b7e5ef9141c5a028d0031c1c0eefc1a0dabefd5aa8bf18f28"
       }
     },
     "support": {
@@ -2344,6 +2398,20 @@
         "delta": 0.0,
         "recomputed": "dc06d4bfcb9ce35f110135383bde38bb427c470453d42775255993ed7bff995a",
         "sha256": "dc06d4bfcb9ce35f110135383bde38bb427c470453d42775255993ed7bff995a"
+      }
+    },
+    "translation-scores": {
+      "results/news-translation/summary.json": {
+        "delta": 5.551115123125783e-17,
+        "recomputed": "94f416fcead6f903bd0823c6b7be76c1e4721b8dced20642aa603f9669aceaf1",
+        "sha256": "1dc9cf6d6bdd4c4490d1bbbbd41882130b2cb3164eee352697897e8163ed35c7"
+      }
+    },
+    "translation-spacing": {
+      "results/news-translation/spacing.json": {
+        "delta": 1.1102230246251565e-16,
+        "recomputed": "4b6cb4e8f65de12112af3ff9f8ef7d8fa688967033a3838364a02e558b8a01c1",
+        "sha256": "063b2b502a539142d3ca6ae03ed98dd721389785b5cbc224d71db4c277425bd5"
       }
     },
     "turn-prompts": {

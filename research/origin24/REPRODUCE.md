@@ -217,3 +217,5 @@ uv run --python 3.12 research/origin24/print_report.py --fonts "$env:WINDIR\Font
 [三块文字的位置](PLACEMENTS.md)用 `python -m turingbench.origin.replicate placements-fit placements-later placements-earlier` 从数值线框重新训练小型分类器、校准、重算新旧两批测试。完整重建先完成 `conference` 工作流，下载 `python -m turingbench.origin.fetch --study earlier-layouts`，再执行 `placements` 工作流。`layout_fit` 只读取较早批次的目录与作者编号来排除在两个年代都出现的作者。下载文件的许可见[较早会议档案](data/earlier-layouts/README.md)。
 
 [纠错与网格](ORDER.md)已有选择记录时，可用 `python -m turingbench.origin.replicate choice-order` 复算排列、得分和共享前缀核对。
+
+[旧网址补查](EARLY_LINKS.md)在原始 `period` 组之后执行，需补取 `early-links` 的 70 份副本。仅从公开标记核查可运行 `python -m turingbench.origin.replicate early-links linked-scores`。同一组命令不会重写首轮的日期结论或重新训练。

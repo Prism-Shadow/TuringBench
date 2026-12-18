@@ -16,6 +16,7 @@ from .period_sources import BASE
 from .writing import TEXT_DOMAINS
 
 POLICIES = ("all", "qa-verified", "archive")
+EXPORTS = (*POLICIES, "archive-plus")
 SUMMARY = BASE / "selection.json"
 ELIGIBILITY = BASE / "eligibility.csv"
 EXCLUSIONS = BASE / "exclusions.csv"
@@ -333,6 +334,10 @@ def summary():
 
 
 def excluded(policy):
+    if policy == "archive-plus":
+        from .early_links import evidence
+
+        return excluded("archive") - set(evidence())
     if policy not in POLICIES or sha256(EXCLUSIONS) != load_json(SUMMARY)["exclusions_sha256"]:
         raise ValueError("Unexpected policy or exclusions")
     with EXCLUSIONS.open(encoding="utf-8-sig", newline="") as f:
@@ -346,16 +351,30 @@ def inspect_case(case, domain=None):
             if row["case"] == case:
                 item = evidence.detail(d, row)
                 train = {p: 2 * windows.get(case, 0) for p, windows in training_counts(d).items()}
-                return dict(item, training_rows=train, **evidence.additional(case))
+                result = dict(item, training_rows=train, **evidence.additional(case))
+                if d == "technical-blog" and item["reason"] == NO_PAGE:
+                    from . import early_links
+
+                    if early_links.OUT.exists():
+                        extra = early_links.evidence()
+                        result["supplementary_captures"] = extra.get(case, [])
+                        result["added_in_archive_plus"] = case in extra
+                return result
     raise ValueError("Unknown case in this release")
 
 
 def export(folder, policy, index_only=False):
     """Export intact pairs, grouping and original SFT rows. Never modify the source release."""
-    if policy not in POLICIES or folder.resolve().is_relative_to(RELEASE.resolve()):
+    if policy not in EXPORTS or folder.resolve().is_relative_to(RELEASE.resolve()):
         raise ValueError("Use a new directory outside the study and a known policy")
-    summary_record = load_json(SUMMARY)["policies"][policy]
-    skip = excluded(policy)
+    if policy == "archive-plus":
+        from . import early_links
+
+        summary_record, extra = early_links.export_settings()
+        skip = excluded("archive") - set(extra)
+    else:
+        summary_record = load_json(SUMMARY)["policies"][policy]
+        skip = excluded(policy)
     evidence = Evidence()
     folder.mkdir(parents=True, exist_ok=False)
     observed = set()
@@ -370,6 +389,8 @@ def export(folder, policy, index_only=False):
             for row in entries(domain):
                 info = evidence.detail(domain, row)
                 case = row["case"]
+                if policy == "archive-plus":
+                    info = early_links.extended(info, extra)
                 if (case in skip) != (policy not in info["policies"]) or case in observed:
                     raise ValueError("Unexpected selection")
                 observed.add(case)
@@ -422,6 +443,13 @@ def export(folder, policy, index_only=False):
         "",
         "来源和分区字段只用于追溯和控制抽样，不能交给判别模型。只使用训练分区。抽样后的内容仍来自原版。原模型、校准和监督信号没有按本次子集重新训练。",
     ]
+    if policy == "archive-plus":
+        text.extend(
+            [
+                "",
+                f"此口径在 archive 版上补入 {len(extra):,} 对技术文章。新增项目的 captures 列出早期副本与顺序命中记录，original_reason 保留第一版未纳入的原因。",
+            ]
+        )
     if not index_only:
         text.extend(
             [
@@ -445,6 +473,8 @@ def export(folder, policy, index_only=False):
         release="research/origin24",
         warning="原版的统计量、折外监督和权重未重拟合。所附原版说明按原仓库的路径与分母解读。",
     )
+    if policy == "archive-plus":
+        result.update(supplement=sha256(early_links.OUT), additional_pairs=len(extra))
     save_json(folder / "selection.json", result)
     return result
 
@@ -457,7 +487,7 @@ def main():
     lookup.add_argument("case")
     lookup.add_argument("--domain", choices=DOMAINS)
     out = tasks.add_parser("export")
-    out.add_argument("--policy", choices=POLICIES, default="archive")
+    out.add_argument("--policy", choices=EXPORTS, default="archive")
     out.add_argument("--out", type=Path, required=True)
     out.add_argument("--index-only", action="store_true")
     args = p.parse_args()

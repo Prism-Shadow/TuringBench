@@ -1,6 +1,6 @@
 # 独立目录复算记录
 
-用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 121 / 147 项统计分析，共 **506 个结果文件**。262 个文件的 SHA-256 完全相同。另外 244 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
+用 Python 3.12.13、NumPy 2.5.5 和 SciPy 1.18.1，已逐项复算 130 / 151 项统计分析，共 **516 个结果文件**。267 个文件的 SHA-256 完全相同。另外 249 个文件逐项比较通过，最大数值绝对差为 2.109e-15。
 
 [逐文件记录](results/replication.json)存放发布版和复算版的两个摘要及最大绝对差。统计程序在独立的离线目录执行，每项启动前移除相应输出，再从发布的输入重建。各项用原版中间表，避免前一项的舍入差异传入后一项。汇总时再次从落盘文件计算摘要、比较内容并核对运行记录。
 
@@ -10,7 +10,7 @@ JSON 的对象键、数组长度、类型和非浮点值必须一致。CSV 比�
 
 按[运行说明](REPRODUCE.md)准备 Python 环境。使用新的输出目录。
 
-本次未核对 26 项。这些项目不计入上述统计。`arithmetic`、`audio`、`boundary-stories`、`chart-readers`、`choices`、`counts-devices`、`indirect`、`learner`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`pun-selection`、`referents`、`revisions`、`support-choices`、`team-gaps`、`translation-scores`、`translation-spacing`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`、`word-checks`
+本次未核对 21 项。这些项目不计入上述统计。`arithmetic`、`chart-readers`、`choices`、`counts-devices`、`indirect`、`learner`、`meetings`、`movie-controlled`、`movie-detector`、`placements-earlier`、`poster-review`、`pun-selection`、`referents`、`support-choices`、`team-gaps`、`twins`、`verse`、`verse-control`、`verse-fit`、`webpage-gaze`、`word-checks`
 
 ```sh
 python -m turingbench.origin.replicate --available --output ../origin24-check
@@ -32,6 +32,8 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `page-history` | [page_history](../../src/turingbench/origin/page_history.py) | 1 | 1 | 0 | 0 |
 | `period` | [period](../../src/turingbench/origin/period.py) | 3 | 3 | 0 | 0 |
 | `period-scores` | [period_eval](../../src/turingbench/origin/period_eval.py) | 1 | 0 | 1 | 5.421e-19 |
+| `early-links` | [early_links](../../src/turingbench/origin/early_links.py) | 1 | 1 | 0 | 0 |
+| `linked-scores` | [early_links](../../src/turingbench/origin/early_links.py) | 1 | 0 | 1 | 3.469e-18 |
 | `archive-selection` | [archive_set](../../src/turingbench/origin/archive_set.py) | 1 | 1 | 0 | 0 |
 | `archive-supervision` | [archive_supervision](../../src/turingbench/origin/archive_supervision.py) | 1 | 1 | 0 | 0 |
 | `archive-reader` | [archive_study](../../src/turingbench/origin/archive_study.py) | 14 | 3 | 11 | 1.11e-15 |
@@ -44,6 +46,8 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `quality` | [compare](../../src/turingbench/origin/compare.py) | 4 | 4 | 0 | 0 |
 | `anchor-review` | [anchor_review](../../src/turingbench/origin/anchor_review.py) | 4 | 4 | 0 | 0 |
 | `translation-ratings` | [translation_study](../../src/turingbench/origin/translation_study.py) | 1 | 1 | 0 | 0 |
+| `translation-scores` | [translation_study](../../src/turingbench/origin/translation_study.py) | 1 | 0 | 1 | 5.551e-17 |
+| `translation-spacing` | [news_space](../../src/turingbench/origin/news_space.py) | 1 | 0 | 1 | 1.11e-16 |
 | `scope` | [study_scope](../../src/turingbench/origin/study_scope.py) | 1 | 1 | 0 | 0 |
 | `cross` | [benchmark](../../src/turingbench/origin/benchmark.py) | 62 | 2 | 60 | 8.882e-16 |
 | `text` | [direct_benchmark](../../src/turingbench/origin/direct_benchmark.py) | 26 | 2 | 24 | 4.441e-16 |
@@ -62,6 +66,8 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `fed` | [fed_ratings](../../src/turingbench/origin/fed_ratings.py) | 1 | 0 | 1 | 4.441e-16 |
 | `boundary` | [boundary_study](../../src/turingbench/origin/boundary_study.py) | 1 | 1 | 0 | 0 |
 | `boundary-lengths` | [boundary_lengths](../../src/turingbench/origin/boundary_lengths.py) | 1 | 1 | 0 | 0 |
+| `boundary-stories` | [boundary_story](../../src/turingbench/origin/boundary_story.py) | 1 | 1 | 0 | 0 |
+| `story-location` | [story_location](../../src/turingbench/origin/story_location.py) | 2 | 2 | 0 | 0 |
 | `dialogue` | [dialogue](../../src/turingbench/origin/dialogue.py) | 1 | 1 | 0 | 0 |
 | `photo-ratings` | [photo_review](../../src/turingbench/origin/photo_review.py) | 1 | 1 | 0 | 0 |
 | `photo-origin` | [photo_review](../../src/turingbench/origin/photo_review.py) | 1 | 0 | 1 | 5.551e-17 |
@@ -71,6 +77,8 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `runtime` | [portability](../../src/turingbench/origin/portability.py) | 1 | 1 | 0 | 0 |
 | `news-detail` | [public_review](../../src/turingbench/origin/public_review.py) | 1 | 1 | 0 | 0 |
 | `news-markers` | [news_detail](../../src/turingbench/origin/news_detail.py) | 1 | 0 | 1 | 5.551e-17 |
+| `revisions` | [draft_study](../../src/turingbench/origin/draft_study.py) | 1 | 0 | 1 | 2.776e-17 |
+| `revision-values` | [revision_values](../../src/turingbench/origin/revision_values.py) | 1 | 0 | 1 | 2.776e-17 |
 | `visual` | [vision_study](../../src/turingbench/origin/vision_study.py) | 2 | 1 | 1 | 5.551e-17 |
 | `actions` | [agent_study](../../src/turingbench/origin/agent_study.py) | 2 | 1 | 1 | 5.551e-17 |
 | `turn-prompts` | [turn_prompt](../../src/turingbench/origin/turn_prompt.py) | 1 | 1 | 0 | 0 |
@@ -137,6 +145,7 @@ python -m turingbench.origin.replay_audit ../origin24-check --partial
 | `news` | [public_review](../../src/turingbench/origin/public_review.py) | 1 | 0 | 1 | 8.327e-17 |
 | `edits` | [public_review](../../src/turingbench/origin/public_review.py) | 1 | 0 | 1 | 5.551e-17 |
 | `voice` | [voice_study](../../src/turingbench/origin/voice_study.py) | 1 | 0 | 1 | 1.11e-16 |
+| `audio` | [audio_study](../../src/turingbench/origin/audio_study.py) | 1 | 1 | 0 | 0 |
 | `passages` | [passage_study](../../src/turingbench/origin/passage_study.py) | 14 | 0 | 14 | 5.551e-17 |
 | `passage-edits` | [passage_external](../../src/turingbench/origin/passage_external.py) | 1 | 1 | 0 | 0 |
 | `passage-news` | [passage_external](../../src/turingbench/origin/passage_external.py) | 1 | 0 | 1 | 5.551e-17 |

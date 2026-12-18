@@ -33,6 +33,8 @@
 
 ## 后续追溯得到的证据
 
+[旧网址补查](EARLY_LINKS.md)另有 `early-links` 的 70 份早期网页，其中 [Common Crawl](https://commoncrawl.org/) 的 WARC 有 37 份，[Internet Archive](https://web.archive.org/) 的历史页面有 33 份。只发布出处、校验值和匿名匹配标记，用于扩大可验证历史片段范围。原文的权利仍由原持有人保留。
+
 [逐对年代核验](PERIOD.md)在最初的年代分层上继续核对档案。可按版本和时间筛出 160,866 对，覆盖所有 30 域。这个页面上的 `archive` 筛选策略和下文第一轮的同名证据级别口径不同。前者按不同类型的作品设条件，后者只标记档案类型。可按题号查出两项依据。归档索引中 `period` 包含 5 份旧文件或校验记录与 4 份维基版本。`page-history` 包含 202 份 Common Crawl WARC 和 151 份独立的 Wayback 副本，来源有重合。抓取只取已登记的日期和地址，不能用当代页面顶替历史版本。
 
 **中文短对话与商品文案。** [LCCC 的 2020 年论文](https://arxiv.org/abs/2008.03946)和[原作者项目](https://github.com/thu-coai/CDial-GPT)帮助定位原件。作者压缩包的训练文件日期为 2020-09-13，6,820,506 组消息与后来的镜像按顺序逐条完全一致。选入的 5,399 条还原上下文和回答后相符。另按 [Shao 等人 2019 年的文案研究](https://aclanthology.org/D19-1321/)和[2020 年的发布页面](https://github.com/ZhihongShao/Planning-based-Hierarchical-Variational-Model/tree/f100be86e41f111a15eeba13159877c55b5ae320)找到三种原始处理阶段。3,598 条文案均能对应，训练版人为引入未知词和品牌标记，需对照原稿评估。[匹配方法](COPY_PLAN.md)及[复核计数](results/zh-provenance.json)显示 8,997 对有了额外档案证据。若将它们列入 `archive`，这类在主研究中变为 38,674 对，保留目录关联以外的主样本为 75,095 对。此为补查后的数量，第一版分层仍可复现。
@@ -80,7 +82,7 @@
 | [CoAuthor](https://coauthor.stanford.edu/) 和 [OpAI-Bench](https://huggingface.co/datasets/OpAI-Bench1/OpAI-Bench) | [协作记录重放](COAUTH_PLAN.md)与[人类底稿的局部改写](EDITING.md)，混合稿无二元作者真值 |
 | [Joshua Maynez、Shashi Narayan、Bernd Bohnet、Ryan McDonald，2020](https://aclanthology.org/2020.acl-main.173/) 的 [XSum 标注](https://github.com/google-research-datasets/xsum_hallucination_annotations/tree/4abdbb2c807cb93c1df1188a1992d20a55cdcc34)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [新闻导语核查](LEADS.md)。核对 [XSum 新闻集](https://aclanthology.org/D18-1206/)，把标注区间变为匿名投票计数，另算词语复用和检测结果。保留本条署名与变更说明。未附新闻或摘要文本 |
 | [C-ReD](https://github.com/HeraldofLight/C-ReD)、[THUCNews](https://github.com/thunlp/THUCTC)、[英语写作偏差研究](https://arxiv.org/abs/2304.02819) | [不同题材基础率与误报](NEWS.md)，原文筛选和英语背景均有局限，不将外部英语稿计入历史主集 |
-| R. Stuart Geiger (2020), [ArXiV Archive](https://doi.org/10.5281/zenodo.1463242) [固定版本](https://github.com/staeiou/arxiv_archive/tree/f043eb1d71da6ed2fb9eac63ab8707359ff606ea/processed_data) | [历史两次投稿](DRAFTS_PLAN.md)，按论文编号和版本时间与较新元数据交叉核验。保留 1,915 份有改动的摘要及 256 份正文相同的版本对照，原稿留在本机 |
+| R. Stuart Geiger (2020), [ArXiV Archive](https://doi.org/10.5281/zenodo.1463242) [固定版本](https://github.com/staeiou/arxiv_archive/tree/f043eb1d71da6ed2fb9eac63ab8707359ff606ea/processed_data) | [历史两次投稿](DRAFTS.md)（[方案](DRAFTS_PLAN.md)），按论文编号和版本时间与较新元数据交叉核验。保留 1,915 份有改动的摘要及 256 份正文相同的版本对照，原稿留在本机 |
 | [CrossWOZ](https://aclanthology.org/2020.tacl-1.19/)、[动手学深度学习](https://github.com/d2l-ai/d2l-zh)、[WritingPrompts](https://aclanthology.org/P18-1082/) | [不同来源的文字检验](TEXT_TRANSFER_PLAN.md)。包含受控的资料卡数字替换。另从 [CrossWOZ 的 2021 年固定版本](https://github.com/thu-coai/CrossWOZ/tree/265e97379b34221f5949beb46f3eec0e2dc943c4/data/crosswoz) 取 `train.json.zip` 的 5,012 段历史对话，按[复查方案](SERVICE_PLAN.md)抽取 1,200 段，仅做外部评测 |
 | [CMRC 2018](https://aclanthology.org/D19-1600/) 和 [SQuAD 2.0](https://aclanthology.org/P18-2124/) | [短答案和证据移除](GROUNDING_PLAN.md)，逐字相同的答案仅凭材料无法区分 |
 

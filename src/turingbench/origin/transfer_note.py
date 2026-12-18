@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from .catalog import RESULTS, load_json
+from .catalog import RESULTS, load_json, sha256
 from .writing import TEXT_DOMAINS
 
 LABELS = {"glm9": "GLM-4 9B", "ministral14": "Ministral 14B", "qwen9": "Qwen3.5 9B"}
@@ -81,6 +81,15 @@ def speech(engine):
         f"按原文件读入时，排序 AUC 为 {min(primary):.3f} 至 {max(primary):.3f}，"
         f"人类误报率为 {h['issued_fpr']:.1%}。"
     )
+    controls = load_json(RESULTS / "voice-controls.json")
+    quantized = controls["results"][engine]["conditions"]["001"]
+    if controls["inputs"]["n"] != h["n"] or controls["groups"] != h["groups"]:
+        raise ValueError("Different readers in audio preprocessing test")
+    quantization = (
+        f"同批真人录音在统一读入后只做 16 位量化，{quantized['alerts']:,} 段被误报"
+        f"（{quantized['fpr']:.1%}）。这项测试没有改变说话人或朗读内容。"
+    )
+    summary += quantization
     context, worst = min(
         ((a["label"], v) for a in archives for v in a["rows"]), key=lambda pair: pair[1]["auc"]
     )
@@ -91,7 +100,7 @@ def speech(engine):
         warning = (
             f"真人朗读误报风险高。另一个档案中，{risk['label']}后人类误报率为 {risk['rows'][0]['issued_fpr']:.1%}。"
             f"{setting}，{worst['generator']} 出现反向排序，AUC 为 {worst['auc']:.4f}。"
-            "请先核实录音与转码历史，勿依据该分数归因。"
+            f"单独做 16 位量化时，误报率为 {quantized['fpr']:.1%}。请先核实录音与转码历史，勿依据该分数归因。"
         )
     return dict(
         archives=archives,
@@ -137,6 +146,67 @@ def writer_followup(domain):
     return dict(key="archived-writer", label=f"另批中文{label}存档", rows=rows), summary
 
 
+def draft_followup():
+    """Treat machine editing of a human first version as a separate condition."""
+    stats = load_json(RESULTS / "drafts" / "summary.json")
+    control = stats["submissions"]["all"]
+    rows = []
+    for model, label in LABELS.items():
+        comparison = stats["models"][model]["second_to_model"]["detection"]
+        if comparison["real"] != comparison["synthetic"] or comparison["real"] != comparison["groups"]:
+            raise ValueError("Check counts for revised abstracts")
+        rows.append(reading(label, comparison))
+    if len({(x["n"], x["issued_fpr"]) for x in rows}) != 1:
+        raise ValueError("Models must share historical versions")
+    rates = [r["issued_tpr"] for r in rows]
+    issued = round(control["alert"]["end"] * control["n"])
+    note = (
+        f"另有 {control['n']:,} 篇早期英文摘要，真实二稿中有 {issued} 篇被误报。"
+        f"在其中 {rows[0]['n']} 篇的同底稿试验中，三款模型润色后有 {min(rates):.1%} 至 "
+        f"{max(rates):.1%} 的稿件被提示。润色稿保留人类初稿内容，得分无法估算改动比例。数字和单位应另行核实。"
+    )
+    return dict(key="revisions", label="两次投稿 · 真实二稿与人类初稿经模型润色的版本", rows=rows), note
+
+
+def translations(engine):
+    """Keep WMT 2021 separate from the primary news cohort, with a row per human reference."""
+    src = RESULTS / "news-translation"
+    study = load_json(src / "summary.json")
+    space = load_json(src / "spacing.json")
+    data = study["scores"][engine]
+    n, groups = study["items"], study["groups"]
+    variants = data["reference"]
+    a, b = ("translator-A", "translator-B")
+    if set(variants) != {a, b} or set(variants[a]["systems"]) != set(variants[b]["systems"]):
+        raise ValueError("Reference mismatch for translations")
+    system_count = len(variants[a]["systems"])
+    shifted = space["scores"][engine]["versions"]["all"]
+    if (
+        shifted["n"] != n * system_count
+        or space["items"] != n
+        or space["groups"] != groups
+        or space["sample"] != study["selection"]
+        or space["baseline"] != sha256(src / "summary.json")
+        or any(sum(v.values()) != n for v in data["outcomes"].values())
+    ):
+        raise ValueError("Unpaired translation scores")
+    rows = []
+    for label in (a, b):
+        numbers = variants[label]["macro"]
+        stats = {k: v["estimate"] for k, v in numbers.items()}
+        stats.update(real=n, groups=groups, interval={"auc": numbers["auc"]["interval"]})
+        rows.append(reading(f"机构 {label[-1]} 对 {system_count} 套系统均值", stats))
+    av = data["ranking"]["verified"]
+    note = (
+        f"在 WMT 2021 的 {n:,} 道英译中新闻题中，两家机构的译文和同一批机译比较，"
+        f"误报率分别为 {rows[0]['issued_fpr']:.1%}、{rows[1]['issued_fpr']:.1%}。"
+        f"按题平均，来源分数将读者评分较低的机译排在更像模型一侧的比例为 {av['estimate']:.1%}，"
+        f"来源分相等各计一半。仅删中文标点紧邻的空格，{shifted['edited']:,} 份有改动的机译中，"
+        f"{shifted['changed']:,} 份的三类判定改变。"
+    )
+    return dict(key="wmt21", label="WMT 2021 英译中新闻 · 两家机构分别参照", rows=rows), note
+
+
 def study(domain, engine):
     """Always use selected domain and 50/50 prior for historical rates, including abstentions."""
     if domain == "speech" and engine in ("lora", "reference"):
@@ -168,6 +238,14 @@ def study(domain, engine):
         extra, note = writer_followup(domain)
         comparisons.append(extra)
         summary += note
+    if domain == "localization" and engine in ("review", "direct"):
+        extra, note = translations(engine)
+        comparisons.append(extra)
+        summary += note
+    if (domain, engine) == ("abstract", "review"):
+        extra, note = draft_followup()
+        comparisons.append(extra)
+        summary += note
     if (domain, engine) == ("context-recall", "review"):
         a, b = service_followup()
         comparisons.extend((a, b))
@@ -186,6 +264,13 @@ def study(domain, engine):
     for archive in comparisons:
         bad = min(archive["rows"], key=lambda v: v["auc"])
         if bad["auc"] < 0.5:
+            if archive["key"] == "wmt21":
+                warning = (
+                    f"英译中新闻有反向排序风险。WMT 2021 中，{bad['generator']}的 AUC 为 "
+                    f"{bad['auc']:.4f}，机译检出率只有 {bad['issued_tpr']:.1%}。"
+                    "请核实原文、译者记录和排版，勿根据此分数归因或评价译文质量。"
+                )
+                break
             warning = (
                 f"{archive['label']}中出现反向排序。与 {bad['generator']} 对照的 {bad['n']:,} 题里，"
                 f"AUC 只有 {bad['auc']:.3f}，{bad['model_as_human']:.1%} 的生成回答被判得更接近人类。"

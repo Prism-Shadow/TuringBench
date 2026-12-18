@@ -29,7 +29,8 @@
 | 六个扩展域 | 82,991 | 17,499 | 微型图像、普通照片、语音、编程、学术摘要和问答 |
 | 主研究 30 域 | **162,252** | **29,596** | 110,170 个分组键。模型变体、转码和改写不重复计入 |
 | [加强年代核验的子集](PERIOD.md) | 160,866 | 29,369 | 主研究的子集，含原表 77,908 对 |
-| [中文计数说明版](COUNTS.md)的 36 域 | 168,254 | 30,587 | 加严子集再减 29 对，加入六类英文写作 |
+| [补查旧网址的历史子集](EARLY_LINKS.md) | 161,082 | 29,420 | 在上一行基础上找回 216 对，含原表 78,124 对 |
+| [中文计数说明版](COUNTS.md)的 36 域 | 168,254 | 30,587 | 从 160,866 对再减 29 对，加入六类英文写作 |
 
 这些范围有重叠，不能相加。原工作簿里部分问题只测到一部分能力，如 PPT 只检查单页布局。[逐行对应表](COVERAGE.md)列出实测范围、分母和局限。原仓库的候选题与评审状态保持独立。另有[六类英文写作](GENRES.md)的 7,417 份历史片段、222,017 个生成版本。每题只有一个生成版本进入计数版的主对照。
 
@@ -122,7 +123,7 @@ python -m turingbench.origin --sample personal-essay --side ai --replay --brief
 | 何时采取行动 | [接话与检索](BEHAVIOR.md) · [调整选项顺序](ORDER.md) · [四人会议](MEETINGS.md) · [文档切换](RESUME.md) · [有限步数下的试探](CHOICES.md) · [双人协作与争道](TEAMS.md) |
 | 回答是否贴合语境 | [对话与协写](WRITING.md) · [双关语评价](PUNS.md) · [整段对话](FED.md) · [同一句指向谁](COREFERENCE.md) · [另批中文咨询](SERVICE.md) · [间接拒绝](INDIRECT.md) · [建议与反馈](SUPPORT.md) |
 | 写作质量和事实 | [商品表格与换色](CATALOGUE.md) · [中文观影短评](MOVIE.md) · [技术文档的具体约束](TECHNICAL.md) · [中文新闻](NEWS.md) · [英文新闻导语](LEADS.md) · [新闻译文](NEWS_TRANSLATION.md) · [数字勘误](ANCHORS.md) · [中文七言续写](VERSE.md) · [独立中文散文与小说](WRITERS.md) |
-| 读者能否发现变化 | [换成机器续写](BOUNDARY.md) · [论文连续编辑](EDITING.md) · [误报与改写](TRANSFER.md) |
+| 读者能否发现变化 | [换成机器续写](BOUNDARY.md) · [真实二稿和模型润色](DRAFTS.md) · [论文连续编辑](EDITING.md) · [误报与改写](TRANSFER.md) |
 | 多媒体成果 | [视觉与剪辑](VISUAL.md) · [PDF 版面检查](PLACEMENTS.md) · [照片转码](PHOTO_GUARD.md) · [海报读者选择](POSTER_PREF.md) · [网页点击](LINKS.md) · [眼动位置](GAZE.md) · [原声与重建声](VOICE.md) · [四声部合唱](CHORALES.md) |
 | 能否按答案查错 | [资料问答与弃答](GROUNDING.md) · [算式与末答](ARITHMETIC.md) · [编程反例](PROGRAMMING.md) · [用来源分数挑错的局限](SCREENING.md) |
 | 原件年代与版本 | [小说早期存档](BOOKS.md) · [逐题答复核验](QA_HISTORY.md) · [历史版本选择](PERIOD.md) |

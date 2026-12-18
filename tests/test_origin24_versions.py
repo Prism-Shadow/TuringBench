@@ -88,3 +88,81 @@ def test_date_markers_ignore_invalid_days_and_future_references_in_title():
     assert first["title"] and first["recent"] and not first["novel"] and not first["earlier"]
     x = markers.observe("活动", "2005年", "2020年3月15日")
     assert x["recent"] and x["novel"] and x["dated"] and x["earlier"]
+
+
+def test_numeric_reading_only_accepts_the_registered_masked_form():
+    pytest.importorskip("scipy")
+    from turingbench.origin import revision_values as values
+
+    sides = {m: {"shared_kept": 1} for m in values.study.MODELS}
+    sides[values.study.MODELS[0]]["shared_kept"] = 0
+    sample = dict(case="book", group="writer", request=True, common=1, sides=sides)
+    skip = dict(request=False)
+    valid = dict(index=1, labels=["notation"])
+    (x,) = values.align([sample, skip], [valid])
+    assert x["source"] == values.study.MODELS[0] and x["case"] == "book"
+    for case in (
+        [dict(valid, index=2)],
+        [dict(valid, source="unknown")],
+        [dict(valid, labels=["not-reviewed"])],
+        [dict(valid, labels=[])],
+        [valid, valid],
+        [],
+    ):
+        with pytest.raises(ValueError):
+            values.align([sample], case)
+    with pytest.raises(ValueError, match="Repeated blind"):
+        values.ordering([sample] * 2)
+
+
+def test_numeric_reader_excludes_truncation_only_from_paired_score_comparison():
+    pytest.importorskip("scipy")
+    from turingbench.origin import revision_values as values
+
+    def row(key, label, p, clipped):
+        a = dict(p=0.3, present=True, label="human", truncated=False)
+        return dict(
+            group=key,
+            common=1,
+            sides=dict(first=dict(a, truncated=clipped), last=a, polish=dict(a, p=p, label=label)),
+        )
+
+    selected = [row("A", "model", 0.9, True), row("B", "uncertain", 0.3, False)]
+    x = values.crosscheck(selected, ["B", "A"], "polish", dict(observed=[True, False]))
+    assert x["full_reader"] == {"n": 1, "paired_win": 0.5}
+    assert x["alerts"]["observed"] == dict(both=0, only_alert=1, only_reading=1, neither=0)
+    with pytest.raises(ValueError):
+        values.crosscheck(selected, ["C", "A"], "polish", {})
+
+
+def test_numeric_labels_reconcile_each_automatic_miss_and_paper():
+    pytest.importorskip("scipy")
+    from turingbench.origin import revision_values as values
+    from turingbench.origin.catalog import load_json
+
+    marks, groups, header = values.results()
+    assert header["assignments"] == 800 and header["shared"] == 838 and len(groups) == 321
+    out = load_json(values.RESULTS)
+    assert len(marks) == 88 and sum(out["all_labels"].values()) == 139
+    base = load_json(values.study.OUT / "summary.json")
+    for model, r in out["models"].items():
+        counts = base["models"][model]["numbers"]
+        assert sum(r["readings"].values()) == counts["targets"] - counts["kept"]
+        assert r["manuscripts"] == counts["n"] - counts["complete"]
+        for k, cells in r["alerts"].items():
+            assert sum(cells.values()) == len(groups)
+            assert cells["both"] + cells["only_reading"] == r["with_issue"][k]
+
+
+def test_historical_polishing_context_never_leaks_to_other_tasks_or_engines():
+    from turingbench.origin import transfer_note
+
+    details = transfer_note.study("abstract", "review")
+    context = details["archives"][-1]
+    assert context["key"] == "revisions"
+    assert len(context["rows"]) == 3
+    assert {x["n"] for x in context["rows"]} == {800}
+    assert {x["issued_fpr"] for x in context["rows"]} == {0.01}
+    assert "润色" in details["summary"]
+    for name, engine in (("abstract", "direct"), ("architecture", "review")):
+        assert all(x["key"] != "revisions" for x in transfer_note.study(name, engine)["archives"])

@@ -136,3 +136,69 @@ def test_period_evaluation_matches_selected_denominators():
                 assert engine["retained"][name] - engine["all"][name] == pytest.approx(
                     engine["difference"][name]
                 )
+
+
+def test_article_case_alias_is_only_an_index_hint():
+    from turingbench.origin import early_links as ext
+
+    raw = "https://tech.meituan.com/2020/06/29/Sample+Note.html"
+    assert ext.path_for(raw).lower() == "/2020/06/29/sample+note.html"
+    for other in (
+        raw + "#main",
+        raw + "?redirect=3",
+        raw.replace(".com/", ".com.mx/"),
+        raw.replace("Sample", "%53ample"),
+    ):
+        with pytest.raises(ValueError):
+            ext.path_for(other)
+    source = {"meituan/a.html": dict(url=raw, asof="2020-06-29")}
+    assert ext.aliases(source) == {"/2020/06/29/sample+note.html": "meituan/a.html"}
+    source["meituan/b.html"] = dict(url=raw.lower(), asof="2020-06-29")
+    with pytest.raises(ValueError, match="Ambiguous"):
+        ext.aliases(source)
+
+
+def test_linked_pairs_need_strict_proof_from_one_capture_and_same_original_split():
+    from turingbench.origin import early_links as ext
+    from turingbench.origin.common import read
+
+    previous = period.excluded("archive")
+    updated = period.excluded("archive-plus")
+    extra = ext.evidence()
+    assert updated < previous and previous - updated == set(extra)
+    assert len(extra) == 216
+    assert all(any(c["strict"]["ordered"] for c in captures) for captures in extra.values())
+    stale = [
+        r for r in read(ext.PAIRS) if not ext.history.confirmed(r) and ext.history.confirmed(r, "relaxed")
+    ]
+    assert len(stale) == 1 and stale[0]["case"] in updated
+    example = "000382cf7db87e1d49bc4ac2"
+    item = period.inspect_case(example, ext.DOMAIN)
+    assert item["added_in_archive_plus"] and "archive" not in item["policies"]
+    revised = ext.extended(item, extra)
+    assert "archive-plus" in revised["policies"] and "archive" not in revised["policies"]
+    assert revised["reason"] is None and revised["original_reason"] == period.NO_PAGE
+    assert revised["split"] == item["split"] == "train"
+    with pytest.raises(ValueError):
+        ext.extended(dict(item, reason=period.DIFFERENT), extra)
+
+
+def test_recovered_article_evaluation_counts_each_side_once():
+    from turingbench.origin import early_links as ext
+
+    data = load_json(ext.SCORES)
+    assert data["selection"] == sha256(ext.OUT)
+    assert data["counts"]["added"]["languages"] == {"zh": 51}
+    for model in data["models"].values():
+        for k, v in model["subsets"].items():
+            pairs = data["counts"][k]["pairs"]
+            h, m = v["called_model"]
+            assert v["scores"]["issued_fpr"] == pytest.approx(h / pairs)
+            assert v["scores"]["issued_tpr"] == pytest.approx(m / pairs)
+            for side in (0, 1):
+                assert sum(v[name][side] for name in ("abstain", "called_human", "called_model")) == pairs
+        for field in ("abstain", "called_human", "called_model"):
+            items = model["subsets"]
+            assert items["expanded"][field] == [
+                a + b for a, b in zip(items["original"][field], items["added"][field], strict=True)
+            ]

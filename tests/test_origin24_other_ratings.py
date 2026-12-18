@@ -304,3 +304,49 @@ def test_spacing_drift_preserves_unedited_and_counts_only_full_reversals():
     assert obs["ranking"]["pairs"] == 3
     with pytest.raises(ValueError, match="Unmatched verdicts"):
         spacing.transitions(before, np.full(before.shape, "unexpected"))
+
+
+@pytest.mark.parametrize("engine", ["review", "direct"])
+def test_wmt_averages_retain_both_human_references_and_count_abstentions(engine):
+    from turingbench.origin import transfer_note
+    from turingbench.origin.catalog import load_json
+
+    query = transfer_note.study("localization", engine)
+    assert "反向排序" in query["warning"]
+    observed = query["archives"][-1]
+    assert observed["key"] == "wmt21"
+    a, b = observed["rows"]
+    stats = load_json(news.SUMMARY)["scores"][engine]
+    assert a["auc"] > 0.5 > b["auc"]
+    systems = set(stats["outcomes"]) - set(news.HUMAN)
+    assert len(systems) == 29
+    for r, source in zip((a, b), news.HUMAN, strict=True):
+        assert r["n"] == 1002 and r["groups"] == 68
+        assert r["issued_fpr"] == pytest.approx(stats["outcomes"][source]["model"] / r["n"])
+        expected = sum(stats["outcomes"][k]["model"] for k in systems)
+        assert r["issued_tpr"] == pytest.approx(expected / (r["n"] * 29))
+        assert r["auc"] == pytest.approx(
+            sum(v["auc"]["estimate"] for v in stats["reference"][source]["systems"].values()) / 29
+        )
+    assert all(x["key"] != "wmt21" for x in transfer_note.study("localization", "lora")["archives"])
+
+
+def test_news_spacing_denominators_and_direction_of_migrations():
+    from turingbench.origin.catalog import load_json
+
+    stats = load_json(news.OUT / "spacing.json")
+    intro = load_json(news.SUMMARY)
+    assert stats["edited"] == 3680 and stats["spaces"] == 12075
+    for engine, view in stats["scores"].items():
+        group = view["versions"]
+        for k, x in group.items():
+            assert 0 <= x["opposite"] <= x["changed"] <= x["edited"] <= x["n"]
+            assert sum(x["transitions"].values()) == x["n"]
+            if k in intro["scores"][engine]["outcomes"]:
+                for y, v in intro["scores"][engine]["outcomes"][k].items():
+                    assert sum(c for code, c in x["transitions"].items() if code.startswith(y + "_to_")) == v
+        for field in ("n", "changed", "opposite", "spaces", "edited"):
+            assert group["all"][field] == group["selected"][field] + group["other"][field]
+        assert sum(group[k]["edited"] for k in (*news.HUMAN, "all")) == stats["edited"]
+    x = stats["scores"]["review"]["versions"]["all"]
+    assert (x["edited"], x["changed"], x["opposite"]) == (3670, 1252, 4)

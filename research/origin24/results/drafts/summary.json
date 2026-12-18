@@ -1,0 +1,2288 @@
+{
+  "draws": 2000,
+  "inputs": {
+    "data": "30f481bb2fcb01e9e9b3077539149434cf0b9ba111e75ce1c496420f9c79f675",
+    "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "reader": "direct-fragments-v1",
+    "responses": "a325f991a0e7173b813dda4054ac67916bc52adc2c11d6783d38500488d7b507",
+    "selection": "fb9cd93a5ea870aa65ac0bdd534df6019d8bfb37d152d689835bb13ceb1e80f9",
+    "version": "historical-revisions-v1"
+  },
+  "models": {
+    "glm9": {
+      "clipped": 0,
+      "first_to_model": {
+        "alert": {
+          "difference": 0.135,
+          "end": 0.14,
+          "interval": [
+            0.11125,
+            0.16
+          ],
+          "start": 0.005
+        },
+        "detection": {
+          "accepted": 435,
+          "auc": 0.84788359375,
+          "brier": 0.20359030381471055,
+          "coverage": 0.271875,
+          "ece": 0.17677102934387925,
+          "errors": 34,
+          "errors_per_input": 0.02125,
+          "fpr": 0.005,
+          "fpr50": 0.0525,
+          "groups": 800,
+          "human_as_human": 0.36125,
+          "interval": {
+            "auc": [
+              0.8332064257812499,
+              0.8625639453125
+            ],
+            "brier": [
+              0.19553936586881696,
+              0.2116388030110331
+            ],
+            "fpr": [
+              0.00125,
+              0.01
+            ],
+            "tpr": [
+              0.1275,
+              0.175
+            ]
+          },
+          "issued_fpr": 0.005,
+          "issued_interval": {
+            "coverage": [
+              0.251875,
+              0.293125
+            ],
+            "errors_per_input": [
+              0.015,
+              0.02875
+            ],
+            "human_as_human": [
+              0.33,
+              0.395
+            ],
+            "issued_fpr": [
+              0.00125,
+              0.01
+            ],
+            "issued_tpr": [
+              0.11746875,
+              0.16375
+            ],
+            "model_as_human": [
+              0.025,
+              0.0525
+            ]
+          },
+          "issued_tpr": 0.14,
+          "mean_human": 0.18386260349595682,
+          "mean_model": 0.46681498996452864,
+          "model_as_human": 0.0375,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.07816091954022988,
+          "synthetic": 800,
+          "tpr": 0.15125,
+          "tpr50": 0.42375
+        },
+        "distance": {
+          "difference": 0.3255241410725147,
+          "end": 0.3255241410725147,
+          "interval": [
+            0.31592326539294513,
+            0.3345168766462871
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.01625,
+          "end": 0.01625,
+          "interval": [
+            0.00875,
+            0.02503124999999983
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": 0.28295238646857185,
+          "end": 0.46681498996452864,
+          "interval": [
+            0.26780370424153116,
+            0.2984436051897086
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": -0.0075,
+          "end": 0.00875,
+          "interval": [
+            -0.01375,
+            -0.0025
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_human": 28,
+          "human_to_model": 16,
+          "human_to_uncertain": 245,
+          "model_to_model": 2,
+          "model_to_uncertain": 2,
+          "uncertain_to_human": 2,
+          "uncertain_to_model": 94,
+          "uncertain_to_uncertain": 411
+        },
+        "uncertain": {
+          "difference": 0.18875,
+          "end": 0.8225,
+          "interval": [
+            0.145,
+            0.2325
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": -16.6275,
+          "end": 124.6425,
+          "interval": [
+            -17.5939375,
+            -15.684875000000002
+          ],
+          "start": 141.27
+        }
+      },
+      "first_to_second": {
+        "alert": {
+          "difference": 0.005,
+          "end": 0.01,
+          "interval": [
+            0.0,
+            0.01125
+          ],
+          "start": 0.005
+        },
+        "distance": {
+          "difference": 0.2447669417802288,
+          "end": 0.2447669417802288,
+          "interval": [
+            0.227451260107867,
+            0.26039718732699885
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.15,
+          "end": 0.15,
+          "interval": [
+            0.12625,
+            0.175
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": -0.0027714900542527726,
+          "end": 0.18109111344170403,
+          "interval": [
+            -0.010044696495535008,
+            0.004670184742943499
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": 0.00875,
+          "end": 0.025,
+          "interval": [
+            0.00125,
+            0.0175
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_human": 243,
+          "human_to_uncertain": 46,
+          "model_to_model": 3,
+          "model_to_uncertain": 1,
+          "uncertain_to_human": 61,
+          "uncertain_to_model": 5,
+          "uncertain_to_uncertain": 441
+        },
+        "uncertain": {
+          "difference": -0.02375,
+          "end": 0.61,
+          "interval": [
+            -0.05003125,
+            0.0025
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": 5.32625,
+          "end": 146.59625,
+          "interval": [
+            3.7846562500000003,
+            6.887781249999999
+          ],
+          "start": 141.27
+        }
+      },
+      "matched": {
+        "alert": {
+          "difference": 0.10989010989010989,
+          "end": 0.10989010989010989,
+          "interval": [
+            0.04395604395604396,
+            0.17582417582417584
+          ],
+          "start": 0.0
+        },
+        "detection": {
+          "accepted": 50,
+          "auc": 0.7941069919091898,
+          "brier": 0.23010408828011936,
+          "coverage": 0.27472527472527475,
+          "ece": 0.19475632616604016,
+          "errors": 7,
+          "errors_per_input": 0.038461538461538464,
+          "fpr": 0.0,
+          "fpr50": 0.06593406593406594,
+          "groups": 91,
+          "human_as_human": 0.3626373626373626,
+          "interval": {
+            "auc": [
+              0.7537646419514551,
+              0.8376524574326771
+            ],
+            "brier": [
+              0.20588133888237178,
+              0.25456359718059185
+            ],
+            "fpr": [
+              0.0,
+              0.0
+            ],
+            "tpr": [
+              0.04395604395604396,
+              0.17582417582417584
+            ]
+          },
+          "issued_fpr": 0.0,
+          "issued_interval": {
+            "coverage": [
+              0.2087912087912088,
+              0.34065934065934067
+            ],
+            "errors_per_input": [
+              0.01098901098901099,
+              0.06593406593406594
+            ],
+            "human_as_human": [
+              0.2744505494505495,
+              0.46153846153846156
+            ],
+            "issued_fpr": [
+              0.0,
+              0.0
+            ],
+            "issued_tpr": [
+              0.04395604395604396,
+              0.17582417582417584
+            ],
+            "model_as_human": [
+              0.02197802197802198,
+              0.13186813186813187
+            ]
+          },
+          "issued_tpr": 0.10989010989010989,
+          "mean_human": 0.18971892929605155,
+          "mean_model": 0.42076841837186807,
+          "model_as_human": 0.07692307692307693,
+          "n": 182,
+          "real": 91,
+          "selective_error": 0.14,
+          "synthetic": 91,
+          "tpr": 0.10989010989010989,
+          "tpr50": 0.38461538461538464
+        },
+        "distance": {
+          "difference": 0.0020555552072350227,
+          "end": 0.24166325006918546,
+          "interval": [
+            -0.003915420424434058,
+            0.007543067681426812
+          ],
+          "start": 0.2396076948619504
+        },
+        "n": 91,
+        "new_number": {
+          "difference": -0.18681318681318682,
+          "end": 0.01098901098901099,
+          "interval": [
+            -0.26373626373626374,
+            -0.10989010989010989
+          ],
+          "start": 0.1978021978021978
+        },
+        "probability": {
+          "difference": 0.2310494890758165,
+          "end": 0.42076841837186807,
+          "interval": [
+            0.18900851554852496,
+            0.27600061082061444
+          ],
+          "start": 0.18971892929605155
+        },
+        "reader_cap": {
+          "difference": 0.0,
+          "end": 0.01098901098901099,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "start": 0.01098901098901099
+        },
+        "transitions": {
+          "human_to_human": 7,
+          "human_to_model": 1,
+          "human_to_uncertain": 25,
+          "uncertain_to_model": 9,
+          "uncertain_to_uncertain": 49
+        },
+        "uncertain": {
+          "difference": 0.17582417582417584,
+          "end": 0.8131868131868132,
+          "interval": [
+            0.054945054945054944,
+            0.2967032967032967
+          ],
+          "start": 0.6373626373626373
+        },
+        "units": {
+          "difference": -16.428571428571427,
+          "end": 124.6043956043956,
+          "interval": [
+            -21.067307692307693,
+            -11.945054945054945
+          ],
+          "start": 141.03296703296704
+        }
+      },
+      "missing": 0,
+      "numbers": {
+        "complete": 310,
+        "introduced": 13,
+        "kept": 825,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.9439252336448598,
+              0.9844236760124611
+            ]
+          },
+          "rate": 0.9657320872274143
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "numbers_uncapped": {
+        "complete": 310,
+        "introduced": 13,
+        "kept": 825,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.9439252336448598,
+              0.9844236760124611
+            ]
+          },
+          "rate": 0.9657320872274143
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "second_to_model": {
+        "alert": {
+          "difference": 0.13,
+          "end": 0.14,
+          "interval": [
+            0.105,
+            0.155
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 454,
+          "auc": 0.8525828125,
+          "brier": 0.20304718041701328,
+          "coverage": 0.28375,
+          "ece": 0.17868153158684008,
+          "errors": 38,
+          "errors_per_input": 0.02375,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.8376471093750001,
+              0.8675585546875
+            ],
+            "brier": [
+              0.19424772467228685,
+              0.21161036051655951
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.1275,
+              0.175
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.263125,
+              0.304375
+            ],
+            "errors_per_input": [
+              0.016875,
+              0.031875
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.11746875,
+              0.16375
+            ],
+            "model_as_human": [
+              0.025,
+              0.0525
+            ]
+          },
+          "issued_tpr": 0.14,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.46681498996452864,
+          "model_as_human": 0.0375,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.08370044052863436,
+          "synthetic": 800,
+          "tpr": 0.15125,
+          "tpr50": 0.42375
+        },
+        "distance": {
+          "difference": 0.08075719929228593,
+          "end": 0.3255241410725147,
+          "interval": [
+            0.0632318312525568,
+            0.10001953939672731
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.13375,
+          "end": 0.01625,
+          "interval": [
+            -0.15878125,
+            -0.11
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.28572387652282466,
+          "end": 0.46681498996452864,
+          "interval": [
+            0.2692870103546454,
+            0.30197206063680393
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.01625,
+          "end": 0.00875,
+          "interval": [
+            -0.02625,
+            -0.0075
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_human": 23,
+          "human_to_model": 19,
+          "human_to_uncertain": 262,
+          "model_to_model": 5,
+          "model_to_uncertain": 3,
+          "uncertain_to_human": 7,
+          "uncertain_to_model": 88,
+          "uncertain_to_uncertain": 393
+        },
+        "uncertain": {
+          "difference": 0.2125,
+          "end": 0.8225,
+          "interval": [
+            0.17,
+            0.255
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -21.95375,
+          "end": 124.6425,
+          "interval": [
+            -23.688812499999997,
+            -20.34375
+          ],
+          "start": 146.59625
+        }
+      },
+      "tasks": 800,
+      "uncapped": {
+        "alert": {
+          "difference": 0.13,
+          "end": 0.14,
+          "interval": [
+            0.105,
+            0.155
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 454,
+          "auc": 0.8525828125,
+          "brier": 0.20304718041701328,
+          "coverage": 0.28375,
+          "ece": 0.17868153158684008,
+          "errors": 38,
+          "errors_per_input": 0.02375,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.8376471093750001,
+              0.8675585546875
+            ],
+            "brier": [
+              0.19424772467228685,
+              0.21161036051655951
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.1275,
+              0.175
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.263125,
+              0.304375
+            ],
+            "errors_per_input": [
+              0.016875,
+              0.031875
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.11746875,
+              0.16375
+            ],
+            "model_as_human": [
+              0.025,
+              0.0525
+            ]
+          },
+          "issued_tpr": 0.14,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.46681498996452864,
+          "model_as_human": 0.0375,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.08370044052863436,
+          "synthetic": 800,
+          "tpr": 0.15125,
+          "tpr50": 0.42375
+        },
+        "distance": {
+          "difference": 0.08075719929228593,
+          "end": 0.3255241410725147,
+          "interval": [
+            0.0632318312525568,
+            0.10001953939672731
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.13375,
+          "end": 0.01625,
+          "interval": [
+            -0.15878125,
+            -0.11
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.28572387652282466,
+          "end": 0.46681498996452864,
+          "interval": [
+            0.2692870103546454,
+            0.30197206063680393
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.01625,
+          "end": 0.00875,
+          "interval": [
+            -0.02625,
+            -0.0075
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_human": 23,
+          "human_to_model": 19,
+          "human_to_uncertain": 262,
+          "model_to_model": 5,
+          "model_to_uncertain": 3,
+          "uncertain_to_human": 7,
+          "uncertain_to_model": 88,
+          "uncertain_to_uncertain": 393
+        },
+        "uncertain": {
+          "difference": 0.2125,
+          "end": 0.8225,
+          "interval": [
+            0.17,
+            0.255
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -21.95375,
+          "end": 124.6425,
+          "interval": [
+            -23.688812499999997,
+            -20.34375
+          ],
+          "start": 146.59625
+        }
+      }
+    },
+    "ministral14": {
+      "clipped": 0,
+      "first_to_model": {
+        "alert": {
+          "difference": 0.60875,
+          "end": 0.61375,
+          "interval": [
+            0.57375,
+            0.64125
+          ],
+          "start": 0.005
+        },
+        "detection": {
+          "accepted": 784,
+          "auc": 0.9828140625,
+          "brier": 0.06527107253985802,
+          "coverage": 0.49,
+          "ece": 0.10573096533580412,
+          "errors": 4,
+          "errors_per_input": 0.0025,
+          "fpr": 0.005,
+          "fpr50": 0.0525,
+          "groups": 800,
+          "human_as_human": 0.36125,
+          "interval": {
+            "auc": [
+              0.9782171875,
+              0.9871025195312501
+            ],
+            "brier": [
+              0.060494480791025367,
+              0.07056086089029796
+            ],
+            "fpr": [
+              0.00125,
+              0.01
+            ],
+            "tpr": [
+              0.6112187499999999,
+              0.6775
+            ]
+          },
+          "issued_fpr": 0.005,
+          "issued_interval": {
+            "coverage": [
+              0.468125,
+              0.5125
+            ],
+            "errors_per_input": [
+              0.000625,
+              0.005
+            ],
+            "human_as_human": [
+              0.33,
+              0.395
+            ],
+            "issued_fpr": [
+              0.00125,
+              0.01
+            ],
+            "issued_tpr": [
+              0.58125,
+              0.6475
+            ],
+            "model_as_human": [
+              0.0,
+              0.0
+            ]
+          },
+          "issued_tpr": 0.61375,
+          "mean_human": 0.18386260349595682,
+          "mean_model": 0.8036610648305365,
+          "model_as_human": 0.0,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.00510204081632653,
+          "synthetic": 800,
+          "tpr": 0.64375,
+          "tpr50": 0.90375
+        },
+        "distance": {
+          "difference": 0.6271555999940621,
+          "end": 0.6271555999940621,
+          "interval": [
+            0.6188575471554917,
+            0.6356603813467728
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.0875,
+          "end": 0.0875,
+          "interval": [
+            0.06875,
+            0.1075
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": 0.6197984613345795,
+          "end": 0.8036610648305365,
+          "interval": [
+            0.6046170278737192,
+            0.634907384665505
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": -0.00875,
+          "end": 0.0075,
+          "interval": [
+            -0.0175,
+            0.0
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_model": 153,
+          "human_to_uncertain": 136,
+          "model_to_model": 4,
+          "uncertain_to_model": 334,
+          "uncertain_to_uncertain": 173
+        },
+        "uncertain": {
+          "difference": -0.2475,
+          "end": 0.38625,
+          "interval": [
+            -0.29753124999999997,
+            -0.1999687500000002
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": -23.19125,
+          "end": 118.07875,
+          "interval": [
+            -24.456625,
+            -21.94984375
+          ],
+          "start": 141.27
+        }
+      },
+      "first_to_second": {
+        "alert": {
+          "difference": 0.005,
+          "end": 0.01,
+          "interval": [
+            0.0,
+            0.01125
+          ],
+          "start": 0.005
+        },
+        "distance": {
+          "difference": 0.2447669417802288,
+          "end": 0.2447669417802288,
+          "interval": [
+            0.227451260107867,
+            0.26039718732699885
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.15,
+          "end": 0.15,
+          "interval": [
+            0.12625,
+            0.175
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": -0.0027714900542527726,
+          "end": 0.18109111344170403,
+          "interval": [
+            -0.010044696495535008,
+            0.004670184742943499
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": 0.00875,
+          "end": 0.025,
+          "interval": [
+            0.00125,
+            0.0175
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_human": 243,
+          "human_to_uncertain": 46,
+          "model_to_model": 3,
+          "model_to_uncertain": 1,
+          "uncertain_to_human": 61,
+          "uncertain_to_model": 5,
+          "uncertain_to_uncertain": 441
+        },
+        "uncertain": {
+          "difference": -0.02375,
+          "end": 0.61,
+          "interval": [
+            -0.05003125,
+            0.0025
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": 5.32625,
+          "end": 146.59625,
+          "interval": [
+            3.7846562500000003,
+            6.887781249999999
+          ],
+          "start": 141.27
+        }
+      },
+      "matched": {
+        "alert": {
+          "difference": 0.48484848484848486,
+          "end": 0.48484848484848486,
+          "interval": [
+            0.30303030303030304,
+            0.6666666666666666
+          ],
+          "start": 0.0
+        },
+        "detection": {
+          "accepted": 31,
+          "auc": 0.9908172635445363,
+          "brier": 0.06935132742937725,
+          "coverage": 0.4696969696969697,
+          "ece": 0.15482159960594377,
+          "errors": 0,
+          "errors_per_input": 0.0,
+          "fpr": 0.0,
+          "fpr50": 0.030303030303030304,
+          "groups": 33,
+          "human_as_human": 0.45454545454545453,
+          "interval": {
+            "auc": [
+              0.9687786960514233,
+              1.0
+            ],
+            "brier": [
+              0.047806779730859165,
+              0.09295043681670545
+            ],
+            "fpr": [
+              0.0,
+              0.0
+            ],
+            "tpr": [
+              0.36363636363636365,
+              0.696969696969697
+            ]
+          },
+          "issued_fpr": 0.0,
+          "issued_interval": {
+            "coverage": [
+              0.3484848484848485,
+              0.5909090909090909
+            ],
+            "errors_per_input": [
+              0.0,
+              0.0
+            ],
+            "human_as_human": [
+              0.2727272727272727,
+              0.6363636363636364
+            ],
+            "issued_fpr": [
+              0.0,
+              0.0
+            ],
+            "issued_tpr": [
+              0.30303030303030304,
+              0.637121212121208
+            ],
+            "model_as_human": [
+              0.0,
+              0.0
+            ]
+          },
+          "issued_tpr": 0.48484848484848486,
+          "mean_human": 0.15515163353661668,
+          "mean_model": 0.7484999932754001,
+          "model_as_human": 0.0,
+          "n": 66,
+          "real": 33,
+          "selective_error": 0.0,
+          "synthetic": 33,
+          "tpr": 0.5454545454545454,
+          "tpr50": 0.8787878787878788
+        },
+        "distance": {
+          "difference": -0.0029494598440988036,
+          "end": 0.6146484337880459,
+          "interval": [
+            -0.01243446572361967,
+            0.007334957417730818
+          ],
+          "start": 0.6175978936321447
+        },
+        "n": 33,
+        "new_number": {
+          "difference": -0.18181818181818182,
+          "end": 0.06060606060606061,
+          "interval": [
+            -0.36363636363636365,
+            -0.030303030303030304
+          ],
+          "start": 0.24242424242424243
+        },
+        "probability": {
+          "difference": 0.5933483597387833,
+          "end": 0.7484999932754001,
+          "interval": [
+            0.5160848465110788,
+            0.6705555004798379
+          ],
+          "start": 0.15515163353661668
+        },
+        "reader_cap": {
+          "difference": 0.030303030303030304,
+          "end": 0.030303030303030304,
+          "interval": [
+            0.0,
+            0.09090909090909091
+          ],
+          "start": 0.0
+        },
+        "transitions": {
+          "human_to_model": 7,
+          "human_to_uncertain": 8,
+          "uncertain_to_model": 9,
+          "uncertain_to_uncertain": 9
+        },
+        "uncertain": {
+          "difference": -0.030303030303030304,
+          "end": 0.5151515151515151,
+          "interval": [
+            -0.2727272727272727,
+            0.21212121212121213
+          ],
+          "start": 0.5454545454545454
+        },
+        "units": {
+          "difference": -25.12121212121212,
+          "end": 115.48484848484848,
+          "interval": [
+            -36.75909090909091,
+            -13.211363636363641
+          ],
+          "start": 140.6060606060606
+        }
+      },
+      "missing": 0,
+      "numbers": {
+        "complete": 269,
+        "introduced": 70,
+        "kept": 752,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.7975077881619937,
+              0.8753894080996885
+            ]
+          },
+          "rate": 0.838006230529595
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "numbers_uncapped": {
+        "complete": 269,
+        "introduced": 70,
+        "kept": 752,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.7975077881619937,
+              0.8753894080996885
+            ]
+          },
+          "rate": 0.838006230529595
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "second_to_model": {
+        "alert": {
+          "difference": 0.60375,
+          "end": 0.61375,
+          "interval": [
+            0.57,
+            0.63625
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 803,
+          "auc": 0.9821875,
+          "brier": 0.06472794914216076,
+          "coverage": 0.501875,
+          "ece": 0.10696305326499461,
+          "errors": 8,
+          "errors_per_input": 0.005,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.976642734375,
+              0.98726310546875
+            ],
+            "brier": [
+              0.05943559192842031,
+              0.07018099688293664
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.6112187499999999,
+              0.6775
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.47875,
+              0.525625
+            ],
+            "errors_per_input": [
+              0.001875,
+              0.008125
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.58125,
+              0.6475
+            ],
+            "model_as_human": [
+              0.0,
+              0.0
+            ]
+          },
+          "issued_tpr": 0.61375,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.8036610648305365,
+          "model_as_human": 0.0,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.009962640099626401,
+          "synthetic": 800,
+          "tpr": 0.64375,
+          "tpr50": 0.90375
+        },
+        "distance": {
+          "difference": 0.38238865821383333,
+          "end": 0.6271555999940621,
+          "interval": [
+            0.3655060359273989,
+            0.4013141155945701
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.0625,
+          "end": 0.0875,
+          "interval": [
+            -0.0925,
+            -0.03375
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.6225699513888323,
+          "end": 0.8036610648305365,
+          "interval": [
+            0.6066435339255734,
+            0.6381942359839354
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.0175,
+          "end": 0.0075,
+          "interval": [
+            -0.03,
+            -0.00625
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_model": 174,
+          "human_to_uncertain": 130,
+          "model_to_model": 7,
+          "model_to_uncertain": 1,
+          "uncertain_to_model": 310,
+          "uncertain_to_uncertain": 178
+        },
+        "uncertain": {
+          "difference": -0.22375,
+          "end": 0.38625,
+          "interval": [
+            -0.27128125,
+            -0.175
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -28.5175,
+          "end": 118.07875,
+          "interval": [
+            -30.34403125,
+            -26.71609375
+          ],
+          "start": 146.59625
+        }
+      },
+      "tasks": 800,
+      "uncapped": {
+        "alert": {
+          "difference": 0.60375,
+          "end": 0.61375,
+          "interval": [
+            0.57,
+            0.63625
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 803,
+          "auc": 0.9821875,
+          "brier": 0.06472794914216076,
+          "coverage": 0.501875,
+          "ece": 0.10696305326499461,
+          "errors": 8,
+          "errors_per_input": 0.005,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.976642734375,
+              0.98726310546875
+            ],
+            "brier": [
+              0.05943559192842031,
+              0.07018099688293664
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.6112187499999999,
+              0.6775
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.47875,
+              0.525625
+            ],
+            "errors_per_input": [
+              0.001875,
+              0.008125
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.58125,
+              0.6475
+            ],
+            "model_as_human": [
+              0.0,
+              0.0
+            ]
+          },
+          "issued_tpr": 0.61375,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.8036610648305365,
+          "model_as_human": 0.0,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.009962640099626401,
+          "synthetic": 800,
+          "tpr": 0.64375,
+          "tpr50": 0.90375
+        },
+        "distance": {
+          "difference": 0.38238865821383333,
+          "end": 0.6271555999940621,
+          "interval": [
+            0.3655060359273989,
+            0.4013141155945701
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.0625,
+          "end": 0.0875,
+          "interval": [
+            -0.0925,
+            -0.03375
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.6225699513888323,
+          "end": 0.8036610648305365,
+          "interval": [
+            0.6066435339255734,
+            0.6381942359839354
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.0175,
+          "end": 0.0075,
+          "interval": [
+            -0.03,
+            -0.00625
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_model": 174,
+          "human_to_uncertain": 130,
+          "model_to_model": 7,
+          "model_to_uncertain": 1,
+          "uncertain_to_model": 310,
+          "uncertain_to_uncertain": 178
+        },
+        "uncertain": {
+          "difference": -0.22375,
+          "end": 0.38625,
+          "interval": [
+            -0.27128125,
+            -0.175
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -28.5175,
+          "end": 118.07875,
+          "interval": [
+            -30.34403125,
+            -26.71609375
+          ],
+          "start": 146.59625
+        }
+      }
+    },
+    "qwen9": {
+      "clipped": 0,
+      "first_to_model": {
+        "alert": {
+          "difference": 0.2375,
+          "end": 0.2425,
+          "interval": [
+            0.2075,
+            0.26625
+          ],
+          "start": 0.005
+        },
+        "detection": {
+          "accepted": 493,
+          "auc": 0.906865625,
+          "brier": 0.15532242014399733,
+          "coverage": 0.308125,
+          "ece": 0.14135474275972196,
+          "errors": 10,
+          "errors_per_input": 0.00625,
+          "fpr": 0.005,
+          "fpr50": 0.0525,
+          "groups": 800,
+          "human_as_human": 0.36125,
+          "interval": {
+            "auc": [
+              0.89528943359375,
+              0.9186420703125
+            ],
+            "brier": [
+              0.1480239214765567,
+              0.1628602264573931
+            ],
+            "fpr": [
+              0.00125,
+              0.01
+            ],
+            "tpr": [
+              0.24125,
+              0.3025
+            ]
+          },
+          "issued_fpr": 0.005,
+          "issued_interval": {
+            "coverage": [
+              0.28875,
+              0.3275
+            ],
+            "errors_per_input": [
+              0.0025,
+              0.01
+            ],
+            "human_as_human": [
+              0.33,
+              0.395
+            ],
+            "issued_fpr": [
+              0.00125,
+              0.01
+            ],
+            "issued_tpr": [
+              0.2125,
+              0.27125
+            ],
+            "model_as_human": [
+              0.0025,
+              0.01375
+            ]
+          },
+          "issued_tpr": 0.2425,
+          "mean_human": 0.18386260349595682,
+          "mean_model": 0.5673099276751561,
+          "model_as_human": 0.0075,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.02028397565922921,
+          "synthetic": 800,
+          "tpr": 0.2725,
+          "tpr50": 0.5725
+        },
+        "distance": {
+          "difference": 0.3784808029402247,
+          "end": 0.3784808029402247,
+          "interval": [
+            0.37038299131393787,
+            0.3863132341763842
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.0325,
+          "end": 0.0325,
+          "interval": [
+            0.02125,
+            0.04625
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": 0.3834473241791993,
+          "end": 0.5673099276751561,
+          "interval": [
+            0.3678137558074932,
+            0.3988403797497023
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": -0.01,
+          "end": 0.00625,
+          "interval": [
+            -0.0175,
+            -0.0025
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_human": 6,
+          "human_to_model": 28,
+          "human_to_uncertain": 255,
+          "model_to_model": 4,
+          "uncertain_to_model": 162,
+          "uncertain_to_uncertain": 345
+        },
+        "uncertain": {
+          "difference": 0.11625,
+          "end": 0.75,
+          "interval": [
+            0.06625,
+            0.165
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": -19.15625,
+          "end": 122.11375,
+          "interval": [
+            -20.10503125,
+            -18.167437500000002
+          ],
+          "start": 141.27
+        }
+      },
+      "first_to_second": {
+        "alert": {
+          "difference": 0.005,
+          "end": 0.01,
+          "interval": [
+            0.0,
+            0.01125
+          ],
+          "start": 0.005
+        },
+        "distance": {
+          "difference": 0.2447669417802288,
+          "end": 0.2447669417802288,
+          "interval": [
+            0.227451260107867,
+            0.26039718732699885
+          ],
+          "start": 0.0
+        },
+        "n": 800,
+        "new_number": {
+          "difference": 0.15,
+          "end": 0.15,
+          "interval": [
+            0.12625,
+            0.175
+          ],
+          "start": 0.0
+        },
+        "probability": {
+          "difference": -0.0027714900542527726,
+          "end": 0.18109111344170403,
+          "interval": [
+            -0.010044696495535008,
+            0.004670184742943499
+          ],
+          "start": 0.18386260349595682
+        },
+        "reader_cap": {
+          "difference": 0.00875,
+          "end": 0.025,
+          "interval": [
+            0.00125,
+            0.0175
+          ],
+          "start": 0.01625
+        },
+        "transitions": {
+          "human_to_human": 243,
+          "human_to_uncertain": 46,
+          "model_to_model": 3,
+          "model_to_uncertain": 1,
+          "uncertain_to_human": 61,
+          "uncertain_to_model": 5,
+          "uncertain_to_uncertain": 441
+        },
+        "uncertain": {
+          "difference": -0.02375,
+          "end": 0.61,
+          "interval": [
+            -0.05003125,
+            0.0025
+          ],
+          "start": 0.63375
+        },
+        "units": {
+          "difference": 5.32625,
+          "end": 146.59625,
+          "interval": [
+            3.7846562500000003,
+            6.887781249999999
+          ],
+          "start": 141.27
+        }
+      },
+      "matched": {
+        "alert": {
+          "difference": 0.2318840579710145,
+          "end": 0.2318840579710145,
+          "interval": [
+            0.13043478260869565,
+            0.3333333333333333
+          ],
+          "start": 0.0
+        },
+        "detection": {
+          "accepted": 44,
+          "auc": 0.8564377231674019,
+          "brier": 0.18027356886675097,
+          "coverage": 0.3188405797101449,
+          "ece": 0.1522438715242049,
+          "errors": 4,
+          "errors_per_input": 0.028985507246376812,
+          "fpr": 0.0,
+          "fpr50": 0.043478260869565216,
+          "groups": 69,
+          "human_as_human": 0.34782608695652173,
+          "interval": {
+            "auc": [
+              0.8064455996639361,
+              0.9059021214030666
+            ],
+            "brier": [
+              0.14836699221625388,
+              0.21345117625441004
+            ],
+            "fpr": [
+              0.0,
+              0.0
+            ],
+            "tpr": [
+              0.15942028985507245,
+              0.37681159420289856
+            ]
+          },
+          "issued_fpr": 0.0,
+          "issued_interval": {
+            "coverage": [
+              0.2463768115942029,
+              0.39855072463768115
+            ],
+            "errors_per_input": [
+              0.007246376811594203,
+              0.057971014492753624
+            ],
+            "human_as_human": [
+              0.2463768115942029,
+              0.463768115942029
+            ],
+            "issued_fpr": [
+              0.0,
+              0.0
+            ],
+            "issued_tpr": [
+              0.13043478260869565,
+              0.3333333333333333
+            ],
+            "model_as_human": [
+              0.014492753623188406,
+              0.11594202898550725
+            ]
+          },
+          "issued_tpr": 0.2318840579710145,
+          "mean_human": 0.17543862903725602,
+          "mean_model": 0.5200736279143341,
+          "model_as_human": 0.057971014492753624,
+          "n": 138,
+          "real": 69,
+          "selective_error": 0.09090909090909091,
+          "synthetic": 69,
+          "tpr": 0.2608695652173913,
+          "tpr50": 0.5072463768115942
+        },
+        "distance": {
+          "difference": 0.004136160360873906,
+          "end": 0.3145990801047788,
+          "interval": [
+            -0.002977715211920164,
+            0.010980013155805766
+          ],
+          "start": 0.3104629197439049
+        },
+        "n": 69,
+        "new_number": {
+          "difference": -0.15942028985507245,
+          "end": 0.0,
+          "interval": [
+            -0.2463768115942029,
+            -0.07246376811594203
+          ],
+          "start": 0.15942028985507245
+        },
+        "probability": {
+          "difference": 0.34463499887707816,
+          "end": 0.5200736279143341,
+          "interval": [
+            0.28058334112157396,
+            0.4073841596093315
+          ],
+          "start": 0.17543862903725602
+        },
+        "reader_cap": {
+          "difference": -0.014492753623188406,
+          "end": 0.014492753623188406,
+          "interval": [
+            -0.043478260869565216,
+            0.0
+          ],
+          "start": 0.028985507246376812
+        },
+        "transitions": {
+          "human_to_human": 4,
+          "human_to_model": 2,
+          "human_to_uncertain": 18,
+          "uncertain_to_model": 14,
+          "uncertain_to_uncertain": 31
+        },
+        "uncertain": {
+          "difference": 0.057971014492753624,
+          "end": 0.7101449275362319,
+          "interval": [
+            -0.10144927536231885,
+            0.21739130434782608
+          ],
+          "start": 0.6521739130434783
+        },
+        "units": {
+          "difference": -21.246376811594203,
+          "end": 124.1159420289855,
+          "interval": [
+            -27.319927536231884,
+            -15.08695652173913
+          ],
+          "start": 145.36231884057972
+        }
+      },
+      "missing": 0,
+      "numbers": {
+        "complete": 296,
+        "introduced": 26,
+        "kept": 798,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.8909657320872274,
+              0.9501557632398754
+            ]
+          },
+          "rate": 0.9221183800623053
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "numbers_uncapped": {
+        "complete": 296,
+        "introduced": 26,
+        "kept": 798,
+        "n": 321,
+        "share": {
+          "issued_interval": {
+            "rate": [
+              0.8909657320872274,
+              0.9501557632398754
+            ]
+          },
+          "rate": 0.9221183800623053
+        },
+        "targets": 838,
+        "tasks": 800
+      },
+      "second_to_model": {
+        "alert": {
+          "difference": 0.2325,
+          "end": 0.2425,
+          "interval": [
+            0.2025,
+            0.26125
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 512,
+          "auc": 0.90988359375,
+          "brier": 0.1547792967463001,
+          "coverage": 0.32,
+          "ece": 0.14375950623042694,
+          "errors": 14,
+          "errors_per_input": 0.00875,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.8978084375,
+              0.92173763671875
+            ],
+            "brier": [
+              0.14694823806073518,
+              0.16294146627931425
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.24125,
+              0.3025
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.3,
+              0.34
+            ],
+            "errors_per_input": [
+              0.004375,
+              0.013140624999999915
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.2125,
+              0.27125
+            ],
+            "model_as_human": [
+              0.0025,
+              0.01375
+            ]
+          },
+          "issued_tpr": 0.2425,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.5673099276751561,
+          "model_as_human": 0.0075,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.02734375,
+          "synthetic": 800,
+          "tpr": 0.2725,
+          "tpr50": 0.5725
+        },
+        "distance": {
+          "difference": 0.13371386115999587,
+          "end": 0.3784808029402247,
+          "interval": [
+            0.11644941258309784,
+            0.15296525177450973
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.1175,
+          "end": 0.0325,
+          "interval": [
+            -0.1425,
+            -0.09125
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.38621881423345206,
+          "end": 0.5673099276751561,
+          "interval": [
+            0.36938076073814435,
+            0.40370050156129506
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.01875,
+          "end": 0.00625,
+          "interval": [
+            -0.03,
+            -0.0075
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_human": 6,
+          "human_to_model": 36,
+          "human_to_uncertain": 262,
+          "model_to_model": 8,
+          "uncertain_to_model": 150,
+          "uncertain_to_uncertain": 338
+        },
+        "uncertain": {
+          "difference": 0.14,
+          "end": 0.75,
+          "interval": [
+            0.09125,
+            0.18875
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -24.4825,
+          "end": 122.11375,
+          "interval": [
+            -26.10003125,
+            -22.82984375
+          ],
+          "start": 146.59625
+        }
+      },
+      "tasks": 800,
+      "uncapped": {
+        "alert": {
+          "difference": 0.2325,
+          "end": 0.2425,
+          "interval": [
+            0.2025,
+            0.26125
+          ],
+          "start": 0.01
+        },
+        "detection": {
+          "accepted": 512,
+          "auc": 0.90988359375,
+          "brier": 0.1547792967463001,
+          "coverage": 0.32,
+          "ece": 0.14375950623042694,
+          "errors": 14,
+          "errors_per_input": 0.00875,
+          "fpr": 0.01,
+          "fpr50": 0.05,
+          "groups": 800,
+          "human_as_human": 0.38,
+          "interval": {
+            "auc": [
+              0.8978084375,
+              0.92173763671875
+            ],
+            "brier": [
+              0.14694823806073518,
+              0.16294146627931425
+            ],
+            "fpr": [
+              0.00375,
+              0.01625
+            ],
+            "tpr": [
+              0.24125,
+              0.3025
+            ]
+          },
+          "issued_fpr": 0.01,
+          "issued_interval": {
+            "coverage": [
+              0.3,
+              0.34
+            ],
+            "errors_per_input": [
+              0.004375,
+              0.013140624999999915
+            ],
+            "human_as_human": [
+              0.34625,
+              0.415
+            ],
+            "issued_fpr": [
+              0.00375,
+              0.01625
+            ],
+            "issued_tpr": [
+              0.2125,
+              0.27125
+            ],
+            "model_as_human": [
+              0.0025,
+              0.01375
+            ]
+          },
+          "issued_tpr": 0.2425,
+          "mean_human": 0.18109111344170403,
+          "mean_model": 0.5673099276751561,
+          "model_as_human": 0.0075,
+          "n": 1600,
+          "real": 800,
+          "selective_error": 0.02734375,
+          "synthetic": 800,
+          "tpr": 0.2725,
+          "tpr50": 0.5725
+        },
+        "distance": {
+          "difference": 0.13371386115999587,
+          "end": 0.3784808029402247,
+          "interval": [
+            0.11644941258309784,
+            0.15296525177450973
+          ],
+          "start": 0.2447669417802288
+        },
+        "n": 800,
+        "new_number": {
+          "difference": -0.1175,
+          "end": 0.0325,
+          "interval": [
+            -0.1425,
+            -0.09125
+          ],
+          "start": 0.15
+        },
+        "probability": {
+          "difference": 0.38621881423345206,
+          "end": 0.5673099276751561,
+          "interval": [
+            0.36938076073814435,
+            0.40370050156129506
+          ],
+          "start": 0.18109111344170403
+        },
+        "reader_cap": {
+          "difference": -0.01875,
+          "end": 0.00625,
+          "interval": [
+            -0.03,
+            -0.0075
+          ],
+          "start": 0.025
+        },
+        "transitions": {
+          "human_to_human": 6,
+          "human_to_model": 36,
+          "human_to_uncertain": 262,
+          "model_to_model": 8,
+          "uncertain_to_model": 150,
+          "uncertain_to_uncertain": 338
+        },
+        "uncertain": {
+          "difference": 0.14,
+          "end": 0.75,
+          "interval": [
+            0.09125,
+            0.18875
+          ],
+          "start": 0.61
+        },
+        "units": {
+          "difference": -24.4825,
+          "end": 122.11375,
+          "interval": [
+            -26.10003125,
+            -22.82984375
+          ],
+          "start": 146.59625
+        }
+      }
+    }
+  },
+  "stable": 256,
+  "submissions": {
+    "2018": {
+      "alert": {
+        "difference": 0.001092896174863388,
+        "end": 0.015300546448087432,
+        "interval": [
+          -0.006557377049180328,
+          0.008743169398907104
+        ],
+        "start": 0.014207650273224045
+      },
+      "distance": {
+        "difference": 0.24294550549765206,
+        "end": 0.24294550549765206,
+        "interval": [
+          0.22765678952000395,
+          0.2587175636351251
+        ],
+        "start": 0.0
+      },
+      "n": 915,
+      "new_number": {
+        "difference": 0.16065573770491803,
+        "end": 0.16065573770491803,
+        "interval": [
+          0.1366120218579235,
+          0.18469945355191256
+        ],
+        "start": 0.0
+      },
+      "probability": {
+        "difference": -0.008525289179707038,
+        "end": 0.17811126990330958,
+        "interval": [
+          -0.015259478113975381,
+          -0.001427688507637768
+        ],
+        "start": 0.1866365590830166
+      },
+      "reader_cap": {
+        "difference": 0.001092896174863388,
+        "end": 0.02841530054644809,
+        "interval": [
+          -0.007650273224043716,
+          0.009836065573770493
+        ],
+        "start": 0.0273224043715847
+      },
+      "transitions": {
+        "human_to_human": 266,
+        "human_to_uncertain": 70,
+        "model_to_model": 7,
+        "model_to_uncertain": 6,
+        "uncertain_to_human": 77,
+        "uncertain_to_model": 7,
+        "uncertain_to_uncertain": 482
+      },
+      "uncertain": {
+        "difference": -0.008743169398907104,
+        "end": 0.6098360655737705,
+        "interval": [
+          -0.036065573770491806,
+          0.017486338797814208
+        ],
+        "start": 0.6185792349726776
+      },
+      "units": {
+        "difference": 5.827322404371585,
+        "end": 148.272131147541,
+        "interval": [
+          4.2829781420765025,
+          7.415327868852459
+        ],
+        "start": 142.4448087431694
+      }
+    },
+    "2019": {
+      "alert": {
+        "difference": -0.001,
+        "end": 0.009,
+        "interval": [
+          -0.009,
+          0.007
+        ],
+        "start": 0.01
+      },
+      "distance": {
+        "difference": 0.25015970103243035,
+        "end": 0.25015970103243035,
+        "interval": [
+          0.2344952534439313,
+          0.26521082399754875
+        ],
+        "start": 0.0
+      },
+      "n": 1000,
+      "new_number": {
+        "difference": 0.145,
+        "end": 0.145,
+        "interval": [
+          0.123,
+          0.168
+        ],
+        "start": 0.0
+      },
+      "probability": {
+        "difference": -0.0049657345196209395,
+        "end": 0.17449441188172046,
+        "interval": [
+          -0.01230432776649823,
+          0.0018857755857079443
+        ],
+        "start": 0.17946014640134142
+      },
+      "reader_cap": {
+        "difference": 0.007,
+        "end": 0.029,
+        "interval": [
+          -0.001,
+          0.015024999999999863
+        ],
+        "start": 0.022
+      },
+      "transitions": {
+        "human_to_human": 320,
+        "human_to_uncertain": 70,
+        "model_to_model": 2,
+        "model_to_uncertain": 8,
+        "uncertain_to_human": 68,
+        "uncertain_to_model": 7,
+        "uncertain_to_uncertain": 525
+      },
+      "uncertain": {
+        "difference": 0.003,
+        "end": 0.603,
+        "interval": [
+          -0.022,
+          0.026
+        ],
+        "start": 0.6
+      },
+      "units": {
+        "difference": 3.904,
+        "end": 150.277,
+        "interval": [
+          2.36695,
+          5.459224999999998
+        ],
+        "start": 146.373
+      }
+    },
+    "all": {
+      "alert": {
+        "difference": 0.0,
+        "end": 0.012010443864229765,
+        "interval": [
+          -0.005221932114882507,
+          0.005221932114882507
+        ],
+        "start": 0.012010443864229765
+      },
+      "distance": {
+        "difference": 0.24671270943226215,
+        "end": 0.24671270943226215,
+        "interval": [
+          0.23542891003431568,
+          0.2573632491929303
+        ],
+        "start": 0.0
+      },
+      "n": 1915,
+      "new_number": {
+        "difference": 0.1524804177545692,
+        "end": 0.1524804177545692,
+        "interval": [
+          0.1352480417754569,
+          0.1691906005221932
+        ],
+        "start": 0.0
+      },
+      "probability": {
+        "difference": -0.0066665139002887105,
+        "end": 0.1762225711975189,
+        "interval": [
+          -0.011656104200131422,
+          -0.0019235697629129507
+        ],
+        "start": 0.18288908509780763
+      },
+      "reader_cap": {
+        "difference": 0.004177545691906005,
+        "end": 0.028720626631853787,
+        "interval": [
+          -0.001566579634464752,
+          0.010443864229765013
+        ],
+        "start": 0.02454308093994778
+      },
+      "transitions": {
+        "human_to_human": 586,
+        "human_to_uncertain": 140,
+        "model_to_model": 9,
+        "model_to_uncertain": 14,
+        "uncertain_to_human": 145,
+        "uncertain_to_model": 14,
+        "uncertain_to_uncertain": 1007
+      },
+      "uncertain": {
+        "difference": -0.0026109660574412533,
+        "end": 0.6062663185378591,
+        "interval": [
+          -0.01985639686684073,
+          0.016723237597911157
+        ],
+        "start": 0.6088772845953002
+      },
+      "units": {
+        "difference": 4.822976501305483,
+        "end": 149.31906005221933,
+        "interval": [
+          3.7868015665796344,
+          5.918107049608355
+        ],
+        "start": 144.49608355091385
+      }
+    }
+  }
+}

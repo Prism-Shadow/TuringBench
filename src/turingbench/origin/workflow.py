@@ -351,6 +351,7 @@ def steps():
             "boundary_story prepare",
             "boundary_story infer",
             "boundary_story summary",
+            "story_location",
         ],
         "news-translation": [
             "news_translation",
@@ -581,6 +582,9 @@ def steps():
             "period_sources summary",
             "period summary",
             "period_eval",
+            "early_links collect",
+            "early_links summary",
+            "early_links assess",
         ],
         "archive-text": [
             "archive_fit prepare",

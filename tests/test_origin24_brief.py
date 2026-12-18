@@ -81,6 +81,8 @@ def test_voice_transfer_uses_matched_speakers_and_withholds_identity():
     for engine in ("reference", "lora"):
         transfer = transfer_note.study("speech", engine)
         assert "说话人身份" in transfer["condition"]
+        assert "16 位量化" in transfer["summary"]
+        assert ("84.3%" if engine == "lora" else "88.5%") in transfer["summary"]
         assert [v["key"] for v in transfer["archives"]] == ["native", "matched", "narrow"]
         for archive in transfer["archives"]:
             rows = archive["rows"]

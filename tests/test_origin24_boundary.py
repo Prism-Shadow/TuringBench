@@ -155,3 +155,73 @@ def test_story_position_ties_and_matched_chance_baseline():
     assert r["hit"]["estimate"] == 0.8
     assert r["matched"]["estimate"] == pytest.approx((5 / 3 + 1) / 5)
     assert r["difference"]["estimate"] == pytest.approx(0.8 - (5 / 3 + 1) / 5)
+
+
+def test_location_fit_and_calibration_never_read_held_out_features():
+    np, _, _ = numeric()
+    from turingbench.origin import story_location as positions
+
+    x = np.array([[0, 0, 0, 1, 1, 1, 1, 1, 1, 1], [1, 2, 4, 0, 0, 1, 1, 1, 1, 1]], float)
+    features = positions.signal(x)
+    assert features[0, 2] == pytest.approx([1.0, np.sqrt(2.1), 1.0])
+    assert features[0, 0, 2] == pytest.approx(7 / 9)
+    train = np.array([True, False])
+    design = positions.design({"s": features}, ["s"], train)
+    assert np.all(design[:, 9, 10:] == 0)
+    changed = features.copy()
+    changed[1] *= 100
+    assert np.array_equal(design[0], positions.design({"s": changed}, ["s"], train)[0])
+    y = np.array([2, 9])
+    theta = positions.fit(design, y)
+    _, grad, hessian = positions.objective(design, y, theta)
+    assert np.max(np.abs(grad)) < 1e-7
+    assert np.linalg.eigvalsh(hessian).min() >= 1 - 1e-8
+
+
+def test_location_auc_excludes_different_prevalences_in_other_folds():
+    np, _, _ = numeric()
+    from turingbench.origin import story_location as positions
+
+    folds = np.repeat([0, 1], 3)
+    z = folds.astype(float)
+    label = np.array([1, 1, 0, 0, 0, 1], bool)
+    weights = np.ones((2, len(folds)))
+    weights[1, :2] *= 20
+    assert positions.weighted_auc(label, z, weights)[0] < 0.5
+    assert np.allclose(positions.within_folds(label, z, weights, folds), 0.5)
+    assert np.allclose(positions.within_folds(label, label.astype(float), weights, folds), 1)
+    with pytest.raises(ValueError):
+        positions.within_folds(label, z, weights, label)
+
+
+def test_location_predictions_recover_held_out_log_loss_and_splits():
+    np, _, _ = numeric()
+    from turingbench.origin import story_location as positions
+
+    records, _ = positions.observations()
+    results = load_json(positions.OUT)
+    for name, rows in load_json(positions.PREDICTIONS)["arms"].items():
+        summary = results["arms"][name]
+        assert len(rows) == summary["n"]
+        assert len({x["group"] for x in rows}) == summary["groups"]
+        for train, test in positions.partitions(records, name):
+            a = {x["group"] for x, draw in zip(records, train, strict=True) if draw}
+            b = {x["group"] for x, draw in zip(records, test, strict=True) if draw}
+            assert not a & b
+            if name != "all":
+                assert {x["model"] for x, draw in zip(records, train, strict=True) if draw} == {
+                    "human",
+                    positions.ARMS[name][0],
+                }
+                assert {x["model"] for x, draw in zip(records, test, strict=True) if draw} == {
+                    "human",
+                    positions.ARMS[name][1],
+                }
+        for key, values in summary["estimates"].items():
+            p = np.array([x["probabilities"][key] for x in rows])
+            assert np.allclose(p.sum(axis=1), 1) and np.min(p) > 0
+            expected = -np.log(p[np.arange(len(p)), [x["last"] for x in rows]]).mean()
+            assert values["loss"]["estimate"] == pytest.approx(expected, abs=1e-7)
+            if key == "position":
+                assert values["within_auc"]["estimate"] == pytest.approx(0.5)
+                assert values["balanced_exact"]["estimate"] == pytest.approx(0.1)

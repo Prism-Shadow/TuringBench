@@ -1,0 +1,116 @@
+{
+  "additions": 216,
+  "both": 192,
+  "by_split": {
+    "cal": 21,
+    "dev": 20,
+    "test": 51,
+    "train": 124
+  },
+  "by_year": {
+    "2020": 99,
+    "2021": 117
+  },
+  "discrepancy": 0,
+  "inputs": {
+    "baseline": "111d7b298c29df1fe7e3c82e2c6475e8e445b4215b3346bd49054da41b42d601",
+    "earlier": "b29d182b9fe0142a971589d7c35c38ac93d6fb9c384b7d27efa358c24eeb6569",
+    "pages": "1fa757ee16928435ca33fe646389931ae2807e6f23794daf7f650d0f21107789",
+    "targets": "c9444223555400b47d8a439afe18093fc90a4fc8d29f362ba3d62cfc9a4f1a22",
+    "version": "article-links-v1"
+  },
+  "original": 160866,
+  "overlap": {
+    "0-0": 21,
+    "1-1": 171
+  },
+  "public_additions": {
+    "passages": 0,
+    "readable": 0,
+    "table": 248
+  },
+  "revised": {
+    "groups": 268,
+    "pairs": 2260,
+    "split_groups": {
+      "cal": 41,
+      "dev": 22,
+      "external": 1,
+      "test": 43,
+      "train": 161
+    },
+    "splits": {
+      "cal": 256,
+      "dev": 103,
+      "external": 231,
+      "test": 356,
+      "train": 1314
+    }
+  },
+  "sources": {
+    "commoncrawl": {
+      "all_confirmed_pages": 20,
+      "archived_pages": 37,
+      "confirmed_pages": 37,
+      "pages": 52,
+      "pairs": 325,
+      "relaxed": {
+        "adjacent": 154,
+        "context": 205,
+        "human": 226,
+        "ordered": 204
+      },
+      "strict": {
+        "adjacent": 153,
+        "context": 205,
+        "human": 225,
+        "ordered": 203
+      },
+      "with_copy": 227
+    },
+    "wayback": {
+      "all_confirmed_pages": 18,
+      "archived_pages": 33,
+      "confirmed_pages": 33,
+      "pages": 52,
+      "pairs": 325,
+      "relaxed": {
+        "adjacent": 133,
+        "context": 184,
+        "human": 206,
+        "ordered": 184
+      },
+      "strict": {
+        "adjacent": 133,
+        "context": 184,
+        "human": 206,
+        "ordered": 184
+      },
+      "with_copy": 206
+    }
+  },
+  "totals": {
+    "all_confirmed_pages": 21,
+    "archived_pages": 39,
+    "confirmed_pages": 39,
+    "pages": 52,
+    "pairs": 325,
+    "relaxed": {
+      "adjacent": 162,
+      "context": 218,
+      "human": 240,
+      "ordered": 217
+    },
+    "strict": {
+      "adjacent": 161,
+      "context": 218,
+      "human": 239,
+      "ordered": 216
+    },
+    "with_copy": 241
+  },
+  "unchanged": {
+    "different": 102,
+    "no_case_change": 44
+  }
+}
