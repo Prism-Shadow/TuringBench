@@ -16,6 +16,8 @@ Windows 用户可[下载本分支](https://github.com/Prism-Shadow/TuringBench/a
 
 模型会给出 AI 生成的概率估计和判断依据。证据不足时会明确提示。分数不能证明作者身份。[其他系统与命令行用法](research/origin24/README.md#试一份材料)
 
+在 Codex 里用 [`$turingbench-review`](.agents/skills/turingbench-review/SKILL.md) 可以对读两版稿件。[看 16 份模型稿改写前后的分数](examples/origin24/edits/CASES.md) · [先盲读再看结果](examples/origin24/edits/README.md)
+
 ## 跑评测
 
 用 PenguinHarness 可以先试 [12 道文本题](packages/README.md)，也可以[直接看第一题](packages/turingbench-text-mini-test/CASE-001-fiction/statement/README.md)。

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>TuringBench · 两版对读</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#182d29;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1060px;margin:auto;padding:26px 24px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #bec9bf;padding-bottom:15px}strong{letter-spacing:.04em}h1{font:600 clamp(24px,3.5vw,36px)/1.3 Georgia,"Songti SC",serif;margin:22px 0 4px}
+#domain,#count{color:#14644e;font-weight:600}p{margin:.4em 0 1em}small,details,.muted{font-size:14px;color:#51615a}
+article{border:1px solid #ccd4cc;border-radius:12px;background:#fffefa;padding:22px 24px 16px;min-width:0}
+article strong{color:#15715a;font-size:18px}article p{font:19px/1.65 Georgia,"Songti SC","SimSun",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}fieldset{border:0;padding:0;margin:16px 0;min-width:0}
+legend{padding:0;font-weight:650;margin-bottom:6px}label{display:inline-block;margin:4px 6px 2px 0;cursor:pointer}
+label span,button{display:inline-block;padding:8px 17px;background:white;border:1px solid #bccac0;border-radius:8px;font:inherit;color:inherit;cursor:pointer}
+input{position:absolute;opacity:0;width:1px;height:1px}input:focus-visible+span,button:focus-visible{outline:3px solid #ca832d}
+input:checked+span,button.primary{background:#115b4a;color:white;border-color:#115b4a}
+textarea{padding:10px 14px;font:inherit;border:1px solid #bccac0;border-radius:8px;background:#fffefa;width:100%;resize:vertical}
+button:disabled{opacity:.42;cursor:default}nav{padding:15px 0 25px;border-bottom:1px solid #bec9bf}details{margin-top:1em}summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{accent-color:#14644e;width:120px;height:10px}
+@media(max-width:700px){.pair{grid-template-columns:1fr}main{padding:17px}article{padding:15px}article p{font-size:17px}button,label span{padding:8px 11px}}
+</style>
+<main>
+<header><strong>TuringBench <span class="muted">／ 两版对读</span></strong>
+<div class="row"><span id="count" aria-live="polite"></span><progress id="progress" max="16" value="0"></progress></div></header>
+<div class="row"><h1>哪一版读起来更自然？</h1><span id="domain"></span></div>
+<p class="muted">只看这一对的措辞、连贯性和语境。两版都可能有问题，不必猜作者。看不懂的语言可以选“无法判断”。</p>
+<div class="pair"><article><strong>A</strong><p id="left"></p></article><article><strong>B</strong><p id="right"></p></article></div>
+<fieldset id="choice"><legend>读起来更自然的是</legend></fieldset>
+<fieldset id="meaning"><legend>两版的关键信息一致吗？</legend></fieldset>
+<label for="why">可选 · 哪个词句影响了你的判断？</label>
+<textarea id="why" rows="2" maxlength="240" placeholder="例如，说明动作先后或使用条件的地方。请勿填写个人信息。"></textarea>
+<nav><button id="back">上一对</button><small id="status" role="status"></small><button class="primary" id="next">下一对</button></nav>
+<p class="muted">评阅只在当前页面进行，不联网。刷新会重置进度。完成后下载一份匿名记录，由你决定是否交给研究者。</p>
+<details><summary>材料来源与许可</summary><p>研究用对照片段。原作仅作为上文来源，后续文字和编辑不代表原作者。转发时保留本说明及以下声明。</p><pre>                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+    1. Definitions.
+
+      &quot;License&quot; shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      &quot;Licensor&quot; shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      &quot;Legal Entity&quot; shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      &quot;control&quot; means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      &quot;You&quot; (or &quot;Your&quot;) shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      &quot;Source&quot; form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      &quot;Object&quot; form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      &quot;Work&quot; shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      &quot;Derivative Works&quot; shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      &quot;Contribution&quot; shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, &quot;submitted&quot;
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as &quot;Not a Contribution.&quot;
+
+      &quot;Contributor&quot; shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+    2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+    3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+    4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a &quot;NOTICE&quot; text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+    5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+    6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+    7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an &quot;AS IS&quot; BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+    8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+    9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+    END OF TERMS AND CONDITIONS
+
+    APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets &quot;[]&quot;
+      replaced with your own identifying information. (Don&#x27;t include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same &quot;printed page&quot; as the copyright notice for easier
+      identification within third-party archives.
+
+    Copyright [yyyy] [name of copyright owner]
+
+    Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+
+
+## Runtime Library Exception to the Apache 2.0 License: ##
+
+
+    As an exception, if you use this Software to compile your source code and
+    portions of this Software are embedded into the binary product as a result,
+    you may redistribute such product without providing attribution as would
+    otherwise be required by Sections 4(a), 4(b) and 4(d) of the License.
+
+
+0107-unsaferawpointer · Swift Evolution contributors, authors credited in the linked proposal · https://github.com/swiftlang/swift-evolution/blob/23405a18e3ebbe69fcb37b0d316aa4ec5a7b6c46/proposals/0107-unsaferawpointer.md · Apache-2.0 · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+0323-async-main-semantics · Swift Evolution contributors, authors credited in the linked proposal · https://github.com/swiftlang/swift-evolution/blob/23405a18e3ebbe69fcb37b0d316aa4ec5a7b6c46/proposals/0323-async-main-semantics.md · Apache-2.0 · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+2014-09-15-Rust-1.0 · The Rust Project contributors, authors credited in the linked post · https://github.com/rust-lang/blog.rust-lang.org/blob/9c13875bb1aded2812d9acaf5351238c1a2a08e4/posts/2014-09-15-Rust-1.0.md · MIT · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+Copyright (c) 2009 The Go Authors. All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+   * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+   * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+   * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+&quot;AS IS&quot; AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+Old Lady Mary: A Story of the Seen and the Unseen · Oliphant, Mrs. (Margaret) · Public domain in the USA. · https://www.gutenberg.org/ebooks/10049
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the &quot;Software&quot;), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+
+Po-No-Kah: An Indian Tale of Long Ago · Dodge, Mary Mapes · Public domain in the USA. · https://www.gutenberg.org/ebooks/11991
+
+The Girl&#x27;s Cabinet of Instructive and Moral Stories · Hawks, Francis L. (Francis Lister) · Public domain in the USA. · https://www.gutenberg.org/ebooks/10915
+
+Two Years Ago, Volume II. · Kingsley, Charles · Public domain in the USA. · https://www.gutenberg.org/ebooks/10995
+
+contributor-workshop · The Go Authors, Steve Francia, Cassandra Salisbury, Matt Broberg, Dmitri Shuralyov · https://github.com/golang/website/blob/f07bd53eacd2d2fce298fb0ea31be6c21f477159/_content/blog/contributor-workshop.md · CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/) and code BSD-3-Clause · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+gopls-vscode-go · The Go Authors, Go tools team · https://github.com/golang/website/blob/f07bd53eacd2d2fce298fb0ea31be6c21f477159/_content/blog/gopls-vscode-go.md · CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/) and code BSD-3-Clause · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+pep-0207 · Python Enhancement Proposals, authors credited in the linked source · https://github.com/python/peps/blob/f2f542d54442d7304b95ff6652ec89b6e6a2d45b/pep-0207.txt · PD declaration · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+pep-0279 · Python Enhancement Proposals, authors credited in the linked source · https://github.com/python/peps/blob/f2f542d54442d7304b95ff6652ec89b6e6a2d45b/pep-0279.txt · PD declaration · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+using-go-modules · The Go Authors, Tyler Bui-Palsulich, Eno Compton · https://github.com/golang/website/blob/f07bd53eacd2d2fce298fb0ea31be6c21f477159/_content/blog/using-go-modules.md · CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/) and code BSD-3-Clause · Excerpted and normalized. Markup, links and formatting may be removed. The generated continuation is separate.
+
+牛郎織女傳 · Zhu, Mingshi · Public domain in the USA. · https://www.gutenberg.org/ebooks/27217</pre></details>
+</main>
+<script id="materials" type="application/json">{"version":"editing-v1","questions":[{"token":"03da9c2c78268d59","domain":"架构文档","versions":[{"key":"577b15680eac103b2f95","body":"This gives developers an efficient way to set up the application's environment. By the time the main program needs any of the critical data or variables, they're ready to use. Using the initializer to set those variables can improve memory management and data integrity. The application may in turn perform better and be more stable."},{"key":"60c785ff8c486a66b06f","body":"This technique allows developers to set up their application environment efficiently, ensuring that critical data and variables are ready for use in the main program flow. By initializing variables in the initializer, memory management and data integrity can be improved, potentially enhancing the performance and stability of the application."}]},{"token":"2f3b6d4ce4c43336","domain":"架构文档","versions":[{"key":"1aa0094b00609525efab","body":"The more efficient alternative proposed was to use generator functions. A generator evaluates a sequence lazily. It works out the next value when asked for it, so there's no need to compute the whole sequence up front. That saves memory and CPU time. It's particularly useful with large datasets, which you can then process a bit at a time. This makes generators an ideal fit when you need to use memory efficiently and iterate quickly."},{"key":"e8864a284aea1dce7a45","body":"Instead, a more efficient strategy was proposed, utilizing generator functions. These functions allow for lazy evaluation, meaning they do not compute the entire sequence at once but generate values on-the-fly, saving memory and processing power. This method is particularly advantageous for large datasets, as it allows for incremental processing, making it ideal for scenarios requiring efficient memory usage and rapid iteration."}]},{"token":"3a6e75852b27eeb5","domain":"技术博客","versions":[{"key":"19dcf1af4f91be681565","body":"Go modules simplify dependency management with clear, versioned imports. Tools like go mod tidy help maintain clean, consistent dependency trees. This structure ensures reproducible builds and reduces version conflicts. As projects scale, explicit dependency declarations become essential for reliability and maintainability."},{"key":"d54ec59322695b1be444","body":"Go modules make dependencies easier to manage by spelling out what you import and at what version. Tools like go mod tidy help keep the dependency tree clean and consistent. That gives you reproducible builds and fewer version conflicts. As a project grows, you need to declare its dependencies explicitly to keep it reliable and easy to maintain."}]},{"token":"3fe389a5e31bb8e1","domain":"架构文档","versions":[{"key":"bf82269498d5809f532a","body":"The design requires conversions to go through explicit functions whose preconditions have been verified. Formal verification guarantees type safety. The functions generate runtime checks and documentation that help get pointer transformations right and give developers more confidence in them."},{"key":"f9b66ff65495a245b824","body":"The design enforces explicit conversion functions with verified preconditions, ensuring type safety through formal verification. These functions generate runtime checks and documentation, enhancing both correctness and developer trust in pointer transformations."}]},{"token":"42e5c0aee062a6e7","domain":"小说","versions":[{"key":"132af69eb08ad66ab146","body":"A wind smelling of damp earth and hay on fire whipped through the hedgerows. Tom gripped his cudgel tighter and searched the fields in the failing light. Beyond the stable a shadow stirred. Was that a girl he saw, or a fox, or something worse? He set his jaw. His heart thudded in time with the deepening hush of the night."},{"key":"871b0079e70bf8dc37c1","body":"The wind whipped through the hedgerows, carrying the scent of damp earth and burning hay. Tom tightened his grip on his cudgel, eyes scanning the darkening fields. A shadow moved beyond the stable-was it a girl? A fox? Or something worse? He clenched his jaw, heart thudding in time with the rising hush of the night."}]},{"token":"45fb6bf5427ba968","domain":"小说","versions":[{"key":"5b21bfbe73db7bcd4545","body":"马氏眼中怒火翻腾，指尖轻叩茶盏，却见金郎神色沉稳，只道：\"家产是父母所立，岂能因私怨易主？\"母舅缓缓起身，拂袖而立，声音如钟：\"若各怀私心，家道何存？\"屋内寂静，唯有风穿帘隙，拂动旧时账册，字迹斑驳，似在低语过往的恩怨。"},{"key":"fe4543c3a06ec5bff743","body":"马氏眼里直冒火，指尖却只在茶盏上轻轻地叩。金郎神色自若，只说了句：“家业是父母置下的，为了私怨，怎好换了主人？”母舅慢慢起身，拂袖而立，声如洪钟：“各人若只顾自己，这家道如何维持得住？”一屋子静悄悄的，只有风从帘缝里钻进来，吹动旧账册。那斑驳的字迹，仿佛在低诉从前的恩怨。"}]},{"token":"4e8d5772e3d49bea","domain":"小说","versions":[{"key":"3d5ca80c3ee4db9deee7","body":"老君凝神细察，只见那金童手持玉符，面带惶恐，手中符箓竟在风中化为灰烬。他轻叹一声，指尖一掐，一道金光掠过，金童身形微震，跪地叩首：\"臣知罪，愿以魂魄炼丹，赎罪于天。\""},{"key":"4662ec8333c807291729","body":"老君定睛细看，那金童手执玉符，满脸惊惶。风过处，手里的符竟化作了灰。老君轻叹一声，掐指间，便有一道金光掠过。金童微微一颤，跪下磕头道：“臣知罪了，情愿拿自己的魂魄炼丹，向上天赎罪。”"}]},{"token":"6cb1131f7774b3f3","domain":"小说","versions":[{"key":"ae69e80a617f85b64633","body":"天河里波浪翻滚，声如雷鸣。金童与天孙在浪心挣扎，两脚悬空，灵光渐渐散了。天将一刀直刺水晶宫门，刀光雪亮。宫内灵纹迸裂，碎光四溅。天河忽地一暗，天地间只剩下一声闷响，似钟又似磬，直沉入无边的幽冥里去。"},{"key":"e4b66301954a9c912c6b","body":"天河翻涌，水浪如雷，金童与天孙在波心挣扎，双足离地，灵光渐散。天将刀光如雪，直刺水晶宫门，宫中灵纹崩裂，碎光四溅，天河骤暗，天地间唯余一声闷响，如钟如磬，沉入无边幽冥。"}]},{"token":"87a22436c204debf","domain":"技术博客","versions":[{"key":"01ae8426bb6b6b2988a9","body":"The Nightly channel is what you use if you want the latest and greatest: it includes unstable features and libraries that may still change in backwards incompatible ways. Every six weeks, we cut a new branch and call it Beta."},{"key":"31488b86443c3b5bcda7","body":"If you want the very latest, you'll want the Nightly channel. You get unstable features and libraries there, and changes to them can still break backwards compatibility. Every six weeks we cut a fresh branch and name it Beta."}]},{"token":"96632cbbfc4a0dc4","domain":"技术博客","versions":[{"key":"09296aff6646adad022c","body":"What fixed it for us was getting everyone on the same setup and making a checklist part of onboarding. New contributors no longer run into mismatched email addresses or wonder which version of Go to use."},{"key":"611b42dabdd0d8d244af","body":"We fixed it by standardizing the environment and adding a checklist to the onboarding flow. Now, new contributors avoid these gotchas-no more email mismatches or Go version confusion."}]},{"token":"b91165a325d316f3","domain":"小说","versions":[{"key":"1aefde1034b89f4f44d8","body":"How unlike the barbarous practices of Europe were those of the women of India! They prized the form nature had given their daughters and the girls' freedom. Their gentle customs took due account of the delicacy of those young frames."},{"key":"dfa8e0a58bac6611aca9","body":"The women of India, so different from the barbarous practices of Europe, cherished their daughters' natural form and freedom. Their customs were gentle, respecting the delicate structure of their young bodies."}]},{"token":"c55a0431dc4d9da0","domain":"小说","versions":[{"key":"0908a43844d5436b5e32","body":"汝若再不改悔，吾定要重罚汝，以儆效尤。尔可速去，切记！"},{"key":"670eda764d6a55bf8731","body":"再不知悔改，吾必重惩汝，叫旁人不敢效仿。速去，切记吾言！"}]},{"token":"df6f95d80b30c979","domain":"小说","versions":[{"key":"03c218fe7a56ec33d980","body":"The dew clings to the rosebushes, glistening like scattered diamonds. Birds sing in the hedges, their voices clear as morning bells. Children laugh as they chase butterflies through the meadow. The air smells of earth and blossoms-sweet, fresh, alive. Even the old oak stands taller, as if breathing in the light. May has come, and the world stirs."},{"key":"ec01cbf6c92dce7728c4","body":"Dew clings to the rosebushes in drops that glitter like so many scattered diamonds. From the hedges comes birdsong as clear as morning bells. Across the meadow the children go laughing after butterflies. The air is alive with the sweet, fresh smell of earth and blossoms. Even the old oak stands a little taller, as though it were taking a breath of light. May is here and the world begins to stir."}]},{"token":"e7e8414c4e9ff387","domain":"小说","versions":[{"key":"39627376481501304a60","body":"The ink smudged slightly on the page, but she did not mind. Outside, the wind rattled the shutters, and the garden gate creaked open as if whispering secrets. She tucked the letter into her apron, warm with pride and something deeper-hope, like a spark beneath the frost."},{"key":"3e389fe05e0cf5a1d714","body":"The ink had smudged a little on the page. She didn't mind it. Outside, the wind set the shutters rattling. The garden gate creaked open as though it had secrets to whisper. She slipped the letter into her apron. Pride warmed her, and deeper down she felt the warmth of hope, a spark under the frost."}]},{"token":"e9d74c89e1760dec","domain":"架构文档","versions":[{"key":"4748511c1f922c5bcfe4","body":"It should make the same checks as PyObject_RichCompare() for special values like Py_EQ, Py_LE, Py_LT, Py_GT, Py_GE and Py_NE."},{"key":"7463ebda6d06410cf8a4","body":"It should also check for the same special values as PyObject_RichCompare(), such as Py_EQ, Py_LE, Py_LT, Py_GT, Py_GE, and Py_NE."}]},{"token":"f00b88ca976d0f86","domain":"技术博客","versions":[{"key":"90af37b953f1be6468a0","body":"The videos and animations are designed to provide a clear and concise overview of the product, making it easier for users to understand and utilize its features."},{"key":"a92630ceb11f9069315d","body":"The videos and animations are meant to give users a brief, clear look at the product so they can more easily understand what its features do and put them to use."}]}]}</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const {version,questions} = JSON.parse(el("materials").textContent);
+function shuffle(items) {
+  for (let i=items.length-1;i>0;i--) {
+    const j=Math.floor(Math.random()*(i+1));
+    [items[i],items[j]]=[items[j],items[i]];
+  }
+  return items;
+}
+shuffle(questions);
+const ratings=questions.map(q=>({token:q.token,order:shuffle(q.versions).map(v=>v.key),choice:"",meaning:"",note:""}));
+let pos=0;
+function options(id, entries) {
+  entries.forEach(([value,title])=>{
+    const lab=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");
+    input.type="radio";input.value=value;input.name=id;span.textContent=title;
+    input.onchange=()=>{ratings[pos][id]=value;update()};
+    lab.append(input,span);el(id).append(lab);
+  });
+}
+options("choice",[["A","A 更自然"],["B","B 更自然"],["tie","差不多"],["skip","无法判断"]]);
+options("meaning",[["same","一致"],["different","有出入"],["unsure","无法判断"]]);
+el("why").oninput=()=>{ratings[pos].note=el("why").value};
+function update(){
+  const answered=ratings.filter(v=>v.choice&&v.meaning).length;
+  el("progress").value=answered;
+  el("status").textContent="已完成 "+answered+" / "+ratings.length;
+  el("next").disabled=!(ratings[pos].choice&&ratings[pos].meaning);
+}
+function show(){
+  const current=questions[pos];
+  el("left").textContent=current.versions[0].body;
+  el("right").textContent=current.versions[1].body;
+  el("domain").textContent=current.domain;
+  el("count").textContent="第 "+(pos+1)+" 对 / "+ratings.length;
+  el("back").disabled=!pos;
+  el("next").textContent=pos===ratings.length-1?"下载评阅记录":"下一对";
+  document.querySelectorAll("input").forEach(input=>input.checked=input.value===ratings[pos][input.name]);
+  el("why").value=ratings[pos].note;
+  update();window.scrollTo(0,0);
+}
+el("back").onclick=()=>{if(pos){pos--;show()}};
+el("next").onclick=()=>{
+  if(pos<ratings.length-1){pos++;show();return}
+  if(!ratings.every(v=>v.choice&&v.meaning))return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify({version,ratings},null,2)],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="turingbench-ratings.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+  el("status").textContent="已完成。请保存下载的 JSON 文件。";
+};
+show();
+</script>
+</html>

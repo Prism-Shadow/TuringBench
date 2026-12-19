@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuringBench 作品复核"
+  short_description: "用本地检测器核对来源证据，比较两版材料并区分文风与来源判断"
+  default_prompt: "用 $turingbench-review 比较这两版材料的来源估计、可核对的证据和实际可读性。"
