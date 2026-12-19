@@ -1,0 +1,5 @@
+id = "CASE-001-fiction"
+title = "Text sampler · fiction 1"
+title_zh = "小说叙事 · 第 1 题"
+description = "Identify the generated side from the supplied pair(s)."
+description_zh = "根据两侧材料判断模型生成的一侧。"
