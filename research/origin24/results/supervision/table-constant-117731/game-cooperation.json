@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "game-cooperation",
+  "run": "table-constant-117731",
+  "sha256": "b54d1f112c25852002245348f2495a4c9027f281e69bb45a19e181ce35f7c4cf",
+  "source": "f19ad340959585f296d954029ff7a6d9c3062dc15b2ad76b881e1e32e5b35a27",
+  "weights": "93d01528f45ec36f134dcb41756bab18a3ba9d3df05d89e7e43324684361d940"
+}

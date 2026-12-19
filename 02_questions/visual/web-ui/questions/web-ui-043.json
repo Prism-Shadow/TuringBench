@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "web-ui-043",
+  "domain_id": "web-ui",
+  "family": "visual",
+  "split": "test",
+  "source_group": "original-visual-09",
+  "scenario_variant": 3,
+  "prompt": "任务领域：网页界面。\n已知材料（虚构评测情境）：\n社区录音计划：10 位参与者、20 分钟素材、6 段已获公开授权；其余素材不可放入公开成片；面向第一次录音的居民。\n本题要求：面向需要核实细节的人，保留条件、单位和信息来源区域。\n交付：可离线打开的单页 HTML，附 1440px 和 390px 截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "可离线打开的单页 HTML，附 1440px 和 390px 截图",
+  "rubric_id": "web-ui-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "1ff8f56728c1b61d5b56b9c610a82ea33e102245eaa301eafc5ebbbc16f695c0"
+}

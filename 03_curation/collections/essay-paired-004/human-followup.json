@@ -1,0 +1,42 @@
+{
+  "schema": "essay-human-review-followup/1",
+  "previous_report": "validation/essay-paired-003/human-review-001.json",
+  "status": "development_guidance_not_new_human_votes",
+  "items": [
+    {
+      "source_id": "exhibit",
+      "sentence_id": "S0014",
+      "action": "共同写作条件需要补充",
+      "note": "两位评审认为素材遗漏了影响评价。后续素材若收入这类内容，须标明是作者回顾时的评价，并查找对应原句；不把评价升级成已独立核实的普遍历史结论。"
+    },
+    {
+      "source_id": "exhibit",
+      "sentence_id": "S0008",
+      "action": "保留来源核对",
+      "note": "两位评审均选有依据，但至少一位使用了个人背景知识。不能据此将素材中未载的信息自动标为文本蕴含。"
+    },
+    {
+      "source_id": "mill",
+      "sentence_id": "S0007",
+      "action": "加入合理细节对照样例",
+      "note": "两位评审允许在豆类粥中具体举例。使用另写短句，不把该意见推广为任何新事实都可补充。"
+    },
+    {
+      "source_id": "mill",
+      "sentence_id": "S0008",
+      "action": "加入推断越界对照样例",
+      "note": "两位评审认为由粥中食物推断当地主要作物超出了素材。检查器需要区分感官补充和新的统计或因果断言。"
+    },
+    {
+      "source_id": "mill",
+      "sentence_id": "S0009",
+      "action": "继续保留争议",
+      "note": "锅大与口感关系的两位评审意见不同，不制造多数票或金标准。"
+    },
+    {
+      "source_id": "path",
+      "action": "后续条件补明确否定",
+      "note": "原作明说没有踩过出村路。以后任务应明确这一事实；旧批次及旧成绩保持原样，不用修订后的素材回算旧作品。"
+    }
+  ]
+}

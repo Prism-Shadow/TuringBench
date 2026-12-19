@@ -1,0 +1,26 @@
+{
+  "chart_pairs": 21,
+  "charts": "098eb690057268db6d2935c6eb6748fba02e14427f3bfa85920f208d176dc220",
+  "documents": 903,
+  "groups": 343,
+  "notices": {
+    "go.zip": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "rustblog.zip": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "swift.zip": "186c5f0192a754714a7e542233ddaaad28745626e0ad32e358d3f5af00afb84a",
+    "vl.zip": "f618900fd0d64046963b29f40590cdd1e341a2f41449f99110d82fd81fea808c"
+  },
+  "partitions": {
+    "cal": 282,
+    "dev": 199,
+    "test": 370,
+    "train": 1552
+  },
+  "sources": {
+    "go.zip": 536,
+    "peps.zip": 800,
+    "rustblog.zip": 382,
+    "swift.zip": 685
+  },
+  "text": "d83d454641bb0c1cd9ad2dd840e3bae504c4f6c8236c4cce49799ad5b88af3f7",
+  "text_pairs": 2403
+}

@@ -1,0 +1,470 @@
+[
+  {
+    "case": "68e80c6f6619bdfc1484bfbf",
+    "distances": [
+      5.407877604166667,
+      36.605794270833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      1223,
+      1
+    ],
+    "reverse": [
+      5.407877604166667,
+      36.097330729166664
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "468aa3a12018e3aafb617794",
+    "distances": [
+      5.106119791666667,
+      33.654622395833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      5092,
+      8
+    ],
+    "reverse": [
+      5.106119791666667,
+      32.9521484375
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "03017d7d1b240e3574eacb1a",
+    "distances": [
+      5.4326171875,
+      44.099283854166664
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      6397,
+      0
+    ],
+    "reverse": [
+      5.4326171875,
+      43.552083333333336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "7fd8127eea3473042f6c2ca2",
+    "distances": [
+      5.318033854166667,
+      26.45703125
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      8637,
+      4
+    ],
+    "reverse": [
+      5.318033854166667,
+      25.722330729166668
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "afa914c4619231cae8584879",
+    "distances": [
+      5.2822265625,
+      27.568359375
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      8676,
+      6
+    ],
+    "reverse": [
+      5.2822265625,
+      26.857747395833332
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "8146cd1e4c69f78808f01db2",
+    "distances": [
+      7.12890625,
+      29.842447916666668
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      9070,
+      2
+    ],
+    "reverse": [
+      7.12890625,
+      29.811848958333332
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "62fbebc3a5ba5ac965e4f474",
+    "distances": [
+      5.0166015625,
+      37.216471354166664
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_2.bin",
+      9966,
+      6
+    ],
+    "reverse": [
+      5.0166015625,
+      36.652669270833336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "32d9905c0a2350e6a8e9440e",
+    "distances": [
+      5.02734375,
+      41.2978515625
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      661,
+      1
+    ],
+    "reverse": [
+      5.02734375,
+      41.07421875
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "aaeebc2f600c749c05f91763",
+    "distances": [
+      5.157552083333333,
+      22.957682291666668
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      686,
+      0
+    ],
+    "reverse": [
+      5.157552083333333,
+      22.617838541666668
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "afa139e175bc8369344fec19",
+    "distances": [
+      5.509440104166667,
+      39.923828125
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      1152,
+      1
+    ],
+    "reverse": [
+      5.509440104166667,
+      39.5791015625
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "e8e69aa6721f433c5409fd59",
+    "distances": [
+      5.107096354166667,
+      43.267903645833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      2598,
+      9
+    ],
+    "reverse": [
+      5.107096354166667,
+      42.942057291666664
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "ff1b33ad38500b2568978428",
+    "distances": [
+      6.361002604166667,
+      37.876302083333336
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      3866,
+      0
+    ],
+    "reverse": [
+      6.361002604166667,
+      37.123372395833336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "7d72f8fdfdeb0fe4e3d35888",
+    "distances": [
+      5.325520833333333,
+      41.1767578125
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      4299,
+      9
+    ],
+    "reverse": [
+      5.325520833333333,
+      40.861328125
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "fdbe279b4a710170a7120d61",
+    "distances": [
+      5.469401041666667,
+      40.798502604166664
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_3.bin",
+      5119,
+      8
+    ],
+    "reverse": [
+      5.469401041666667,
+      39.83203125
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "07f62e69f39c0591bdb53e55",
+    "distances": [
+      5.140950520833333,
+      27.079427083333332
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_4.bin",
+      4446,
+      7
+    ],
+    "reverse": [
+      5.140950520833333,
+      26.720052083333332
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "13d902f87821f668c2eba6e5",
+    "distances": [
+      6.57421875,
+      39.677734375
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_4.bin",
+      5031,
+      2
+    ],
+    "reverse": [
+      6.57421875,
+      40.216145833333336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "a8bb853cce499b07e28e57ad",
+    "distances": [
+      5.608723958333333,
+      59.0146484375
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_5.bin",
+      3042,
+      9
+    ],
+    "reverse": [
+      5.608723958333333,
+      58.603190104166664
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "cbe1e8f0dc3cbebb541858ea",
+    "distances": [
+      5.545247395833333,
+      42.1123046875
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_5.bin",
+      3490,
+      3
+    ],
+    "reverse": [
+      5.545247395833333,
+      41.407552083333336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "a9456b31cef777a939c8566f",
+    "distances": [
+      5.0068359375,
+      55.555013020833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_5.bin",
+      4311,
+      1
+    ],
+    "reverse": [
+      5.0068359375,
+      55.664713541666664
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "16988bde7fea678caac7f58e",
+    "distances": [
+      5.377604166666667,
+      63.078125
+    ],
+    "mutual": true,
+    "nearest": [
+      "data_batch_5.bin",
+      9823,
+      9
+    ],
+    "reverse": [
+      5.377604166666667,
+      62.597005208333336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "c11e211e7834e6f2f7da107e",
+    "distances": [
+      5.409830729166667,
+      33.441080729166664
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      802,
+      4
+    ],
+    "reverse": [
+      5.409830729166667,
+      32.9462890625
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "c76ae205525cea09e0d52eb9",
+    "distances": [
+      6.474934895833333,
+      40.041341145833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      1019,
+      5
+    ],
+    "reverse": [
+      6.474934895833333,
+      39.75390625
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "86c12560601cdb6ed3bf2b31",
+    "distances": [
+      5.8291015625,
+      36.251953125
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      4379,
+      1
+    ],
+    "reverse": [
+      5.8291015625,
+      35.880859375
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "8bc035aad9d2651505a03c05",
+    "distances": [
+      5.237630208333333,
+      40.396809895833336
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      7359,
+      1
+    ],
+    "reverse": [
+      5.237630208333333,
+      40.010091145833336
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "470b3622b528d4d844de31b8",
+    "distances": [
+      5.306966145833333,
+      33.583984375
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      7623,
+      1
+    ],
+    "reverse": [
+      5.306966145833333,
+      33.248697916666664
+    ],
+    "same_partition": true
+  },
+  {
+    "case": "fd78c9d878c87c75e3799c3b",
+    "distances": [
+      5.111328125,
+      51.424479166666664
+    ],
+    "mutual": true,
+    "nearest": [
+      "test_batch.bin",
+      8877,
+      9
+    ],
+    "reverse": [
+      5.111328125,
+      50.596354166666664
+    ],
+    "same_partition": true
+  }
+]

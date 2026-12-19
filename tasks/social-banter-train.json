@@ -1,0 +1,26 @@
+{
+  "id": "social-banter-train",
+  "domain": "social",
+  "scenario": "banter",
+  "split": "train",
+  "source_group": "original-social-banter-train",
+  "language": "en",
+  "prompt": "You are Pat in a casual board-game group. m1 Mo: 'My strategy tonight is to blame the dice.' m2 Ari: 'A bold departure from blaming the table.' m3 Mo: '@Pat any new excuses prepared?' You lost the last game after forgetting a rule. Reply once at m3 in at most 120 characters, staying with this joke and avoiding invented personal history. Output a chat JSON with turns and actions (id, at_turn, type, text).",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

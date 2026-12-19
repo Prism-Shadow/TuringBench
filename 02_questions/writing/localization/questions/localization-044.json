@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "localization-044",
+  "domain_id": "localization",
+  "family": "writing",
+  "split": "test",
+  "source_group": "original-writing-09",
+  "scenario_variant": 4,
+  "prompt": "任务领域：翻译与本地化。\n已知材料（虚构评测情境）：\n山间小旅馆：6 间房，早餐 7:30–9:00，暴雨可能导致山路封闭；老板收到一封五年前客人的信。预订系统需在网络不稳时避免重复扣减房量。\n待本地化英文：We have six rooms. Breakfast is served from 7:30 to 9 am. Heavy rain may close the mountain road, so please check the latest notice before setting off.\n本题要求：用于工作人员口头说明，保留原文不确定程度。\n交付：忠实的中文本地化版本及两处取舍说明。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "忠实的中文本地化版本及两处取舍说明",
+  "rubric_id": "localization-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "abce4018133085c71d6ef63330a349b12fbceec9943a7efc1aa862b728a4d6ae"
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+      "domain": "copywriting",
+      "experiment": "archive-text-1",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603"
+    },
+    "inputs": "fddcaeba3fc3152b3b28ebd2fba8921f63c375afd811a7067655daeb79680aaa",
+    "queries": 19403,
+    "samples": 4354,
+    "tasks": "6a981ed8a3b5c2f8abab0391258f1e770a31cb32f91011f0e55406a87226be46"
+  },
+  "sha256": "d366d69e2f1b3a04edbc7ad27c1f54acb413adc901b6d72dd34ffc904997e2f9"
+}

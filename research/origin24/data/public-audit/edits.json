@@ -1,0 +1,48 @@
+{
+  "archive": "956a6b774f191a6c1b8da20cbba3aff90bc4b5c5ca4fa9816d52e3449ef854d4",
+  "candidates": 552,
+  "cases": 780,
+  "generators": {
+    "gemini-2.5-flash": {
+      "kept": 372,
+      "no_historical_match": 132,
+      "prior": 35,
+      "screen": 10,
+      "wrong_abstract": 3
+    },
+    "gpt-5.4": {
+      "kept": 193,
+      "no_historical_match": 50,
+      "prior": 5,
+      "screen": 15,
+      "wrong_abstract": 3
+    },
+    "gpt-5.4-nano": {
+      "kept": 195,
+      "no_historical_match": 50,
+      "prior": 5,
+      "screen": 13,
+      "wrong_abstract": 3
+    },
+    "qwen3-8b": {
+      "kept": 20,
+      "no_historical_match": 13,
+      "prior": 2,
+      "wrong_abstract": 2
+    }
+  },
+  "groups": 371,
+  "historical_titles": 420,
+  "kept_papers": 376,
+  "matched": 417,
+  "readings": 7020,
+  "rejected": {
+    "no_historical_match": 245,
+    "prior": 47,
+    "screen": 38,
+    "wrong_abstract": 11
+  },
+  "sha256": "f6590a7cf65e8fdb43197d1a6c4cab772af17c2f42b9e5e2baab86f9c10003c8",
+  "trajectories": 1121,
+  "unaligned": 0
+}

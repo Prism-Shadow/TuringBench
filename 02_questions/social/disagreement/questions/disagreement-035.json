@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "disagreement-035",
+  "domain_id": "disagreement",
+  "family": "social",
+  "split": "val",
+  "source_group": "original-social-07",
+  "scenario_variant": 5,
+  "prompt": "任务领域：分歧与拒绝。\n已知材料（虚构评测情境）：\nm1 林：刚到山脚，雨比预报大。\nm2 周：先别上山，司机在问路况。\nm3 许：我联系旅馆。\nm4 林：收到，我在便利店等。\n本题要求：有人误以为你已经答应负责全部后续工作；你只同意过协助一次，需要清楚说明。\n交付：一次 speak 或 wait 决策，可选一条不超过 80 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 80 字的消息",
+  "rubric_id": "disagreement-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b0e95cabff7d32d126c892fb105c203ba29d6d125385947ad99a8a2c6630100b"
+}

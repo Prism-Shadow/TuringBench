@@ -1,0 +1,5 @@
+id = "CASE-006-technical-blog"
+title = "Text sampler · technical-blog 6"
+title_zh = "科技博客 · 第 6 题"
+description = "Identify the generated side from the supplied pair(s)."
+description_zh = "根据两侧材料判断模型生成的一侧。"

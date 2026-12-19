@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65",
+      "domain": "technical-blog",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "d02e3b57153cc07179088802ba71f1b31d23129602214f969e62429ec16644ae"
+    },
+    "inputs": "08adeb097c2a5157e9cd4ec80c3de1355393efe813c8e286768c1ade7518f097",
+    "queries": 17455,
+    "samples": 3316,
+    "tasks": "eaecd949bb6ad060dfc4b6b93500a2265b54a974a22d2c9a0465332d271a6346"
+  },
+  "sha256": "ad0a0f9cc4cb903340c94e19cfc40c2601b0db8077882f17b00d5ecf0e50657e"
+}

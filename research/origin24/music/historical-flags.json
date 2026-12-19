@@ -1,0 +1,184 @@
+[
+  {
+    "bwv": "BWV 33/6",
+    "fermata": false,
+    "grid": 84,
+    "id": "bach-013",
+    "interval_class": 7,
+    "section": false,
+    "slot": 4,
+    "voices": [
+      0,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 385",
+    "fermata": true,
+    "grid": 92,
+    "id": "bach-036",
+    "interval_class": 7,
+    "section": false,
+    "slot": 64,
+    "voices": [
+      2,
+      3
+    ]
+  },
+  {
+    "bwv": "BWV 115/6",
+    "fermata": true,
+    "grid": 96,
+    "id": "bach-038",
+    "interval_class": 7,
+    "section": false,
+    "slot": 64,
+    "voices": [
+      1,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 26/6",
+    "fermata": false,
+    "grid": 54,
+    "id": "bach-048",
+    "interval_class": 7,
+    "section": false,
+    "slot": 22,
+    "voices": [
+      0,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 194/6",
+    "fermata": false,
+    "grid": 108,
+    "id": "bach-064",
+    "interval_class": 7,
+    "section": false,
+    "slot": 52,
+    "voices": [
+      1,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 244/3",
+    "fermata": true,
+    "grid": 96,
+    "id": "bach-078",
+    "interval_class": 0,
+    "section": false,
+    "slot": 56,
+    "voices": [
+      2,
+      3
+    ]
+  },
+  {
+    "bwv": "BWV 419",
+    "fermata": false,
+    "grid": 68,
+    "id": "bach-114",
+    "interval_class": 0,
+    "section": false,
+    "slot": 20,
+    "voices": [
+      2,
+      3
+    ]
+  },
+  {
+    "bwv": "BWV 244/40",
+    "fermata": false,
+    "grid": 118,
+    "id": "bach-121",
+    "interval_class": 7,
+    "section": false,
+    "slot": 38,
+    "voices": [
+      0,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 263",
+    "fermata": false,
+    "grid": 86,
+    "id": "bach-128",
+    "interval_class": 7,
+    "section": false,
+    "slot": 38,
+    "voices": [
+      0,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 73/5",
+    "fermata": true,
+    "grid": 64,
+    "id": "bach-191",
+    "interval_class": 7,
+    "section": true,
+    "slot": 16,
+    "voices": [
+      0,
+      3
+    ]
+  },
+  {
+    "bwv": "BWV 161/6",
+    "fermata": false,
+    "grid": 80,
+    "id": "bach-270",
+    "interval_class": 0,
+    "section": false,
+    "slot": 52,
+    "voices": [
+      1,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 323",
+    "fermata": false,
+    "grid": 120,
+    "id": "bach-320",
+    "interval_class": 7,
+    "section": false,
+    "slot": 80,
+    "voices": [
+      0,
+      2
+    ]
+  },
+  {
+    "bwv": "BWV 248/23",
+    "fermata": true,
+    "grid": 96,
+    "id": "bach-344",
+    "interval_class": 7,
+    "section": false,
+    "slot": 80,
+    "voices": [
+      1,
+      3
+    ]
+  },
+  {
+    "bwv": "BWV 417",
+    "fermata": true,
+    "grid": 64,
+    "id": "bach-364",
+    "interval_class": 7,
+    "section": true,
+    "slot": 16,
+    "voices": [
+      0,
+      3
+    ]
+  }
+]

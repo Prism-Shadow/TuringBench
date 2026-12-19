@@ -1,0 +1,108 @@
+{
+  "schema": "essay-expansion-human-report/1",
+  "review_id": "expansion-004-human-001",
+  "catalog_sha256": "5d7bbabc4940cece784e5baa4a83e847a8dc2c8f362b8cecc9eab6c10f85ac33",
+  "private_original_sha256": "6b64fc9854c508c9c89641db17bab87c53bbd88142ffa08de16d0d55bfcafb73",
+  "method": "unblinded_source_curation",
+  "reviewers": 1,
+  "reviewed_works": 5,
+  "submitted_counts": {
+    "quality": {
+      "good": 5
+    },
+    "familiarity": {
+      "unseen": 5
+    },
+    "fairness": {
+      "fair": 4,
+      "revise": 1
+    },
+    "scope": {
+      "complete": 4,
+      "issue": 1
+    }
+  },
+  "curator_counts": {
+    "keep_current_conditions": 3,
+    "followup_needed": 2
+  },
+  "formal_accepted": 0,
+  "blind_source_trials": 0,
+  "rows": [
+    {
+      "source_id": "essay-004-waiting-dog",
+      "author": "张炜",
+      "title": "松浦居随笔·遗弃与忠诚",
+      "submitted": {
+        "quality": "good",
+        "familiarity": "unseen",
+        "fairness": "fair",
+        "scope": "complete"
+      },
+      "has_note": false,
+      "curator_action": "keep_current_conditions",
+      "new_conditions_approved": false
+    },
+    {
+      "source_id": "essay-004-city-memory",
+      "author": "王安忆",
+      "title": "南陌复东阡",
+      "submitted": {
+        "quality": "good",
+        "familiarity": "unseen",
+        "fairness": "revise",
+        "scope": "issue"
+      },
+      "has_note": true,
+      "curator_action": "followup_needed",
+      "new_conditions_approved": false
+    },
+    {
+      "source_id": "essay-004-writing-temperature",
+      "author": "周晓枫",
+      "title": "安静的风暴·温度",
+      "submitted": {
+        "quality": "good",
+        "familiarity": "unseen",
+        "fairness": "fair",
+        "scope": "complete"
+      },
+      "has_note": false,
+      "curator_action": "keep_current_conditions",
+      "new_conditions_approved": false
+    },
+    {
+      "source_id": "essay-004-cooking-research",
+      "author": "乔叶",
+      "title": "果酱与面包片（创作谈末段）",
+      "submitted": {
+        "quality": "good",
+        "familiarity": "unseen",
+        "fairness": "fair",
+        "scope": "complete"
+      },
+      "has_note": false,
+      "curator_action": "keep_current_conditions",
+      "new_conditions_approved": false
+    },
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "author": "黑陶",
+      "title": "在江南凝视·过大庾岭（首日行程）",
+      "submitted": {
+        "quality": "good",
+        "familiarity": "unseen",
+        "fairness": "fair",
+        "scope": "complete"
+      },
+      "has_note": true,
+      "curator_action": "followup_needed",
+      "new_conditions_approved": false
+    }
+  ],
+  "notes": [
+    "原始答卷及评审代号仅保存在本机；公开结果不改写实际选择。",
+    "正面选项伴随修改备注时，保留选项，同时登记后续处理。",
+    "本轮是具名来源审核，不是人机来源盲评；旧意见不自动批准新条件。"
+  ]
+}

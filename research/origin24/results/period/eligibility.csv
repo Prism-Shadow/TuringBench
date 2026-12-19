@@ -1,0 +1,157 @@
+﻿domain,source,collection,original,policy,pairs,train,dev,cal,test,external
+abstract,arxiv,arXiv 与 RAID,dated,all,1404,846,135,232,191,0
+abstract,arxiv,arXiv 与 RAID,dated,qa-verified,1404,846,135,232,191,0
+abstract,arxiv,arXiv 与 RAID,dated,archive,1404,846,135,232,191,0
+architecture,oi.zip,OI Wiki,snapshot,all,313,194,19,59,41,0
+architecture,oi.zip,OI Wiki,snapshot,qa-verified,313,194,19,59,41,0
+architecture,oi.zip,OI Wiki,snapshot,archive,313,194,19,59,41,0
+architecture,peps.zip,Python PEP,snapshot,all,979,517,103,165,194,0
+architecture,peps.zip,Python PEP,snapshot,qa-verified,979,517,103,165,194,0
+architecture,peps.zip,Python PEP,snapshot,archive,979,517,103,165,194,0
+architecture,rfc.zip,Rust RFC,snapshot,all,1019,625,90,143,161,0
+architecture,rfc.zip,Rust RFC,snapshot,qa-verified,1019,625,90,143,161,0
+architecture,rfc.zip,Rust RFC,snapshot,archive,1019,625,90,143,161,0
+architecture,swift.zip,Swift Evolution,snapshot,all,756,527,71,76,82,0
+architecture,swift.zip,Swift Evolution,snapshot,qa-verified,756,527,71,76,82,0
+architecture,swift.zip,Swift Evolution,snapshot,archive,756,527,71,76,82,0
+banter,lccc*.parquet,LCCC-base,corpus,all,1800,1079,178,269,274,0
+banter,lccc*.parquet,LCCC-base,corpus,qa-verified,1800,1079,178,269,274,0
+banter,lccc*.parquet,LCCC-base,corpus,archive,1800,1079,178,269,274,0
+banter,meld.csv,MELD,snapshot,all,1805,852,209,317,427,0
+banter,meld.csv,MELD,snapshot,qa-verified,1805,852,209,317,427,0
+banter,meld.csv,MELD,snapshot,archive,1805,852,209,317,427,0
+banter,mustard.json,MUStARD,snapshot,all,299,122,0,177,0,0
+banter,mustard.json,MUStARD,snapshot,qa-verified,299,122,0,177,0,0
+banter,mustard.json,MUStARD,snapshot,archive,299,122,0,177,0,0
+browser-exploration,wiki.tgz,Wikispeedia,dated,all,8200,4905,863,1205,1227,0
+browser-exploration,wiki.tgz,Wikispeedia,dated,qa-verified,8200,4905,863,1205,1227,0
+browser-exploration,wiki.tgz,Wikispeedia,dated,archive,8200,4905,863,1205,1227,0
+context-recall,kdconv.zip,KdConv,snapshot,all,2725,1597,266,421,441,0
+context-recall,kdconv.zip,KdConv,snapshot,qa-verified,2725,1597,266,421,441,0
+context-recall,kdconv.zip,KdConv,snapshot,archive,2725,1597,266,421,441,0
+copywriting,ad.json,AdvertiseGen,corpus,all,3598,2186,379,515,518,0
+copywriting,ad.json,AdvertiseGen,corpus,qa-verified,3598,2186,379,515,518,0
+copywriting,ad.json,AdvertiseGen,corpus,archive,3598,2186,379,515,518,0
+data-viz,vis,FIT3179,snapshot,all,254,128,25,47,54,0
+data-viz,vis,FIT3179,snapshot,qa-verified,254,128,25,47,54,0
+data-viz,vis,FIT3179,snapshot,archive,254,128,25,47,54,0
+data-viz,vl.zip,Vega-Lite,snapshot,all,52,0,0,0,0,52
+data-viz,vl.zip,Vega-Lite,snapshot,qa-verified,52,0,0,0,0,52
+data-viz,vl.zip,Vega-Lite,snapshot,archive,52,0,0,0,0,52
+desktop-workflow,apps.zip,ManicTime,snapshot,all,2967,1765,376,425,401,0
+desktop-workflow,apps.zip,ManicTime,snapshot,qa-verified,2967,1765,376,425,401,0
+desktop-workflow,apps.zip,ManicTime,snapshot,archive,2967,1765,376,425,401,0
+disagreement,daily.zip,DailyDialog,archive,all,3054,1863,304,432,455,0
+disagreement,daily.zip,DailyDialog,archive,qa-verified,3054,1863,304,432,455,0
+disagreement,daily.zip,DailyDialog,archive,archive,3054,1863,304,432,455,0
+disagreement,lccc*.parquet,LCCC-base,corpus,all,1800,1092,173,275,260,0
+disagreement,lccc*.parquet,LCCC-base,corpus,qa-verified,1800,1092,173,275,260,0
+disagreement,lccc*.parquet,LCCC-base,corpus,archive,1800,1092,173,275,260,0
+empathy,ed.tgz,EmpatheticDialogues,archive,all,3099,1877,341,310,571,0
+empathy,ed.tgz,EmpatheticDialogues,archive,qa-verified,3099,1877,341,310,571,0
+empathy,ed.tgz,EmpatheticDialogues,archive,archive,3099,1877,341,310,571,0
+empathy,lccc*.parquet,LCCC-base,corpus,all,1799,1108,165,266,260,0
+empathy,lccc*.parquet,LCCC-base,corpus,qa-verified,1799,1108,165,266,260,0
+empathy,lccc*.parquet,LCCC-base,corpus,archive,1799,1108,165,266,260,0
+error-recovery,keys.zip,Aalto 136M,archive,all,8771,5243,890,1312,1326,0
+error-recovery,keys.zip,Aalto 136M,archive,qa-verified,8771,5243,890,1312,1326,0
+error-recovery,keys.zip,Aalto 136M,archive,archive,8771,5243,890,1312,1326,0
+fiction,fiction,中国作家网小说,dated,all,500,275,57,59,109,0
+fiction,fiction,中国作家网小说,dated,qa-verified,500,275,57,59,109,0
+fiction,fiction,中国作家网小说,dated,archive,109,58,18,0,33,0
+fiction,pg,Project Gutenberg,catalogue,all,786,471,105,126,84,0
+fiction,pg,Project Gutenberg,catalogue,qa-verified,786,471,105,126,84,0
+fiction,pg,Project Gutenberg,catalogue,archive,786,471,105,126,84,0
+fiction,pg19*.parquet,PG-19,catalogue,all,3380,1953,371,343,713,0
+fiction,pg19*.parquet,PG-19,catalogue,qa-verified,3380,1953,371,343,713,0
+fiction,pg19*.parquet,PG-19,catalogue,archive,3380,1953,371,343,713,0
+finished-video,films,Internet Archive 影片,dated,all,300,149,43,37,71,0
+finished-video,films,Internet Archive 影片,dated,qa-verified,300,149,43,37,71,0
+finished-video,films,Internet Archive 影片,dated,archive,300,149,43,37,71,0
+finished-video,prelinger,Prelinger Archives,dated,all,277,0,0,0,0,277
+finished-video,prelinger,Prelinger Archives,dated,qa-verified,277,0,0,0,0,277
+finished-video,prelinger,Prelinger Archives,dated,archive,277,0,0,0,0,277
+finished-video,travel,Internet Archive 旅行等影片,dated,all,382,0,0,0,0,382
+finished-video,travel,Internet Archive 旅行等影片,dated,qa-verified,382,0,0,0,0,382
+finished-video,travel,Internet Archive 旅行等影片,dated,archive,382,0,0,0,0,382
+game-cooperation,coop.pkl,Human-Aware RL,snapshot,all,286,181,30,35,40,0
+game-cooperation,coop.pkl,Human-Aware RL,snapshot,qa-verified,286,181,30,35,40,0
+game-cooperation,coop.pkl,Human-Aware RL,snapshot,archive,286,181,30,35,40,0
+game-exploration,grid.csv,Spatially correlated bandits,snapshot,all,640,368,48,128,96,0
+game-exploration,grid.csv,Spatially correlated bandits,snapshot,qa-verified,640,368,48,128,96,0
+game-exploration,grid.csv,Spatially correlated bandits,snapshot,archive,640,368,48,128,96,0
+interaction-pace,keys.zip,Aalto 136M,archive,all,8715,5206,883,1303,1323,0
+interaction-pace,keys.zip,Aalto 136M,archive,qa-verified,8715,5206,883,1303,1323,0
+interaction-pace,keys.zip,Aalto 136M,archive,archive,8715,5206,883,1303,1323,0
+localization,wmt*.tgz,WMT,archive,all,3549,1934,438,554,623,0
+localization,wmt*.tgz,WMT,archive,qa-verified,3549,1934,438,554,623,0
+localization,wmt*.tgz,WMT,archive,archive,3549,1934,438,554,623,0
+open-qa,eli5/[tv]*.json,ELI5 与 HC3,catalogue,all,4569,2732,476,698,663,0
+open-qa,eli5/[tv]*.json,ELI5 与 HC3,catalogue,qa-verified,4536,2712,472,694,658,0
+open-qa,eli5/[tv]*.json,ELI5 与 HC3,catalogue,archive,4536,2712,472,694,658,0
+open-qa,eli5/baike_qa*,百科问答与 HC3,catalogue,all,931,576,76,146,133,0
+open-qa,eli5/baike_qa*,百科问答与 HC3,catalogue,qa-verified,931,576,76,146,133,0
+open-qa,eli5/baike_qa*,百科问答与 HC3,catalogue,archive,931,576,76,146,133,0
+open-qa,eli5/webtext_zh*,Webtext2019 与 HC3,catalogue,all,1929,1113,209,314,293,0
+open-qa,eli5/webtext_zh*,Webtext2019 与 HC3,catalogue,qa-verified,1929,1113,209,314,293,0
+open-qa,eli5/webtext_zh*,Webtext2019 与 HC3,catalogue,archive,1929,1113,209,314,293,0
+personal-essay,blogs.zip,Blog Authorship Corpus,archive,all,2489,1432,280,390,387,0
+personal-essay,blogs.zip,Blog Authorship Corpus,archive,qa-verified,2489,1432,280,390,387,0
+personal-essay,blogs.zip,Blog Authorship Corpus,archive,archive,2489,1432,280,390,387,0
+personal-essay,essay,中国作家网随笔,dated,all,515,327,57,88,43,0
+personal-essay,essay,中国作家网随笔,dated,qa-verified,515,327,57,88,43,0
+personal-essay,essay,中国作家网随笔,dated,archive,50,24,9,13,4,0
+personal-essay,public-001,本仓库公开历史随笔,dated,all,38,0,38,0,0,0
+personal-essay,public-001,本仓库公开历史随笔,dated,qa-verified,38,0,38,0,0,0
+personal-essay,public-001,本仓库公开历史随笔,dated,archive,12,0,12,0,0,0
+photo,paired,COCO 2017 与混合生成照片,linked,all,5000,3009,504,746,741,0
+photo,paired,COCO 2017 与混合生成照片,linked,qa-verified,5000,3009,504,746,741,0
+photo,paired,COCO 2017 与混合生成照片,linked,archive,5000,3009,504,746,741,0
+photo-32,cifake,CIFAR-10 与 CIFAKE,linked,all,58653,34024,5781,8886,9962,0
+photo-32,cifake,CIFAR-10 与 CIFAKE,linked,qa-verified,58653,34024,5781,8886,9962,0
+photo-32,cifake,CIFAR-10 与 CIFAKE,linked,archive,58653,34024,5781,8886,9962,0
+poster,crello*.parquet,Crello,linked,all,942,555,108,151,128,0
+poster,crello*.parquet,Crello,linked,qa-verified,942,555,108,151,128,0
+poster,crello*.parquet,Crello,linked,archive,942,555,108,151,128,0
+proactive-speaking,irc.zip,Ubuntu IRC,dated,all,1860,1162,201,299,198,0
+proactive-speaking,irc.zip,Ubuntu IRC,dated,qa-verified,1860,1162,201,299,198,0
+proactive-speaking,irc.zip,Ubuntu IRC,dated,archive,1860,1162,201,299,198,0
+python,he.jsonl.gz,HumanEval,snapshot,all,159,0,0,0,0,159
+python,he.jsonl.gz,HumanEval,snapshot,qa-verified,159,0,0,0,0,159
+python,he.jsonl.gz,HumanEval,snapshot,archive,159,0,0,0,0,159
+python,mbpp.jsonl,MBPP,snapshot,all,912,531,102,133,146,0
+python,mbpp.jsonl,MBPP,snapshot,qa-verified,912,531,102,133,146,0
+python,mbpp.jsonl,MBPP,snapshot,archive,912,531,102,133,146,0
+restraint,irc.zip,Ubuntu IRC,dated,all,6972,4247,772,1144,809,0
+restraint,irc.zip,Ubuntu IRC,dated,qa-verified,6972,4247,772,1144,809,0
+restraint,irc.zip,Ubuntu IRC,dated,archive,6972,4247,772,1144,809,0
+slide-aesthetics,crello*.parquet,Crello,linked,all,426,266,37,65,58,0
+slide-aesthetics,crello*.parquet,Crello,linked,qa-verified,426,266,37,65,58,0
+slide-aesthetics,crello*.parquet,Crello,linked,archive,426,266,37,65,58,0
+speech,la,ASVspoof 2019 LA,linked,all,4064,2580,742,742,0,0
+speech,la,ASVspoof 2019 LA,linked,qa-verified,4064,2580,742,742,0,0
+speech,la,ASVspoof 2019 LA,linked,archive,4064,2580,742,742,0,0
+speech,voice,ASVspoof 2019 LA,linked,all,5370,0,0,0,5370,0
+speech,voice,ASVspoof 2019 LA,linked,qa-verified,5370,0,0,0,5370,0
+speech,voice,ASVspoof 2019 LA,linked,archive,5370,0,0,0,5370,0
+storyboard,boards,Internet Archive 分镜,dated,all,1169,604,109,177,279,0
+storyboard,boards,Internet Archive 分镜,dated,qa-verified,1169,604,109,177,279,0
+storyboard,boards,Internet Archive 分镜,dated,archive,1169,604,109,177,279,0
+storyboard,ducks.zip,Ducks Storyboarder,snapshot,all,12,0,0,0,0,12
+storyboard,ducks.zip,Ducks Storyboarder,snapshot,qa-verified,12,0,0,0,0,12
+storyboard,ducks.zip,Ducks Storyboarder,snapshot,archive,12,0,0,0,0,12
+technical-blog,go.zip,Go Blog,snapshot,all,606,480,23,23,80,0
+technical-blog,go.zip,Go Blog,snapshot,qa-verified,606,480,23,23,80,0
+technical-blog,go.zip,Go Blog,snapshot,archive,606,480,23,23,80,0
+technical-blog,meituan,美团技术团队,dated,all,1260,719,67,226,248,0
+technical-blog,meituan,美团技术团队,dated,qa-verified,1260,719,67,226,248,0
+technical-blog,meituan,美团技术团队,dated,archive,789,465,41,142,141,0
+technical-blog,rustblog.zip,Rust Blog,snapshot,all,418,245,19,70,84,0
+technical-blog,rustblog.zip,Rust Blog,snapshot,qa-verified,418,245,19,70,84,0
+technical-blog,rustblog.zip,Rust Blog,snapshot,archive,418,245,19,70,84,0
+technical-blog,weekly.zip,科技爱好者周刊,snapshot,all,231,0,0,0,0,231
+technical-blog,weekly.zip,科技爱好者周刊,snapshot,qa-verified,231,0,0,0,0,231
+technical-blog,weekly.zip,科技爱好者周刊,snapshot,archive,231,0,0,0,0,231
+web-ui,web.zip,CSS Zen Garden,snapshot,all,218,130,14,42,32,0
+web-ui,web.zip,CSS Zen Garden,snapshot,qa-verified,218,130,14,42,32,0
+web-ui,web.zip,CSS Zen Garden,snapshot,archive,218,130,14,42,32,0

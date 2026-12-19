@@ -1,0 +1,51 @@
+{
+  "constant": {
+    "blockers": [
+      "dev_weak",
+      "flat"
+    ],
+    "calibration_fpr": 0.0,
+    "calibration_tpr": 0.0,
+    "dev_auc": 0.5,
+    "high": 0.5,
+    "low": 0.5,
+    "offset": 0.0,
+    "slope": 0.0
+  },
+  "languages": {
+    "zxx": 130
+  },
+  "lora": {
+    "blockers": [],
+    "calibration_fpr": 0.047619047619047616,
+    "calibration_tpr": 0.8809523809523809,
+    "dev_auc": 0.9846938775510204,
+    "high": 0.6835219635114809,
+    "low": 0.5516700400668736,
+    "offset": 0.20742063502241104,
+    "slope": 0.9001348965065447
+  },
+  "reference": {
+    "blockers": [],
+    "calibration_fpr": 0.047619047619047616,
+    "calibration_tpr": 0.8809523809523809,
+    "dev_auc": 0.9795918367346939,
+    "high": 0.6799998433444164,
+    "low": 0.44159154425451635,
+    "offset": 0.12745867632098726,
+    "slope": 0.8031588870328625
+  },
+  "scale": {
+    "blockers": [
+      "flat"
+    ],
+    "calibration_fpr": 0.0,
+    "calibration_tpr": 0.0,
+    "dev_auc": 0.7755102040816326,
+    "high": 0.5,
+    "low": 0.5,
+    "offset": 0.0,
+    "slope": 0.0
+  },
+  "sha256": "72bc1c8694641152bfd7ca7b9a95a6b97e300cdb821176c1f93b6fb6b9716947"
+}

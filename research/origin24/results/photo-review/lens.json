@@ -1,0 +1,3435 @@
+{
+  "models": {
+    "real": 10352
+  },
+  "n": 10352,
+  "near_fit": 0,
+  "scores": [
+    {
+      "across_histories": [
+        {
+          "changed": 0.5796425796425796,
+          "engine": "clip",
+          "ever_fpr": 0.35975135975135974,
+          "ever_human_correct": 0.7078477078477079,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.553962703962704,
+              0.6068376068376068
+            ],
+            "ever_fpr": [
+              0.3348679098679099,
+              0.38694638694638694
+            ],
+            "ever_human_correct": [
+              0.6822066822066822,
+              0.7334887334887334
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.08855866355866356,
+              0.12198912198912198
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.1048951048951049,
+          "views": 3
+        },
+        {
+          "changed": 0.16083916083916083,
+          "engine": "dino",
+          "ever_fpr": 0.057498057498057496,
+          "ever_human_correct": 0.682983682983683,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.1414141414141414,
+              0.1795066045066045
+            ],
+            "ever_fpr": [
+              0.04582362082362082,
+              0.0707070707070707
+            ],
+            "ever_human_correct": [
+              0.6581002331002331,
+              0.7062937062937062
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.0,
+          "views": 3
+        },
+        {
+          "changed": 0.3504273504273504,
+          "engine": "ensemble",
+          "ever_fpr": 0.16006216006216006,
+          "ever_human_correct": 0.7832167832167832,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.32554390054390053,
+              0.37684537684537683
+            ],
+            "ever_fpr": [
+              0.13906371406371407,
+              0.18104118104118105
+            ],
+            "ever_human_correct": [
+              0.7606837606837606,
+              0.8057498057498057
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.016317016317016316,
+              0.03341103341103341
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.024864024864024864,
+          "views": 3
+        },
+        {
+          "changed": 0.35664335664335667,
+          "engine": "joint",
+          "ever_fpr": 0.05516705516705517,
+          "ever_human_correct": 0.31157731157731156,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.3286519036519036,
+              0.38306138306138304
+            ],
+            "ever_fpr": [
+              0.04351204351204351,
+              0.06837606837606838
+            ],
+            "ever_human_correct": [
+              0.2828282828282828,
+              0.337995337995338
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.0,
+          "views": 3
+        },
+        {
+          "changed": 0.8290598290598291,
+          "engine": "lora",
+          "ever_fpr": 0.6798756798756799,
+          "ever_human_correct": 0.5081585081585082,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.8065268065268065,
+              0.8484848484848485
+            ],
+            "ever_fpr": [
+              0.6526806526806527,
+              0.7047397047397047
+            ],
+            "ever_human_correct": [
+              0.4794094794094794,
+              0.5361499611499612
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.25252525252525254,
+              0.30225330225330227
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.2766122766122766,
+          "views": 3
+        },
+        {
+          "changed": 0.28438228438228436,
+          "engine": "review",
+          "ever_fpr": 0.07925407925407925,
+          "ever_human_correct": 0.7373737373737373,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 1287,
+          "issued_interval": {
+            "changed": [
+              0.261052836052836,
+              0.3076923076923077
+            ],
+            "ever_fpr": [
+              0.06526806526806526,
+              0.09401709401709402
+            ],
+            "ever_human_correct": [
+              0.7125097125097125,
+              0.7606837606837606
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 1287,
+          "opposite": 0.0,
+          "views": 3
+        }
+      ],
+      "by_history": [
+        {
+          "accepted": 992,
+          "coverage": 0.7707847707847708,
+          "engine": "clip",
+          "errors": 133,
+          "errors_per_input": 0.10334110334110334,
+          "fpr": 0.17404817404817405,
+          "groups": 1287,
+          "human_as_human": 0.6674436674436675,
+          "issued_fpr": 0.10334110334110334,
+          "issued_interval": {
+            "coverage": [
+              0.7474747474747475,
+              0.7941142191142191
+            ],
+            "errors_per_input": [
+              0.08702408702408702,
+              0.12043512043512043
+            ],
+            "human_as_human": [
+              0.6402097902097902,
+              0.6923076923076923
+            ],
+            "issued_fpr": [
+              0.08702408702408702,
+              0.12043512043512043
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.22841069134716513,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.13407258064516128,
+          "view": "half"
+        },
+        {
+          "accepted": 815,
+          "coverage": 0.6332556332556333,
+          "engine": "dino",
+          "errors": 57,
+          "errors_per_input": 0.04428904428904429,
+          "fpr": 0.04428904428904429,
+          "groups": 1287,
+          "human_as_human": 0.5889665889665889,
+          "issued_fpr": 0.04428904428904429,
+          "issued_interval": {
+            "coverage": [
+              0.6068376068376068,
+              0.6596736596736597
+            ],
+            "errors_per_input": [
+              0.03341103341103341,
+              0.055944055944055944
+            ],
+            "human_as_human": [
+              0.560994560994561,
+              0.6154040404040404
+            ],
+            "issued_fpr": [
+              0.03341103341103341,
+              0.055944055944055944
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2241383563258728,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.06993865030674846,
+          "view": "half"
+        },
+        {
+          "accepted": 1032,
+          "coverage": 0.8018648018648019,
+          "engine": "ensemble",
+          "errors": 75,
+          "errors_per_input": 0.05827505827505827,
+          "fpr": 0.09945609945609946,
+          "groups": 1287,
+          "human_as_human": 0.7435897435897436,
+          "issued_fpr": 0.05827505827505827,
+          "issued_interval": {
+            "coverage": [
+              0.7801087801087802,
+              0.8243978243978244
+            ],
+            "errors_per_input": [
+              0.04584304584304584,
+              0.0707070707070707
+            ],
+            "human_as_human": [
+              0.7202797202797203,
+              0.7661421911421911
+            ],
+            "issued_fpr": [
+              0.04584304584304584,
+              0.0707070707070707
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.16396200916899037,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.07267441860465117,
+          "view": "half"
+        },
+        {
+          "accepted": 71,
+          "coverage": 0.05516705516705517,
+          "engine": "joint",
+          "errors": 46,
+          "errors_per_input": 0.035742035742035744,
+          "fpr": 0.5928515928515928,
+          "groups": 1287,
+          "human_as_human": 0.019425019425019424,
+          "issued_fpr": 0.035742035742035744,
+          "issued_interval": {
+            "coverage": [
+              0.04351204351204351,
+              0.06684149184149182
+            ],
+            "errors_per_input": [
+              0.02641802641802642,
+              0.04584304584304584
+            ],
+            "human_as_human": [
+              0.012432012432012432,
+              0.027195027195027196
+            ],
+            "issued_fpr": [
+              0.02641802641802642,
+              0.04584304584304584
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.763925758381942,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.647887323943662,
+          "view": "half"
+        },
+        {
+          "accepted": 754,
+          "coverage": 0.5858585858585859,
+          "engine": "lora",
+          "errors": 720,
+          "errors_per_input": 0.5594405594405595,
+          "fpr": 0.5928515928515928,
+          "groups": 1287,
+          "human_as_human": 0.02641802641802642,
+          "issued_fpr": 0.5594405594405595,
+          "issued_interval": {
+            "coverage": [
+              0.5586635586635587,
+              0.6114996114996115
+            ],
+            "errors_per_input": [
+              0.5314491064491065,
+              0.5858780108780108
+            ],
+            "human_as_human": [
+              0.017871017871017872,
+              0.03651903651903652
+            ],
+            "issued_fpr": [
+              0.5314491064491065,
+              0.5858780108780108
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.763925758381942,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.9549071618037135,
+          "view": "half"
+        },
+        {
+          "accepted": 1013,
+          "coverage": 0.7871017871017871,
+          "engine": "review",
+          "errors": 73,
+          "errors_per_input": 0.05672105672105672,
+          "fpr": 0.09945609945609946,
+          "groups": 1287,
+          "human_as_human": 0.7303807303807304,
+          "issued_fpr": 0.05672105672105672,
+          "issued_interval": {
+            "coverage": [
+              0.7653457653457654,
+              0.8096348096348096
+            ],
+            "errors_per_input": [
+              0.045066045066045064,
+              0.06915306915306915
+            ],
+            "human_as_human": [
+              0.7062937062937062,
+              0.7536907536907537
+            ],
+            "issued_fpr": [
+              0.045066045066045064,
+              0.06915306915306915
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.16396200916899037,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.07206317867719644,
+          "view": "half"
+        },
+        {
+          "accepted": 891,
+          "coverage": 0.6923076923076923,
+          "engine": "clip",
+          "errors": 363,
+          "errors_per_input": 0.28205128205128205,
+          "fpr": 0.38694638694638694,
+          "groups": 1287,
+          "human_as_human": 0.41025641025641024,
+          "issued_fpr": 0.28205128205128205,
+          "issued_interval": {
+            "coverage": [
+              0.6674242424242425,
+              0.717948717948718
+            ],
+            "errors_per_input": [
+              0.2571678321678322,
+              0.3076923076923077
+            ],
+            "human_as_human": [
+              0.3838383838383838,
+              0.4359168609168609
+            ],
+            "issued_fpr": [
+              0.2571678321678322,
+              0.3076923076923077
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.4392401470816719,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.4074074074074074,
+          "view": "native"
+        },
+        {
+          "accepted": 875,
+          "coverage": 0.6798756798756799,
+          "engine": "dino",
+          "errors": 59,
+          "errors_per_input": 0.04584304584304584,
+          "fpr": 0.04584304584304584,
+          "groups": 1287,
+          "human_as_human": 0.634032634032634,
+          "issued_fpr": 0.04584304584304584,
+          "issued_interval": {
+            "coverage": [
+              0.6534576534576535,
+              0.703962703962704
+            ],
+            "errors_per_input": [
+              0.03496503496503497,
+              0.05827505827505827
+            ],
+            "human_as_human": [
+              0.6075951825951826,
+              0.6589160839160839
+            ],
+            "issued_fpr": [
+              0.03496503496503497,
+              0.05827505827505827
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2009031279363869,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.06742857142857143,
+          "view": "native"
+        },
+        {
+          "accepted": 935,
+          "coverage": 0.7264957264957265,
+          "engine": "ensemble",
+          "errors": 156,
+          "errors_per_input": 0.12121212121212122,
+          "fpr": 0.20512820512820512,
+          "groups": 1287,
+          "human_as_human": 0.6052836052836053,
+          "issued_fpr": 0.12121212121212122,
+          "issued_interval": {
+            "coverage": [
+              0.7024087024087025,
+              0.749028749028749
+            ],
+            "errors_per_input": [
+              0.10334110334110334,
+              0.13908313908313907
+            ],
+            "human_as_human": [
+              0.5780691530691531,
+              0.6324786324786325
+            ],
+            "issued_fpr": [
+              0.10334110334110334,
+              0.13908313908313907
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.26650794672629596,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.16684491978609625,
+          "view": "native"
+        },
+        {
+          "accepted": 403,
+          "coverage": 0.31313131313131315,
+          "engine": "joint",
+          "errors": 10,
+          "errors_per_input": 0.00777000777000777,
+          "fpr": 0.09401709401709402,
+          "groups": 1287,
+          "human_as_human": 0.30536130536130535,
+          "issued_fpr": 0.00777000777000777,
+          "issued_interval": {
+            "coverage": [
+              0.28438228438228436,
+              0.3395687645687645
+            ],
+            "errors_per_input": [
+              0.003108003108003108,
+              0.012432012432012432
+            ],
+            "human_as_human": [
+              0.27736985236985234,
+              0.331021756021756
+            ],
+            "issued_fpr": [
+              0.003108003108003108,
+              0.012432012432012432
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.3007948847254756,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.02481389578163772,
+          "view": "native"
+        },
+        {
+          "accepted": 757,
+          "coverage": 0.5881895881895882,
+          "engine": "lora",
+          "errors": 109,
+          "errors_per_input": 0.08469308469308469,
+          "fpr": 0.09401709401709402,
+          "groups": 1287,
+          "human_as_human": 0.5034965034965035,
+          "issued_fpr": 0.08469308469308469,
+          "issued_interval": {
+            "coverage": [
+              0.5602175602175602,
+              0.6153846153846154
+            ],
+            "errors_per_input": [
+              0.06993006993006994,
+              0.10023310023310024
+            ],
+            "human_as_human": [
+              0.47628205128205126,
+              0.533022533022533
+            ],
+            "issued_fpr": [
+              0.06993006993006994,
+              0.10023310023310024
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.3007948847254756,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.14398943196829592,
+          "view": "native"
+        },
+        {
+          "accepted": 801,
+          "coverage": 0.6223776223776224,
+          "engine": "review",
+          "errors": 69,
+          "errors_per_input": 0.053613053613053616,
+          "fpr": 0.20512820512820512,
+          "groups": 1287,
+          "human_as_human": 0.5687645687645687,
+          "issued_fpr": 0.053613053613053616,
+          "issued_interval": {
+            "coverage": [
+              0.5943861693861694,
+              0.6488150738150738
+            ],
+            "errors_per_input": [
+              0.041181041181041184,
+              0.06604506604506605
+            ],
+            "human_as_human": [
+              0.54001554001554,
+              0.5967365967365967
+            ],
+            "issued_fpr": [
+              0.041181041181041184,
+              0.06604506604506605
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.26650794672629596,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.08614232209737828,
+          "view": "native"
+        },
+        {
+          "accepted": 901,
+          "coverage": 0.7000777000777001,
+          "engine": "clip",
+          "errors": 327,
+          "errors_per_input": 0.2540792540792541,
+          "fpr": 0.3504273504273504,
+          "groups": 1287,
+          "human_as_human": 0.445998445998446,
+          "issued_fpr": 0.2540792540792541,
+          "issued_interval": {
+            "coverage": [
+              0.6744172494172495,
+              0.7257187257187258
+            ],
+            "errors_per_input": [
+              0.2331002331002331,
+              0.27816627816627815
+            ],
+            "human_as_human": [
+              0.4172494172494173,
+              0.4716588966588966
+            ],
+            "issued_fpr": [
+              0.2331002331002331,
+              0.27816627816627815
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.40659825042624637,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.36293007769145397,
+          "view": "twice"
+        },
+        {
+          "accepted": 837,
+          "coverage": 0.6503496503496503,
+          "engine": "dino",
+          "errors": 49,
+          "errors_per_input": 0.03807303807303807,
+          "fpr": 0.03807303807303807,
+          "groups": 1287,
+          "human_as_human": 0.6122766122766122,
+          "issued_fpr": 0.03807303807303807,
+          "issued_interval": {
+            "coverage": [
+              0.6254856254856255,
+              0.6783216783216783
+            ],
+            "errors_per_input": [
+              0.027972027972027972,
+              0.04972804972804973
+            ],
+            "human_as_human": [
+              0.5858585858585859,
+              0.6394716394716394
+            ],
+            "issued_fpr": [
+              0.027972027972027972,
+              0.04972804972804973
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.21120280205583167,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.05854241338112306,
+          "view": "twice"
+        },
+        {
+          "accepted": 941,
+          "coverage": 0.7311577311577312,
+          "engine": "ensemble",
+          "errors": 146,
+          "errors_per_input": 0.11344211344211344,
+          "fpr": 0.19735819735819735,
+          "groups": 1287,
+          "human_as_human": 0.6177156177156177,
+          "issued_fpr": 0.11344211344211344,
+          "issued_interval": {
+            "coverage": [
+              0.7070707070707071,
+              0.7552447552447552
+            ],
+            "errors_per_input": [
+              0.09634809634809635,
+              0.13131313131313133
+            ],
+            "human_as_human": [
+              0.5920745920745921,
+              0.6441530691530691
+            ],
+            "issued_fpr": [
+              0.09634809634809635,
+              0.13131313131313133
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2592855721227805,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.155154091392136,
+          "view": "twice"
+        },
+        {
+          "accepted": 68,
+          "coverage": 0.05283605283605284,
+          "engine": "joint",
+          "errors": 57,
+          "errors_per_input": 0.04428904428904429,
+          "fpr": 0.6153846153846154,
+          "groups": 1287,
+          "human_as_human": 0.008547008547008548,
+          "issued_fpr": 0.04428904428904429,
+          "issued_interval": {
+            "coverage": [
+              0.04040404040404041,
+              0.06526806526806526
+            ],
+            "errors_per_input": [
+              0.03341103341103341,
+              0.05672105672105672
+            ],
+            "human_as_human": [
+              0.003885003885003885,
+              0.013986013986013986
+            ],
+            "issued_fpr": [
+              0.03341103341103341,
+              0.05672105672105672
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7887174783838697,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.8382352941176471,
+          "view": "twice"
+        },
+        {
+          "accepted": 785,
+          "coverage": 0.60994560994561,
+          "engine": "lora",
+          "errors": 766,
+          "errors_per_input": 0.5951825951825952,
+          "fpr": 0.6153846153846154,
+          "groups": 1287,
+          "human_as_human": 0.014763014763014764,
+          "issued_fpr": 0.5951825951825952,
+          "issued_interval": {
+            "coverage": [
+              0.5827505827505828,
+              0.6355866355866356
+            ],
+            "errors_per_input": [
+              0.5687645687645687,
+              0.6208430458430458
+            ],
+            "human_as_human": [
+              0.008547008547008548,
+              0.021756021756021756
+            ],
+            "issued_fpr": [
+              0.5687645687645687,
+              0.6208430458430458
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7887174783838697,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.975796178343949,
+          "view": "twice"
+        },
+        {
+          "accepted": 795,
+          "coverage": 0.6177156177156177,
+          "engine": "review",
+          "errors": 88,
+          "errors_per_input": 0.06837606837606838,
+          "fpr": 0.19735819735819735,
+          "groups": 1287,
+          "human_as_human": 0.5493395493395493,
+          "issued_fpr": 0.06837606837606838,
+          "issued_interval": {
+            "coverage": [
+              0.5920551670551671,
+              0.6418220668220668
+            ],
+            "errors_per_input": [
+              0.05516705516705517,
+              0.08236208236208237
+            ],
+            "human_as_human": [
+              0.5236985236985237,
+              0.574980574980575
+            ],
+            "issued_fpr": [
+              0.05516705516705517,
+              0.08236208236208237
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2592855721227805,
+          "model_as_human": null,
+          "n": 1287,
+          "selective_error": 0.11069182389937107,
+          "view": "twice"
+        }
+      ],
+      "exclude_near": false,
+      "groups": 1287,
+      "issued_difference_vs_lora": [
+        {
+          "coverage": 0.216006216006216,
+          "engine": "ensemble",
+          "errors_per_input": -0.5011655011655012,
+          "human_as_human": 0.7171717171717171,
+          "issued_fpr": -0.5011655011655012,
+          "issued_interval": {
+            "coverage": [
+              0.18181818181818182,
+              0.25252525252525254
+            ],
+            "errors_per_input": [
+              -0.5299145299145299,
+              -0.47086247086247085
+            ],
+            "human_as_human": [
+              0.6915112665112666,
+              0.7428127428127428
+            ],
+            "issued_fpr": [
+              -0.5299145299145299,
+              -0.47086247086247085
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.20124320124320125,
+          "engine": "review",
+          "errors_per_input": -0.5027195027195027,
+          "human_as_human": 0.703962703962704,
+          "issued_fpr": -0.5027195027195027,
+          "issued_interval": {
+            "coverage": [
+              0.16705516705516704,
+              0.23931623931623933
+            ],
+            "errors_per_input": [
+              -0.5314685314685315,
+              -0.47241647241647244
+            ],
+            "human_as_human": [
+              0.6775446775446775,
+              0.7296037296037297
+            ],
+            "issued_fpr": [
+              -0.5314685314685315,
+              -0.47241647241647244
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": -0.5306915306915307,
+          "engine": "joint",
+          "errors_per_input": -0.5236985236985237,
+          "human_as_human": -0.006993006993006993,
+          "issued_fpr": -0.5236985236985237,
+          "issued_interval": {
+            "coverage": [
+              -0.5571289821289821,
+              -0.5034965034965035
+            ],
+            "errors_per_input": [
+              -0.5508935508935509,
+              -0.4965034965034965
+            ],
+            "human_as_human": [
+              -0.011655011655011656,
+              -0.003108003108003108
+            ],
+            "issued_fpr": [
+              -0.5508935508935509,
+              -0.4965034965034965
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.1383061383061383,
+          "engine": "ensemble",
+          "errors_per_input": 0.03651903651903652,
+          "human_as_human": 0.10178710178710179,
+          "issued_fpr": 0.03651903651903652,
+          "issued_interval": {
+            "coverage": [
+              0.10334110334110334,
+              0.17482517482517482
+            ],
+            "errors_per_input": [
+              0.013986013986013986,
+              0.059052059052059055
+            ],
+            "human_as_human": [
+              0.06447163947163947,
+              0.13908313908313907
+            ],
+            "issued_fpr": [
+              0.013986013986013986,
+              0.059052059052059055
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": 0.03418803418803419,
+          "engine": "review",
+          "errors_per_input": -0.03108003108003108,
+          "human_as_human": 0.06526806526806526,
+          "issued_fpr": -0.03108003108003108,
+          "issued_interval": {
+            "coverage": [
+              -0.003885003885003885,
+              0.07226107226107226
+            ],
+            "errors_per_input": [
+              -0.04972804972804973,
+              -0.011655011655011656
+            ],
+            "human_as_human": [
+              0.027952602952602955,
+              0.10178710178710179
+            ],
+            "issued_fpr": [
+              -0.04972804972804973,
+              -0.011655011655011656
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": -0.27505827505827507,
+          "engine": "joint",
+          "errors_per_input": -0.07692307692307693,
+          "human_as_human": -0.19813519813519814,
+          "issued_fpr": -0.07692307692307693,
+          "issued_interval": {
+            "coverage": [
+              -0.3014763014763015,
+              -0.2501942501942502
+            ],
+            "errors_per_input": [
+              -0.09090909090909091,
+              -0.06293706293706294
+            ],
+            "human_as_human": [
+              -0.2199106449106449,
+              -0.17713675213675215
+            ],
+            "issued_fpr": [
+              -0.09090909090909091,
+              -0.06293706293706294
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": 0.12121212121212122,
+          "engine": "ensemble",
+          "errors_per_input": -0.48174048174048173,
+          "human_as_human": 0.602952602952603,
+          "issued_fpr": -0.48174048174048173,
+          "issued_interval": {
+            "coverage": [
+              0.08778166278166279,
+              0.1592851592851593
+            ],
+            "errors_per_input": [
+              -0.5112665112665112,
+              -0.45143745143745145
+            ],
+            "human_as_human": [
+              0.5742035742035742,
+              0.6301670551670552
+            ],
+            "issued_fpr": [
+              -0.5112665112665112,
+              -0.45143745143745145
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": 0.00777000777000777,
+          "engine": "review",
+          "errors_per_input": -0.5268065268065268,
+          "human_as_human": 0.5345765345765345,
+          "issued_fpr": -0.5268065268065268,
+          "issued_interval": {
+            "coverage": [
+              -0.028749028749028748,
+              0.0473970473970474
+            ],
+            "errors_per_input": [
+              -0.5571095571095571,
+              -0.49881507381507384
+            ],
+            "human_as_human": [
+              0.5081585081585082,
+              0.560994560994561
+            ],
+            "issued_fpr": [
+              -0.5571095571095571,
+              -0.49881507381507384
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": -0.5571095571095571,
+          "engine": "joint",
+          "errors_per_input": -0.5508935508935509,
+          "human_as_human": -0.006216006216006216,
+          "issued_fpr": -0.5508935508935509,
+          "issued_interval": {
+            "coverage": [
+              -0.5835275835275835,
+              -0.5306915306915307
+            ],
+            "errors_per_input": [
+              -0.578108003108003,
+              -0.5244755244755245
+            ],
+            "human_as_human": [
+              -0.010878010878010878,
+              -0.002331002331002331
+            ],
+            "issued_fpr": [
+              -0.578108003108003,
+              -0.5244755244755245
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        }
+      ],
+      "n": 1287,
+      "real": 1287,
+      "source": "clic-mobile",
+      "synthetic": 0
+    },
+    {
+      "across_histories": [
+        {
+          "changed": 0.4257990867579909,
+          "engine": "clip",
+          "ever_fpr": 0.821917808219178,
+          "ever_human_correct": 0.2054794520547945,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.3904109589041096,
+              0.4577625570776256
+            ],
+            "ever_fpr": [
+              0.7968036529680366,
+              0.8470319634703196
+            ],
+            "ever_human_correct": [
+              0.1780821917808219,
+              0.23176369863013696
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.05136986301369863,
+              0.08447488584474885
+            ]
+          },
+          "n": 876,
+          "opposite": 0.06735159817351598,
+          "views": 3
+        },
+        {
+          "changed": 0.20205479452054795,
+          "engine": "dino",
+          "ever_fpr": 0.3995433789954338,
+          "ever_human_correct": 0.22146118721461186,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.17579908675799086,
+              0.22833904109589037
+            ],
+            "ever_fpr": [
+              0.36869292237442924,
+              0.43267694063926937
+            ],
+            "ever_human_correct": [
+              0.19406392694063926,
+              0.25
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.003424657534246575
+            ]
+          },
+          "n": 876,
+          "opposite": 0.001141552511415525,
+          "views": 3
+        },
+        {
+          "changed": 0.3561643835616438,
+          "engine": "ensemble",
+          "ever_fpr": 0.7294520547945206,
+          "ever_human_correct": 0.2146118721461187,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.3242009132420091,
+              0.38587328767123286
+            ],
+            "ever_fpr": [
+              0.7009132420091324,
+              0.7603025114155251
+            ],
+            "ever_human_correct": [
+              0.1872146118721461,
+              0.2408675799086758
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.010273972602739725,
+              0.0273972602739726
+            ]
+          },
+          "n": 876,
+          "opposite": 0.0182648401826484,
+          "views": 3
+        },
+        {
+          "changed": 0.4954337899543379,
+          "engine": "joint",
+          "ever_fpr": 0.4977168949771689,
+          "ever_human_correct": 0.07191780821917808,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.46344178082191784,
+              0.5308219178082192
+            ],
+            "ever_fpr": [
+              0.4668664383561644,
+              0.5319634703196348
+            ],
+            "ever_human_correct": [
+              0.0547945205479452,
+              0.09018264840182648
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 876,
+          "opposite": 0.0,
+          "views": 3
+        },
+        {
+          "changed": 0.8561643835616438,
+          "engine": "lora",
+          "ever_fpr": 0.7785388127853882,
+          "ever_human_correct": 0.5308219178082192,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.8344463470319634,
+              0.8789954337899544
+            ],
+            "ever_fpr": [
+              0.752283105022831,
+              0.8059646118721461
+            ],
+            "ever_human_correct": [
+              0.4965753424657534,
+              0.565068493150685
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.3070776255707763,
+              0.3710045662100457
+            ]
+          },
+          "n": 876,
+          "opposite": 0.339041095890411,
+          "views": 3
+        },
+        {
+          "changed": 0.2751141552511416,
+          "engine": "review",
+          "ever_fpr": 0.6312785388127854,
+          "ever_human_correct": 0.1643835616438356,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 876,
+          "issued_interval": {
+            "changed": [
+              0.2454337899543379,
+              0.3036529680365297
+            ],
+            "ever_fpr": [
+              0.5992865296803652,
+              0.6621004566210046
+            ],
+            "ever_human_correct": [
+              0.13812785388127855,
+              0.1872146118721461
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 876,
+          "opposite": 0.0,
+          "views": 3
+        }
+      ],
+      "by_history": [
+        {
+          "accepted": 634,
+          "coverage": 0.723744292237443,
+          "engine": "clip",
+          "errors": 492,
+          "errors_per_input": 0.5616438356164384,
+          "fpr": 0.6735159817351598,
+          "groups": 876,
+          "human_as_human": 0.16210045662100456,
+          "issued_fpr": 0.5616438356164384,
+          "issued_interval": {
+            "coverage": [
+              0.6951769406392694,
+              0.7523116438356164
+            ],
+            "errors_per_input": [
+              0.5296803652968036,
+              0.5958904109589042
+            ],
+            "human_as_human": [
+              0.136986301369863,
+              0.1860730593607306
+            ],
+            "issued_fpr": [
+              0.5296803652968036,
+              0.5958904109589042
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.692782408437969,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.7760252365930599,
+          "view": "half"
+        },
+        {
+          "accepted": 455,
+          "coverage": 0.519406392694064,
+          "engine": "dino",
+          "errors": 319,
+          "errors_per_input": 0.3641552511415525,
+          "fpr": 0.3641552511415525,
+          "groups": 876,
+          "human_as_human": 0.1552511415525114,
+          "issued_fpr": 0.3641552511415525,
+          "issued_interval": {
+            "coverage": [
+              0.4863013698630137,
+              0.5513698630136986
+            ],
+            "errors_per_input": [
+              0.33216324200913244,
+              0.39614726027397257
+            ],
+            "human_as_human": [
+              0.13239155251141552,
+              0.18036529680365296
+            ],
+            "issued_fpr": [
+              0.33216324200913244,
+              0.39614726027397257
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.6161041213493337,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.701098901098901,
+          "view": "half"
+        },
+        {
+          "accepted": 644,
+          "coverage": 0.7351598173515982,
+          "engine": "ensemble",
+          "errors": 500,
+          "errors_per_input": 0.5707762557077626,
+          "fpr": 0.684931506849315,
+          "groups": 876,
+          "human_as_human": 0.1643835616438356,
+          "issued_fpr": 0.5707762557077626,
+          "issued_interval": {
+            "coverage": [
+              0.704337899543379,
+              0.7625570776255708
+            ],
+            "errors_per_input": [
+              0.5353881278538812,
+              0.6050228310502284
+            ],
+            "human_as_human": [
+              0.13926940639269406,
+              0.1872146118721461
+            ],
+            "issued_fpr": [
+              0.5353881278538812,
+              0.6050228310502284
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.6969803189385146,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.7763975155279503,
+          "view": "half"
+        },
+        {
+          "accepted": 346,
+          "coverage": 0.3949771689497717,
+          "engine": "joint",
+          "errors": 338,
+          "errors_per_input": 0.3858447488584475,
+          "fpr": 0.6735159817351598,
+          "groups": 876,
+          "human_as_human": 0.0091324200913242,
+          "issued_fpr": 0.3858447488584475,
+          "issued_interval": {
+            "coverage": [
+              0.3641552511415525,
+              0.4292522831050228
+            ],
+            "errors_per_input": [
+              0.3538812785388128,
+              0.41897831050228307
+            ],
+            "human_as_human": [
+              0.003424657534246575,
+              0.01598173515981735
+            ],
+            "issued_fpr": [
+              0.3538812785388128,
+              0.41897831050228307
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7980070789103584,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.976878612716763,
+          "view": "half"
+        },
+        {
+          "accepted": 598,
+          "coverage": 0.682648401826484,
+          "engine": "lora",
+          "errors": 572,
+          "errors_per_input": 0.6529680365296804,
+          "fpr": 0.6735159817351598,
+          "groups": 876,
+          "human_as_human": 0.02968036529680365,
+          "issued_fpr": 0.6529680365296804,
+          "issued_interval": {
+            "coverage": [
+              0.6529680365296804,
+              0.7134703196347032
+            ],
+            "errors_per_input": [
+              0.6221175799086758,
+              0.684931506849315
+            ],
+            "human_as_human": [
+              0.0182648401826484,
+              0.0410958904109589
+            ],
+            "issued_fpr": [
+              0.6221175799086758,
+              0.684931506849315
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7980070789103584,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.9565217391304348,
+          "view": "half"
+        },
+        {
+          "accepted": 639,
+          "coverage": 0.7294520547945206,
+          "engine": "review",
+          "errors": 497,
+          "errors_per_input": 0.567351598173516,
+          "fpr": 0.684931506849315,
+          "groups": 876,
+          "human_as_human": 0.16210045662100456,
+          "issued_fpr": 0.567351598173516,
+          "issued_interval": {
+            "coverage": [
+              0.6986301369863014,
+              0.7579908675799086
+            ],
+            "errors_per_input": [
+              0.5331050228310502,
+              0.6015981735159818
+            ],
+            "human_as_human": [
+              0.136986301369863,
+              0.18493150684931506
+            ],
+            "issued_fpr": [
+              0.5331050228310502,
+              0.6015981735159818
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.6969803189385146,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.7777777777777778,
+          "view": "half"
+        },
+        {
+          "accepted": 672,
+          "coverage": 0.7671232876712328,
+          "engine": "clip",
+          "errors": 570,
+          "errors_per_input": 0.6506849315068494,
+          "fpr": 0.7442922374429224,
+          "groups": 876,
+          "human_as_human": 0.11643835616438356,
+          "issued_fpr": 0.6506849315068494,
+          "issued_interval": {
+            "coverage": [
+              0.7396974885844748,
+              0.7956906392694064
+            ],
+            "errors_per_input": [
+              0.6187214611872146,
+              0.6837899543378996
+            ],
+            "human_as_human": [
+              0.09474885844748858,
+              0.136986301369863
+            ],
+            "issued_fpr": [
+              0.6187214611872146,
+              0.6837899543378996
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7541157495268734,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.8482142857142857,
+          "view": "native"
+        },
+        {
+          "accepted": 448,
+          "coverage": 0.5114155251141552,
+          "engine": "dino",
+          "errors": 272,
+          "errors_per_input": 0.3105022831050228,
+          "fpr": 0.3105022831050228,
+          "groups": 876,
+          "human_as_human": 0.2009132420091324,
+          "issued_fpr": 0.3105022831050228,
+          "issued_interval": {
+            "coverage": [
+              0.478310502283105,
+              0.5422374429223744
+            ],
+            "errors_per_input": [
+              0.28079337899543383,
+              0.341324200913242
+            ],
+            "human_as_human": [
+              0.17465753424657535,
+              0.22719748858447486
+            ],
+            "issued_fpr": [
+              0.28079337899543383,
+              0.341324200913242
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.5491505608986096,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.6071428571428571,
+          "view": "native"
+        },
+        {
+          "accepted": 652,
+          "coverage": 0.7442922374429224,
+          "engine": "ensemble",
+          "errors": 508,
+          "errors_per_input": 0.5799086757990868,
+          "fpr": 0.7054794520547946,
+          "groups": 876,
+          "human_as_human": 0.1643835616438356,
+          "issued_fpr": 0.5799086757990868,
+          "issued_interval": {
+            "coverage": [
+              0.7168949771689498,
+              0.7728310502283106
+            ],
+            "errors_per_input": [
+              0.547945205479452,
+              0.6141552511415526
+            ],
+            "human_as_human": [
+              0.13926940639269406,
+              0.18835616438356165
+            ],
+            "issued_fpr": [
+              0.547945205479452,
+              0.6141552511415526
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7058298860213966,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.7791411042944786,
+          "view": "native"
+        },
+        {
+          "accepted": 132,
+          "coverage": 0.1506849315068493,
+          "engine": "joint",
+          "errors": 72,
+          "errors_per_input": 0.0821917808219178,
+          "fpr": 0.12214611872146118,
+          "groups": 876,
+          "human_as_human": 0.0684931506849315,
+          "issued_fpr": 0.0821917808219178,
+          "issued_interval": {
+            "coverage": [
+              0.12896689497716896,
+              0.17465753424657535
+            ],
+            "errors_per_input": [
+              0.0639269406392694,
+              0.09934360730593604
+            ],
+            "human_as_human": [
+              0.05251141552511415,
+              0.08561643835616438
+            ],
+            "issued_fpr": [
+              0.0639269406392694,
+              0.09934360730593604
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.30509918999510016,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.5454545454545454,
+          "view": "native"
+        },
+        {
+          "accepted": 564,
+          "coverage": 0.6438356164383562,
+          "engine": "lora",
+          "errors": 103,
+          "errors_per_input": 0.11757990867579908,
+          "fpr": 0.12214611872146118,
+          "groups": 876,
+          "human_as_human": 0.526255707762557,
+          "issued_fpr": 0.11757990867579908,
+          "issued_interval": {
+            "coverage": [
+              0.6118721461187214,
+              0.6735159817351598
+            ],
+            "errors_per_input": [
+              0.0958904109589041,
+              0.13701484018264837
+            ],
+            "human_as_human": [
+              0.4908675799086758,
+              0.5605308219178082
+            ],
+            "issued_fpr": [
+              0.0958904109589041,
+              0.13701484018264837
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.30509918999510016,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.18262411347517732,
+          "view": "native"
+        },
+        {
+          "accepted": 526,
+          "coverage": 0.6004566210045662,
+          "engine": "review",
+          "errors": 436,
+          "errors_per_input": 0.4977168949771689,
+          "fpr": 0.7054794520547946,
+          "groups": 876,
+          "human_as_human": 0.10273972602739725,
+          "issued_fpr": 0.4977168949771689,
+          "issued_interval": {
+            "coverage": [
+              0.567351598173516,
+              0.6313070776255708
+            ],
+            "errors_per_input": [
+              0.4646118721461187,
+              0.5308219178082192
+            ],
+            "human_as_human": [
+              0.08216324200913241,
+              0.1232876712328767
+            ],
+            "issued_fpr": [
+              0.4646118721461187,
+              0.5308219178082192
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7058298860213966,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.8288973384030418,
+          "view": "native"
+        },
+        {
+          "accepted": 722,
+          "coverage": 0.8242009132420092,
+          "engine": "clip",
+          "errors": 665,
+          "errors_per_input": 0.7591324200913242,
+          "fpr": 0.841324200913242,
+          "groups": 876,
+          "human_as_human": 0.06506849315068493,
+          "issued_fpr": 0.7591324200913242,
+          "issued_interval": {
+            "coverage": [
+              0.7990867579908676,
+              0.8482020547945205
+            ],
+            "errors_per_input": [
+              0.7317351598173516,
+              0.7876712328767124
+            ],
+            "human_as_human": [
+              0.0502283105022831,
+              0.0821917808219178
+            ],
+            "issued_fpr": [
+              0.7317351598173516,
+              0.7876712328767124
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.8395726014958917,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.9210526315789473,
+          "view": "twice"
+        },
+        {
+          "accepted": 452,
+          "coverage": 0.5159817351598174,
+          "engine": "dino",
+          "errors": 309,
+          "errors_per_input": 0.3527397260273973,
+          "fpr": 0.3527397260273973,
+          "groups": 876,
+          "human_as_human": 0.1632420091324201,
+          "issued_fpr": 0.3527397260273973,
+          "issued_interval": {
+            "coverage": [
+              0.4817351598173516,
+              0.547945205479452
+            ],
+            "errors_per_input": [
+              0.3184931506849315,
+              0.384703196347032
+            ],
+            "human_as_human": [
+              0.13926940639269406,
+              0.18835616438356165
+            ],
+            "issued_fpr": [
+              0.3184931506849315,
+              0.384703196347032
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.5999336570376649,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.6836283185840708,
+          "view": "twice"
+        },
+        {
+          "accepted": 690,
+          "coverage": 0.7876712328767124,
+          "engine": "ensemble",
+          "errors": 608,
+          "errors_per_input": 0.6940639269406392,
+          "fpr": 0.7888127853881278,
+          "groups": 876,
+          "human_as_human": 0.09360730593607305,
+          "issued_fpr": 0.6940639269406392,
+          "issued_interval": {
+            "coverage": [
+              0.7614155251141552,
+              0.8139554794520548
+            ],
+            "errors_per_input": [
+              0.66324200913242,
+              0.7248858447488584
+            ],
+            "human_as_human": [
+              0.07531392694063926,
+              0.11301369863013698
+            ],
+            "issued_fpr": [
+              0.66324200913242,
+              0.7248858447488584
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7908733341139663,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.881159420289855,
+          "view": "twice"
+        },
+        {
+          "accepted": 391,
+          "coverage": 0.4463470319634703,
+          "engine": "joint",
+          "errors": 390,
+          "errors_per_input": 0.4452054794520548,
+          "fpr": 0.7397260273972602,
+          "groups": 876,
+          "human_as_human": 0.001141552511415525,
+          "issued_fpr": 0.4452054794520548,
+          "issued_interval": {
+            "coverage": [
+              0.4155251141552511,
+              0.4805936073059361
+            ],
+            "errors_per_input": [
+              0.41435502283105025,
+              0.4794805936073059
+            ],
+            "human_as_human": [
+              0.0,
+              0.003424657534246575
+            ],
+            "issued_fpr": [
+              0.41435502283105025,
+              0.4794805936073059
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.8395163253648044,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.9974424552429667,
+          "view": "twice"
+        },
+        {
+          "accepted": 633,
+          "coverage": 0.7226027397260274,
+          "engine": "lora",
+          "errors": 626,
+          "errors_per_input": 0.7146118721461188,
+          "fpr": 0.7397260273972602,
+          "groups": 876,
+          "human_as_human": 0.007990867579908675,
+          "issued_fpr": 0.7146118721461188,
+          "issued_interval": {
+            "coverage": [
+              0.6929223744292238,
+              0.75
+            ],
+            "errors_per_input": [
+              0.684931506849315,
+              0.7431792237442922
+            ],
+            "human_as_human": [
+              0.00228310502283105,
+              0.0136986301369863
+            ],
+            "issued_fpr": [
+              0.684931506849315,
+              0.7431792237442922
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.8395163253648044,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.9889415481832543,
+          "view": "twice"
+        },
+        {
+          "accepted": 574,
+          "coverage": 0.6552511415525114,
+          "engine": "review",
+          "errors": 520,
+          "errors_per_input": 0.593607305936073,
+          "fpr": 0.7888127853881278,
+          "groups": 876,
+          "human_as_human": 0.06164383561643835,
+          "issued_fpr": 0.593607305936073,
+          "issued_interval": {
+            "coverage": [
+              0.6244006849315068,
+              0.6894977168949772
+            ],
+            "errors_per_input": [
+              0.5616438356164384,
+              0.6278538812785388
+            ],
+            "human_as_human": [
+              0.04680365296803653,
+              0.07876712328767123
+            ],
+            "issued_fpr": [
+              0.5616438356164384,
+              0.6278538812785388
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7908733341139663,
+          "model_as_human": null,
+          "n": 876,
+          "selective_error": 0.9059233449477352,
+          "view": "twice"
+        }
+      ],
+      "exclude_near": false,
+      "groups": 876,
+      "issued_difference_vs_lora": [
+        {
+          "coverage": 0.05251141552511415,
+          "engine": "ensemble",
+          "errors_per_input": -0.0821917808219178,
+          "human_as_human": 0.13470319634703196,
+          "issued_fpr": -0.0821917808219178,
+          "issued_interval": {
+            "coverage": [
+              0.00684931506849315,
+              0.09363584474885842
+            ],
+            "errors_per_input": [
+              -0.13013698630136986,
+              -0.03767123287671233
+            ],
+            "human_as_human": [
+              0.10730593607305935,
+              0.1598173515981735
+            ],
+            "issued_fpr": [
+              -0.13013698630136986,
+              -0.03767123287671233
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.04680365296803653,
+          "engine": "review",
+          "errors_per_input": -0.08561643835616438,
+          "human_as_human": 0.1324200913242009,
+          "issued_fpr": -0.08561643835616438,
+          "issued_interval": {
+            "coverage": [
+              0.00228310502283105,
+              0.08792808219178079
+            ],
+            "errors_per_input": [
+              -0.13470319634703196,
+              -0.0410958904109589
+            ],
+            "human_as_human": [
+              0.1050228310502283,
+              0.15753424657534246
+            ],
+            "issued_fpr": [
+              -0.13470319634703196,
+              -0.0410958904109589
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": -0.2876712328767123,
+          "engine": "joint",
+          "errors_per_input": -0.2671232876712329,
+          "human_as_human": -0.02054794520547945,
+          "issued_fpr": -0.2671232876712329,
+          "issued_interval": {
+            "coverage": [
+              -0.3207762557077626,
+              -0.2568493150684932
+            ],
+            "errors_per_input": [
+              -0.29797374429223744,
+              -0.2363013698630137
+            ],
+            "human_as_human": [
+              -0.02968036529680365,
+              -0.01141552511415525
+            ],
+            "issued_fpr": [
+              -0.29797374429223744,
+              -0.2363013698630137
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.1004566210045662,
+          "engine": "ensemble",
+          "errors_per_input": 0.4623287671232877,
+          "human_as_human": -0.3618721461187215,
+          "issued_fpr": 0.4623287671232877,
+          "issued_interval": {
+            "coverage": [
+              0.0593607305936073,
+              0.14726027397260275
+            ],
+            "errors_per_input": [
+              0.4280821917808219,
+              0.503453196347032
+            ],
+            "human_as_human": [
+              -0.4052511415525114,
+              -0.3253424657534247
+            ],
+            "issued_fpr": [
+              0.4280821917808219,
+              0.503453196347032
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": -0.04337899543378995,
+          "engine": "review",
+          "errors_per_input": 0.3801369863013699,
+          "human_as_human": -0.4235159817351598,
+          "issued_fpr": 0.3801369863013699,
+          "issued_interval": {
+            "coverage": [
+              -0.08447488584474885,
+              0.0034531963470319374
+            ],
+            "errors_per_input": [
+              0.3447488584474886,
+              0.4212328767123288
+            ],
+            "human_as_human": [
+              -0.46235730593607305,
+              -0.3881278538812785
+            ],
+            "issued_fpr": [
+              0.3447488584474886,
+              0.4212328767123288
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": -0.4931506849315068,
+          "engine": "joint",
+          "errors_per_input": -0.03538812785388128,
+          "human_as_human": -0.4577625570776256,
+          "issued_fpr": -0.03538812785388128,
+          "issued_interval": {
+            "coverage": [
+              -0.5273972602739726,
+              -0.4589041095890411
+            ],
+            "errors_per_input": [
+              -0.04794520547945205,
+              -0.0228310502283105
+            ],
+            "human_as_human": [
+              -0.4920091324200913,
+              -0.4246575342465753
+            ],
+            "issued_fpr": [
+              -0.04794520547945205,
+              -0.0228310502283105
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": 0.06506849315068493,
+          "engine": "ensemble",
+          "errors_per_input": -0.02054794520547945,
+          "human_as_human": 0.08561643835616438,
+          "issued_fpr": -0.02054794520547945,
+          "issued_interval": {
+            "coverage": [
+              0.023972602739726026,
+              0.10507990867579903
+            ],
+            "errors_per_input": [
+              -0.06506849315068493,
+              0.021689497716894976
+            ],
+            "human_as_human": [
+              0.06735159817351598,
+              0.10616438356164383
+            ],
+            "issued_fpr": [
+              -0.06506849315068493,
+              0.021689497716894976
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": -0.06735159817351598,
+          "engine": "review",
+          "errors_per_input": -0.12100456621004566,
+          "human_as_human": 0.05365296803652968,
+          "issued_fpr": -0.12100456621004566,
+          "issued_interval": {
+            "coverage": [
+              -0.11073059360730593,
+              -0.019406392694063926
+            ],
+            "errors_per_input": [
+              -0.16666666666666666,
+              -0.07534246575342465
+            ],
+            "human_as_human": [
+              0.03767123287671233,
+              0.07077625570776255
+            ],
+            "issued_fpr": [
+              -0.16666666666666666,
+              -0.07534246575342465
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": -0.2762557077625571,
+          "engine": "joint",
+          "errors_per_input": -0.2694063926940639,
+          "human_as_human": -0.00684931506849315,
+          "issued_fpr": -0.2694063926940639,
+          "issued_interval": {
+            "coverage": [
+              -0.3070776255707763,
+              -0.24429223744292236
+            ],
+            "errors_per_input": [
+              -0.301398401826484,
+              -0.23858447488584475
+            ],
+            "human_as_human": [
+              -0.012557077625570776,
+              -0.00228310502283105
+            ],
+            "issued_fpr": [
+              -0.301398401826484,
+              -0.23858447488584475
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        }
+      ],
+      "n": 876,
+      "real": 876,
+      "source": "clic-professional",
+      "synthetic": 0
+    },
+    {
+      "across_histories": [
+        {
+          "changed": 0.32140676517279276,
+          "engine": "clip",
+          "ever_fpr": 0.07693247038710466,
+          "ever_human_correct": 0.8720234460862132,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.27701679371122573,
+              0.3650347198521789
+            ],
+            "ever_fpr": [
+              0.05338096930371417,
+              0.10434072373988591
+            ],
+            "ever_human_correct": [
+              0.8315894122306334,
+              0.9065434200260787
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.010752174705619181,
+              0.018945785198332146
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.014775918915618512,
+          "views": 3
+        },
+        {
+          "changed": 0.0907314690438393,
+          "engine": "dino",
+          "ever_fpr": 0.0751007449016974,
+          "ever_human_correct": 0.5501282207839785,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.07960101484863599,
+              0.10167702032899276
+            ],
+            "ever_fpr": [
+              0.04728890611354526,
+              0.10873542005511168
+            ],
+            "ever_human_correct": [
+              0.48227839814578227,
+              0.6172447739164152
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.0,
+          "views": 3
+        },
+        {
+          "changed": 0.21077054585419466,
+          "engine": "ensemble",
+          "ever_fpr": 0.07302478935156918,
+          "ever_human_correct": 0.8256197337892295,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.17419961095545694,
+              0.24726038497224823
+            ],
+            "ever_fpr": [
+              0.047073025017431304,
+              0.10360911351634527
+            ],
+            "ever_human_correct": [
+              0.7777457003665261,
+              0.8710998430679313
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.00011362280651268509,
+              0.00139947619476002
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.0006105751618024178,
+          "views": 3
+        },
+        {
+          "changed": 0.19746000732690194,
+          "engine": "joint",
+          "ever_fpr": 0.03333740383441201,
+          "ever_human_correct": 0.17657833679325924,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.1740884590013475,
+              0.2183564440295294
+            ],
+            "ever_fpr": [
+              0.01869519312537347,
+              0.05307236261409497
+            ],
+            "ever_human_correct": [
+              0.15257377698464622,
+              0.20137056289959313
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.0,
+          "views": 3
+        },
+        {
+          "changed": 0.6524606179020638,
+          "engine": "lora",
+          "ever_fpr": 0.7269507876419588,
+          "ever_human_correct": 0.23617047258517523,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.6271450828123516,
+              0.676216771453861
+            ],
+            "ever_fpr": [
+              0.6909701987912958,
+              0.7574478493444248
+            ],
+            "ever_human_correct": [
+              0.2093080518352635,
+              0.26247372162262866
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.07799474834183326,
+              0.10472565170799947
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.09134204420564171,
+          "views": 3
+        },
+        {
+          "changed": 0.18378312370252778,
+          "engine": "review",
+          "ever_fpr": 0.04176334106728538,
+          "ever_human_correct": 0.7842227378190255,
+          "ever_model_as_human": null,
+          "ever_tpr": null,
+          "groups": 102,
+          "issued_interval": {
+            "changed": [
+              0.15548258039683474,
+              0.21264412591420498
+            ],
+            "ever_fpr": [
+              0.02473094081588563,
+              0.06329709194118148
+            ],
+            "ever_human_correct": [
+              0.7325081537332063,
+              0.8331331210665536
+            ],
+            "ever_model_as_human": null,
+            "ever_tpr": null,
+            "opposite": [
+              0.0,
+              0.0
+            ]
+          },
+          "n": 8189,
+          "opposite": 0.0,
+          "views": 3
+        }
+      ],
+      "by_history": [
+        {
+          "accepted": 6895,
+          "coverage": 0.8419831481255342,
+          "engine": "clip",
+          "errors": 149,
+          "errors_per_input": 0.01819513982171205,
+          "fpr": 0.049090243008914396,
+          "groups": 102,
+          "human_as_human": 0.8237880083038222,
+          "issued_fpr": 0.01819513982171205,
+          "issued_interval": {
+            "coverage": [
+              0.8035407426305712,
+              0.8762706269295727
+            ],
+            "errors_per_input": [
+              0.011546348110179717,
+              0.025609547468561155
+            ],
+            "human_as_human": [
+              0.7791304158927153,
+              0.8638118971294216
+            ],
+            "issued_fpr": [
+              0.011546348110179717,
+              0.025609547468561155
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.112197403270224,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.021609862218999274,
+          "view": "half"
+        },
+        {
+          "accepted": 4663,
+          "coverage": 0.5694223958969349,
+          "engine": "dino",
+          "errors": 512,
+          "errors_per_input": 0.06252289656856759,
+          "fpr": 0.06252289656856759,
+          "groups": 102,
+          "human_as_human": 0.5068994993283673,
+          "issued_fpr": 0.06252289656856759,
+          "issued_interval": {
+            "coverage": [
+              0.5136629366064881,
+              0.6265139315799338
+            ],
+            "errors_per_input": [
+              0.03853723334803343,
+              0.09123058258990245
+            ],
+            "human_as_human": [
+              0.43964089350579877,
+              0.5726835074438236
+            ],
+            "issued_fpr": [
+              0.03853723334803343,
+              0.09123058258990245
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.27023987485740447,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.10980055758095647,
+          "view": "half"
+        },
+        {
+          "accepted": 6722,
+          "coverage": 0.8208572475271706,
+          "engine": "ensemble",
+          "errors": 252,
+          "errors_per_input": 0.030772988154841863,
+          "fpr": 0.07326901941629015,
+          "groups": 102,
+          "human_as_human": 0.7900842593723287,
+          "issued_fpr": 0.030772988154841863,
+          "issued_interval": {
+            "coverage": [
+              0.7810385619170763,
+              0.8590710926755878
+            ],
+            "errors_per_input": [
+              0.018281496350299933,
+              0.04759041912841378
+            ],
+            "human_as_human": [
+              0.7392606156537909,
+              0.8372831700897361
+            ],
+            "issued_fpr": [
+              0.018281496350299933,
+              0.04759041912841378
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.13379328963193396,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.03748884260636715,
+          "view": "half"
+        },
+        {
+          "accepted": 427,
+          "coverage": 0.052143118817926486,
+          "engine": "joint",
+          "errors": 196,
+          "errors_per_input": 0.02393454634265478,
+          "fpr": 0.6375625839540847,
+          "groups": 102,
+          "human_as_human": 0.028208572475271705,
+          "issued_fpr": 0.02393454634265478,
+          "issued_interval": {
+            "coverage": [
+              0.04014208046098855,
+              0.06732216071228236
+            ],
+            "errors_per_input": [
+              0.013113523551355526,
+              0.03915302255689089
+            ],
+            "human_as_human": [
+              0.020500072263114767,
+              0.03679531968999757
+            ],
+            "issued_fpr": [
+              0.013113523551355526,
+              0.03915302255689089
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7776443423048368,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.45901639344262296,
+          "view": "half"
+        },
+        {
+          "accepted": 5312,
+          "coverage": 0.6486750518988887,
+          "engine": "lora",
+          "errors": 5020,
+          "errors_per_input": 0.6130174624496275,
+          "fpr": 0.6375625839540847,
+          "groups": 102,
+          "human_as_human": 0.0356575894492612,
+          "issued_fpr": 0.6130174624496275,
+          "issued_interval": {
+            "coverage": [
+              0.6151369643506817,
+              0.6793086926991165
+            ],
+            "errors_per_input": [
+              0.5704433250834879,
+              0.650900099344289
+            ],
+            "human_as_human": [
+              0.025011742618575982,
+              0.047898418681173616
+            ],
+            "issued_fpr": [
+              0.5704433250834879,
+              0.650900099344289
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7776443423048368,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.9450301204819277,
+          "view": "half"
+        },
+        {
+          "accepted": 6628,
+          "coverage": 0.8093784344852851,
+          "engine": "review",
+          "errors": 240,
+          "errors_per_input": 0.02930760776651606,
+          "fpr": 0.07326901941629015,
+          "groups": 102,
+          "human_as_human": 0.780070826718769,
+          "issued_fpr": 0.02930760776651606,
+          "issued_interval": {
+            "coverage": [
+              0.767207090892316,
+              0.8490916077520795
+            ],
+            "errors_per_input": [
+              0.01709493540161573,
+              0.04581158068831667
+            ],
+            "human_as_human": [
+              0.7282597212541956,
+              0.8297852180346231
+            ],
+            "issued_fpr": [
+              0.01709493540161573,
+              0.04581158068831667
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.13379328963193396,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.036210018105009054,
+          "view": "half"
+        },
+        {
+          "accepted": 6487,
+          "coverage": 0.7921602149224569,
+          "engine": "clip",
+          "errors": 276,
+          "errors_per_input": 0.033703748931493464,
+          "fpr": 0.07571132006349982,
+          "groups": 102,
+          "human_as_human": 0.7584564659909635,
+          "issued_fpr": 0.033703748931493464,
+          "issued_interval": {
+            "coverage": [
+              0.7504289427051072,
+              0.830550959671658
+            ],
+            "errors_per_input": [
+              0.020434151291530638,
+              0.05018744622481826
+            ],
+            "human_as_human": [
+              0.7077316696474123,
+              0.8055831127993117
+            ],
+            "issued_fpr": [
+              0.020434151291530638,
+              0.05018744622481826
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.15047715568036724,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.04254663172498844,
+          "view": "native"
+        },
+        {
+          "accepted": 4829,
+          "coverage": 0.5896934912687752,
+          "engine": "dino",
+          "errors": 548,
+          "errors_per_input": 0.066919037733545,
+          "fpr": 0.066919037733545,
+          "groups": 102,
+          "human_as_human": 0.5227744535352302,
+          "issued_fpr": 0.066919037733545,
+          "issued_interval": {
+            "coverage": [
+              0.534344651970385,
+              0.6483101280465425
+            ],
+            "errors_per_input": [
+              0.041219962928528454,
+              0.09899806202356778
+            ],
+            "human_as_human": [
+              0.4532702473821783,
+              0.5923734191334863
+            ],
+            "issued_fpr": [
+              0.041219962928528454,
+              0.09899806202356778
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2646035695061682,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.11348105197763513,
+          "view": "native"
+        },
+        {
+          "accepted": 6513,
+          "coverage": 0.7953352057638295,
+          "engine": "ensemble",
+          "errors": 375,
+          "errors_per_input": 0.04579313713518134,
+          "fpr": 0.10001221150323605,
+          "groups": 102,
+          "human_as_human": 0.7495420686286481,
+          "issued_fpr": 0.04579313713518134,
+          "issued_interval": {
+            "coverage": [
+              0.7507990748688378,
+              0.8401667103673602
+            ],
+            "errors_per_input": [
+              0.028116260600061622,
+              0.06902693588903451
+            ],
+            "human_as_human": [
+              0.6906614582073939,
+              0.8085206319327084
+            ],
+            "issued_fpr": [
+              0.028116260600061622,
+              0.06902693588903451
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.1598590369771676,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.05757715338553662,
+          "view": "native"
+        },
+        {
+          "accepted": 1456,
+          "coverage": 0.17779948711686408,
+          "engine": "joint",
+          "errors": 85,
+          "errors_per_input": 0.010379777750641105,
+          "fpr": 0.263646354866284,
+          "groups": 102,
+          "human_as_human": 0.16741970936622297,
+          "issued_fpr": 0.010379777750641105,
+          "issued_interval": {
+            "coverage": [
+              0.15447783462275289,
+              0.20012299129652442
+            ],
+            "errors_per_input": [
+              0.0041029997457921,
+              0.020138109496835515
+            ],
+            "human_as_human": [
+              0.14374794051692574,
+              0.19238236339139594
+            ],
+            "issued_fpr": [
+              0.0041029997457921,
+              0.020138109496835515
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.5088638194961524,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.05837912087912088,
+          "view": "native"
+        },
+        {
+          "accepted": 3878,
+          "coverage": 0.4735620954939553,
+          "engine": "lora",
+          "errors": 2025,
+          "errors_per_input": 0.24728294052997923,
+          "fpr": 0.263646354866284,
+          "groups": 102,
+          "human_as_human": 0.22627915496397608,
+          "issued_fpr": 0.24728294052997923,
+          "issued_interval": {
+            "coverage": [
+              0.453557145168022,
+              0.4944831899204686
+            ],
+            "errors_per_input": [
+              0.21967334975962216,
+              0.27771752365579744
+            ],
+            "human_as_human": [
+              0.20155386313374546,
+              0.2505738471584124
+            ],
+            "issued_fpr": [
+              0.21967334975962216,
+              0.27771752365579744
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.5088638194961524,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.5221763795771016,
+          "view": "native"
+        },
+        {
+          "accepted": 5767,
+          "coverage": 0.7042373916229088,
+          "engine": "review",
+          "errors": 199,
+          "errors_per_input": 0.02430089143973623,
+          "fpr": 0.10001221150323605,
+          "groups": 102,
+          "human_as_human": 0.6799365001831725,
+          "issued_fpr": 0.02430089143973623,
+          "issued_interval": {
+            "coverage": [
+              0.6448633745500485,
+              0.7624408412694632
+            ],
+            "errors_per_input": [
+              0.013265046334896483,
+              0.03928843138049496
+            ],
+            "human_as_human": [
+              0.6144385320897907,
+              0.7431885880911266
+            ],
+            "issued_fpr": [
+              0.013265046334896483,
+              0.03928843138049496
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.1598590369771676,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.034506675914687014,
+          "view": "native"
+        },
+        {
+          "accepted": 5902,
+          "coverage": 0.7207229209915741,
+          "engine": "clip",
+          "errors": 515,
+          "errors_per_input": 0.06288924166564905,
+          "fpr": 0.12809866894614727,
+          "groups": 102,
+          "human_as_human": 0.6578336793259251,
+          "issued_fpr": 0.06288924166564905,
+          "issued_interval": {
+            "coverage": [
+              0.6790797454759345,
+              0.7617354680718118
+            ],
+            "errors_per_input": [
+              0.04257359525235653,
+              0.08610734973902234
+            ],
+            "human_as_human": [
+              0.599084063524995,
+              0.7151402145168713
+            ],
+            "issued_fpr": [
+              0.04257359525235653,
+              0.08610734973902234
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.214502364826186,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.08725855642155202,
+          "view": "twice"
+        },
+        {
+          "accepted": 4727,
+          "coverage": 0.5772377579680059,
+          "engine": "dino",
+          "errors": 491,
+          "errors_per_input": 0.05995848088899743,
+          "fpr": 0.05995848088899743,
+          "groups": 102,
+          "human_as_human": 0.5172792770790084,
+          "issued_fpr": 0.05995848088899743,
+          "issued_interval": {
+            "coverage": [
+              0.5224136795129387,
+              0.6343393355432323
+            ],
+            "errors_per_input": [
+              0.03528462973090334,
+              0.08855281982940015
+            ],
+            "human_as_human": [
+              0.4506365810121355,
+              0.5840428249622706
+            ],
+            "issued_fpr": [
+              0.03528462973090334,
+              0.08855281982940015
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.2635989625163599,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.10387137719483816,
+          "view": "twice"
+        },
+        {
+          "accepted": 6246,
+          "coverage": 0.7627304921235805,
+          "engine": "ensemble",
+          "errors": 507,
+          "errors_per_input": 0.06191232140676517,
+          "fpr": 0.12077176700451826,
+          "groups": 102,
+          "human_as_human": 0.7008181707168153,
+          "issued_fpr": 0.06191232140676517,
+          "issued_interval": {
+            "coverage": [
+              0.7195110780797598,
+              0.807274269146747
+            ],
+            "errors_per_input": [
+              0.03843147310018432,
+              0.09105954707522591
+            ],
+            "human_as_human": [
+              0.6387831331944817,
+              0.7626460833500639
+            ],
+            "issued_fpr": [
+              0.03843147310018432,
+              0.09105954707522591
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.19200883203946664,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.08117195004803074,
+          "view": "twice"
+        },
+        {
+          "accepted": 297,
+          "coverage": 0.03626816461106362,
+          "engine": "joint",
+          "errors": 216,
+          "errors_per_input": 0.026376846989864453,
+          "fpr": 0.6549029185492734,
+          "groups": 102,
+          "human_as_human": 0.00989131762119917,
+          "issued_fpr": 0.026376846989864453,
+          "issued_interval": {
+            "coverage": [
+              0.02400146234316287,
+              0.05223033558292192
+            ],
+            "errors_per_input": [
+              0.013852477347787962,
+              0.043256131313750744
+            ],
+            "human_as_human": [
+              0.007227589511536782,
+              0.012946111805025494
+            ],
+            "issued_fpr": [
+              0.013852477347787962,
+              0.043256131313750744
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7960172616557484,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.7272727272727273,
+          "view": "twice"
+        },
+        {
+          "accepted": 5258,
+          "coverage": 0.6420808401514226,
+          "engine": "lora",
+          "errors": 5136,
+          "errors_per_input": 0.6271828062034437,
+          "fpr": 0.6549029185492734,
+          "groups": 102,
+          "human_as_human": 0.014898033947978995,
+          "issued_fpr": 0.6271828062034437,
+          "issued_interval": {
+            "coverage": [
+              0.6097543538428111,
+              0.6715852553277265
+            ],
+            "errors_per_input": [
+              0.5916864433686296,
+              0.6592999767493636
+            ],
+            "human_as_human": [
+              0.01057697571474232,
+              0.020170406318801105
+            ],
+            "issued_fpr": [
+              0.5916864433686296,
+              0.6592999767493636
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.7960172616557484,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.9767972613160898,
+          "view": "twice"
+        },
+        {
+          "accepted": 5647,
+          "coverage": 0.6895835877396508,
+          "engine": "review",
+          "errors": 293,
+          "errors_per_input": 0.03577970448162169,
+          "fpr": 0.12077176700451826,
+          "groups": 102,
+          "human_as_human": 0.6538038832580291,
+          "issued_fpr": 0.03577970448162169,
+          "issued_interval": {
+            "coverage": [
+              0.6351599338781797,
+              0.7455037689408275
+            ],
+            "errors_per_input": [
+              0.02048159964381314,
+              0.056188945833726
+            ],
+            "human_as_human": [
+              0.5883925148119663,
+              0.719058716507545
+            ],
+            "issued_fpr": [
+              0.02048159964381314,
+              0.056188945833726
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "mean_probability": 0.19200883203946664,
+          "model_as_human": null,
+          "n": 8189,
+          "selective_error": 0.05188595714538693,
+          "view": "twice"
+        }
+      ],
+      "exclude_near": false,
+      "groups": 102,
+      "issued_difference_vs_lora": [
+        {
+          "coverage": 0.17218219562828185,
+          "engine": "ensemble",
+          "errors_per_input": -0.5822444742947857,
+          "human_as_human": 0.7544266699230675,
+          "issued_fpr": -0.5822444742947857,
+          "issued_interval": {
+            "coverage": [
+              0.11525060034476231,
+              0.23187508784272878
+            ],
+            "errors_per_input": [
+              -0.6187824987095112,
+              -0.5383881925899424
+            ],
+            "human_as_human": [
+              0.7014941125154455,
+              0.8025735257175619
+            ],
+            "issued_fpr": [
+              -0.6187824987095112,
+              -0.5383881925899424
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.16070338258639638,
+          "engine": "review",
+          "errors_per_input": -0.5837098546831115,
+          "human_as_human": 0.7444132372695079,
+          "issued_fpr": -0.5837098546831115,
+          "issued_interval": {
+            "coverage": [
+              0.10328677651471693,
+              0.2220791286089325
+            ],
+            "errors_per_input": [
+              -0.619583149039186,
+              -0.5402349990635589
+            ],
+            "human_as_human": [
+              0.6902865947277965,
+              0.7937123429537472
+            ],
+            "issued_fpr": [
+              -0.619583149039186,
+              -0.5402349990635589
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": -0.5965319330809623,
+          "engine": "joint",
+          "errors_per_input": -0.5890829161069727,
+          "human_as_human": -0.007449016973989498,
+          "issued_fpr": -0.5890829161069727,
+          "issued_interval": {
+            "coverage": [
+              -0.6303984229536862,
+              -0.5580238295431145
+            ],
+            "errors_per_input": [
+              -0.6244307850309192,
+              -0.5471440641784131
+            ],
+            "human_as_human": [
+              -0.012948439522809293,
+              -0.002888337916268552
+            ],
+            "issued_fpr": [
+              -0.6244307850309192,
+              -0.5471440641784131
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "half"
+        },
+        {
+          "coverage": 0.3217731102698742,
+          "engine": "ensemble",
+          "errors_per_input": -0.2014898033947979,
+          "human_as_human": 0.5232629136646721,
+          "issued_fpr": -0.2014898033947979,
+          "issued_interval": {
+            "coverage": [
+              0.2732136026394483,
+              0.3697028590853797
+            ],
+            "errors_per_input": [
+              -0.2316638445762512,
+              -0.174171720184535
+            ],
+            "human_as_human": [
+              0.4649605599561464,
+              0.5811955827924297
+            ],
+            "issued_fpr": [
+              -0.2316638445762512,
+              -0.174171720184535
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": 0.23067529612895346,
+          "engine": "review",
+          "errors_per_input": -0.222982049090243,
+          "human_as_human": 0.4536573452191965,
+          "issued_fpr": -0.222982049090243,
+          "issued_interval": {
+            "coverage": [
+              0.17302401978165852,
+              0.2914381995013564
+            ],
+            "errors_per_input": [
+              -0.25300187755809916,
+              -0.19611927767015266
+            ],
+            "human_as_human": [
+              0.3881403929427257,
+              0.5180824808711781
+            ],
+            "issued_fpr": [
+              -0.25300187755809916,
+              -0.19611927767015266
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": -0.29576260837709123,
+          "engine": "joint",
+          "errors_per_input": -0.23690316277933815,
+          "human_as_human": -0.058859445597753086,
+          "issued_fpr": -0.23690316277933815,
+          "issued_interval": {
+            "coverage": [
+              -0.32114572460014595,
+              -0.27004720268748045
+            ],
+            "errors_per_input": [
+              -0.2655173776286388,
+              -0.21112909252751208
+            ],
+            "human_as_human": [
+              -0.0747430485065541,
+              -0.04328608910693769
+            ],
+            "issued_fpr": [
+              -0.2655173776286388,
+              -0.21112909252751208
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "native"
+        },
+        {
+          "coverage": 0.12064965197215777,
+          "engine": "ensemble",
+          "errors_per_input": -0.5652704847966785,
+          "human_as_human": 0.6859201367688362,
+          "issued_fpr": -0.5652704847966785,
+          "issued_interval": {
+            "coverage": [
+              0.0640529080980393,
+              0.17793518824722512
+            ],
+            "errors_per_input": [
+              -0.6001523908934869,
+              -0.5280652645440668
+            ],
+            "human_as_human": [
+              0.624283544765648,
+              0.747436581115199
+            ],
+            "issued_fpr": [
+              -0.6001523908934869,
+              -0.5280652645440668
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": 0.04750274758822811,
+          "engine": "review",
+          "errors_per_input": -0.591403101721822,
+          "human_as_human": 0.6389058493100501,
+          "issued_fpr": -0.591403101721822,
+          "issued_interval": {
+            "coverage": [
+              -0.018632174483325974,
+              0.11546662114234689
+            ],
+            "errors_per_input": [
+              -0.6240488445955644,
+              -0.5563691751130491
+            ],
+            "human_as_human": [
+              0.5713348537306732,
+              0.7046726372032681
+            ],
+            "issued_fpr": [
+              -0.6240488445955644,
+              -0.5563691751130491
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        },
+        {
+          "coverage": -0.605812675540359,
+          "engine": "joint",
+          "errors_per_input": -0.6008059592135792,
+          "human_as_human": -0.005006716326779827,
+          "issued_fpr": -0.6008059592135792,
+          "issued_interval": {
+            "coverage": [
+              -0.63458894968735,
+              -0.5731734353287938
+            ],
+            "errors_per_input": [
+              -0.6314231197708615,
+              -0.5656728071891503
+            ],
+            "human_as_human": [
+              -0.008606518708073305,
+              -0.001882799983135172
+            ],
+            "issued_fpr": [
+              -0.6314231197708615,
+              -0.5656728071891503
+            ],
+            "issued_tpr": null,
+            "model_as_human": null
+          },
+          "issued_tpr": null,
+          "model_as_human": null,
+          "view": "twice"
+        }
+      ],
+      "n": 8189,
+      "real": 8189,
+      "source": "flowers102",
+      "synthetic": 0
+    }
+  ]
+}

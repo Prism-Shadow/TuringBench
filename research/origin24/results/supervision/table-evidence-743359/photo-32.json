@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "photo-32",
+  "run": "table-evidence-743359",
+  "sha256": "fc7fa7760b48d53ff4093a8018f61c20d7a2f2e0ff6bc349239d3c64cb5fe792",
+  "source": "1613ca4cd5c774ab5168d43733127ab6ccedc08c5c309b761700b325e4cb3686",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

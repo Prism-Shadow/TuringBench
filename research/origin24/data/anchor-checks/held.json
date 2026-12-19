@@ -1,0 +1,12 @@
+{
+  "challenge": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12",
+  "domain": "localization",
+  "primary": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+  "sha256": "410ddb237904fae256b5cd075806731d0d8f459c31272fe5dbf04ae33932e887",
+  "stage": "held",
+  "versions": [
+    "initial",
+    "corrected",
+    "extended"
+  ]
+}

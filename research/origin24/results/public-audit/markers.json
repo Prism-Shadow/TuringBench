@@ -1,0 +1,3294 @@
+{
+  "draws": 2000,
+  "human": {
+    "counts": {
+      "dated": 0,
+      "format": 5,
+      "media": 705,
+      "novel": 0,
+      "recent": 7,
+      "title": 36,
+      "year": 886
+    },
+    "eligible": 722,
+    "groups": 2589,
+    "n": 2735,
+    "rates": {
+      "dated": 0.0,
+      "issued_interval": {
+        "dated": [
+          0.0,
+          0.0
+        ],
+        "novel": [
+          0.0,
+          0.0
+        ],
+        "recent": [
+          0.0007320577251412833,
+          0.004624277456647399
+        ],
+        "recent_given_earlier": [
+          0.0,
+          0.0
+        ]
+      },
+      "novel": 0.0,
+      "recent": 0.002559414990859232,
+      "recent_given_earlier": 0.0
+    },
+    "recent_given_earlier": 0
+  },
+  "inputs": "3e889546798d90c2a194fcd66b00b31aa76de5ac45c0286367dd0098300a42b5",
+  "models": {
+    "claude-3.5-haiku": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 3,
+          "media": 675,
+          "novel": 0,
+          "recent": 6,
+          "title": 36,
+          "year": 850
+        },
+        "eligible": 701,
+        "groups": 2460,
+        "n": 2604,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.00074765656650322,
+              0.0043426766679826295
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.002304147465437788,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 42,
+          "format": 0,
+          "media": 164,
+          "novel": 253,
+          "recent": 254,
+          "title": 7,
+          "year": 492
+        },
+        "eligible": 701,
+        "groups": 2460,
+        "n": 2604,
+        "rates": {
+          "dated": 0.016129032258064516,
+          "issued_interval": {
+            "dated": [
+              0.011484763511326322,
+              0.021087239255097256
+            ],
+            "novel": [
+              0.08537549407114625,
+              0.10883313772753529
+            ],
+            "recent": [
+              0.08599436038931507,
+              0.10914989531645357
+            ],
+            "recent_given_earlier": [
+              0.10806743515850144,
+              0.15743500636245028
+            ]
+          },
+          "novel": 0.09715821812596007,
+          "recent": 0.09754224270353302,
+          "recent_given_earlier": 0.1326676176890157
+        },
+        "recent_given_earlier": 93
+      },
+      "same96": {
+        "accepted": 414,
+        "auc": 0.9712558322482638,
+        "brier": 0.1506340058985757,
+        "coverage": 0.26953125,
+        "ece": 0.2522176641303853,
+        "errors": 2,
+        "errors_per_input": 0.0013020833333333333,
+        "fpr": 0.0026041666666666665,
+        "fpr50": 0.4830729166666667,
+        "groups": 768,
+        "human_as_human": 0.0,
+        "human_routes": {
+          "context-recall": 4,
+          "copywriting": 2,
+          "fiction": 2,
+          "localization": 740,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9641090816921658,
+            0.9780200322469076
+          ],
+          "brier": [
+            0.14641475636674683,
+            0.15500805237462806
+          ],
+          "fpr": [
+            0.0,
+            0.006510416666666667
+          ],
+          "tpr": [
+            0.5494791666666666,
+            0.6197916666666666
+          ]
+        },
+        "issued_fpr": 0.0026041666666666665,
+        "issued_interval": {
+          "coverage": [
+            0.2513020833333333,
+            0.2864583333333333
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0032552083333333335
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006510416666666667
+          ],
+          "issued_tpr": [
+            0.5,
+            0.5703450520833332
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.5364583333333334,
+        "mean_human": 0.49391741373424874,
+        "mean_model": 0.8248033631116906,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 4,
+          "copywriting": 2,
+          "fiction": 2,
+          "localization": 740,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "n": 1536,
+        "pairs": 768,
+        "real": 768,
+        "selective_error": 0.004830917874396135,
+        "synthetic": 768,
+        "topics": {
+          "education": 34,
+          "entertainment": 130,
+          "finance": 169,
+          "public": 198,
+          "sports": 237
+        },
+        "tpr": 0.5859375,
+        "tpr50": 0.9895833333333334
+      },
+      "unmarked": {
+        "accepted": 588,
+        "auc": 0.9385009714345726,
+        "brier": 0.13885993647611206,
+        "coverage": 0.266304347826087,
+        "ece": 0.11195382391729139,
+        "errors": 2,
+        "errors_per_input": 0.0009057971014492754,
+        "fpr": 0.0018115942028985507,
+        "fpr50": 0.04710144927536232,
+        "groups": 1104,
+        "human_as_human": 0.2708333333333333,
+        "human_routes": {
+          "context-recall": 10,
+          "copywriting": 7,
+          "fiction": 31,
+          "localization": 516,
+          "open-qa": 529,
+          "personal-essay": 8,
+          "technical-blog": 3
+        },
+        "interval": {
+          "auc": [
+            0.928521809280482,
+            0.9486843174031191
+          ],
+          "brier": [
+            0.1324777568358726,
+            0.14511751035907813
+          ],
+          "fpr": [
+            0.0,
+            0.004528985507246377
+          ],
+          "tpr": [
+            0.3786231884057971,
+            0.4375
+          ]
+        },
+        "issued_fpr": 0.0018115942028985507,
+        "issued_interval": {
+          "coverage": [
+            0.24682971014492755,
+            0.28624320652173907
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0022644927536231885
+          ],
+          "human_as_human": [
+            0.24454257246376812,
+            0.2971014492753623
+          ],
+          "issued_fpr": [
+            0.0,
+            0.004528985507246377
+          ],
+          "issued_tpr": [
+            0.23457880434782608,
+            0.286231884057971
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.259963768115942,
+        "mean_human": 0.20395069183570658,
+        "mean_model": 0.6511564438589009,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 1,
+          "copywriting": 18,
+          "fiction": 10,
+          "localization": 660,
+          "open-qa": 390,
+          "personal-essay": 2,
+          "technical-blog": 23
+        },
+        "n": 2208,
+        "pairs": 1104,
+        "real": 1104,
+        "selective_error": 0.003401360544217687,
+        "synthetic": 1104,
+        "topics": {
+          "education": 75,
+          "entertainment": 271,
+          "finance": 253,
+          "public": 222,
+          "sports": 283
+        },
+        "tpr": 0.4076086956521739,
+        "tpr50": 0.46557971014492755
+      },
+      "unmarked96": {
+        "accepted": 510,
+        "auc": 0.9737461035098156,
+        "brier": 0.13651864892267068,
+        "coverage": 0.24878048780487805,
+        "ece": 0.23205567467483876,
+        "errors": 3,
+        "errors_per_input": 0.0014634146341463415,
+        "fpr": 0.003902439024390244,
+        "fpr50": 0.41073170731707315,
+        "groups": 1025,
+        "human_as_human": 0.003902439024390244,
+        "human_routes": {
+          "context-recall": 36,
+          "copywriting": 7,
+          "empathy": 1,
+          "fiction": 34,
+          "localization": 786,
+          "open-qa": 156,
+          "personal-essay": 4,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9677772754312909,
+            0.9795109101725163
+          ],
+          "brier": [
+            0.1322263677855075,
+            0.14081032772173954
+          ],
+          "fpr": [
+            0.000975609756097561,
+            0.007804878048780488
+          ],
+          "tpr": [
+            0.5609756097560976,
+            0.6214634146341463
+          ]
+        },
+        "issued_fpr": 0.002926829268292683,
+        "issued_interval": {
+          "coverage": [
+            0.23315853658536587,
+            0.2644024390243902
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0034146341463414634
+          ],
+          "human_as_human": [
+            0.000975609756097561,
+            0.007804878048780488
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006829268292682927
+          ],
+          "issued_tpr": [
+            0.46046341463414636,
+            0.5209756097560976
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.49073170731707316,
+        "mean_human": 0.45478130421733753,
+        "mean_model": 0.8275763867349744,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 17,
+          "copywriting": 21,
+          "fiction": 10,
+          "localization": 922,
+          "open-qa": 46,
+          "personal-essay": 1,
+          "technical-blog": 8
+        },
+        "n": 2050,
+        "pairs": 1025,
+        "real": 1025,
+        "selective_error": 0.0058823529411764705,
+        "synthetic": 1025,
+        "topics": {
+          "education": 69,
+          "entertainment": 257,
+          "finance": 233,
+          "public": 206,
+          "sports": 260
+        },
+        "tpr": 0.5902439024390244,
+        "tpr50": 0.9882926829268293
+      }
+    },
+    "deepseek-r1": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 641,
+          "novel": 0,
+          "recent": 5,
+          "title": 35,
+          "year": 798
+        },
+        "eligible": 657,
+        "groups": 2288,
+        "n": 2429,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.00042336554624408256,
+              0.00422837452556494
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.0020584602717167557,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 38,
+          "format": 56,
+          "media": 212,
+          "novel": 525,
+          "recent": 527,
+          "title": 21,
+          "year": 918
+        },
+        "eligible": 657,
+        "groups": 2288,
+        "n": 2429,
+        "rates": {
+          "dated": 0.015644298065047343,
+          "issued_interval": {
+            "dated": [
+              0.011012166374198851,
+              0.020771513353115726
+            ],
+            "novel": [
+              0.1963313625876298,
+              0.23677921245844108
+            ],
+            "recent": [
+              0.19694782033615027,
+              0.23800280838719354
+            ],
+            "recent_given_earlier": [
+              0.24331966431432386,
+              0.31177003113223
+            ]
+          },
+          "novel": 0.21613832853025935,
+          "recent": 0.21696171263894606,
+          "recent_given_earlier": 0.2770167427701674
+        },
+        "recent_given_earlier": 182
+      },
+      "same96": {
+        "accepted": 234,
+        "auc": 0.9586085883017939,
+        "brier": 0.15239340170757554,
+        "coverage": 0.21787709497206703,
+        "ece": 0.24278519143465926,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.00186219739292365,
+        "fpr50": 0.46741154562383613,
+        "groups": 537,
+        "human_as_human": 0.0,
+        "human_routes": {
+          "context-recall": 6,
+          "copywriting": 2,
+          "fiction": 4,
+          "localization": 505,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9476960075458873,
+            0.969353631978472
+          ],
+          "brier": [
+            0.14686570923193384,
+            0.15799705830615726
+          ],
+          "fpr": [
+            0.0,
+            0.00558659217877095
+          ],
+          "tpr": [
+            0.4729981378026071,
+            0.5623836126629422
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.19553072625698323,
+            0.24024674115456227
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.39106145251396646,
+            0.48049348230912453
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.43575418994413406,
+        "mean_human": 0.48718441679901636,
+        "mean_model": 0.8056210896832657,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 6,
+          "copywriting": 2,
+          "fiction": 4,
+          "localization": 505,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "n": 1074,
+        "pairs": 537,
+        "real": 537,
+        "selective_error": 0.0,
+        "synthetic": 537,
+        "topics": {
+          "education": 15,
+          "entertainment": 104,
+          "finance": 130,
+          "public": 134,
+          "sports": 154
+        },
+        "tpr": 0.5176908752327747,
+        "tpr50": 0.9757914338919925
+      },
+      "unmarked": {
+        "accepted": 411,
+        "auc": 0.935762874896294,
+        "brier": 0.13290647754462734,
+        "coverage": 0.2578419071518193,
+        "ece": 0.10238293419709783,
+        "errors": 4,
+        "errors_per_input": 0.002509410288582183,
+        "fpr": 0.002509410288582183,
+        "fpr50": 0.056461731493099125,
+        "groups": 797,
+        "human_as_human": 0.2685069008782936,
+        "human_routes": {
+          "context-recall": 9,
+          "copywriting": 4,
+          "fiction": 24,
+          "localization": 369,
+          "open-qa": 379,
+          "personal-essay": 9,
+          "technical-blog": 3
+        },
+        "interval": {
+          "auc": [
+            0.9241489021723558,
+            0.9472303800796272
+          ],
+          "brier": [
+            0.12541884973152426,
+            0.14059356803798836
+          ],
+          "fpr": [
+            0.0,
+            0.006273525721455458
+          ],
+          "tpr": [
+            0.370138017565872,
+            0.43914680050188204
+          ]
+        },
+        "issued_fpr": 0.002509410288582183,
+        "issued_interval": {
+          "coverage": [
+            0.23525721455457968,
+            0.2816813048933501
+          ],
+          "errors_per_input": [
+            0.0006273525721455458,
+            0.0056461731493099125
+          ],
+          "human_as_human": [
+            0.2383939774153074,
+            0.2998745294855709
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006273525721455458
+          ],
+          "issued_tpr": [
+            0.2120451693851945,
+            0.27352572145545795
+          ],
+          "model_as_human": [
+            0.0,
+            0.006273525721455458
+          ]
+        },
+        "issued_tpr": 0.24215809284818068,
+        "mean_human": 0.20459258180024156,
+        "mean_model": 0.6571910799491634,
+        "model_as_human": 0.002509410288582183,
+        "model_routes": {
+          "context-recall": 3,
+          "copywriting": 8,
+          "fiction": 42,
+          "localization": 437,
+          "open-qa": 282,
+          "personal-essay": 7,
+          "technical-blog": 18
+        },
+        "n": 1594,
+        "pairs": 797,
+        "real": 797,
+        "selective_error": 0.009732360097323601,
+        "synthetic": 797,
+        "topics": {
+          "education": 33,
+          "entertainment": 227,
+          "finance": 197,
+          "public": 151,
+          "sports": 189
+        },
+        "tpr": 0.40526976160602257,
+        "tpr50": 0.5470514429109159
+      },
+      "unmarked96": {
+        "accepted": 294,
+        "auc": 0.9517928843134887,
+        "brier": 0.143051495419173,
+        "coverage": 0.20192307692307693,
+        "ece": 0.21778721687814348,
+        "errors": 3,
+        "errors_per_input": 0.0020604395604395605,
+        "fpr": 0.005494505494505495,
+        "fpr50": 0.4107142857142857,
+        "groups": 728,
+        "human_as_human": 0.005494505494505495,
+        "human_routes": {
+          "context-recall": 29,
+          "copywriting": 5,
+          "empathy": 1,
+          "fiction": 29,
+          "localization": 553,
+          "open-qa": 106,
+          "personal-essay": 4,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9415671982550416,
+            0.960999152804613
+          ],
+          "brier": [
+            0.13785440611332123,
+            0.14843468449795108
+          ],
+          "fpr": [
+            0.0013736263736263737,
+            0.01098901098901099
+          ],
+          "tpr": [
+            0.48348214285714286,
+            0.5535714285714286
+          ]
+        },
+        "issued_fpr": 0.004120879120879121,
+        "issued_interval": {
+          "coverage": [
+            0.18475274725274726,
+            0.21911057692307684
+          ],
+          "errors_per_input": [
+            0.0,
+            0.004807692307692308
+          ],
+          "human_as_human": [
+            0.0013736263736263737,
+            0.01098901098901099
+          ],
+          "issued_fpr": [
+            0.0,
+            0.009615384615384616
+          ],
+          "issued_tpr": [
+            0.36126373626373626,
+            0.42857142857142855
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.3942307692307692,
+        "mean_human": 0.4514392548331216,
+        "mean_model": 0.8000637452497829,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 18,
+          "copywriting": 12,
+          "empathy": 1,
+          "fiction": 23,
+          "localization": 621,
+          "open-qa": 48,
+          "personal-essay": 2,
+          "technical-blog": 3
+        },
+        "n": 1456,
+        "pairs": 728,
+        "real": 728,
+        "selective_error": 0.01020408163265306,
+        "synthetic": 728,
+        "topics": {
+          "education": 30,
+          "entertainment": 209,
+          "finance": 182,
+          "public": 139,
+          "sports": 168
+        },
+        "tpr": 0.5178571428571429,
+        "tpr50": 0.9615384615384616
+      }
+    },
+    "deepseek-v3": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 664,
+          "novel": 0,
+          "recent": 6,
+          "title": 36,
+          "year": 843
+        },
+        "eligible": 694,
+        "groups": 2411,
+        "n": 2551,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007443176028319777,
+              0.004430169471503727
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.002352018816150529,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 20,
+          "format": 5,
+          "media": 366,
+          "novel": 519,
+          "recent": 521,
+          "title": 13,
+          "year": 970
+        },
+        "eligible": 694,
+        "groups": 2411,
+        "n": 2551,
+        "rates": {
+          "dated": 0.007840062720501764,
+          "issued_interval": {
+            "dated": [
+              0.004716895617551685,
+              0.011684125705076551
+            ],
+            "novel": [
+              0.18343685300207038,
+              0.22573303937740558
+            ],
+            "recent": [
+              0.18434134217067108,
+              0.22619082008105393
+            ],
+            "recent_given_earlier": [
+              0.265350315858561,
+              0.3315286265277499
+            ]
+          },
+          "novel": 0.2034496275970208,
+          "recent": 0.20423363386907095,
+          "recent_given_earlier": 0.29827089337175794
+        },
+        "recent_given_earlier": 207
+      },
+      "same96": {
+        "accepted": 243,
+        "auc": 0.9598203814036405,
+        "brier": 0.15501096935501002,
+        "coverage": 0.20804794520547945,
+        "ece": 0.24222684248926712,
+        "errors": 1,
+        "errors_per_input": 0.0008561643835616438,
+        "fpr": 0.0017123287671232876,
+        "fpr50": 0.4674657534246575,
+        "groups": 584,
+        "human_as_human": 0.0,
+        "human_routes": {
+          "context-recall": 5,
+          "copywriting": 4,
+          "fiction": 3,
+          "localization": 555,
+          "open-qa": 16,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9499588044192157,
+            0.9690187608486583
+          ],
+          "brier": [
+            0.1498066307905628,
+            0.1601525171815177
+          ],
+          "fpr": [
+            0.0,
+            0.005136986301369863
+          ],
+          "tpr": [
+            0.4349315068493151,
+            0.5188356164383562
+          ]
+        },
+        "issued_fpr": 0.0017123287671232876,
+        "issued_interval": {
+          "coverage": [
+            0.1875,
+            0.2285958904109589
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0025684931506849314
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.005136986301369863
+          ],
+          "issued_tpr": [
+            0.37495719178082193,
+            0.4554794520547945
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.4143835616438356,
+        "mean_human": 0.49083114625926844,
+        "mean_model": 0.7965774373073599,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 5,
+          "copywriting": 4,
+          "fiction": 3,
+          "localization": 555,
+          "open-qa": 16,
+          "technical-blog": 1
+        },
+        "n": 1168,
+        "pairs": 584,
+        "real": 584,
+        "selective_error": 0.00411522633744856,
+        "synthetic": 584,
+        "topics": {
+          "education": 10,
+          "entertainment": 130,
+          "finance": 145,
+          "public": 132,
+          "sports": 167
+        },
+        "tpr": 0.4777397260273973,
+        "tpr50": 0.9845890410958904
+      },
+      "unmarked": {
+        "accepted": 400,
+        "auc": 0.9148156009772461,
+        "brier": 0.15685351561850233,
+        "coverage": 0.23557126030624265,
+        "ece": 0.1328010876893425,
+        "errors": 2,
+        "errors_per_input": 0.001177856301531213,
+        "fpr": 0.002355712603062426,
+        "fpr50": 0.05771495877502945,
+        "groups": 849,
+        "human_as_human": 0.25206124852767964,
+        "human_routes": {
+          "context-recall": 10,
+          "copywriting": 6,
+          "fiction": 31,
+          "localization": 396,
+          "open-qa": 391,
+          "personal-essay": 12,
+          "technical-blog": 3
+        },
+        "interval": {
+          "auc": [
+            0.8996793671207448,
+            0.9282508452402258
+          ],
+          "brier": [
+            0.1496930574601974,
+            0.1640759812539719
+          ],
+          "fpr": [
+            0.0,
+            0.005889281507656066
+          ],
+          "tpr": [
+            0.3027090694935218,
+            0.3663133097762073
+          ]
+        },
+        "issued_fpr": 0.002355712603062426,
+        "issued_interval": {
+          "coverage": [
+            0.21319199057714958,
+            0.2573616018845701
+          ],
+          "errors_per_input": [
+            0.0,
+            0.002944640753828033
+          ],
+          "human_as_human": [
+            0.2226148409893993,
+            0.28032979976442873
+          ],
+          "issued_fpr": [
+            0.0,
+            0.005889281507656066
+          ],
+          "issued_tpr": [
+            0.19081272084805653,
+            0.24499411071849234
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.21672555948174324,
+        "mean_human": 0.20829299755723124,
+        "mean_model": 0.5995218325715087,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 1,
+          "copywriting": 4,
+          "fiction": 11,
+          "localization": 565,
+          "open-qa": 263,
+          "technical-blog": 5
+        },
+        "n": 1698,
+        "pairs": 849,
+        "real": 849,
+        "selective_error": 0.005,
+        "synthetic": 849,
+        "topics": {
+          "education": 31,
+          "entertainment": 256,
+          "finance": 207,
+          "public": 153,
+          "sports": 202
+        },
+        "tpr": 0.33451118963486454,
+        "tpr50": 0.41578327444051827
+      },
+      "unmarked96": {
+        "accepted": 298,
+        "auc": 0.9570597294484912,
+        "brier": 0.14352754368554202,
+        "coverage": 0.19225806451612903,
+        "ece": 0.2173534710993442,
+        "errors": 3,
+        "errors_per_input": 0.001935483870967742,
+        "fpr": 0.003870967741935484,
+        "fpr50": 0.40774193548387094,
+        "groups": 775,
+        "human_as_human": 0.005161290322580645,
+        "human_routes": {
+          "context-recall": 30,
+          "copywriting": 7,
+          "empathy": 1,
+          "fiction": 31,
+          "localization": 589,
+          "open-qa": 111,
+          "personal-essay": 5,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9480271800208117,
+            0.9656975026014568
+          ],
+          "brier": [
+            0.13833596252211328,
+            0.1488389867595819
+          ],
+          "fpr": [
+            0.0,
+            0.00903225806451613
+          ],
+          "tpr": [
+            0.447741935483871,
+            0.5174193548387097
+          ]
+        },
+        "issued_fpr": 0.003870967741935484,
+        "issued_interval": {
+          "coverage": [
+            0.17548387096774193,
+            0.2103225806451613
+          ],
+          "errors_per_input": [
+            0.0,
+            0.004516129032258065
+          ],
+          "human_as_human": [
+            0.0012903225806451613,
+            0.01032258064516129
+          ],
+          "issued_fpr": [
+            0.0,
+            0.00903225806451613
+          ],
+          "issued_tpr": [
+            0.3419354838709677,
+            0.40903225806451615
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.37548387096774194,
+        "mean_human": 0.45271468713551377,
+        "mean_model": 0.7937950585301807,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 18,
+          "copywriting": 16,
+          "empathy": 1,
+          "fiction": 14,
+          "localization": 687,
+          "open-qa": 35,
+          "personal-essay": 1,
+          "technical-blog": 3
+        },
+        "n": 1550,
+        "pairs": 775,
+        "real": 775,
+        "selective_error": 0.010067114093959731,
+        "synthetic": 775,
+        "topics": {
+          "education": 28,
+          "entertainment": 237,
+          "finance": 191,
+          "public": 137,
+          "sports": 182
+        },
+        "tpr": 0.48129032258064514,
+        "tpr50": 0.9741935483870968
+      }
+    },
+    "doubao-1.5-pro": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 5,
+          "media": 672,
+          "novel": 0,
+          "recent": 6,
+          "title": 34,
+          "year": 836
+        },
+        "eligible": 689,
+        "groups": 2409,
+        "n": 2553,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007633514974472187,
+              0.004338394793926247
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.0023501762632197414,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 0,
+          "format": 13,
+          "media": 51,
+          "novel": 10,
+          "recent": 11,
+          "title": 279,
+          "year": 237
+        },
+        "eligible": 689,
+        "groups": 2409,
+        "n": 2553,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0016576875259013675,
+              0.00647631392625674
+            ],
+            "recent": [
+              0.002012052200572704,
+              0.006879213346610813
+            ],
+            "recent_given_earlier": [
+              0.0013604519148229168,
+              0.012030075187969926
+            ]
+          },
+          "novel": 0.0039169604386995694,
+          "recent": 0.004308656482569526,
+          "recent_given_earlier": 0.005805515239477504
+        },
+        "recent_given_earlier": 4
+      },
+      "same96": {
+        "accepted": 286,
+        "auc": 0.9346146822498174,
+        "brier": 0.16022849040392204,
+        "coverage": 0.19324324324324324,
+        "ece": 0.22302868320956754,
+        "errors": 1,
+        "errors_per_input": 0.0006756756756756757,
+        "fpr": 0.0013513513513513514,
+        "fpr50": 0.4581081081081081,
+        "groups": 739,
+        "human_as_human": 0.0013513513513513514,
+        "human_routes": {
+          "context-recall": 8,
+          "copywriting": 1,
+          "fiction": 12,
+          "localization": 686,
+          "open-qa": 32,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9219375642130269,
+            0.9469245623743686
+          ],
+          "brier": [
+            0.15504789733306995,
+            0.16549763531511258
+          ],
+          "fpr": [
+            0.0,
+            0.0040595399188092015
+          ],
+          "tpr": [
+            0.42027027027027025,
+            0.4912446657183498
+          ]
+        },
+        "issued_fpr": 0.0013513513513513514,
+        "issued_interval": {
+          "coverage": [
+            0.17567567567567569,
+            0.2104194857916103
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0020297699594046007
+          ],
+          "human_as_human": [
+            0.0,
+            0.0040595399188092015
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0040595399188092015
+          ],
+          "issued_tpr": [
+            0.3491204330175913,
+            0.41836770981507815
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.3837837837837838,
+        "mean_human": 0.48806223536086646,
+        "mean_model": 0.7841968754555609,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 8,
+          "copywriting": 1,
+          "fiction": 12,
+          "localization": 686,
+          "open-qa": 32,
+          "technical-blog": 1
+        },
+        "n": 1480,
+        "pairs": 740,
+        "real": 740,
+        "selective_error": 0.0034965034965034965,
+        "synthetic": 740,
+        "topics": {
+          "education": 46,
+          "entertainment": 126,
+          "finance": 144,
+          "public": 194,
+          "sports": 230
+        },
+        "tpr": 0.4554054054054054,
+        "tpr50": 0.9567567567567568
+      },
+      "unmarked": {
+        "accepted": 725,
+        "auc": 0.9653560527189451,
+        "brier": 0.1006828542670048,
+        "coverage": 0.3254039497307002,
+        "ece": 0.05721366996278072,
+        "errors": 1,
+        "errors_per_input": 0.0004488330341113106,
+        "fpr": 0.0,
+        "fpr50": 0.03500897666068223,
+        "groups": 1113,
+        "human_as_human": 0.27289048473967686,
+        "human_routes": {
+          "context-recall": 11,
+          "copywriting": 7,
+          "fiction": 40,
+          "localization": 501,
+          "open-qa": 536,
+          "personal-essay": 14,
+          "technical-blog": 5
+        },
+        "interval": {
+          "auc": [
+            0.9591675766887717,
+            0.9713932573724361
+          ],
+          "brier": [
+            0.09474193190229219,
+            0.10705049164226864
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.5493593160026085,
+            0.6082659478885895
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.3047532446636051,
+            0.3464991023339318
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0013477088948787063
+          ],
+          "human_as_human": [
+            0.24775027976588224,
+            0.2998204667863555
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.3491921005385996,
+            0.4052111410601977
+          ],
+          "model_as_human": [
+            0.0,
+            0.0026954177897574125
+          ]
+        },
+        "issued_tpr": 0.3770197486535009,
+        "mean_human": 0.19385159617852907,
+        "mean_model": 0.756168997783977,
+        "model_as_human": 0.0008976660682226212,
+        "model_routes": {
+          "context-recall": 13,
+          "copywriting": 7,
+          "fiction": 39,
+          "localization": 462,
+          "open-qa": 564,
+          "personal-essay": 12,
+          "technical-blog": 17
+        },
+        "n": 2228,
+        "pairs": 1114,
+        "real": 1114,
+        "selective_error": 0.001379310344827586,
+        "synthetic": 1114,
+        "topics": {
+          "education": 88,
+          "entertainment": 320,
+          "finance": 219,
+          "public": 212,
+          "sports": 275
+        },
+        "tpr": 0.5789946140035906,
+        "tpr50": 0.677737881508079
+      },
+      "unmarked96": {
+        "accepted": 351,
+        "auc": 0.9249543500322741,
+        "brier": 0.15090681842769874,
+        "coverage": 0.1669838249286394,
+        "ece": 0.1940015124534065,
+        "errors": 4,
+        "errors_per_input": 0.0019029495718363464,
+        "fpr": 0.0028544243577545195,
+        "fpr50": 0.3834443387250238,
+        "groups": 1050,
+        "human_as_human": 0.004757373929590866,
+        "human_routes": {
+          "context-recall": 38,
+          "copywriting": 7,
+          "empathy": 1,
+          "fiction": 37,
+          "localization": 804,
+          "open-qa": 157,
+          "personal-essay": 6,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9139846536960937,
+            0.9358588435374149
+          ],
+          "brier": [
+            0.1459206196806404,
+            0.1556797976843959
+          ],
+          "fpr": [
+            0.0,
+            0.006653992395437262
+          ],
+          "tpr": [
+            0.4243512774496865,
+            0.4857142857142857
+          ]
+        },
+        "issued_fpr": 0.0028544243577545195,
+        "issued_interval": {
+          "coverage": [
+            0.1525665399239544,
+            0.18126026233519096
+          ],
+          "errors_per_input": [
+            0.0004752851711026616,
+            0.0038095238095238095
+          ],
+          "human_as_human": [
+            0.0009523582982193829,
+            0.009514747859181731
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006653992395437262
+          ],
+          "issued_tpr": [
+            0.29686013320647003,
+            0.3538914100061927
+          ],
+          "model_as_human": [
+            0.0,
+            0.002857142857142857
+          ]
+        },
+        "issued_tpr": 0.32540437678401524,
+        "mean_human": 0.44806430066595515,
+        "mean_model": 0.7741573750410505,
+        "model_as_human": 0.0009514747859181732,
+        "model_routes": {
+          "banter": 1,
+          "context-recall": 58,
+          "copywriting": 10,
+          "empathy": 1,
+          "fiction": 48,
+          "localization": 831,
+          "open-qa": 88,
+          "personal-essay": 5,
+          "technical-blog": 9
+        },
+        "n": 2102,
+        "pairs": 1051,
+        "real": 1051,
+        "selective_error": 0.011396011396011397,
+        "synthetic": 1051,
+        "topics": {
+          "education": 84,
+          "entertainment": 301,
+          "finance": 203,
+          "public": 203,
+          "sports": 260
+        },
+        "tpr": 0.4548049476688868,
+        "tpr50": 0.9324452901998097
+      }
+    },
+    "gemini-2.5-flash": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 598,
+          "novel": 0,
+          "recent": 6,
+          "title": 35,
+          "year": 778
+        },
+        "eligible": 643,
+        "groups": 2240,
+        "n": 2365,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0008233841086867024,
+              0.0047805302042590175
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.002536997885835095,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 100,
+          "format": 55,
+          "media": 138,
+          "novel": 274,
+          "recent": 275,
+          "title": 72,
+          "year": 647
+        },
+        "eligible": 643,
+        "groups": 2240,
+        "n": 2365,
+        "rates": {
+          "dated": 0.042283298097251586,
+          "issued_interval": {
+            "dated": [
+              0.03428819444444445,
+              0.051270905495158725
+            ],
+            "novel": [
+              0.103590790572184,
+              0.1299527079658551
+            ],
+            "recent": [
+              0.10387814629516148,
+              0.13018625762242061
+            ],
+            "recent_given_earlier": [
+              0.1232601531020673,
+              0.18076464662775765
+            ]
+          },
+          "novel": 0.11585623678646935,
+          "recent": 0.11627906976744186,
+          "recent_given_earlier": 0.15085536547433903
+        },
+        "recent_given_earlier": 97
+      },
+      "same96": {
+        "accepted": 300,
+        "auc": 0.9711777777777778,
+        "brier": 0.14731395273392586,
+        "coverage": 0.25,
+        "ece": 0.24235290363882522,
+        "errors": 1,
+        "errors_per_input": 0.0008333333333333334,
+        "fpr": 0.0016666666666666668,
+        "fpr50": 0.4666666666666667,
+        "groups": 600,
+        "human_as_human": 0.0033333333333333335,
+        "human_routes": {
+          "context-recall": 7,
+          "fiction": 12,
+          "localization": 560,
+          "open-qa": 20,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9630957986111112,
+            0.978677361111111
+          ],
+          "brier": [
+            0.14240461644955257,
+            0.15244793378687613
+          ],
+          "fpr": [
+            0.0,
+            0.005
+          ],
+          "tpr": [
+            0.5483333333333333,
+            0.6233333333333333
+          ]
+        },
+        "issued_fpr": 0.0016666666666666668,
+        "issued_interval": {
+          "coverage": [
+            0.23,
+            0.27
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0025
+          ],
+          "human_as_human": [
+            0.0,
+            0.008333333333333333
+          ],
+          "issued_fpr": [
+            0.0,
+            0.005
+          ],
+          "issued_tpr": [
+            0.455,
+            0.535
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.495,
+        "mean_human": 0.48451940884844674,
+        "mean_model": 0.8255280888321169,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 7,
+          "fiction": 12,
+          "localization": 560,
+          "open-qa": 20,
+          "technical-blog": 1
+        },
+        "n": 1200,
+        "pairs": 600,
+        "real": 600,
+        "selective_error": 0.0033333333333333335,
+        "synthetic": 600,
+        "topics": {
+          "education": 30,
+          "entertainment": 111,
+          "finance": 115,
+          "public": 151,
+          "sports": 193
+        },
+        "tpr": 0.5866666666666667,
+        "tpr50": 0.9866666666666667
+      },
+      "unmarked": {
+        "accepted": 615,
+        "auc": 0.9592449381067527,
+        "brier": 0.10333574900241514,
+        "coverage": 0.34128745837957825,
+        "ece": 0.05333256702204139,
+        "errors": 2,
+        "errors_per_input": 0.0011098779134295228,
+        "fpr": 0.0022197558268590455,
+        "fpr50": 0.051054384017758046,
+        "groups": 901,
+        "human_as_human": 0.2685904550499445,
+        "human_routes": {
+          "context-recall": 10,
+          "copywriting": 7,
+          "fiction": 27,
+          "localization": 438,
+          "open-qa": 405,
+          "personal-essay": 12,
+          "technical-blog": 2
+        },
+        "interval": {
+          "auc": [
+            0.9504102298469699,
+            0.9671509397007395
+          ],
+          "brier": [
+            0.09606500881608139,
+            0.11059718399607052
+          ],
+          "fpr": [
+            0.0,
+            0.005549389567147614
+          ],
+          "tpr": [
+            0.5793285238623752,
+            0.6437291897891232
+          ]
+        },
+        "issued_fpr": 0.0022197558268590455,
+        "issued_interval": {
+          "coverage": [
+            0.3157602663706992,
+            0.3668146503884573
+          ],
+          "errors_per_input": [
+            0.0,
+            0.002774694783573807
+          ],
+          "human_as_human": [
+            0.2397336293007769,
+            0.2974472807991121
+          ],
+          "issued_fpr": [
+            0.0,
+            0.005549389567147614
+          ],
+          "issued_tpr": [
+            0.37846836847946724,
+            0.4439789123196447
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.4117647058823529,
+        "mean_human": 0.2104264045011898,
+        "mean_model": 0.7639572304733944,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 2,
+          "copywriting": 8,
+          "fiction": 61,
+          "localization": 365,
+          "open-qa": 447,
+          "personal-essay": 5,
+          "technical-blog": 13
+        },
+        "n": 1802,
+        "pairs": 901,
+        "real": 901,
+        "selective_error": 0.0032520325203252032,
+        "synthetic": 901,
+        "topics": {
+          "education": 68,
+          "entertainment": 250,
+          "finance": 181,
+          "public": 171,
+          "sports": 231
+        },
+        "tpr": 0.611542730299667,
+        "tpr50": 0.6725860155382908
+      },
+      "unmarked96": {
+        "accepted": 365,
+        "auc": 0.9604710430468659,
+        "brier": 0.13829956667395318,
+        "coverage": 0.22067714631197097,
+        "ece": 0.2182491393036449,
+        "errors": 3,
+        "errors_per_input": 0.0018137847642079807,
+        "fpr": 0.0048367593712212815,
+        "fpr50": 0.39903264812575573,
+        "groups": 827,
+        "human_as_human": 0.0036275695284159614,
+        "human_routes": {
+          "context-recall": 31,
+          "copywriting": 6,
+          "empathy": 1,
+          "fiction": 29,
+          "localization": 631,
+          "open-qa": 123,
+          "personal-essay": 5,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9514342314772439,
+            0.9689695494707784
+          ],
+          "brier": [
+            0.13337579278337056,
+            0.14310472329097748
+          ],
+          "fpr": [
+            0.0012091898428053204,
+            0.009673518742442563
+          ],
+          "tpr": [
+            0.5538089480048367,
+            0.619105199516324
+          ]
+        },
+        "issued_fpr": 0.0036275695284159614,
+        "issued_interval": {
+          "coverage": [
+            0.2043379685610641,
+            0.2370012091898428
+          ],
+          "errors_per_input": [
+            0.0,
+            0.004232164449818622
+          ],
+          "human_as_human": [
+            0.0,
+            0.008464328899637243
+          ],
+          "issued_fpr": [
+            0.0,
+            0.008464328899637243
+          ],
+          "issued_tpr": [
+            0.4014510278113664,
+            0.4655380894800484
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.43409915356711004,
+        "mean_human": 0.4504314175025041,
+        "mean_model": 0.8194822094578732,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 13,
+          "copywriting": 10,
+          "fiction": 55,
+          "localization": 680,
+          "open-qa": 59,
+          "personal-essay": 3,
+          "technical-blog": 7
+        },
+        "n": 1654,
+        "pairs": 827,
+        "real": 827,
+        "selective_error": 0.00821917808219178,
+        "synthetic": 827,
+        "topics": {
+          "education": 63,
+          "entertainment": 234,
+          "finance": 162,
+          "public": 157,
+          "sports": 211
+        },
+        "tpr": 0.585247883917775,
+        "tpr50": 0.969770253929867
+      }
+    },
+    "gpt-3.5-turbo": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 687,
+          "novel": 0,
+          "recent": 6,
+          "title": 36,
+          "year": 866
+        },
+        "eligible": 708,
+        "groups": 2524,
+        "n": 2663,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007317965605561653,
+              0.004238961855059029
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.0022530980097634247,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 34,
+          "format": 22,
+          "media": 36,
+          "novel": 89,
+          "recent": 90,
+          "title": 220,
+          "year": 303
+        },
+        "eligible": 708,
+        "groups": 2524,
+        "n": 2663,
+        "rates": {
+          "dated": 0.012767555388659407,
+          "issued_interval": {
+            "dated": [
+              0.00878016984576717,
+              0.01728673431040962
+            ],
+            "novel": [
+              0.02660266621454313,
+              0.04013616411049814
+            ],
+            "recent": [
+              0.026942600718711653,
+              0.04060096866640219
+            ],
+            "recent_given_earlier": [
+              0.025706862211426217,
+              0.054775280898876406
+            ]
+          },
+          "novel": 0.0334209538114908,
+          "recent": 0.033796470146451374,
+          "recent_given_earlier": 0.03954802259887006
+        },
+        "recent_given_earlier": 28
+      },
+      "same96": {
+        "accepted": 356,
+        "auc": 0.949435948781413,
+        "brier": 0.15687113991061707,
+        "coverage": 0.22194513715710723,
+        "ece": 0.2343897903229678,
+        "errors": 1,
+        "errors_per_input": 0.0006234413965087282,
+        "fpr": 0.0012468827930174563,
+        "fpr50": 0.4600997506234414,
+        "groups": 801,
+        "human_as_human": 0.0,
+        "human_routes": {
+          "context-recall": 6,
+          "fiction": 1,
+          "localization": 779,
+          "open-qa": 15,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9401788542221308,
+            0.958865694243195
+          ],
+          "brier": [
+            0.15260925382440094,
+            0.16131193768561483
+          ],
+          "fpr": [
+            0.0,
+            0.003745318352059925
+          ],
+          "tpr": [
+            0.4451232985406968,
+            0.5143863260985878
+          ]
+        },
+        "issued_fpr": 0.0012468827930174563,
+        "issued_interval": {
+          "coverage": [
+            0.20485396912016893,
+            0.24032459425717853
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0018726591760299626
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.003745318352059925
+          ],
+          "issued_tpr": [
+            0.40823970037453183,
+            0.47820672478206727
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.442643391521197,
+        "mean_human": 0.49188533120374606,
+        "mean_model": 0.7941893913772767,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 6,
+          "fiction": 1,
+          "localization": 779,
+          "open-qa": 15,
+          "technical-blog": 1
+        },
+        "n": 1604,
+        "pairs": 802,
+        "real": 802,
+        "selective_error": 0.0028089887640449437,
+        "synthetic": 802,
+        "topics": {
+          "education": 41,
+          "entertainment": 141,
+          "finance": 146,
+          "public": 207,
+          "sports": 267
+        },
+        "tpr": 0.47880299251870323,
+        "tpr50": 0.9738154613466334
+      },
+      "unmarked": {
+        "accepted": 702,
+        "auc": 0.9534448537293944,
+        "brier": 0.1218349137556299,
+        "coverage": 0.30337078651685395,
+        "ece": 0.09000501782208131,
+        "errors": 2,
+        "errors_per_input": 0.000864304235090752,
+        "fpr": 0.001728608470181504,
+        "fpr50": 0.043215211754537596,
+        "groups": 1156,
+        "human_as_human": 0.26793431287813313,
+        "human_routes": {
+          "context-recall": 12,
+          "copywriting": 7,
+          "fiction": 39,
+          "localization": 526,
+          "open-qa": 559,
+          "personal-essay": 10,
+          "technical-blog": 4
+        },
+        "interval": {
+          "auc": [
+            0.9454045085754369,
+            0.9618083367169372
+          ],
+          "brier": [
+            0.11548203421416436,
+            0.1278796329476987
+          ],
+          "fpr": [
+            0.0,
+            0.00432152117545376
+          ],
+          "tpr": [
+            0.4619377162629758,
+            0.5190311418685121
+          ]
+        },
+        "issued_fpr": 0.001728608470181504,
+        "issued_interval": {
+          "coverage": [
+            0.28367875647668395,
+            0.3245500281384021
+          ],
+          "errors_per_input": [
+            0.0,
+            0.00216076058772688
+          ],
+          "human_as_human": [
+            0.2430795847750865,
+            0.2938634399308557
+          ],
+          "issued_fpr": [
+            0.0,
+            0.00432152117545376
+          ],
+          "issued_tpr": [
+            0.31028522039757994,
+            0.3659227444406595
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.33707865168539325,
+        "mean_human": 0.1980517867407992,
+        "mean_model": 0.7005866063957787,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 1,
+          "copywriting": 11,
+          "fiction": 22,
+          "localization": 627,
+          "open-qa": 489,
+          "personal-essay": 3,
+          "technical-blog": 4
+        },
+        "n": 2314,
+        "pairs": 1157,
+        "real": 1157,
+        "selective_error": 0.002849002849002849,
+        "synthetic": 1157,
+        "topics": {
+          "education": 93,
+          "entertainment": 300,
+          "finance": 222,
+          "public": 227,
+          "sports": 315
+        },
+        "tpr": 0.49006050129645634,
+        "tpr50": 0.5479688850475367
+      },
+      "unmarked96": {
+        "accepted": 426,
+        "auc": 0.9451234587383748,
+        "brier": 0.14490477222037046,
+        "coverage": 0.199438202247191,
+        "ece": 0.20444973628523347,
+        "errors": 3,
+        "errors_per_input": 0.0014044943820224719,
+        "fpr": 0.003745318352059925,
+        "fpr50": 0.3848314606741573,
+        "groups": 1067,
+        "human_as_human": 0.003745318352059925,
+        "human_routes": {
+          "context-recall": 39,
+          "copywriting": 6,
+          "empathy": 1,
+          "fiction": 35,
+          "localization": 823,
+          "open-qa": 156,
+          "personal-essay": 7,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9362400427309964,
+            0.9538908698283427
+          ],
+          "brier": [
+            0.1405989083261075,
+            0.1492635469942577
+          ],
+          "fpr": [
+            0.0009354536950420954,
+            0.007497656982193065
+          ],
+          "tpr": [
+            0.4400749063670412,
+            0.4981390120362667
+          ]
+        },
+        "issued_fpr": 0.0028089887640449437,
+        "issued_interval": {
+          "coverage": [
+            0.18440402821558932,
+            0.21402201998791265
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0032771535580524347
+          ],
+          "human_as_human": [
+            0.0009354536950420954,
+            0.007497656982193065
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006554307116104869
+          ],
+          "issued_tpr": [
+            0.3626991565135895,
+            0.42042183534639804
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.39232209737827717,
+        "mean_human": 0.4494495639148175,
+        "mean_model": 0.7868517309251856,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 28,
+          "copywriting": 7,
+          "fiction": 18,
+          "localization": 974,
+          "open-qa": 37,
+          "personal-essay": 2,
+          "technical-blog": 2
+        },
+        "n": 2136,
+        "pairs": 1068,
+        "real": 1068,
+        "selective_error": 0.007042253521126761,
+        "synthetic": 1068,
+        "topics": {
+          "education": 86,
+          "entertainment": 279,
+          "finance": 199,
+          "public": 213,
+          "sports": 291
+        },
+        "tpr": 0.4691011235955056,
+        "tpr50": 0.9625468164794008
+      }
+    },
+    "gpt-4o": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 674,
+          "novel": 0,
+          "recent": 7,
+          "title": 36,
+          "year": 856
+        },
+        "eligible": 705,
+        "groups": 2475,
+        "n": 2615,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007662761878348455,
+              0.004723837209302325
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.0026768642447418736,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 7,
+          "format": 2,
+          "media": 77,
+          "novel": 194,
+          "recent": 197,
+          "title": 41,
+          "year": 559
+        },
+        "eligible": 705,
+        "groups": 2475,
+        "n": 2615,
+        "rates": {
+          "dated": 0.0026768642447418736,
+          "issued_interval": {
+            "dated": [
+              0.0008067769261799112,
+              0.004846526655896607
+            ],
+            "novel": [
+              0.0643618350170979,
+              0.0837378140585142
+            ],
+            "recent": [
+              0.06551341600573668,
+              0.0850263230534508
+            ],
+            "recent_given_earlier": [
+              0.08567327833784844,
+              0.13102781496355792
+            ]
+          },
+          "novel": 0.07418738049713193,
+          "recent": 0.07533460803059273,
+          "recent_given_earlier": 0.10780141843971631
+        },
+        "recent_given_earlier": 76
+      },
+      "same96": {
+        "accepted": 501,
+        "auc": 0.9880133068278631,
+        "brier": 0.14073890729324576,
+        "coverage": 0.31910828025477705,
+        "ece": 0.26044701976751167,
+        "errors": 1,
+        "errors_per_input": 0.0006369426751592356,
+        "fpr": 0.0012738853503184713,
+        "fpr50": 0.4573248407643312,
+        "groups": 785,
+        "human_as_human": 0.0025477707006369425,
+        "human_routes": {
+          "context-recall": 10,
+          "copywriting": 3,
+          "fiction": 3,
+          "localization": 749,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9841183009452716,
+            0.9913500141993591
+          ],
+          "brier": [
+            0.1365789918595931,
+            0.14503439701008294
+          ],
+          "fpr": [
+            0.0,
+            0.003821656050955414
+          ],
+          "tpr": [
+            0.6687898089171974,
+            0.732484076433121
+          ]
+        },
+        "issued_fpr": 0.0012738853503184713,
+        "issued_interval": {
+          "coverage": [
+            0.30254777070063693,
+            0.3363057324840764
+          ],
+          "errors_per_input": [
+            0.0,
+            0.001910828025477707
+          ],
+          "human_as_human": [
+            0.0,
+            0.006369426751592357
+          ],
+          "issued_fpr": [
+            0.0,
+            0.003821656050955414
+          ],
+          "issued_tpr": [
+            0.6,
+            0.6687898089171974
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.6343949044585987,
+        "mean_human": 0.4875201565132975,
+        "mean_model": 0.8584982206287098,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 10,
+          "copywriting": 3,
+          "fiction": 3,
+          "localization": 749,
+          "open-qa": 19,
+          "technical-blog": 1
+        },
+        "n": 1570,
+        "pairs": 785,
+        "real": 785,
+        "selective_error": 0.001996007984031936,
+        "synthetic": 785,
+        "topics": {
+          "education": 38,
+          "entertainment": 147,
+          "finance": 157,
+          "public": 200,
+          "sports": 243
+        },
+        "tpr": 0.7006369426751592,
+        "tpr50": 0.9987261146496815
+      },
+      "unmarked": {
+        "accepted": 748,
+        "auc": 0.9566181841451386,
+        "brier": 0.1131665830565745,
+        "coverage": 0.3303886925795053,
+        "ece": 0.07218126443945164,
+        "errors": 2,
+        "errors_per_input": 0.0008833922261484099,
+        "fpr": 0.0017667844522968198,
+        "fpr50": 0.045936395759717315,
+        "groups": 1132,
+        "human_as_human": 0.2623674911660777,
+        "human_routes": {
+          "context-recall": 14,
+          "copywriting": 7,
+          "fiction": 35,
+          "localization": 515,
+          "open-qa": 545,
+          "personal-essay": 12,
+          "technical-blog": 4
+        },
+        "interval": {
+          "auc": [
+            0.9488870974790546,
+            0.9642640531159085
+          ],
+          "brier": [
+            0.10672730462085454,
+            0.11953858184490332
+          ],
+          "fpr": [
+            0.0,
+            0.00441696113074205
+          ],
+          "tpr": [
+            0.5035335689045937,
+            0.5618374558303887
+          ]
+        },
+        "issued_fpr": 0.0017667844522968198,
+        "issued_interval": {
+          "coverage": [
+            0.30918727915194344,
+            0.35203180212014135
+          ],
+          "errors_per_input": [
+            0.0,
+            0.002208480565371025
+          ],
+          "human_as_human": [
+            0.23674911660777384,
+            0.28975265017667845
+          ],
+          "issued_fpr": [
+            0.0,
+            0.00441696113074205
+          ],
+          "issued_tpr": [
+            0.36835247349823325,
+            0.42579505300353354
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.39664310954063603,
+        "mean_human": 0.19959380850586983,
+        "mean_model": 0.7282313811599285,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 2,
+          "copywriting": 8,
+          "fiction": 16,
+          "localization": 561,
+          "open-qa": 528,
+          "personal-essay": 2,
+          "technical-blog": 15
+        },
+        "n": 2264,
+        "pairs": 1132,
+        "real": 1132,
+        "selective_error": 0.00267379679144385,
+        "synthetic": 1132,
+        "topics": {
+          "education": 86,
+          "entertainment": 306,
+          "finance": 226,
+          "public": 223,
+          "sports": 291
+        },
+        "tpr": 0.5335689045936396,
+        "tpr50": 0.598939929328622
+      },
+      "unmarked96": {
+        "accepted": 621,
+        "auc": 0.9854311608641131,
+        "brier": 0.12783452811380688,
+        "coverage": 0.29684512428298276,
+        "ece": 0.23736338420642625,
+        "errors": 3,
+        "errors_per_input": 0.0014340344168260039,
+        "fpr": 0.0038240917782026767,
+        "fpr50": 0.38910133843212236,
+        "groups": 1046,
+        "human_as_human": 0.004780114722753346,
+        "human_routes": {
+          "context-recall": 40,
+          "copywriting": 7,
+          "empathy": 1,
+          "fiction": 38,
+          "localization": 798,
+          "open-qa": 154,
+          "personal-essay": 7,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9814338127767074,
+            0.9892974785123333
+          ],
+          "brier": [
+            0.12362910578016402,
+            0.1317680498411073
+          ],
+          "fpr": [
+            0.0009560229445506692,
+            0.0076481835564053535
+          ],
+          "tpr": [
+            0.6797323135755258,
+            0.7332695984703633
+          ]
+        },
+        "issued_fpr": 0.0028680688336520078,
+        "issued_interval": {
+          "coverage": [
+            0.28249282982791585,
+            0.3111974187380497
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0033460803059273425
+          ],
+          "human_as_human": [
+            0.0009560229445506692,
+            0.009560229445506692
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006692160611854685
+          ],
+          "issued_tpr": [
+            0.5573613766730402,
+            0.615678776290631
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.5860420650095602,
+        "mean_human": 0.4492162674715172,
+        "mean_model": 0.8593428133265739,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 30,
+          "copywriting": 14,
+          "fiction": 12,
+          "localization": 932,
+          "open-qa": 49,
+          "personal-essay": 1,
+          "technical-blog": 8
+        },
+        "n": 2092,
+        "pairs": 1046,
+        "real": 1046,
+        "selective_error": 0.004830917874396135,
+        "synthetic": 1046,
+        "topics": {
+          "education": 80,
+          "entertainment": 285,
+          "finance": 207,
+          "public": 206,
+          "sports": 268
+        },
+        "tpr": 0.7065009560229446,
+        "tpr50": 0.994263862332696
+      }
+    },
+    "qwen-2.5": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 4,
+          "media": 688,
+          "novel": 0,
+          "recent": 7,
+          "title": 35,
+          "year": 858
+        },
+        "eligible": 704,
+        "groups": 2509,
+        "n": 2651,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007955449482895784,
+              0.004775915741205202
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.002640513013956997,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 16,
+          "format": 16,
+          "media": 78,
+          "novel": 263,
+          "recent": 265,
+          "title": 35,
+          "year": 656
+        },
+        "eligible": 704,
+        "groups": 2509,
+        "n": 2651,
+        "rates": {
+          "dated": 0.006035458317615994,
+          "issued_interval": {
+            "dated": [
+              0.0031845867973631183,
+              0.009291521486643438
+            ],
+            "novel": [
+              0.0864472440695629,
+              0.11466397610770332
+            ],
+            "recent": [
+              0.08716348878079451,
+              0.11539948520601531
+            ],
+            "recent_given_earlier": [
+              0.1417551449442618,
+              0.20000667556742321
+            ]
+          },
+          "novel": 0.0992078460958129,
+          "recent": 0.0999622783855149,
+          "recent_given_earlier": 0.1690340909090909
+        },
+        "recent_given_earlier": 119
+      },
+      "same96": {
+        "accepted": 431,
+        "auc": 0.9729717291255753,
+        "brier": 0.14611829188447295,
+        "coverage": 0.2762820512820513,
+        "ece": 0.24533487256526548,
+        "errors": 1,
+        "errors_per_input": 0.000641025641025641,
+        "fpr": 0.001282051282051282,
+        "fpr50": 0.4564102564102564,
+        "groups": 780,
+        "human_as_human": 0.0,
+        "human_routes": {
+          "context-recall": 2,
+          "copywriting": 2,
+          "fiction": 7,
+          "localization": 743,
+          "open-qa": 24,
+          "personal-essay": 1,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9664887615055884,
+            0.9790524737015122
+          ],
+          "brier": [
+            0.14156047368269392,
+            0.1507332738580609
+          ],
+          "fpr": [
+            0.0,
+            0.0038461538461538464
+          ],
+          "tpr": [
+            0.5961538461538461,
+            0.6615384615384615
+          ]
+        },
+        "issued_fpr": 0.001282051282051282,
+        "issued_interval": {
+          "coverage": [
+            0.258974358974359,
+            0.2935897435897436
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0019230769230769232
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0038461538461538464
+          ],
+          "issued_tpr": [
+            0.5166666666666667,
+            0.5846474358974357
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.5512820512820513,
+        "mean_human": 0.48652662349490744,
+        "mean_model": 0.8327985968931009,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 2,
+          "copywriting": 2,
+          "fiction": 7,
+          "localization": 743,
+          "open-qa": 24,
+          "personal-essay": 1,
+          "technical-blog": 1
+        },
+        "n": 1560,
+        "pairs": 780,
+        "real": 780,
+        "selective_error": 0.002320185614849188,
+        "synthetic": 780,
+        "topics": {
+          "education": 27,
+          "entertainment": 146,
+          "finance": 146,
+          "public": 208,
+          "sports": 253
+        },
+        "tpr": 0.6294871794871795,
+        "tpr50": 0.9871794871794872
+      },
+      "unmarked": {
+        "accepted": 812,
+        "auc": 0.9668863426248401,
+        "brier": 0.09840903154467903,
+        "coverage": 0.3612099644128114,
+        "ece": 0.04588480954971824,
+        "errors": 2,
+        "errors_per_input": 0.0008896797153024911,
+        "fpr": 0.0017793594306049821,
+        "fpr50": 0.045373665480427046,
+        "groups": 1124,
+        "human_as_human": 0.2624555160142349,
+        "human_routes": {
+          "context-recall": 11,
+          "copywriting": 6,
+          "fiction": 36,
+          "localization": 538,
+          "open-qa": 517,
+          "personal-essay": 12,
+          "technical-blog": 4
+        },
+        "interval": {
+          "auc": [
+            0.9607423482795304,
+            0.973067044173706
+          ],
+          "brier": [
+            0.09189030993967055,
+            0.10447985400309821
+          ],
+          "fpr": [
+            0.0,
+            0.004448398576512456
+          ],
+          "tpr": [
+            0.6023131672597865,
+            0.6610320284697508
+          ]
+        },
+        "issued_fpr": 0.0017793594306049821,
+        "issued_interval": {
+          "coverage": [
+            0.34119217081850534,
+            0.3830071174377224
+          ],
+          "errors_per_input": [
+            0.0,
+            0.002224199288256228
+          ],
+          "human_as_human": [
+            0.23665480427046262,
+            0.28738879003558704
+          ],
+          "issued_fpr": [
+            0.0,
+            0.004448398576512456
+          ],
+          "issued_tpr": [
+            0.4306049822064057,
+            0.4875444839857651
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.4581850533807829,
+        "mean_human": 0.20490737180885552,
+        "mean_model": 0.7820361848429102,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "copywriting": 7,
+          "fiction": 29,
+          "localization": 439,
+          "open-qa": 629,
+          "personal-essay": 9,
+          "technical-blog": 11
+        },
+        "n": 2248,
+        "pairs": 1124,
+        "real": 1124,
+        "selective_error": 0.0024630541871921183,
+        "synthetic": 1124,
+        "topics": {
+          "education": 59,
+          "entertainment": 303,
+          "finance": 232,
+          "public": 230,
+          "sports": 300
+        },
+        "tpr": 0.6307829181494662,
+        "tpr50": 0.6770462633451957
+      },
+      "unmarked96": {
+        "accepted": 519,
+        "auc": 0.9693900419297934,
+        "brier": 0.13637639305604438,
+        "coverage": 0.2502410800385728,
+        "ece": 0.224608077035066,
+        "errors": 3,
+        "errors_per_input": 0.0014464802314368371,
+        "fpr": 0.003857280617164899,
+        "fpr50": 0.40501446480231434,
+        "groups": 1037,
+        "human_as_human": 0.0048216007714561235,
+        "human_routes": {
+          "context-recall": 33,
+          "copywriting": 5,
+          "empathy": 1,
+          "fiction": 36,
+          "localization": 805,
+          "open-qa": 150,
+          "personal-essay": 6,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9626604914220142,
+            0.975467211719884
+          ],
+          "brier": [
+            0.13199090708988043,
+            0.14088613637605427
+          ],
+          "fpr": [
+            0.0009643201542912247,
+            0.007714561234329798
+          ],
+          "tpr": [
+            0.5969141755062681,
+            0.6528447444551592
+          ]
+        },
+        "issued_fpr": 0.0028929604628736743,
+        "issued_interval": {
+          "coverage": [
+            0.23529411764705882,
+            0.2656702025072324
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0033751205400192863
+          ],
+          "human_as_human": [
+            0.0009643201542912247,
+            0.009643201542912247
+          ],
+          "issued_fpr": [
+            0.0,
+            0.006750241080038573
+          ],
+          "issued_tpr": [
+            0.46383799421407906,
+            0.523625843780135
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.4927675988428158,
+        "mean_human": 0.45358647698311044,
+        "mean_model": 0.8309467320165442,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 11,
+          "copywriting": 15,
+          "fiction": 28,
+          "localization": 911,
+          "open-qa": 61,
+          "personal-essay": 7,
+          "technical-blog": 4
+        },
+        "n": 2074,
+        "pairs": 1037,
+        "real": 1037,
+        "selective_error": 0.005780346820809248,
+        "synthetic": 1037,
+        "topics": {
+          "education": 54,
+          "entertainment": 282,
+          "finance": 212,
+          "public": 212,
+          "sports": 277
+        },
+        "tpr": 0.6248794599807136,
+        "tpr50": 0.982642237222758
+      }
+    },
+    "qwen-3": {
+      "human": {
+        "counts": {
+          "dated": 0,
+          "format": 5,
+          "media": 680,
+          "novel": 0,
+          "recent": 6,
+          "title": 36,
+          "year": 852
+        },
+        "eligible": 698,
+        "groups": 2460,
+        "n": 2604,
+        "rates": {
+          "dated": 0.0,
+          "issued_interval": {
+            "dated": [
+              0.0,
+              0.0
+            ],
+            "novel": [
+              0.0,
+              0.0
+            ],
+            "recent": [
+              0.0007479431563201197,
+              0.0042259338025095496
+            ],
+            "recent_given_earlier": [
+              0.0,
+              0.0
+            ]
+          },
+          "novel": 0.0,
+          "recent": 0.002304147465437788,
+          "recent_given_earlier": 0.0
+        },
+        "recent_given_earlier": 0
+      },
+      "model": {
+        "counts": {
+          "dated": 33,
+          "format": 8,
+          "media": 135,
+          "novel": 536,
+          "recent": 538,
+          "title": 42,
+          "year": 882
+        },
+        "eligible": 698,
+        "groups": 2460,
+        "n": 2604,
+        "rates": {
+          "dated": 0.012672811059907835,
+          "issued_interval": {
+            "dated": [
+              0.008274127834133033,
+              0.017314734315512934
+            ],
+            "novel": [
+              0.1852152721364744,
+              0.22920499417227824
+            ],
+            "recent": [
+              0.18580121703853955,
+              0.23035075314181735
+            ],
+            "recent_given_earlier": [
+              0.2562946585819956,
+              0.32187080897524073
+            ]
+          },
+          "novel": 0.20583717357910905,
+          "recent": 0.206605222734255,
+          "recent_given_earlier": 0.28939828080229224
+        },
+        "recent_given_earlier": 202
+      },
+      "same96": {
+        "accepted": 356,
+        "auc": 0.975458306625488,
+        "brier": 0.14702243177813362,
+        "coverage": 0.2717557251908397,
+        "ece": 0.2510590249369336,
+        "errors": 1,
+        "errors_per_input": 0.0007633587786259542,
+        "fpr": 0.0015267175572519084,
+        "fpr50": 0.467175572519084,
+        "groups": 655,
+        "human_as_human": 0.0015267175572519084,
+        "human_routes": {
+          "context-recall": 5,
+          "copywriting": 1,
+          "fiction": 10,
+          "localization": 623,
+          "open-qa": 15,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9682831128722102,
+            0.9817987879494202
+          ],
+          "brier": [
+            0.14215771657637377,
+            0.15177193956903454
+          ],
+          "fpr": [
+            0.0,
+            0.004580152671755725
+          ],
+          "tpr": [
+            0.5908396946564886,
+            0.665648854961832
+          ]
+        },
+        "issued_fpr": 0.0015267175572519084,
+        "issued_interval": {
+          "coverage": [
+            0.25190839694656486,
+            0.2916030534351145
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0022900763358778627
+          ],
+          "human_as_human": [
+            0.0,
+            0.004580152671755725
+          ],
+          "issued_fpr": [
+            0.0,
+            0.004580152671755725
+          ],
+          "issued_tpr": [
+            0.5022519083969466,
+            0.5801526717557252
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.5404580152671755,
+        "mean_human": 0.4897237370934081,
+        "mean_model": 0.8354247022359652,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 5,
+          "copywriting": 1,
+          "fiction": 10,
+          "localization": 623,
+          "open-qa": 15,
+          "technical-blog": 1
+        },
+        "n": 1310,
+        "pairs": 655,
+        "real": 655,
+        "selective_error": 0.0028089887640449437,
+        "synthetic": 655,
+        "topics": {
+          "education": 21,
+          "entertainment": 130,
+          "finance": 126,
+          "public": 178,
+          "sports": 200
+        },
+        "tpr": 0.6274809160305344,
+        "tpr50": 0.9923664122137404
+      },
+      "unmarked": {
+        "accepted": 495,
+        "auc": 0.9450467637368477,
+        "brier": 0.12531973587239356,
+        "coverage": 0.2551546391752577,
+        "ece": 0.09047811526182307,
+        "errors": 2,
+        "errors_per_input": 0.0010309278350515464,
+        "fpr": 0.002061855670103093,
+        "fpr50": 0.05360824742268041,
+        "groups": 970,
+        "human_as_human": 0.24948453608247423,
+        "human_routes": {
+          "context-recall": 10,
+          "copywriting": 7,
+          "fiction": 29,
+          "localization": 463,
+          "open-qa": 447,
+          "personal-essay": 12,
+          "technical-blog": 2
+        },
+        "interval": {
+          "auc": [
+            0.9358003507280264,
+            0.9535691093633755
+          ],
+          "brier": [
+            0.11857151093128976,
+            0.13187143613839708
+          ],
+          "fpr": [
+            0.0,
+            0.005154639175257732
+          ],
+          "tpr": [
+            0.4164690721649485,
+            0.48041237113402063
+          ]
+        },
+        "issued_fpr": 0.002061855670103093,
+        "issued_interval": {
+          "coverage": [
+            0.23452319587628867,
+            0.27474226804123714
+          ],
+          "errors_per_input": [
+            0.0,
+            0.002577319587628866
+          ],
+          "human_as_human": [
+            0.22164948453608246,
+            0.277319587628866
+          ],
+          "issued_fpr": [
+            0.0,
+            0.005154639175257732
+          ],
+          "issued_tpr": [
+            0.23195876288659795,
+            0.2865979381443299
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.25876288659793817,
+        "mean_human": 0.20827407791174898,
+        "mean_model": 0.6841673531924138,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 2,
+          "copywriting": 8,
+          "fiction": 41,
+          "localization": 568,
+          "open-qa": 330,
+          "personal-essay": 4,
+          "technical-blog": 17
+        },
+        "n": 1940,
+        "pairs": 970,
+        "real": 970,
+        "selective_error": 0.00404040404040404,
+        "synthetic": 970,
+        "topics": {
+          "education": 52,
+          "entertainment": 277,
+          "finance": 189,
+          "public": 203,
+          "sports": 249
+        },
+        "tpr": 0.4484536082474227,
+        "tpr50": 0.5721649484536082
+      },
+      "unmarked96": {
+        "accepted": 441,
+        "auc": 0.9764941477408802,
+        "brier": 0.1336842231934752,
+        "coverage": 0.24887133182844243,
+        "ece": 0.23138615236439877,
+        "errors": 3,
+        "errors_per_input": 0.001693002257336343,
+        "fpr": 0.003386004514672686,
+        "fpr50": 0.3972911963882618,
+        "groups": 886,
+        "human_as_human": 0.003386004514672686,
+        "human_routes": {
+          "context-recall": 34,
+          "copywriting": 7,
+          "empathy": 1,
+          "fiction": 34,
+          "localization": 678,
+          "open-qa": 126,
+          "personal-essay": 5,
+          "technical-blog": 1
+        },
+        "interval": {
+          "auc": [
+            0.9705950890195618,
+            0.9823929676074783
+          ],
+          "brier": [
+            0.1291190958473228,
+            0.1382811155399839
+          ],
+          "fpr": [
+            0.0,
+            0.007900677200902935
+          ],
+          "tpr": [
+            0.600451467268623,
+            0.6636568848758465
+          ]
+        },
+        "issued_fpr": 0.003386004514672686,
+        "issued_interval": {
+          "coverage": [
+            0.23306997742663657,
+            0.2652370203160271
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0039503386004514675
+          ],
+          "human_as_human": [
+            0.0,
+            0.007900677200902935
+          ],
+          "issued_fpr": [
+            0.0,
+            0.007900677200902935
+          ],
+          "issued_tpr": [
+            0.4604966139954853,
+            0.5237020316027088
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.4909706546275395,
+        "mean_human": 0.4523284406322619,
+        "mean_model": 0.8373861019559061,
+        "model_as_human": 0.0,
+        "model_routes": {
+          "context-recall": 14,
+          "copywriting": 18,
+          "fiction": 28,
+          "localization": 774,
+          "open-qa": 48,
+          "personal-essay": 1,
+          "technical-blog": 3
+        },
+        "n": 1772,
+        "pairs": 886,
+        "real": 886,
+        "selective_error": 0.006802721088435374,
+        "synthetic": 886,
+        "topics": {
+          "education": 46,
+          "entertainment": 259,
+          "finance": 171,
+          "public": 185,
+          "sports": 225
+        },
+        "tpr": 0.6309255079006773,
+        "tpr50": 0.9909706546275395
+      }
+    }
+  }
+}

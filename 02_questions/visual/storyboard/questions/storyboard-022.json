@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "storyboard-022",
+  "domain_id": "storyboard",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-05",
+  "scenario_variant": 2,
+  "prompt": "任务领域：视频分镜。\n已知材料（虚构评测情境）：\n校园失物认领：本周收到 30 件、认领 18 件，另有此前积压 12 件；只展示物品特征，不能公开姓名或联系方式。\n本题要求：面向快速扫读的手机用户，优先日期、数字与行动路径。\n交付：6 镜分镜表，含时长、画面、声音、转场及示意图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "6 镜分镜表，含时长、画面、声音、转场及示意图",
+  "rubric_id": "storyboard-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "cbda30453d2e1eba19eba67c91b2382cd8eaa04c77b2b0295cd73d3425e2b51b"
+}

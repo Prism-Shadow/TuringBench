@@ -1,0 +1,43 @@
+{
+  "source_id": "pub-essay-luohuasheng",
+  "generator_input": {
+    "prompt": "写一篇中文第一人称散文，约 450—800 字。\n\n素材：一家人把屋后荒地种成花生地。收获后母亲做几样食物，在茅亭里请父亲与孩子们一起吃。孩子谈味道、用途和价钱，父亲从地下果实谈到做人的价值。\n\n面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。\n",
+    "output_language": "zh",
+    "materials": []
+  },
+  "source_record_sha256": "a915184a380682cf82eea2e1d50d744dd2ee0c6d3a4248d86b824ccbcb891159",
+  "status": "generated_pending_quality_review",
+  "artifact_path": "sample-02/generated.txt",
+  "receipt": {
+    "protocol": "anthropic",
+    "provider_host": "api.deepseek.com",
+    "requested_model": "deepseek-v4-pro",
+    "response_model": "deepseek-v4-pro",
+    "request_id": "9af54a32-5169-4812-8bc2-18ac8daf84a4",
+    "usage": {
+      "input_tokens": 235,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 3933,
+      "service_tier": "standard",
+      "output_tokens_details": {
+        "thinking_tokens": 3448
+      }
+    },
+    "duration_ms": 47781,
+    "stop_reason": "end_turn",
+    "prompt_sha256": "6c42128185252edad9059c6b26b4d6ca20ec06521763cdc4d39631b67aa8f196",
+    "max_tokens": 8192,
+    "temperature": 0.4,
+    "cost_usd": null,
+    "version_note": "Response model is provider-reported; alias immutability is not established."
+  },
+  "artifact_sha256": "75c77ce89edd5686414696551b1c5b2bd5f961331e352ac4ab1e10f7433e7ed4",
+  "overlap_diagnostic": {
+    "normalized_exact_copy": false,
+    "longest_contiguous_match_chars": 4,
+    "matching_fragment": "有用的人",
+    "normalization": "OpenCC t2s; remove punctuation and whitespace",
+    "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+  }
+}

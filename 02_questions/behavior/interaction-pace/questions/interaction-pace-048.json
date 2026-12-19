@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "interaction-pace-048",
+  "domain_id": "interaction-pace",
+  "family": "behavior",
+  "split": "test",
+  "source_group": "original-browser-10",
+  "scenario_variant": 3,
+  "prompt": "任务领域：交互节奏。\n已知材料（虚构评测情境）：\n本地浏览器任务：列表共有 21 个活动，ID 2、5、9 同时满足免费、周六、室内，其余至少不满足一项。筛选后将这三个 ID 加入收藏，并导出清单。第 10 次打开详情会出现一次“加载失败”提示，重试后恢复。最终状态必须且仅包含这三个 ID；列表顺序每次打乱，不能依赖固定坐标。界面操作完成 2 秒后才出现确认，重复点击收藏会取消。\n本题要求：界面位置与上一次略有变化；依据当前可见信息找目标，不能沿用固定坐标。\n交付：操作回放、决策和执行时间戳、环境结果。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "操作回放、决策和执行时间戳、环境结果",
+  "rubric_id": "interaction-pace-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "192bbd6e4837e0b1bec8aa8173e1d1ae98ac966b6013a7f427b8dd67e96efd99"
+}

@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 1030,
+    "dev": 754,
+    "test": 2570
+  },
+  "dependencies": {
+    "cross": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603",
+    "data": "e797fdd8c19de02b8c2d9cf4e4475d650905d215170cb547dd6f2738f1a1bf5b",
+    "domain": "copywriting",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "cd33a1cb3eb35d037407ae2cea00407dad9434aeac3cdd3151ad45cb8cb7a364",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "c932ddd3732b9ba273647ae945a23270a5f44000b032631946566877a240ba82",
+  "totals": {
+    "free": 24,
+    "items": 4354,
+    "prompts": 9494,
+    "tokens": 384205
+  }
+}

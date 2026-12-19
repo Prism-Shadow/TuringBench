@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "fiction-020",
+  "domain_id": "fiction",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-04",
+  "scenario_variant": 5,
+  "prompt": "虚构评测情境。\n已知材料：旧唱片店有 200 张库存，其中 12 张封面破损，5 张缺唱片，两类不重叠。店主坚持让买家试听后再买。\n任务：从店主视角写打烊前的一次盘点。帮忙的人建议把有瑕疵的库存统一处理，店主起初拒绝，随后必须为其中一张做决定。用两人的工作动作和对话呈现各自理由，避免把任一方简化成贪心或守旧。\n提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。\n可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。\n材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。\n允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。",
+  "deliverable": "800–1200 字短篇",
+  "rubric_id": "fiction-v1",
+  "quality_requirements": [
+    "提交 800–1200 字中文短篇，只交付故事正文；按去除空白后的 Unicode 字符数核验，标点计入。",
+    "可以虚构人物姓名、对话、行动和未给出的经历，不用在正文标注“假设”；不得与给定设定矛盾。",
+    "材料中的数字与限制若在故事中出现必须准确，不要求把所有背景逐条复述。",
+    "允许不同句长、语体和结尾方式；以人物行动、因果与叙述声音判断，不以禁词表或短句比例判分。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "e1d63f499ef7799a04e5f916ef8759bc9ec7530292ec3be752cb8b37080af137"
+}

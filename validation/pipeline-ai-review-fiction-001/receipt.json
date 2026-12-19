@@ -1,0 +1,24 @@
+{
+  "protocol": "anthropic",
+  "provider_host": "api.deepseek.com",
+  "requested_model": "deepseek-v4-pro",
+  "response_model": "deepseek-v4-pro",
+  "request_id": "dd18fd04-a7af-4c93-8c64-fdbf55690462",
+  "usage": {
+    "input_tokens": 1035,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "output_tokens": 2747,
+    "service_tier": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 2519
+    }
+  },
+  "duration_ms": 49969,
+  "stop_reason": "end_turn",
+  "prompt_sha256": "34f9ebd33bba95341bd10481fe0a8e8d904bb0dcc6c77e9fcc6c4a3f44261d68",
+  "max_tokens": 4096,
+  "temperature": 0.4,
+  "cost_usd": null,
+  "version_note": "Response model is provider-reported; alias immutability is not established."
+}

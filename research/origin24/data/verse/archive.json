@@ -1,0 +1,22 @@
+{
+  "cap": 6,
+  "counts": {
+    "by_split": {
+      "cal": 339,
+      "dev": 207,
+      "test": 373,
+      "train": 1388
+    },
+    "formatted": 10465,
+    "groups": 926,
+    "hint": 1734,
+    "name_filter": 9259,
+    "selected": 2307,
+    "total": 57607,
+    "unique_opening": 9562
+  },
+  "license": "c195319aeaa3ffcbe16aa5d26eec19eae5a42f84337dd2b3dc3c9d5ccbbd6507",
+  "rhyme": "d1f51a4d23efc92315986a5a6d0b17bc71403dc8a49f4a25cc4939ef0f35ef4d",
+  "sha256": "1078fcb3e26ae5bbd7802e3fdd2e9f5814ad2bef5fd3f3ca44ddef99ad313fb0",
+  "version": "8209a320391809e6fc7bec2055ce8b25ea6f5e68"
+}

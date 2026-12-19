@@ -1,0 +1,25 @@
+{
+  "id": "behavior-game-train",
+  "domain": "behavior",
+  "scenario": "game",
+  "split": "train",
+  "source_group": "original-behavior-game-train",
+  "language": "en",
+  "prompt": "Play the supplied grid delivery game. Deliver the parcel to the marked depot while avoiding walls; collect the key before opening the gate. The level is deterministic and resets from the recorded seed. Use visible controls and submit the recorder's event stream and replay. Success is determined by the game state. Exploration and recovery are assessed conditional on success; unnecessary mistakes and artificial delays earn no automatic credit.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "game",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

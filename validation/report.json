@@ -1,0 +1,125 @@
+{
+  "created_at": "2026-12-03T11:55:03.554309+00:00",
+  "status": "development_preview_not_release_ready",
+  "python": "3.12.7",
+  "automated_tests": {
+    "tests": 28,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "task_suite": {
+    "count": 36,
+    "splits": {
+      "train": 12,
+      "val": 12,
+      "test": 12
+    },
+    "brief_authorship": "ai_assisted"
+  },
+  "index_packages": {
+    "packages": [
+      "penguinharness-benchmark-turingbench-test",
+      "penguinharness-benchmark-turingbench-train",
+      "penguinharness-benchmark-turingbench-val"
+    ],
+    "cases": 36,
+    "format_valid": true,
+    "note": "Format validation does not establish runnable/publication readiness."
+  },
+  "readiness": {
+    "release_ready": false,
+    "gates": {
+      "task_matrix": true,
+      "human_references_complete": false,
+      "human_panel_calibrated": false,
+      "harbor_end_to_end": false,
+      "multimodel_baselines": false,
+      "heldout_rsi_experiment": false,
+      "published_data_revision": false,
+      "behavior_environments_verified": false
+    },
+    "task_count": 36,
+    "verified_reference_count": 0,
+    "missing_reference_tasks": [
+      "behavior-browser-test",
+      "behavior-browser-train",
+      "behavior-browser-val",
+      "behavior-desktop-test",
+      "behavior-desktop-train",
+      "behavior-desktop-val",
+      "behavior-game-test",
+      "behavior-game-train",
+      "behavior-game-val",
+      "social-banter-test",
+      "social-banter-train",
+      "social-banter-val",
+      "social-coordination-test",
+      "social-coordination-train",
+      "social-coordination-val",
+      "social-silence-test",
+      "social-silence-train",
+      "social-silence-val",
+      "visual-slides-test",
+      "visual-slides-train",
+      "visual-slides-val",
+      "visual-video-test",
+      "visual-video-train",
+      "visual-video-val",
+      "visual-web-test",
+      "visual-web-train",
+      "visual-web-val",
+      "writing-architecture-test",
+      "writing-architecture-train",
+      "writing-architecture-val",
+      "writing-fiction-test",
+      "writing-fiction-train",
+      "writing-fiction-val",
+      "writing-technical-blog-test",
+      "writing-technical-blog-train",
+      "writing-technical-blog-val"
+    ],
+    "invalid_references": [],
+    "external_evidence_submitted": [],
+    "note": "Remaining gates require independent checks; a hand-edited flag cannot certify release."
+  },
+  "model_attempts": [
+    {
+      "directory": "model-smoke/deepseek-coordination-base",
+      "task_id": "social-coordination-train",
+      "status": "generated_objective_checks_passed",
+      "model": "deepseek-v4-pro",
+      "human_likeness_score": null
+    },
+    {
+      "directory": "model-smoke/deepseek-web-base",
+      "task_id": "visual-web-train",
+      "status": "failed_truncated_output",
+      "model": "deepseek-v4-pro",
+      "human_likeness_score": null
+    }
+  ],
+  "environment": {
+    "installed_chrome_probe": "passed earlier in this session",
+    "full_render_integration": "not_run",
+    "playwright_chromium_download": "stopped_incomplete",
+    "harbor_schema_fetch": "failed_PyPI_hpack_timeout",
+    "harbor_end_to_end": "not_run",
+    "penguin_rsi": "not_run"
+  },
+  "evidence_sha256": {
+    "model-smoke/deepseek-coordination-base/artifact.json": "a9de6ebe0579bfd37a916787def43573e36d85d60a14df80b05998ba09015295",
+    "model-smoke/deepseek-coordination-base/chat.json": "62d9202983a009e521112d0302041dc292970480758ffbbeca40a6217db03daa",
+    "model-smoke/deepseek-coordination-base/quality.json": "52258a2d791e29254ba9d7f2b6adc44d2cd2a5cc4005208d529327d48fd74206",
+    "model-smoke/deepseek-coordination-base/receipt.json": "a4f356523c052f9ed8cdadc829bcefbb395e6fc6952469b4be282be1a87793ac",
+    "model-smoke/deepseek-web-base/receipt.json": "2fb00c7c3b71b4f558cc3789979519c7f3ffc126d8ce2e82d9f406423e753430",
+    "model-smoke/deepseek-web-base/truncated-output.txt": "7cf2b7cac973f185d94143ed49bfc1c1c8d957949e7b48e68e9a78ccc6f40f05"
+  },
+  "limitations": [
+    "No verified human reference corpus",
+    "No actual human/proxy panel scores",
+    "No full model baseline or RSI improvement claim",
+    "Package check is local format validation only",
+    "Readiness has unimplemented external-evidence validators that fail closed"
+  ]
+}

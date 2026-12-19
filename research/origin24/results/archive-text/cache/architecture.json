@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+      "domain": "architecture",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "403b3d544e73ec95036836698153c0170401c8f90f780f365255751de3f34d8b"
+    },
+    "inputs": "56738c025ac248228c369d0cf6bd81689a8ccd092d4aa59e1dd014025bbce1d9",
+    "queries": 13633,
+    "samples": 3842,
+    "tasks": "b4d677b8274869f2ee6698e6eb183174f789c192271c4e29e2f866a8db47db32"
+  },
+  "sha256": "b23441f7d9d0f8dbf2be52cf36c74a94f7e1dadb89874f090c330a53893bf4ae"
+}

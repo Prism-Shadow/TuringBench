@@ -1,0 +1,80 @@
+{
+  "schema": "essay-audit-comparison/1",
+  "purpose": "engineering_regression_not_human_calibration",
+  "planned_calls": 24,
+  "attempted_calls": 24,
+  "configurations": [
+    {
+      "configuration": "current/q3/quality",
+      "planned": 6,
+      "attempted": 6,
+      "valid": 2,
+      "statuses": {
+        "pass": 2,
+        "protocol_failure": 4
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    },
+    {
+      "configuration": "current/adapted/quality",
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "pass": 1,
+        "protocol_failure": 1,
+        "uncertain": 2,
+        "defect": 2
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 3,
+      "cases": 6
+    },
+    {
+      "configuration": "packy-astra/q3/quality",
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "defect": 5,
+        "transport_failure": 1
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    },
+    {
+      "configuration": "packy-astra/adapted/quality",
+      "planned": 6,
+      "attempted": 6,
+      "valid": 5,
+      "statuses": {
+        "defect": 5,
+        "transport_failure": 1
+      },
+      "source_groups": 3,
+      "engineering_expected": 6,
+      "engineering_matched": 2,
+      "cases": 6
+    }
+  ],
+  "astra_usage_provider_reported": {
+    "input_tokens": 164012,
+    "output_tokens": 23920,
+    "total_tokens": 187932
+  },
+  "astra_cost_usd": null,
+  "human_calibrated": false,
+  "automatic_release_enabled": false,
+  "findings": [
+    "All 10 received Astra responses passed protocol checks; two attempts failed with HTTP 401.",
+    "Both Astra prompt variants rejected all three engineering-positive controls for material coverage/interpretation.",
+    "Successful negative cases identified unsupported demolition and prize withdrawal; the unknown-motive negative had no response.",
+    "Keep original overall scores. Separate coverage from introduced factual changes in future control expectations."
+  ]
+}

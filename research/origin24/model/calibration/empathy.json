@@ -1,0 +1,52 @@
+{
+  "constant": {
+    "blockers": [
+      "dev_weak",
+      "flat"
+    ],
+    "calibration_fpr": 0.0,
+    "calibration_tpr": 0.0,
+    "dev_auc": 0.5,
+    "high": 0.5,
+    "low": 0.5,
+    "offset": 0.0,
+    "slope": 0.0
+  },
+  "languages": {
+    "en": 1877,
+    "zh": 1108
+  },
+  "lora": {
+    "blockers": [],
+    "calibration_fpr": 0.046875,
+    "calibration_tpr": 0.6388888888888888,
+    "dev_auc": 0.9064623724788702,
+    "high": 0.8315081390513942,
+    "low": 0.3041440953079378,
+    "offset": 0.2631565783781387,
+    "slope": 0.9695978639657642
+  },
+  "reference": {
+    "blockers": [],
+    "calibration_fpr": 0.04861111111111111,
+    "calibration_tpr": 0.640625,
+    "dev_auc": 0.9052125482354044,
+    "high": 0.8313245222430243,
+    "low": 0.2614902146624707,
+    "offset": 0.09052597029051158,
+    "slope": 0.9823777431264794
+  },
+  "scale": {
+    "blockers": [
+      "dev_weak"
+    ],
+    "calibration_fpr": 0.008680555555555556,
+    "calibration_tpr": 0.019097222222222224,
+    "dev_auc": 0.5290271680544923,
+    "high": 0.5460228918299107,
+    "low": 0.41642847764520324,
+    "offset": -0.009952202583950083,
+    "slope": 1.3770871481443008
+  },
+  "sha256": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d"
+}

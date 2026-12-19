@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "numeric_turns": 621,
+    "out_of_scope": 2,
+    "phone_request": 55,
+    "repeat_factual_only": 75,
+    "sessions": 1000,
+    "unresolved": 119,
+    "wp_removed_hanna_rows": 1222
+  },
+  "private_inputs": "929b4027ce99e829e789e6416a4dc434950fff8054bab34c0e8388e8c8db082a",
+  "prompts": 3163,
+  "sources": {
+    "crosswoz": {
+      "duplicate_or_empty": 75,
+      "groups": 50,
+      "n": 370,
+      "pages": 314,
+      "short": 167
+    },
+    "d2l-en": {
+      "duplicate_or_empty": 0,
+      "groups": 19,
+      "n": 748,
+      "pages": 140,
+      "short": 0
+    },
+    "d2l-zh": {
+      "duplicate_or_empty": 0,
+      "groups": 10,
+      "n": 330,
+      "pages": 80,
+      "short": 0
+    },
+    "wp2018": {
+      "duplicate_or_empty": 0,
+      "groups": 750,
+      "n": 750,
+      "pages": 750,
+      "short": 0
+    }
+  }
+}

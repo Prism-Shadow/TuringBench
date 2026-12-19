@@ -1,0 +1,1130 @@
+{
+  "direct-cpu": {
+    "domains": {
+      "abstract": {
+        "changes": {
+          "uncertain->model": 1
+        },
+        "codes_identical": 0.625,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.003947004394529189,
+        "maximum": 0.04008003966284318,
+        "n": 32,
+        "p95_absolute": 0.01059458918029027
+      },
+      "architecture": {
+        "changes": {},
+        "codes_identical": 0.8125,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.0009276108082113904,
+        "maximum": 0.016348651044512108,
+        "n": 32,
+        "p95_absolute": 0.0021722544248710396
+      },
+      "banter": {
+        "changes": {},
+        "codes_identical": 0.9375,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.005125153223371771,
+        "maximum": 0.05971024898198146,
+        "n": 32,
+        "p95_absolute": 0.0338194136089881
+      },
+      "context-recall": {
+        "changes": {
+          "uncertain->human": 1
+        },
+        "codes_identical": 0.9375,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.006537200652959383,
+        "maximum": 0.09725750783858977,
+        "n": 32,
+        "p95_absolute": 0.022265894507445094
+      },
+      "copywriting": {
+        "changes": {},
+        "codes_identical": 0.46875,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0006752683043578119,
+        "maximum": 0.006108211256509066,
+        "n": 32,
+        "p95_absolute": 0.002229064293669314
+      },
+      "disagreement": {
+        "changes": {},
+        "codes_identical": 0.96875,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0021469414762254244,
+        "maximum": 0.021606341412425623,
+        "n": 32,
+        "p95_absolute": 0.010493412961461113
+      },
+      "empathy": {
+        "changes": {},
+        "codes_identical": 0.9375,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 15,
+        "high_changed": 0,
+        "mae": 0.0031484037557669357,
+        "maximum": 0.016861911429196075,
+        "n": 32,
+        "p95_absolute": 0.015570602172861103
+      },
+      "fiction": {
+        "changes": {},
+        "codes_identical": 0.8125,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.0020566585541711376,
+        "maximum": 0.015638351930796796,
+        "n": 32,
+        "p95_absolute": 0.013905341601024912
+      },
+      "localization": {
+        "changes": {
+          "uncertain->model": 1
+        },
+        "codes_identical": 0.90625,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 11,
+        "high_changed": 1,
+        "mae": 0.010505600461118234,
+        "maximum": 0.08420415251121516,
+        "n": 32,
+        "p95_absolute": 0.036014615569569086
+      },
+      "open-qa": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 0.8125,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.001630803655095464,
+        "maximum": 0.03491144865088569,
+        "n": 32,
+        "p95_absolute": 0.0038841348987521326
+      },
+      "personal-essay": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 0.71875,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.001955712596689114,
+        "maximum": 0.021032989622724596,
+        "n": 32,
+        "p95_absolute": 0.007817762430852498
+      },
+      "technical-blog": {
+        "changes": {},
+        "codes_identical": 0.625,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0010223167264361752,
+        "maximum": 0.0059851950628893175,
+        "n": 32,
+        "p95_absolute": 0.005005722159657
+      }
+    },
+    "overall": {
+      "changes": {
+        "human->uncertain": 2,
+        "uncertain->human": 1,
+        "uncertain->model": 2
+      },
+      "codes_identical": 0.796875,
+      "decision_identical": 0.9869791666666666,
+      "flips": 0,
+      "groups": 172,
+      "high_changed": 1,
+      "mae": 0.0033065562174110024,
+      "maximum": 0.09725750783858977,
+      "n": 384,
+      "p95_absolute": 0.012777339882418581
+    }
+  },
+  "direct-cuda": {
+    "domains": {
+      "abstract": {
+        "changes": {},
+        "codes_identical": 0.78125,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.00386908129879532,
+        "maximum": 0.020081888960462646,
+        "n": 32,
+        "p95_absolute": 0.01978326826988519
+      },
+      "architecture": {
+        "changes": {},
+        "codes_identical": 0.84375,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.0007364207777062833,
+        "maximum": 0.010903382561293973,
+        "n": 32,
+        "p95_absolute": 0.0024010337680792915
+      },
+      "banter": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.00624089035616425,
+        "maximum": 0.042698153251507165,
+        "n": 32,
+        "p95_absolute": 0.0378646354682306
+      },
+      "context-recall": {
+        "changes": {
+          "uncertain->human": 1
+        },
+        "codes_identical": 0.9375,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.00802624764329527,
+        "maximum": 0.08838287710220072,
+        "n": 32,
+        "p95_absolute": 0.028162308674855946
+      },
+      "copywriting": {
+        "changes": {},
+        "codes_identical": 0.5625,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.000560635553103526,
+        "maximum": 0.005555711682773912,
+        "n": 32,
+        "p95_absolute": 0.0016377986494422458
+      },
+      "disagreement": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.002748905416620186,
+        "maximum": 0.044756411464692614,
+        "n": 32,
+        "p95_absolute": 0.01567455859751743
+      },
+      "empathy": {
+        "changes": {},
+        "codes_identical": 0.90625,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 15,
+        "high_changed": 0,
+        "mae": 0.002626942618597463,
+        "maximum": 0.02324088026230786,
+        "n": 32,
+        "p95_absolute": 0.018051792294651536
+      },
+      "fiction": {
+        "changes": {},
+        "codes_identical": 0.8125,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.0031541388607631135,
+        "maximum": 0.032422423562968455,
+        "n": 32,
+        "p95_absolute": 0.013051199130222346
+      },
+      "localization": {
+        "changes": {},
+        "codes_identical": 0.8125,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 11,
+        "high_changed": 1,
+        "mae": 0.00837025353332037,
+        "maximum": 0.06676367121642551,
+        "n": 32,
+        "p95_absolute": 0.058404824911553854
+      },
+      "open-qa": {
+        "changes": {
+          "human->uncertain": 2,
+          "uncertain->human": 1
+        },
+        "codes_identical": 0.78125,
+        "decision_identical": 0.90625,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.001477585949390504,
+        "maximum": 0.015741608280951502,
+        "n": 32,
+        "p95_absolute": 0.014742722290992383
+      },
+      "personal-essay": {
+        "changes": {},
+        "codes_identical": 0.84375,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.002575888179751969,
+        "maximum": 0.020450149075616264,
+        "n": 32,
+        "p95_absolute": 0.009862222300539986
+      },
+      "technical-blog": {
+        "changes": {},
+        "codes_identical": 0.625,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0008706835566641141,
+        "maximum": 0.0042219021966734965,
+        "n": 32,
+        "p95_absolute": 0.004090982619191386
+      }
+    },
+    "overall": {
+      "changes": {
+        "human->uncertain": 2,
+        "uncertain->human": 2
+      },
+      "codes_identical": 0.8255208333333334,
+      "decision_identical": 0.9895833333333334,
+      "flips": 0,
+      "groups": 172,
+      "high_changed": 1,
+      "mae": 0.003438139478681031,
+      "maximum": 0.08838287710220072,
+      "n": 384,
+      "p95_absolute": 0.01810528600186645
+    }
+  },
+  "lora-cpu": {
+    "domains": {
+      "abstract": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0055200395512989995,
+        "maximum": 0.023901403502867957,
+        "n": 32,
+        "p95_absolute": 0.02049282630701682
+      },
+      "architecture": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.002743092669285909,
+        "maximum": 0.018877975916686607,
+        "n": 32,
+        "p95_absolute": 0.010116944415268975
+      },
+      "banter": {
+        "changes": {
+          "uncertain->model": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.00575632805933744,
+        "maximum": 0.02446366129584826,
+        "n": 32,
+        "p95_absolute": 0.020510977033716182
+      },
+      "browser-exploration": {
+        "changes": {
+          "uncertain->human": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.007046540769445645,
+        "maximum": 0.025011413584703712,
+        "n": 32,
+        "p95_absolute": 0.02262737151357963
+      },
+      "context-recall": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.007014992982714844,
+        "maximum": 0.01997262602492378,
+        "n": 32,
+        "p95_absolute": 0.0186113996299348
+      },
+      "copywriting": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0020454588364047645,
+        "maximum": 0.01648627209306197,
+        "n": 32,
+        "p95_absolute": 0.008541846518407725
+      },
+      "data-viz": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.016703849305389422,
+        "maximum": 0.032810264491096475,
+        "n": 32,
+        "p95_absolute": 0.032810264491096475
+      },
+      "desktop-workflow": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.00807381798122704,
+        "maximum": 0.022612103733102407,
+        "n": 32,
+        "p95_absolute": 0.016897543979458862
+      },
+      "disagreement": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.00462250690644303,
+        "maximum": 0.022250958591725767,
+        "n": 32,
+        "p95_absolute": 0.01416536292380588
+      },
+      "empathy": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 15,
+        "high_changed": 0,
+        "mae": 0.004514647886055972,
+        "maximum": 0.025752834211809406,
+        "n": 32,
+        "p95_absolute": 0.02128098102811149
+      },
+      "error-recovery": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 1,
+        "mae": 0.004638086441235333,
+        "maximum": 0.022049283023399813,
+        "n": 32,
+        "p95_absolute": 0.021880486010099842
+      },
+      "fiction": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.0024941691935461783,
+        "maximum": 0.012229532900549012,
+        "n": 32,
+        "p95_absolute": 0.012046558103363497
+      },
+      "finished-video": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.008697488547190229,
+        "maximum": 0.01863258712897614,
+        "n": 32,
+        "p95_absolute": 0.018151763225318474
+      },
+      "game-cooperation": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 8,
+        "high_changed": 0,
+        "mae": 0.001736320281177278,
+        "maximum": 0.009998449848396096,
+        "n": 32,
+        "p95_absolute": 0.007005227813484671
+      },
+      "game-exploration": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.0044280153645672796,
+        "maximum": 0.020311758142858793,
+        "n": 32,
+        "p95_absolute": 0.015449857014688484
+      },
+      "interaction-pace": {
+        "changes": {
+          "model->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0069828836921082445,
+        "maximum": 0.025450697406525058,
+        "n": 32,
+        "p95_absolute": 0.02064941210129101
+      },
+      "localization": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 11,
+        "high_changed": 0,
+        "mae": 0.009918635497257257,
+        "maximum": 0.027770269650573165,
+        "n": 32,
+        "p95_absolute": 0.02413049360834818
+      },
+      "open-qa": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0026925565781679133,
+        "maximum": 0.025129437503342844,
+        "n": 32,
+        "p95_absolute": 0.00914696381550506
+      },
+      "personal-essay": {
+        "changes": {
+          "uncertain->model": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.00525375324425156,
+        "maximum": 0.022050565007074974,
+        "n": 32,
+        "p95_absolute": 0.018294675354965262
+      },
+      "photo": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0049379395794777875,
+        "maximum": 0.019772985827320233,
+        "n": 32,
+        "p95_absolute": 0.01831045643227347
+      },
+      "photo-32": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.003518216674062821,
+        "maximum": 0.01904650966447785,
+        "n": 32,
+        "p95_absolute": 0.017992171764029563
+      },
+      "poster": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.009096335579096941,
+        "maximum": 0.03038965584999509,
+        "n": 32,
+        "p95_absolute": 0.02089389922752638
+      },
+      "proactive-speaking": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 12,
+        "high_changed": 1,
+        "mae": 0.011993430603329469,
+        "maximum": 0.026444065149715645,
+        "n": 32,
+        "p95_absolute": 0.02477792248167887
+      },
+      "python": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0073349344835082,
+        "maximum": 0.022921224486818215,
+        "n": 32,
+        "p95_absolute": 0.01888455562612601
+      },
+      "restraint": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 10,
+        "high_changed": 0,
+        "mae": 0.013295324909884136,
+        "maximum": 0.04559377075395288,
+        "n": 32,
+        "p95_absolute": 0.03912705913690373
+      },
+      "slide-aesthetics": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 12,
+        "high_changed": 2,
+        "mae": 0.006643788909272162,
+        "maximum": 0.016644239841238417,
+        "n": 32,
+        "p95_absolute": 0.014815908134712397
+      },
+      "speech": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.005073491118688422,
+        "maximum": 0.01849368736629084,
+        "n": 32,
+        "p95_absolute": 0.015922705247268465
+      },
+      "storyboard": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.014316108872355562,
+        "maximum": 0.04852571190068272,
+        "n": 32,
+        "p95_absolute": 0.04514246431296087
+      },
+      "technical-blog": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.003874415489202813,
+        "maximum": 0.019132475713777353,
+        "n": 32,
+        "p95_absolute": 0.014260634113468118
+      },
+      "web-ui": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.0027138000700166203,
+        "maximum": 0.014022606936247017,
+        "n": 32,
+        "p95_absolute": 0.012166406479706127
+      }
+    },
+    "overall": {
+      "changes": {
+        "human->uncertain": 1,
+        "model->uncertain": 1,
+        "uncertain->human": 1,
+        "uncertain->model": 2
+      },
+      "codes_identical": 1,
+      "decision_identical": 0.9947916666666666,
+      "flips": 0,
+      "groups": 386,
+      "high_changed": 4,
+      "mae": 0.006456032335866642,
+      "maximum": 0.04852571190068272,
+      "n": 960,
+      "p95_absolute": 0.02128098102811149
+    }
+  },
+  "lora-cuda": {
+    "domains": {
+      "abstract": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.007411750081447415,
+        "maximum": 0.029353871144208454,
+        "n": 32,
+        "p95_absolute": 0.029353871144208454
+      },
+      "architecture": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 0,
+        "mae": 0.0019047756263218477,
+        "maximum": 0.023292069767559292,
+        "n": 32,
+        "p95_absolute": 0.021447360247062175
+      },
+      "banter": {
+        "changes": {
+          "model->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.004936801516065059,
+        "maximum": 0.03128779926533953,
+        "n": 32,
+        "p95_absolute": 0.03059346325296136
+      },
+      "browser-exploration": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.004823537908976201,
+        "maximum": 0.031179076435864927,
+        "n": 32,
+        "p95_absolute": 0.030513196825012856
+      },
+      "context-recall": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.008817849149588034,
+        "maximum": 0.027158605521369894,
+        "n": 32,
+        "p95_absolute": 0.026816143417072058
+      },
+      "copywriting": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0021737887767707166,
+        "maximum": 0.026936629966163195,
+        "n": 32,
+        "p95_absolute": 0.012397637034647135
+      },
+      "data-viz": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 2,
+        "mae": 0.021874912843194143,
+        "maximum": 0.07102542216105767,
+        "n": 32,
+        "p95_absolute": 0.07102542216105767
+      },
+      "desktop-workflow": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.007952725626681784,
+        "maximum": 0.029378272049806087,
+        "n": 32,
+        "p95_absolute": 0.028465963595290744
+      },
+      "disagreement": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0076248747898090925,
+        "maximum": 0.029947457911154995,
+        "n": 32,
+        "p95_absolute": 0.029796894278194763
+      },
+      "empathy": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 15,
+        "high_changed": 0,
+        "mae": 0.0061704498192117,
+        "maximum": 0.030240641951584157,
+        "n": 32,
+        "p95_absolute": 0.030240641951584157
+      },
+      "error-recovery": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0021104644978775216,
+        "maximum": 0.036635836524751775,
+        "n": 32,
+        "p95_absolute": 0.030899027407328916
+      },
+      "fiction": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 7,
+        "high_changed": 0,
+        "mae": 0.004185206578850452,
+        "maximum": 0.029228719019699034,
+        "n": 32,
+        "p95_absolute": 0.025535739741082808
+      },
+      "finished-video": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.006540368805657721,
+        "maximum": 0.023405944968374615,
+        "n": 32,
+        "p95_absolute": 0.023396206497784067
+      },
+      "game-cooperation": {
+        "changes": {
+          "uncertain->human": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 8,
+        "high_changed": 0,
+        "mae": 0.0020282358121137376,
+        "maximum": 0.014663738675187554,
+        "n": 32,
+        "p95_absolute": 0.008972053938036129
+      },
+      "game-exploration": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.003494992419154884,
+        "maximum": 0.028403036058680053,
+        "n": 32,
+        "p95_absolute": 0.02682964569899937
+      },
+      "interaction-pace": {
+        "changes": {
+          "model->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 1,
+        "mae": 0.007425068562458057,
+        "maximum": 0.03042017905584149,
+        "n": 32,
+        "p95_absolute": 0.03042017905584149
+      },
+      "localization": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 11,
+        "high_changed": 0,
+        "mae": 0.013237127045460664,
+        "maximum": 0.03232010274716457,
+        "n": 32,
+        "p95_absolute": 0.031782478787285906
+      },
+      "open-qa": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0019799762885477383,
+        "maximum": 0.020590303945588195,
+        "n": 32,
+        "p95_absolute": 0.017580290025583478
+      },
+      "personal-essay": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.006387651742734343,
+        "maximum": 0.030267626812393922,
+        "n": 32,
+        "p95_absolute": 0.030159252375917267
+      },
+      "photo": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.0046968288698395625,
+        "maximum": 0.029170324468211772,
+        "n": 32,
+        "p95_absolute": 0.02712162971880927
+      },
+      "photo-32": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.002168453663967737,
+        "maximum": 0.026204009257788097,
+        "n": 32,
+        "p95_absolute": 0.024300973924248126
+      },
+      "poster": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.011305202857118269,
+        "maximum": 0.029749744908764253,
+        "n": 32,
+        "p95_absolute": 0.029699068506007453
+      },
+      "proactive-speaking": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 12,
+        "high_changed": 1,
+        "mae": 0.015571591155089421,
+        "maximum": 0.03239773810118951,
+        "n": 32,
+        "p95_absolute": 0.03197534803930835
+      },
+      "python": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.004645276393922882,
+        "maximum": 0.026374209713790953,
+        "n": 32,
+        "p95_absolute": 0.02562962364807042
+      },
+      "restraint": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 10,
+        "high_changed": 0,
+        "mae": 0.014457207720390183,
+        "maximum": 0.0437784918846581,
+        "n": 32,
+        "p95_absolute": 0.0437784918846581
+      },
+      "slide-aesthetics": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 12,
+        "high_changed": 2,
+        "mae": 0.007384545301887037,
+        "maximum": 0.0183680172186369,
+        "n": 32,
+        "p95_absolute": 0.0183680172186369
+      },
+      "speech": {
+        "changes": {
+          "human->uncertain": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 13,
+        "high_changed": 1,
+        "mae": 0.005880311505830905,
+        "maximum": 0.03950898276324022,
+        "n": 32,
+        "p95_absolute": 0.03950898276324022
+      },
+      "storyboard": {
+        "changes": {
+          "uncertain->model": 1
+        },
+        "codes_identical": 1,
+        "decision_identical": 0.96875,
+        "flips": 0,
+        "groups": 9,
+        "high_changed": 0,
+        "mae": 0.022383940445159456,
+        "maximum": 0.04651564816975606,
+        "n": 32,
+        "p95_absolute": 0.04651564816975606
+      },
+      "technical-blog": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 16,
+        "high_changed": 0,
+        "mae": 0.003190817027340049,
+        "maximum": 0.03302256391662872,
+        "n": 32,
+        "p95_absolute": 0.02027999598658685
+      },
+      "web-ui": {
+        "changes": {},
+        "codes_identical": 1,
+        "decision_identical": 1,
+        "flips": 0,
+        "groups": 14,
+        "high_changed": 0,
+        "mae": 0.0008301308940805493,
+        "maximum": 0.006866725841067706,
+        "n": 32,
+        "p95_absolute": 0.005630325956689233
+      }
+    },
+    "overall": {
+      "changes": {
+        "human->uncertain": 3,
+        "model->uncertain": 2,
+        "uncertain->human": 1,
+        "uncertain->model": 1
+      },
+      "codes_identical": 1,
+      "decision_identical": 0.9927083333333333,
+      "flips": 0,
+      "groups": 386,
+      "high_changed": 7,
+      "mae": 0.0071198287908515725,
+      "maximum": 0.07102542216105767,
+      "n": 960,
+      "p95_absolute": 0.033053148349929895
+    }
+  }
+}

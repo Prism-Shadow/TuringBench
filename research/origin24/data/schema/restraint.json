@@ -1,0 +1,64 @@
+{
+  "checks": {
+    "close_speak": "有收尾词且接话的机会占比",
+    "other_speak": "点到他人且接话的机会占比",
+    "silent_streak": "连续未接话机会数",
+    "speak_rate": "紧接发言比例"
+  },
+  "columns": [
+    "action_entropy",
+    "busy_speak",
+    "close_speak",
+    "distant_speak",
+    "early_rate",
+    "lag2",
+    "late_rate",
+    "n_events",
+    "n_speak",
+    "near_speak",
+    "offtopic_speak",
+    "other_speak",
+    "same_run",
+    "silent_streak",
+    "speak_rate",
+    "switch",
+    "topic_speak"
+  ],
+  "counts": {
+    "cal": 1144,
+    "dev": 772,
+    "test": 809,
+    "train": 4247
+  },
+  "description": {
+    "action_entropy": "动作分布熵（比特）",
+    "busy_speak": "多人活跃且接话的机会占比",
+    "close_speak": "有收尾词且接话的机会占比",
+    "distant_speak": "间隔超过四轮且接话的机会占比",
+    "early_rate": "前半段紧接发言比例",
+    "lag2": "隔一步回到相同行为的比例",
+    "late_rate": "后半段紧接发言比例",
+    "n_events": "记录步数",
+    "n_speak": "紧接发言次数",
+    "near_speak": "近期说过话且接话的机会占比",
+    "offtopic_speak": "无长词重叠且接话的机会占比",
+    "other_speak": "点到他人且接话的机会占比",
+    "same_run": "最长相同行为占比",
+    "silent_streak": "连续未接话机会数",
+    "speak_rate": "紧接发言比例",
+    "switch": "相邻行为变化率",
+    "topic_speak": "词语重叠且接话的机会占比"
+  },
+  "domain": "restraint",
+  "family": "social",
+  "groups": {
+    "cal": 24,
+    "dev": 16,
+    "test": 19,
+    "train": 94
+  },
+  "label": "知道何时沉默",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "667322f4fa68b234eac7a0c07ca5f497a12bda6e9a50ea136296c966f8d5357c"
+}

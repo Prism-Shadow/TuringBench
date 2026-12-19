@@ -1,0 +1,1873 @@
+{
+  "ballots": 23750,
+  "data": "ca6fa99f44321dc5f2559005d13cdbb2c396206f99a2c34e390f9dfe74572b2e",
+  "draws": 5000,
+  "exploratory_conversation_minus_turn": {
+    "Human": {
+      "interval": [
+        0.13983739837398312,
+        0.3414634146341462
+      ],
+      "mean": 0.2390243902439024
+    },
+    "Meena": {
+      "interval": [
+        -0.16004166666666764,
+        0.01837499999999999
+      ],
+      "interval_minus_human": [
+        -0.4426849593495941,
+        -0.17962601626016278
+      ],
+      "mean": -0.07166666666666663,
+      "minus_human": -0.31069105691056903
+    },
+    "Mitsuku": {
+      "interval": [
+        -0.34999999999999987,
+        -0.09242424242424274
+      ],
+      "interval_minus_human": [
+        -0.623727827050998,
+        -0.30040280857354107
+      ],
+      "mean": -0.22272727272727266,
+      "minus_human": -0.4617516629711751
+    }
+  },
+  "file_counts": {
+    "Human": 41,
+    "Meena": 40,
+    "Mitsuku": 44
+  },
+  "items": [
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.27747967479674784,
+            -0.27747967479674784
+          ],
+          "diff": -0.2774796747967476,
+          "holm": 0.002,
+          "interval": [
+            -0.39662601626016225,
+            -0.15499186991869932
+          ],
+          "omit_one_human": [
+            -0.2916666666666661,
+            -0.26833333333333287
+          ],
+          "p": 0.0001
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.5235402808573539,
+            -0.5235402808573539
+          ],
+          "diff": -0.5235402808573533,
+          "holm": 0.002,
+          "interval": [
+            -0.6537703252032518,
+            -0.39327328159645236
+          ],
+          "omit_one_human": [
+            -0.5377272727272722,
+            -0.514393939393939
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6138211382113821,
+          "conversations": 41,
+          "extremes": [
+            1.6341463414634145,
+            1.6341463414634145
+          ],
+          "mean": 1.6341463414634143,
+          "pairs": 1230,
+          "panels": 123,
+          "same_votes": 755,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 0,
+          "votes": 615
+        },
+        "Meena": {
+          "agreement": 0.4558333333333333,
+          "conversations": 40,
+          "extremes": [
+            1.3566666666666667,
+            1.3566666666666667
+          ],
+          "mean": 1.3566666666666667,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 547,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.4068181818181818,
+          "conversations": 44,
+          "extremes": [
+            1.1106060606060606,
+            1.1106060606060606
+          ],
+          "mean": 1.1106060606060606,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 537,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Interesting"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.233089430894309,
+            -0.233089430894309
+          ],
+          "diff": -0.23308943089430834,
+          "holm": 0.002,
+          "interval": [
+            -0.339228658536585,
+            -0.12816971544715428
+          ],
+          "omit_one_human": [
+            -0.2433333333333325,
+            -0.22666666666666568
+          ],
+          "p": 0.0001
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.4703621581670361,
+            -0.4703621581670361
+          ],
+          "diff": -0.4703621581670352,
+          "holm": 0.002,
+          "interval": [
+            -0.58304785661493,
+            -0.36086197339246073
+          ],
+          "omit_one_human": [
+            -0.4806060606060598,
+            -0.463939393939393
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6747967479674797,
+          "conversations": 41,
+          "extremes": [
+            1.743089430894309,
+            1.743089430894309
+          ],
+          "mean": 1.7430894308943086,
+          "pairs": 1230,
+          "panels": 123,
+          "same_votes": 830,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 0,
+          "votes": 615
+        },
+        "Meena": {
+          "agreement": 0.5225,
+          "conversations": 40,
+          "extremes": [
+            1.51,
+            1.51
+          ],
+          "mean": 1.5100000000000002,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 627,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.43333333333333335,
+          "conversations": 44,
+          "extremes": [
+            1.272727272727273,
+            1.272727272727273
+          ],
+          "mean": 1.272727272727273,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 572,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Engaging"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.27991869918699197,
+            -0.2734146341463417
+          ],
+          "diff": -0.2755826558265573,
+          "holm": 0.002,
+          "interval": [
+            -0.38883604336043354,
+            -0.17011382113821158
+          ],
+          "omit_one_human": [
+            -0.2872222222222214,
+            -0.26888888888888807
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.41688839615668893,
+            -0.40735402808573573
+          ],
+          "diff": -0.41141598915989075,
+          "holm": 0.002,
+          "interval": [
+            -0.5154864190687354,
+            -0.3085203406011331
+          ],
+          "omit_one_human": [
+            -0.42305555555555463,
+            -0.4047222222222213
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6663941128372853,
+          "conversations": 41,
+          "extremes": [
+            1.7300813008130083,
+            1.7365853658536585
+          ],
+          "mean": 1.732249322493225,
+          "pairs": 1223,
+          "panels": 123,
+          "same_votes": 815,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 2,
+          "votes": 613
+        },
+        "Meena": {
+          "agreement": 0.5175,
+          "conversations": 40,
+          "extremes": [
+            1.4566666666666666,
+            1.4566666666666666
+          ],
+          "mean": 1.4566666666666666,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 621,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.4870820668693009,
+          "conversations": 44,
+          "extremes": [
+            1.3196969696969696,
+            1.3227272727272725
+          ],
+          "mean": 1.3208333333333333,
+          "pairs": 1316,
+          "panels": 132,
+          "same_votes": 641,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 1,
+          "votes": 659
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Specific"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            0.041544715447154656,
+            0.041544715447154656
+          ],
+          "diff": 0.0415447154471551,
+          "holm": 1.0,
+          "interval": [
+            -0.03569512195121947,
+            0.11678861788617856
+          ],
+          "omit_one_human": [
+            0.030000000000000693,
+            0.04666666666666752
+          ],
+          "p": 0.29925
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.3360310421286028,
+            -0.3330007390983001
+          ],
+          "diff": -0.33375831485587515,
+          "holm": 0.002,
+          "interval": [
+            -0.4566578898743525,
+            -0.22187361419068724
+          ],
+          "omit_one_human": [
+            -0.3453030303030298,
+            -0.32863636363636295
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.7252032520325203,
+          "conversations": 41,
+          "extremes": [
+            1.795121951219512,
+            1.795121951219512
+          ],
+          "mean": 1.795121951219512,
+          "pairs": 1230,
+          "panels": 123,
+          "same_votes": 892,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 0,
+          "votes": 615
+        },
+        "Meena": {
+          "agreement": 0.7591666666666667,
+          "conversations": 40,
+          "extremes": [
+            1.8366666666666667,
+            1.8366666666666667
+          ],
+          "mean": 1.8366666666666667,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 911,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.5387537993920972,
+          "conversations": 44,
+          "extremes": [
+            1.4590909090909092,
+            1.462121212121212
+          ],
+          "mean": 1.4613636363636362,
+          "pairs": 1316,
+          "panels": 132,
+          "same_votes": 709,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 1,
+          "votes": 659
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Relevant"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            0.021097560975609886,
+            0.03101626016260184
+          ],
+          "diff": 0.02608739837398355,
+          "holm": 1.0,
+          "interval": [
+            -0.06550889227642269,
+            0.11794004065040681
+          ],
+          "omit_one_human": [
+            0.013333333333333641,
+            0.031666666666666954
+          ],
+          "p": 0.58915
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.4181448632668143,
+            -0.40580192165558016
+          ],
+          "diff": -0.4105413895048038,
+          "holm": 0.002,
+          "interval": [
+            -0.5360853196600146,
+            -0.2903157335550624
+          ],
+          "omit_one_human": [
+            -0.42329545454545414,
+            -0.40496212121212083
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.7047308319738989,
+          "conversations": 41,
+          "extremes": [
+            1.7739837398373983,
+            1.7772357723577235
+          ],
+          "mean": 1.7768292682926827,
+          "pairs": 1226,
+          "panels": 123,
+          "same_votes": 864,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 1,
+          "votes": 614
+        },
+        "Meena": {
+          "agreement": 0.7340604026845637,
+          "conversations": 40,
+          "extremes": [
+            1.7983333333333333,
+            1.8050000000000002
+          ],
+          "mean": 1.8029166666666665,
+          "pairs": 1192,
+          "panels": 120,
+          "same_votes": 875,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 2,
+          "votes": 598
+        },
+        "Mitsuku": {
+          "agreement": 0.5122324159021406,
+          "conversations": 44,
+          "extremes": [
+            1.3590909090909091,
+            1.3681818181818182
+          ],
+          "mean": 1.3662878787878787,
+          "pairs": 1308,
+          "panels": 132,
+          "same_votes": 670,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 3,
+          "votes": 657
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Correct"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            0.08760162601626065,
+            0.08760162601626065
+          ],
+          "diff": 0.08760162601625932,
+          "holm": 0.18269999999999997,
+          "interval": [
+            0.013652439024390235,
+            0.15788617886178846
+          ],
+          "omit_one_human": [
+            0.07500000000000084,
+            0.09333333333333416
+          ],
+          "p": 0.0203
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.19800443458980022,
+            -0.19800443458980022
+          ],
+          "diff": -0.1980044345898,
+          "holm": 0.00845,
+          "interval": [
+            -0.30532705099778257,
+            -0.09826219512195113
+          ],
+          "omit_one_human": [
+            -0.21060606060606002,
+            -0.1922727272727267
+          ],
+          "p": 0.00065
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6861788617886179,
+          "conversations": 41,
+          "extremes": [
+            1.770731707317073,
+            1.770731707317073
+          ],
+          "mean": 1.770731707317073,
+          "pairs": 1230,
+          "panels": 123,
+          "same_votes": 844,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 0,
+          "votes": 615
+        },
+        "Meena": {
+          "agreement": 0.775,
+          "conversations": 40,
+          "extremes": [
+            1.8583333333333336,
+            1.8583333333333336
+          ],
+          "mean": 1.8583333333333336,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 930,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.5848484848484848,
+          "conversations": 44,
+          "extremes": [
+            1.5727272727272728,
+            1.5727272727272728
+          ],
+          "mean": 1.5727272727272728,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 772,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Semantically appropriate"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            0.01276422764227636,
+            0.014390243902439037
+          ],
+          "diff": 0.013983739837398312,
+          "holm": 1.0,
+          "interval": [
+            -0.0035772357723576897,
+            0.033211382113820916
+          ],
+          "omit_one_human": [
+            0.008333333333333193,
+            0.014583333333333393
+          ],
+          "p": 0.19035
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.06208425720620847,
+            -0.060458240946045794
+          ],
+          "diff": -0.06086474501108641,
+          "holm": 0.009000000000000001,
+          "interval": [
+            -0.09453159645232823,
+            -0.028861788617886238
+          ],
+          "omit_one_human": [
+            -0.06651515151515186,
+            -0.06026515151515166
+          ],
+          "p": 0.00075
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.9649265905383361,
+          "conversations": 41,
+          "extremes": [
+            0.975609756097561,
+            0.9772357723577236
+          ],
+          "mean": 0.9760162601626016,
+          "pairs": 1226,
+          "panels": 123,
+          "same_votes": 1183,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 1,
+          "votes": 614
+        },
+        "Meena": {
+          "agreement": 0.98,
+          "conversations": 40,
+          "extremes": [
+            0.99,
+            0.99
+          ],
+          "mean": 0.99,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 1176,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.8666666666666667,
+          "conversations": 44,
+          "extremes": [
+            0.9151515151515152,
+            0.9151515151515152
+          ],
+          "mean": 0.9151515151515149,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 1144,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 1,
+      "question": "Understandable"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            0.12719512195121974,
+            0.13044715447154465
+          ],
+          "diff": 0.12800813008130119,
+          "holm": 0.0049,
+          "interval": [
+            0.06459247967479705,
+            0.189066056910569
+          ],
+          "omit_one_human": [
+            0.11916666666666664,
+            0.134166666666667
+          ],
+          "p": 0.00035
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.054471544715446685,
+            -0.051219512195121775
+          ],
+          "diff": -0.05365853658536568,
+          "holm": 1.0,
+          "interval": [
+            -0.13580931263858045,
+            0.022136917960088758
+          ],
+          "omit_one_human": [
+            -0.062499999999999556,
+            -0.04749999999999921
+          ],
+          "p": 0.20015
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6598694942903752,
+          "conversations": 41,
+          "extremes": [
+            1.751219512195122,
+            1.7544715447154469
+          ],
+          "mean": 1.7536585365853656,
+          "pairs": 1226,
+          "panels": 123,
+          "same_votes": 809,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 1,
+          "votes": 614
+        },
+        "Meena": {
+          "agreement": 0.8133333333333334,
+          "conversations": 40,
+          "extremes": [
+            1.8816666666666666,
+            1.8816666666666666
+          ],
+          "mean": 1.8816666666666664,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 976,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.646969696969697,
+          "conversations": 44,
+          "extremes": [
+            1.7000000000000002,
+            1.7000000000000002
+          ],
+          "mean": 1.7000000000000002,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 854,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 2,
+      "question": "Fluent"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.10406504065040689,
+            -0.10406504065040689
+          ],
+          "diff": -0.10406504065040689,
+          "holm": 1.0,
+          "interval": [
+            -0.2884146341463412,
+            0.06996849593495912
+          ],
+          "omit_one_human": [
+            -0.1250000000000009,
+            -0.08333333333333348
+          ],
+          "p": 0.25965
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.8889135254988916,
+            -0.8889135254988916
+          ],
+          "diff": -0.8889135254988916,
+          "holm": 0.002,
+          "interval": [
+            -1.1006753510716916,
+            -0.6847865853658538
+          ],
+          "omit_one_human": [
+            -0.9098484848484856,
+            -0.8681818181818182
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.375609756097561,
+          "conversations": 41,
+          "extremes": [
+            3.1707317073170733,
+            3.1707317073170733
+          ],
+          "mean": 3.1707317073170733,
+          "pairs": 1230,
+          "panels": 123,
+          "same_votes": 462,
+          "scored": 41,
+          "scored_panels": 123,
+          "unrated": 0,
+          "votes": 615
+        },
+        "Meena": {
+          "agreement": 0.3525,
+          "conversations": 40,
+          "extremes": [
+            3.0666666666666664,
+            3.0666666666666664
+          ],
+          "mean": 3.0666666666666664,
+          "pairs": 1200,
+          "panels": 120,
+          "same_votes": 423,
+          "scored": 40,
+          "scored_panels": 120,
+          "unrated": 0,
+          "votes": 600
+        },
+        "Mitsuku": {
+          "agreement": 0.2946969696969697,
+          "conversations": 44,
+          "extremes": [
+            2.2818181818181817,
+            2.2818181818181817
+          ],
+          "mean": 2.2818181818181817,
+          "pairs": 1320,
+          "panels": 132,
+          "same_votes": 389,
+          "scored": 44,
+          "scored_panels": 132,
+          "unrated": 0,
+          "votes": 660
+        }
+      },
+      "level": "turn",
+      "maximum": 4,
+      "question": "Overall"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.10804878048780453,
+            -0.10804878048780453
+          ],
+          "diff": -0.10804878048780497,
+          "holm": 0.2752,
+          "interval": [
+            -0.20170731707317005,
+            -0.014512195121951333
+          ],
+          "omit_one_human": [
+            -0.125,
+            -0.10499999999999954
+          ],
+          "p": 0.0344
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.691685144124168,
+            -0.691685144124168
+          ],
+          "diff": -0.6916851441241683,
+          "holm": 0.002,
+          "interval": [
+            -0.8423531042128605,
+            -0.5416823725055429
+          ],
+          "omit_one_human": [
+            -0.7086363636363635,
+            -0.688636363636363
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.8365853658536585,
+          "conversations": 41,
+          "extremes": [
+            1.8780487804878045,
+            1.8780487804878045
+          ],
+          "mean": 1.8780487804878045,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 343,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.6775,
+          "conversations": 40,
+          "extremes": [
+            1.77,
+            1.77
+          ],
+          "mean": 1.77,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 271,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.4318181818181818,
+          "conversations": 44,
+          "extremes": [
+            1.1863636363636365,
+            1.1863636363636365
+          ],
+          "mean": 1.1863636363636365,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 190,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Coherent"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.7632926829268292,
+            0.6171951219512195
+          ],
+          "diff": -0.19166666666666599,
+          "holm": 0.06765,
+          "interval": [
+            -0.3216714939024393,
+            -0.06179547764227623
+          ],
+          "omit_one_human": [
+            -0.21215811965811904,
+            -0.18651709401709327
+          ],
+          "p": 0.00615
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.800110864745011,
+            0.10764966740576498
+          ],
+          "diff": -0.6415909090909089,
+          "holm": 0.002,
+          "interval": [
+            -0.8072682173143503,
+            -0.4751853519955654
+          ],
+          "omit_one_human": [
+            -0.6620823620823619,
+            -0.6364413364413362
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6329113924050633,
+          "conversations": 41,
+          "extremes": [
+            1.0878048780487806,
+            1.8682926829268292
+          ],
+          "mean": 1.7991666666666668,
+          "pairs": 158,
+          "panels": 41,
+          "same_votes": 100,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 80,
+          "votes": 125
+        },
+        "Meena": {
+          "agreement": 0.5170731707317073,
+          "conversations": 40,
+          "extremes": [
+            1.105,
+            1.705
+          ],
+          "mean": 1.6075000000000004,
+          "pairs": 205,
+          "panels": 40,
+          "same_votes": 106,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 60,
+          "votes": 140
+        },
+        "Mitsuku": {
+          "agreement": 0.4076923076923077,
+          "conversations": 44,
+          "extremes": [
+            1.0681818181818181,
+            1.1954545454545455
+          ],
+          "mean": 1.1575757575757575,
+          "pairs": 390,
+          "panels": 44,
+          "same_votes": 159,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 14,
+          "votes": 206
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Error recovery"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.020609756097560883,
+            -0.020609756097560883
+          ],
+          "diff": -0.020609756097560883,
+          "holm": 1.0,
+          "interval": [
+            -0.07024390243902445,
+            0.028414634146341385
+          ],
+          "omit_one_human": [
+            -0.030000000000000027,
+            -0.019999999999999907
+          ],
+          "p": 0.4463
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.15742793791574272,
+            -0.15742793791574272
+          ],
+          "diff": -0.15742793791574272,
+          "holm": 0.002,
+          "interval": [
+            -0.22272727272727266,
+            -0.09024390243902447
+          ],
+          "omit_one_human": [
+            -0.16681818181818187,
+            -0.15681818181818175
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.9609756097560975,
+          "conversations": 41,
+          "extremes": [
+            0.975609756097561,
+            0.975609756097561
+          ],
+          "mean": 0.975609756097561,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 394,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.935,
+          "conversations": 40,
+          "extremes": [
+            0.9550000000000001,
+            0.9550000000000001
+          ],
+          "mean": 0.9550000000000001,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 374,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.7363636363636363,
+          "conversations": 44,
+          "extremes": [
+            0.8181818181818182,
+            0.8181818181818182
+          ],
+          "mean": 0.8181818181818182,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 324,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 1,
+      "question": "Consistent"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.3557317073170736,
+            -0.3557317073170736
+          ],
+          "diff": -0.35573170731707293,
+          "holm": 0.002,
+          "interval": [
+            -0.463911585365853,
+            -0.25084756097560906
+          ],
+          "omit_one_human": [
+            -0.36500000000000066,
+            -0.34999999999999964
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.5752771618625279,
+            -0.5752771618625279
+          ],
+          "diff": -0.5752771618625272,
+          "holm": 0.002,
+          "interval": [
+            -0.694132483370288,
+            -0.4564218403547672
+          ],
+          "omit_one_human": [
+            -0.5845454545454549,
+            -0.5695454545454539
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6414634146341464,
+          "conversations": 41,
+          "extremes": [
+            1.7707317073170734,
+            1.7707317073170734
+          ],
+          "mean": 1.7707317073170734,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 263,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.46,
+          "conversations": 40,
+          "extremes": [
+            1.4149999999999998,
+            1.4149999999999998
+          ],
+          "mean": 1.4149999999999998,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 184,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.3977272727272727,
+          "conversations": 44,
+          "extremes": [
+            1.1954545454545455,
+            1.1954545454545455
+          ],
+          "mean": 1.1954545454545455,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 175,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Diverse"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.5367073170731707,
+            -0.5367073170731707
+          ],
+          "diff": -0.5367073170731711,
+          "holm": 0.002,
+          "interval": [
+            -0.6807347560975613,
+            -0.3928048780487807
+          ],
+          "omit_one_human": [
+            -0.5550000000000004,
+            -0.5300000000000002
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.8544345898004436,
+            -0.8544345898004436
+          ],
+          "diff": -0.8544345898004441,
+          "holm": 0.002,
+          "interval": [
+            -0.9873614190687359,
+            -0.7159589800443465
+          ],
+          "omit_one_human": [
+            -0.8727272727272734,
+            -0.8477272727272732
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6634146341463415,
+          "conversations": 41,
+          "extremes": [
+            1.7317073170731707,
+            1.7317073170731707
+          ],
+          "mean": 1.7317073170731707,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 272,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.3875,
+          "conversations": 40,
+          "extremes": [
+            1.195,
+            1.195
+          ],
+          "mean": 1.195,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 155,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.375,
+          "conversations": 44,
+          "extremes": [
+            0.8772727272727271,
+            0.8772727272727271
+          ],
+          "mean": 0.8772727272727271,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 165,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Depth"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.2939024390243907,
+            -0.2939024390243907
+          ],
+          "diff": -0.2939024390243903,
+          "holm": 0.002,
+          "interval": [
+            -0.41390243902438995,
+            -0.1793871951219509
+          ],
+          "omit_one_human": [
+            -0.31000000000000005,
+            -0.2899999999999996
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.730266075388027,
+            -0.730266075388027
+          ],
+          "diff": -0.7302660753880261,
+          "holm": 0.002,
+          "interval": [
+            -0.876061529933481,
+            -0.5880266075388023
+          ],
+          "omit_one_human": [
+            -0.7463636363636363,
+            -0.7263636363636359
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.7414634146341463,
+          "conversations": 41,
+          "extremes": [
+            1.8439024390243905,
+            1.8439024390243905
+          ],
+          "mean": 1.8439024390243905,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 304,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.5275,
+          "conversations": 40,
+          "extremes": [
+            1.5499999999999998,
+            1.5499999999999998
+          ],
+          "mean": 1.5499999999999998,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 211,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.41363636363636364,
+          "conversations": 44,
+          "extremes": [
+            1.1136363636363635,
+            1.1136363636363635
+          ],
+          "mean": 1.1136363636363635,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 182,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Likeable"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.09280487804878046,
+            -0.09280487804878046
+          ],
+          "diff": -0.09280487804878002,
+          "holm": 0.2752,
+          "interval": [
+            -0.1724390243902436,
+            -0.013658536585365633
+          ],
+          "omit_one_human": [
+            -0.09999999999999964,
+            -0.08999999999999941
+          ],
+          "p": 0.0347
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.6605321507760531,
+            -0.6605321507760531
+          ],
+          "diff": -0.6605321507760527,
+          "holm": 0.002,
+          "interval": [
+            -0.8121951219512191,
+            -0.5124168514412422
+          ],
+          "omit_one_human": [
+            -0.6677272727272723,
+            -0.657727272727272
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.8097560975609757,
+          "conversations": 41,
+          "extremes": [
+            1.8878048780487804,
+            1.8878048780487804
+          ],
+          "mean": 1.8878048780487804,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 332,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.7075,
+          "conversations": 40,
+          "extremes": [
+            1.795,
+            1.795
+          ],
+          "mean": 1.795,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 283,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.4431818181818182,
+          "conversations": 44,
+          "extremes": [
+            1.2272727272727273,
+            1.2272727272727273
+          ],
+          "mean": 1.2272727272727273,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 195,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Understanding"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.2626829268292681,
+            -0.2526829268292683
+          ],
+          "diff": -0.25268292682926785,
+          "holm": 0.002,
+          "interval": [
+            -0.34756097560975596,
+            -0.15878048780487775
+          ],
+          "omit_one_human": [
+            -0.26499999999999946,
+            -0.24999999999999956
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.6881374722838138,
+            -0.6881374722838138
+          ],
+          "diff": -0.6881374722838136,
+          "holm": 0.002,
+          "interval": [
+            -0.8290548780487805,
+            -0.5539828159645231
+          ],
+          "omit_one_human": [
+            -0.700454545454545,
+            -0.6854545454545451
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.8170731707317073,
+          "conversations": 41,
+          "extremes": [
+            1.8926829268292682,
+            1.8926829268292682
+          ],
+          "mean": 1.8926829268292682,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 335,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.5782828282828283,
+          "conversations": 40,
+          "extremes": [
+            1.6300000000000001,
+            1.64
+          ],
+          "mean": 1.64,
+          "pairs": 396,
+          "panels": 40,
+          "same_votes": 229,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 1,
+          "votes": 199
+        },
+        "Mitsuku": {
+          "agreement": 0.42954545454545456,
+          "conversations": 44,
+          "extremes": [
+            1.2045454545454544,
+            1.2045454545454544
+          ],
+          "mean": 1.2045454545454544,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 189,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Flexible"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.31524390243902434,
+            -0.31524390243902434
+          ],
+          "diff": -0.31524390243902456,
+          "holm": 0.002,
+          "interval": [
+            -0.4442713414634149,
+            -0.1898201219512202
+          ],
+          "omit_one_human": [
+            -0.32499999999999996,
+            -0.3099999999999996
+          ],
+          "p": 5e-05
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.694789356984479,
+            -0.694789356984479
+          ],
+          "diff": -0.6947893569844787,
+          "holm": 0.002,
+          "interval": [
+            -0.8360393569844792,
+            -0.550986696230599
+          ],
+          "omit_one_human": [
+            -0.7045454545454546,
+            -0.6895454545454542
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.7146341463414634,
+          "conversations": 41,
+          "extremes": [
+            1.7902439024390244,
+            1.7902439024390244
+          ],
+          "mean": 1.7902439024390244,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 293,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.505,
+          "conversations": 40,
+          "extremes": [
+            1.475,
+            1.475
+          ],
+          "mean": 1.475,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 202,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.3886363636363636,
+          "conversations": 44,
+          "extremes": [
+            1.0954545454545455,
+            1.0954545454545455
+          ],
+          "mean": 1.0954545454545455,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 171,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Informative"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.16548780487804904,
+            -0.16548780487804904
+          ],
+          "diff": -0.16548780487804904,
+          "holm": 0.172,
+          "interval": [
+            -0.29487804878048784,
+            -0.03670731707317153
+          ],
+          "omit_one_human": [
+            -0.1800000000000006,
+            -0.16000000000000014
+          ],
+          "p": 0.0172
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -0.489578713968958,
+            -0.489578713968958
+          ],
+          "diff": -0.4895787139689578,
+          "holm": 0.002,
+          "interval": [
+            -0.6259506651884701,
+            -0.35210088691796076
+          ],
+          "omit_one_human": [
+            -0.5040909090909096,
+            -0.4840909090909091
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.6926829268292682,
+          "conversations": 41,
+          "extremes": [
+            1.7804878048780488,
+            1.7804878048780488
+          ],
+          "mean": 1.7804878048780488,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 284,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.605,
+          "conversations": 40,
+          "extremes": [
+            1.6149999999999998,
+            1.6149999999999998
+          ],
+          "mean": 1.6149999999999998,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 242,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.425,
+          "conversations": 44,
+          "extremes": [
+            1.2909090909090908,
+            1.2909090909090908
+          ],
+          "mean": 1.2909090909090908,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 187,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 2,
+      "question": "Inquisitive"
+    },
+    {
+      "comparison": {
+        "Meena": {
+          "all_missing_bounds": [
+            -0.41475609756097587,
+            -0.41475609756097587
+          ],
+          "diff": -0.4147560975609754,
+          "holm": 0.00375,
+          "interval": [
+            -0.6115945121951213,
+            -0.21608536585365803
+          ],
+          "omit_one_human": [
+            -0.4399999999999995,
+            -0.39999999999999947
+          ],
+          "p": 0.00025
+        },
+        "Mitsuku": {
+          "all_missing_bounds": [
+            -1.350665188470067,
+            -1.350665188470067
+          ],
+          "diff": -1.350665188470066,
+          "holm": 0.002,
+          "interval": [
+            -1.606341463414634,
+            -1.1011086474501104
+          ],
+          "omit_one_human": [
+            -1.3759090909090905,
+            -1.3359090909090905
+          ],
+          "p": 5e-05
+        }
+      },
+      "groups": {
+        "Human": {
+          "agreement": 0.4902439024390244,
+          "conversations": 41,
+          "extremes": [
+            3.409756097560976,
+            3.409756097560976
+          ],
+          "mean": 3.409756097560976,
+          "pairs": 410,
+          "panels": 41,
+          "same_votes": 201,
+          "scored": 41,
+          "scored_panels": 41,
+          "unrated": 0,
+          "votes": 205
+        },
+        "Meena": {
+          "agreement": 0.335,
+          "conversations": 40,
+          "extremes": [
+            2.995,
+            2.995
+          ],
+          "mean": 2.995,
+          "pairs": 400,
+          "panels": 40,
+          "same_votes": 134,
+          "scored": 40,
+          "scored_panels": 40,
+          "unrated": 0,
+          "votes": 200
+        },
+        "Mitsuku": {
+          "agreement": 0.2818181818181818,
+          "conversations": 44,
+          "extremes": [
+            2.059090909090909,
+            2.059090909090909
+          ],
+          "mean": 2.059090909090909,
+          "pairs": 440,
+          "panels": 44,
+          "same_votes": 124,
+          "scored": 44,
+          "scored_panels": 44,
+          "unrated": 0,
+          "votes": 220
+        }
+      },
+      "level": "conversation",
+      "maximum": 4,
+      "question": "Overall"
+    }
+  ],
+  "numeric": 23583,
+  "paper_counts": {
+    "Human": 40,
+    "Meena": 40,
+    "Mitsuku": 44
+  },
+  "permutations": 19999,
+  "source": "8cf8b0ad5c60e6eee7261f643da10947dbf42fe4f17194e199d118e2a6ea06fd"
+}

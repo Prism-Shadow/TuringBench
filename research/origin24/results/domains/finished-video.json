@@ -1,0 +1,752 @@
+[
+  {
+    "auc": 0.5,
+    "brier": 0.25,
+    "calibration_curve": [
+      {
+        "bin": 5,
+        "n": 1318,
+        "pred": 0.5,
+        "rate": 0.5
+      }
+    ],
+    "domain": "finished-video",
+    "ece": 0.0,
+    "engine": "constant",
+    "fpr": 0.0,
+    "fpr50": 0.0,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "brier": [
+        0.25,
+        0.25
+      ],
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        0.0
+      ]
+    },
+    "kind": "main",
+    "mean_human": 0.5,
+    "mean_model": 0.5,
+    "n": 1318,
+    "name": "all",
+    "raw_auc": 0.5,
+    "real": 659,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.0,
+    "tpr50": 0.0
+  },
+  {
+    "auc": 0.5,
+    "brier": 0.25,
+    "calibration_curve": [
+      {
+        "bin": 5,
+        "n": 1318,
+        "pred": 0.5,
+        "rate": 0.5
+      }
+    ],
+    "domain": "finished-video",
+    "ece": 0.0,
+    "engine": "scale",
+    "fpr": 0.0,
+    "fpr50": 0.0,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "brier": [
+        0.25,
+        0.25
+      ],
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        0.0
+      ]
+    },
+    "kind": "main",
+    "mean_human": 0.5,
+    "mean_model": 0.5,
+    "n": 1318,
+    "name": "all",
+    "raw_auc": 0.5,
+    "real": 659,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.0,
+    "tpr50": 0.0
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5933036444145611,
+    "brier": 0.24379940279811693,
+    "calibration_curve": [
+      {
+        "bin": 2,
+        "n": 6,
+        "pred": 0.28460948015110615,
+        "rate": 0.3333333333333333
+      },
+      {
+        "bin": 3,
+        "n": 101,
+        "pred": 0.37217995340679233,
+        "rate": 0.31683168316831684
+      },
+      {
+        "bin": 4,
+        "n": 530,
+        "pred": 0.45484709983432886,
+        "rate": 0.46037735849056605
+      },
+      {
+        "bin": 5,
+        "n": 581,
+        "pred": 0.5421958599718193,
+        "rate": 0.5628227194492255
+      },
+      {
+        "bin": 6,
+        "n": 100,
+        "pred": 0.6253010372778416,
+        "rate": 0.54
+      }
+    ],
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.02225179407066937,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.07890743550834597,
+    "fpr50": 0.4552352048558422,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.5645806401114609,
+        0.6211367527377439
+      ],
+      "brier": [
+        0.2405733127117949,
+        0.24709509628159076
+      ],
+      "fpr": [
+        0.06025583844569008,
+        0.09633529135013215
+      ],
+      "tpr": [
+        0.0815127237468086,
+        0.12923383084577114
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "main",
+    "mean_human": 0.488021698469223,
+    "mean_model": 0.5103283674770565,
+    "n": 1318,
+    "name": "all",
+    "raw_auc": 0.5933036444145611,
+    "real": 659,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.10318664643399089,
+    "tpr50": 0.5781487101669196
+  },
+  {
+    "accepted": 0,
+    "any_cue": 1.0,
+    "auc": 0.5783743705112588,
+    "brier": 0.246428243028832,
+    "calibration_curve": [
+      {
+        "bin": 4,
+        "n": 692,
+        "pred": 0.47713735738241747,
+        "rate": 0.4421965317919075
+      },
+      {
+        "bin": 5,
+        "n": 626,
+        "pred": 0.5355669934539841,
+        "rate": 0.5638977635782748
+      }
+    ],
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.03180130000488537,
+    "engine": "lora",
+    "errors": 0,
+    "evidence_exact": 0.9992412746585736,
+    "evidence_recall": 0.9998103186646434,
+    "fpr": 0.006069802731411229,
+    "fpr50": 0.4142640364188164,
+    "grammar": 0.9998482549317147,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.5512906284345842,
+        0.6045791456101783
+      ],
+      "brier": [
+        0.24474254922376504,
+        0.24804170514547794
+      ],
+      "fpr": [
+        0.0013618949216392662,
+        0.012363648947951273
+      ],
+      "tpr": [
+        0.0015744955708661417,
+        0.014598540145985401
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "main",
+    "mean_human": 0.5000550211822603,
+    "mean_model": 0.509723414646005,
+    "n": 1318,
+    "name": "all",
+    "raw_auc": 0.5783743705112588,
+    "real": 659,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.007587253414264037,
+    "tpr50": 0.5356600910470409
+  },
+  {
+    "accepted": 0,
+    "auc": 0.603728653271566,
+    "brier": 0.24251338044839013,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.015494176628512829,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.06806282722513089,
+    "fpr50": 0.4476439790575916,
+    "groups": 84,
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "source",
+    "mean_human": 0.4840597472101701,
+    "mean_model": 0.5092214271975759,
+    "n": 764,
+    "name": "travel",
+    "raw_auc": 0.603728653271566,
+    "real": 382,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 382,
+    "tpr": 0.11518324607329843,
+    "tpr50": 0.581151832460733
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5791884816753927,
+    "brier": 0.24625450329085316,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.031939450826010934,
+    "engine": "lora",
+    "errors": 0,
+    "fpr": 0.007853403141361256,
+    "fpr50": 0.39790575916230364,
+    "groups": 84,
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "source",
+    "mean_human": 0.4981610649121627,
+    "mean_model": 0.5081136270901552,
+    "n": 764,
+    "name": "travel",
+    "raw_auc": 0.5791884816753927,
+    "real": 382,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 382,
+    "tpr": 0.005235602094240838,
+    "tpr50": 0.518324607329843
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5104759360874641,
+    "brier": 0.25443519894630057,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.05580520320721138,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.07890743550834597,
+    "fpr50": 0.4552352048558422,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.48266661723677245,
+        0.5370770379647468
+      ],
+      "brier": [
+        0.25116684617073853,
+        0.2580475558260857
+      ],
+      "fpr": [
+        0.058327777458474624,
+        0.09660747403772106
+      ],
+      "tpr": [
+        0.05594463829757947,
+        0.1025082333568572
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "other",
+    "mean_human": 0.488021698469223,
+    "mean_model": 0.48999714019122625,
+    "n": 1318,
+    "name": "adjacency-logit",
+    "raw_auc": 0.5104759360874641,
+    "real": 659,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.07890743550834597,
+    "tpr50": 0.4628224582701062
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5026561143591362,
+    "brier": 0.25120615100725424,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.019580302419346315,
+    "engine": "lora",
+    "errors": 0,
+    "fpr": 0.006069802731411229,
+    "fpr50": 0.4142640364188164,
+    "groups": 120,
+    "interval": {
+      "auc": [
+        0.48011359503977324,
+        0.5298280230711805
+      ],
+      "brier": [
+        0.24947415738537188,
+        0.2526833678113009
+      ],
+      "fpr": [
+        0.0013635051987824518,
+        0.012552842807718614
+      ],
+      "tpr": [
+        0.0014518140158995391,
+        0.012618296529968454
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "other",
+    "mean_human": 0.5000550211822603,
+    "mean_model": 0.5001995086921952,
+    "n": 1318,
+    "name": "adjacency-logit",
+    "raw_auc": 0.5026561143591362,
+    "real": 659,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 659,
+    "tpr": 0.006069802731411229,
+    "tpr50": 0.4355083459787557
+  },
+  {
+    "accepted": 0,
+    "auc": 0.578268972617915,
+    "brier": 0.24557290654394948,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.03157096325082751,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.09386281588447654,
+    "fpr50": 0.4657039711191336,
+    "groups": 36,
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "source",
+    "mean_human": 0.4934854724077006,
+    "mean_model": 0.511854906057423,
+    "n": 554,
+    "name": "prelinger",
+    "raw_auc": 0.578268972617915,
+    "real": 277,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 277,
+    "tpr": 0.08664259927797834,
+    "tpr50": 0.5740072202166066
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5771742105331752,
+    "brier": 0.24666784079023246,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.03161078154398294,
+    "engine": "lora",
+    "errors": 0,
+    "fpr": 0.0036101083032490976,
+    "fpr50": 0.4368231046931408,
+    "groups": 36,
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "source",
+    "mean_human": 0.5026669031143083,
+    "mean_model": 0.5119434104811481,
+    "n": 554,
+    "name": "prelinger",
+    "raw_auc": 0.5771742105331752,
+    "real": 277,
+    "selective_error": null,
+    "split": "external",
+    "synthetic": 277,
+    "tpr": 0.010830324909747292,
+    "tpr50": 0.5595667870036101
+  },
+  {
+    "auc": 0.5,
+    "brier": 0.25,
+    "calibration_curve": [
+      {
+        "bin": 5,
+        "n": 142,
+        "pred": 0.5,
+        "rate": 0.5
+      }
+    ],
+    "domain": "finished-video",
+    "ece": 0.0,
+    "engine": "constant",
+    "fpr": 0.0,
+    "fpr50": 0.0,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "brier": [
+        0.25,
+        0.25
+      ],
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        0.0
+      ]
+    },
+    "kind": "main",
+    "mean_human": 0.5,
+    "mean_model": 0.5,
+    "n": 142,
+    "name": "all",
+    "raw_auc": 0.5,
+    "real": 71,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.0,
+    "tpr50": 0.0
+  },
+  {
+    "auc": 0.5,
+    "brier": 0.25,
+    "calibration_curve": [
+      {
+        "bin": 5,
+        "n": 142,
+        "pred": 0.5,
+        "rate": 0.5
+      }
+    ],
+    "domain": "finished-video",
+    "ece": 0.0,
+    "engine": "scale",
+    "fpr": 0.0,
+    "fpr50": 0.0,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.5,
+        0.5
+      ],
+      "brier": [
+        0.25,
+        0.25
+      ],
+      "fpr": [
+        0.0,
+        0.0
+      ],
+      "tpr": [
+        0.0,
+        0.0
+      ]
+    },
+    "kind": "main",
+    "mean_human": 0.5,
+    "mean_model": 0.5,
+    "n": 142,
+    "name": "all",
+    "raw_auc": 0.5,
+    "real": 71,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.0,
+    "tpr50": 0.0
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5732989486213053,
+    "brier": 0.24484311595344696,
+    "calibration_curve": [
+      {
+        "bin": 3,
+        "n": 15,
+        "pred": 0.36593895203727095,
+        "rate": 0.4
+      },
+      {
+        "bin": 4,
+        "n": 61,
+        "pred": 0.45978445964285647,
+        "rate": 0.47540983606557374
+      },
+      {
+        "bin": 5,
+        "n": 51,
+        "pred": 0.5466631480550079,
+        "rate": 0.49019607843137253
+      },
+      {
+        "bin": 6,
+        "n": 15,
+        "pred": 0.6312481852201924,
+        "rate": 0.7333333333333333
+      }
+    ],
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.04137437643471273,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.07042253521126761,
+    "fpr50": 0.4225352112676056,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.5204762881375183,
+        0.6419154031065089
+      ],
+      "brier": [
+        0.2345780654859749,
+        0.25265558311108677
+      ],
+      "fpr": [
+        0.014925373134328358,
+        0.14285714285714285
+      ],
+      "tpr": [
+        0.09090909090909091,
+        0.24246828752642702
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "main",
+    "mean_human": 0.48808718578790256,
+    "mean_model": 0.5102857669991623,
+    "n": 142,
+    "name": "all",
+    "raw_auc": 0.5732989486213053,
+    "real": 71,
+    "selective_error": null,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.16901408450704225,
+    "tpr50": 0.5070422535211268
+  },
+  {
+    "accepted": 0,
+    "any_cue": 1.0,
+    "auc": 0.5576274548700655,
+    "brier": 0.24755153569980912,
+    "calibration_curve": [
+      {
+        "bin": 4,
+        "n": 81,
+        "pred": 0.4778932626947494,
+        "rate": 0.4691358024691358
+      },
+      {
+        "bin": 5,
+        "n": 61,
+        "pred": 0.5383306312874926,
+        "rate": 0.5409836065573771
+      }
+    ],
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.006135111054490557,
+    "engine": "lora",
+    "errors": 0,
+    "evidence_exact": 1.0,
+    "evidence_recall": 1.0,
+    "fpr": 0.014084507042253521,
+    "fpr50": 0.39436619718309857,
+    "grammar": 1.0,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.5037927912907717,
+        0.6357464188633793
+      ],
+      "brier": [
+        0.24310108727625698,
+        0.2512174684853634
+      ],
+      "fpr": [
+        0.0,
+        0.04819277108433735
+      ],
+      "tpr": [
+        0.0,
+        0.04819277108433735
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "main",
+    "mean_human": 0.5000782718960426,
+    "mean_model": 0.5076333166506015,
+    "n": 142,
+    "name": "all",
+    "raw_auc": 0.5576274548700655,
+    "real": 71,
+    "selective_error": null,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.014084507042253521,
+    "tpr50": 0.4647887323943662
+  },
+  {
+    "accepted": 0,
+    "auc": 0.5012894267010514,
+    "brier": 0.2556486239082424,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.043085028449260106,
+    "engine": "reference",
+    "errors": 0,
+    "fpr": 0.07042253521126761,
+    "fpr50": 0.4225352112676056,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.43139703487593445,
+        0.5723263941772635
+      ],
+      "brier": [
+        0.24612454309716342,
+        0.26717611156532595
+      ],
+      "fpr": [
+        0.014810140474100088,
+        0.14754098360655737
+      ],
+      "tpr": [
+        0.046323792486583186,
+        0.1504409769335142
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "other",
+    "mean_human": 0.48808718578790256,
+    "mean_model": 0.4886351784103036,
+    "n": 142,
+    "name": "adjacency-logit",
+    "raw_auc": 0.5012894267010514,
+    "real": 71,
+    "selective_error": null,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.09859154929577464,
+    "tpr50": 0.4647887323943662
+  },
+  {
+    "accepted": 0,
+    "auc": 0.47629438603451696,
+    "brier": 0.25293775244886635,
+    "coverage": 0.0,
+    "domain": "finished-video",
+    "ece": 0.03614733657597621,
+    "engine": "lora",
+    "errors": 0,
+    "fpr": 0.014084507042253521,
+    "fpr50": 0.39436619718309857,
+    "groups": 14,
+    "interval": {
+      "auc": [
+        0.38913235889819064,
+        0.5599400690517616
+      ],
+      "brier": [
+        0.2474275162910083,
+        0.2590496189097528
+      ],
+      "fpr": [
+        0.0,
+        0.04739422807509103
+      ],
+      "tpr": [
+        0.0,
+        0.0
+      ]
+    },
+    "issued_fpr": 0.0,
+    "issued_tpr": 0.0,
+    "kind": "other",
+    "mean_human": 0.5000782718960426,
+    "mean_model": 0.4967959255539533,
+    "n": 142,
+    "name": "adjacency-logit",
+    "raw_auc": 0.47629438603451696,
+    "real": 71,
+    "selective_error": null,
+    "split": "test",
+    "synthetic": 71,
+    "tpr": 0.0,
+    "tpr50": 0.38028169014084506
+  }
+]

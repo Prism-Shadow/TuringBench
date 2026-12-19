@@ -1,0 +1,113 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>散文 005 · 模型初审与抽检试算</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5ef;color:#203a32;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1100px;margin:auto;padding:30px 22px 80px}header{border-bottom:1px solid #c5d0c9;padding-bottom:14px;margin-bottom:18px;display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;color:#536c61;font-size:14px}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(25px,3vw,34px);line-height:1.4}h2{font-size:20px}h3{font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}.panel,details.case{background:#fff;border:1px solid #d6e1d9;border-radius:12px;min-width:0;overflow-wrap:anywhere}.panel{padding:21px}
+.muted,small{color:#50685d;font-size:14px}.alert{background:#fff4de;border-left:3px solid #b96c2b;padding:11px 14px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:12px 0 15px}th,td{text-align:right;border-bottom:1px solid #d9e1da;padding:7px 4px;font-size:15px}th:first-child,td:first-child{text-align:left}b{font-weight:650}
+.bar{display:flex;height:11px;overflow:hidden;border-radius:4px;margin:12px 0}.bar div:first-child{background:#28725b}.bar div:last-child{background:#d6e4db}
+.metric{font-size:26px;color:#135840;font-weight:650}.warning{color:#913d14}input[type=range]{width:100%;accent-color:#216449;cursor:pointer}
+button{cursor:pointer;font:inherit;font-size:14px;border-radius:20px;border:1px solid #92a99b;background:#fff;color:#215641;padding:7px 13px}
+button[aria-pressed=true]{background:#1a5642;color:white}nav{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+summary{color:#1b5844;cursor:pointer;font-weight:600}summary:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ab7041;outline-offset:2px}
+.case{margin:10px 0}.case>summary{padding:14px 18px}.case>summary span{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px;vertical-align:top;justify-content:space-between;width:calc(100% - 26px)}
+.body{padding:15px 20px;border-top:1px solid #e0e7e1}.body .two>div{background:#f3f6f3;padding:12px;border-radius:8px;min-width:0}.body details{padding:8px 0}
+blockquote{margin:10px 0 14px;background:#f4f7f4;border-left:2px solid #93aa99;padding:10px 14px}footer{margin-top:22px;color:#52695e;font-size:14px}
+@media(max-width:700px){.two{grid-template-columns:1fr}main{padding:20px 12px 55px}.panel,.body,.case>summary{padding:14px}td,th{font-size:14px}}
+</style></head>
+<body><main>
+<header><span>TuringBench　/　散文内容校准 005</span><span>事后试算 · 自动放行关闭</span></header>
+<h1>模型先查全文，人工优先看哪些稿件？</h1>
+<p>第三位评审的答卷被反馈有误，具体范围待核。这次复算暂时搁置整份裁决，原件与历史分数保留。下方只用 A、B 的意见检验模型分流，不推断第三位原本想选什么。</p>
+<div class="two">
+<section class="panel">
+<h2>两位评审对是否有问题意见相同的 8 篇</h2>
+<table><thead><tr><th>A、B 的判断</th><th>Astra 通过</th><th>Astra 提示问题</th></tr></thead><tbody id="matrix"></tbody></table>
+<p>另 7 篇没有一致的整体判断。8 篇中有 2 篇对问题类型或程度仍有分歧。按原先更严格的口径，只有 6 篇形成完整标签，9 篇仍未定。</p>
+<p class="muted">两人都认可的 5 篇里，模型提示问题的 3 篇仅有轻微项。两人都指出问题的 3 篇里，模型通过了 1 篇。三项和程度均一致的样本中没有严重问题，无法估计严重错误漏放率。</p>
+</section>
+<section class="panel">
+<h2>改变抽检量，查看人工复核范围</h2>
+<p>固定复核高风险的 5 篇。另有 5 篇仅含轻微提示，5 篇模型建议通过。在这两组中各抽相同篇数。</p>
+<label for="sample">每组抽检 <b id="which"></b></label>
+<input id="sample" type="range" min="0" max="5" value="1" step="1">
+<div aria-live="polite"><div id="workload" class="metric"></div><div class="bar"><div id="selected"></div><div id="other"></div></div>
+<div id="chance"></div></div>
+<p class="muted">按每组等概率、不放回抽样，枚举两组的所有组合。上面的比例只表示能否把 3 篇共同关注稿全部送审，不代表审对率或人工节省比例。</p>
+</section></div>
+<p class="alert">下方沿用固定的 20% 抽检示例。抽到的 2 篇中恰好有一篇是模型通过、A 和 B 都提出异议的稿件。换成其他组合可能漏掉这篇。当前只模拟优先顺序，没有自动批准或淘汰任何稿件。</p>
+<h2>逐篇核对</h2>
+<p class="muted">分流使用匿名正文与模型输出。A、B 的意见只在分流完成后对照。序号对应本批运行顺序，评审栏内保留各自的原篇号。</p>
+<nav id="filters" aria-label="筛选试算队列"></nav><div id="counter" role="status" class="muted"></div><div id="list"></div>
+<footer>15 篇来自 5 个作者组。分流规则和抽检比例在看过本批结果后提出，还需要用新样本验证。本机协调者页面含评审意见和正文。</footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const {rows,summary}=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+function add(parent,tag,text='',cls=''){const e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+const m=summary.overall_agreement_diagnostic_only;
+for(const values of [['均认可',m.normal_pass,m.normal_flagged],['均指出问题',m.problem_pass,m.problem_flagged]]){
+ const tr=add($('matrix'),'tr');for(const x of values)add(tr,'td',String(x));
+}
+const priority=rows.filter(r=>r.triage.category==='priority');
+const pools=['advice','pass_candidate'].map(k=>rows.filter(r=>r.triage.category===k));
+const concern=rows.filter(r=>r.overall==='defect');
+function subsets(pool,k){
+ if(!k)return [[]];if(k>pool.length)return [];
+ const [head,...tail]=pool;
+ return [...subsets(tail,k-1).map(xs=>[head,...xs]),...subsets(tail,k)];
+}
+function update(){
+ const n=Number($('sample').value),count=priority.length+2*n;
+ const [left,right]=pools.map(pool=>subsets(pool,n));
+ let all=0,hit=0;
+ for(const l of left)for(const r of right){
+  const queue=new Set([...priority,...l,...r]);all++;if(concern.every(item=>queue.has(item)))hit++;
+ }
+ $('which').textContent=n+' 篇（'+n*20+'%）';
+ $('workload').textContent='人工复核 '+count+' / '+rows.length+' 篇';
+ $('selected').style.width=(100*count/rows.length)+'%';$('other').style.width=(100-100*count/rows.length)+'%';
+ $('chance').textContent=all+' 种抽检组合中，'+hit+' 种能覆盖全部 '+concern.length+' 篇两人共同关注的稿件（'+Math.round(100*hit/all)+'%）。';
+}
+$('sample').addEventListener('input',update);update();
+const reasons={trailing_tag:'正文末尾残留参数标签',dimension_issue:'时代、视角或衔接存在疑点',substantial_issue:'模型标出较严重的问题',uncertain:'存在不确定项',contradicted:'与素材冲突',missing_material:'缺必需素材',ungraded_partial:'部分遗漏没有明确的轻微分级'};
+const states={pass:'符合',defect:'有问题',uncertain:'不确定'};
+const levels={none:'无问题',minor:'轻微',major:'严重',critical:'关键',uncertain:'不确定'};
+const routes={priority:'优先复核',advice:'仅有轻微提示',pass_candidate:'模型建议通过'};
+const axes={coverage:'素材覆盖',factuality:'事实与认知边界',expression:'表达与写作要求'};
+function render(row){
+ const d=add($('list'),'details','','case'),line=add(add(d,'summary'),'span');
+ add(line,'b',String(row.number).padStart(2,'0')+'　'+routes[row.triage.category]+(row.triage.sampled?' · 抽检':''));
+ add(line,'small','A '+states[row.a.status]+'　B '+states[row.b.status]+'　Astra '+states[row.model.status],row.overall==='defect'&&row.model.status==='pass'?'warning':'');
+ const b=add(d,'div','','body');
+ if(row.triage.reasons.length)add(b,'p',row.triage.reasons.map(x=>reasons[x]||x).join('，'),'alert');
+ const people=add(b,'div','','two');
+ for(const who of ['a','b']){
+  const vote=row[who],box=add(people,'div');add(box,'h3',who.toUpperCase()+'　第 '+vote.position+' 篇 · '+levels[vote.severity]);
+  if(!vote.findings.length)add(box,'p','三项均符合。');
+  for(const f of vote.findings){add(box,'b',axes[f.axis]);add(box,'p',f.note);add(box,'small',[...f.source_ids,...f.target_ids].join(' · '))}
+ }
+ add(b,'h3','模型原始诊断');
+ const issues=row.model.issues.filter(i=>i.severity!=='none');
+ if(!issues.length)add(b,'p','未标出内容问题。');
+ for(const i of issues){add(b,'p',levels[i.severity]+' · '+i.reason);for(const q of i.target_quotes)add(b,'blockquote',q.id+'　'+q.text)}
+ const full=add(b,'details');add(full,'summary','查看共同写作条件、素材和全部原句');
+ for(const k of ['instruction','narrative_period','recalled_period','point_of_view','material_scope'])if(row.conditions[k])add(full,'p',row.conditions[k]);
+ row.conditions.materials.forEach((m,i)=>add(full,'p','M'+(i+1)+'　'+m));add(full,'h3','原句');
+ for(const q of row.sentences)add(full,'p',q.id+'　'+q.text);
+ return d;
+}
+const cards=rows.map(render);
+for(const [name,test] of [['本次复核',r=>r.triage.review],['优先复核',r=>r.triage.category==='priority'],['抽检',r=>r.triage.sampled],['两人均有异议',r=>r.overall==='defect'],['模型通过但两人有异议',r=>r.overall==='defect'&&r.model.status==='pass'],['全部',()=>true]]){
+ const btn=add($('filters'),'button',name+' '+rows.filter(test).length);
+ btn.onclick=()=>{for(const el of $('filters').children)el.setAttribute('aria-pressed',String(el===btn));cards.forEach((el,i)=>el.hidden=!test(rows[i]));$('counter').textContent='显示 '+rows.filter(test).length+' / '+rows.length+' 篇'};
+ btn.setAttribute('aria-pressed','false');
+}
+$('filters').firstElementChild.click();
+</script></body></html>

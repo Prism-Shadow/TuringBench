@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "pairs": 23498,
+    "personal": 2377,
+    "sufficient": 23498
+  },
+  "observations": "f184d44c789f57d5b7acf3622e539b806e7be2fa2578397ffe2f27fed5639b24",
+  "reference": "d9e84ea99254b5e942ebfef8a65fcca03168f552dd4139cc7bbbd6daf53b9843",
+  "selection": "592b199e3dee7615754c98ceaca2256131434140ef2d449860bebb2a4089f179"
+}

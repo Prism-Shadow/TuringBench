@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-06",
+  "kind": "engineering_validation_not_human_review",
+  "collection": "public-001",
+  "statistics": {
+    "task_cards": 49,
+    "quality_candidates": 27,
+    "pilot_cards": 29,
+    "held_cards": 20,
+    "domain_cards": 24,
+    "domains_with_quality_candidate": 9,
+    "domains_with_pilot": 11,
+    "source_urls": 37,
+    "conservative_source_groups": 26,
+    "reference_languages": {
+      "zh": 16,
+      "en": 31,
+      "zh-en": 1,
+      "nonlinguistic": 1
+    },
+    "human_accepted": 0,
+    "formal_benchmark_tasks": 0
+  },
+  "checks": {
+    "python_suite": {
+      "passed": 67,
+      "command": "python -m pytest -q"
+    },
+    "public_collection_after_lf_normalization": {
+      "passed": 6,
+      "command": "python -m pytest tests/test_public_collection.py -q"
+    },
+    "browser": {
+      "checks": [
+        "offline embedded data; default quality filter",
+        "all-card filter",
+        "hold-state filter",
+        "four canonical fiction windows",
+        "author search",
+        "download excludes author, original title, source URL, meaningful ID",
+        "empty search result",
+        "24-domain coverage",
+        "screening evidence visible",
+        "method and contamination guidance",
+        "held card cannot export",
+        "local original poster preview",
+        "390px mobile without horizontal overflow",
+        "no JavaScript page errors"
+      ],
+      "passed": 14,
+      "page_errors": [],
+      "offline": true
+    },
+    "source_redownload": {
+      "source_id": "mit-economics-1-pdf",
+      "sha256_match": true
+    },
+    "generator_export": {
+      "source_author_title_and_reference_excluded": true
+    }
+  },
+  "limits": [
+    "No independent human acceptance or preferences measured",
+    "No generator/discriminator baseline or RSI result produced",
+    "Only 9 domains have quality candidates; 24-domain cards include gaps",
+    "Famous literature is public calibration material with memorization risk"
+  ]
+}

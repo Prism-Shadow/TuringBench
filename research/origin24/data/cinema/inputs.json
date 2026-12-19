@@ -1,0 +1,2248 @@
+{
+  "counts": {
+    "distance": {
+      "blocks": 2776,
+      "films": 113,
+      "folds": 6,
+      "sha256": "02097d15b723deecb33183cc367d96390e58bd9a336a943742e9ba517ebc16aa"
+    },
+    "duration": {
+      "blocks": 30357,
+      "films": 217,
+      "folds": 21,
+      "sha256": "152fc20afa1896603db2ad4b4eaabecc5dd82bb7a04641bedc57afe8f2473045"
+    },
+    "scale": {
+      "blocks": 8355,
+      "films": 114,
+      "folds": 6,
+      "sha256": "180670dbd6d75138ff54358909e9a60ff667b8dc43f84c3fcdba32cea02ad333"
+    }
+  },
+  "durations": "9da881cb5ecd7e0b35c55fc8d413bc202713c2f9ee059c42df4da62e3782882c",
+  "scale": {
+    "absent": [
+      [
+        "tarr",
+        2000
+      ]
+    ],
+    "stats": {
+      "distance_no_blocks": 5,
+      "distance_runs": 52843,
+      "empty": 5,
+      "files": 123,
+      "foreground_or_insert": 153058,
+      "interruptions": 5,
+      "listed": 124,
+      "only_unavailable": 4,
+      "rows": 784077,
+      "scale_no_blocks": 4,
+      "scale_runs": 67240,
+      "unavailable": 32488
+    }
+  },
+  "scales": "d76becd87c30a75b18d700f929c2b51ffd9812db055848c35ca1a9ac0f07b9a5",
+  "workbooks": [
+    {
+      "film": "872c05e84cc64cfdb0d54de9",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 325,
+      "pairs": 593,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "7bf9277ef2bd2f9ac027f049",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 286,
+      "pairs": 294,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "bb759bf4d9a8c14c9cc8d86e",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 302,
+      "pairs": 310,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "2b3ebe2e56ee55f99f271903",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 527,
+      "pairs": 535,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "a25e250046c3d22df4b4d6e3",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 892,
+      "pairs": 900,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "4839bd0b58c1a3809881bdd0",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 305,
+      "pairs": 313,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "715dde369df9199e895804e8",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 623,
+      "pairs": 631,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "ee6a86b56a32386fbb1848cd",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 958,
+      "pairs": 966,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "4e2e95be858b4c46bc52ee42",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 295,
+      "pairs": 304,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "53b3097bb53a7a74cad17e81",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 509,
+      "pairs": 517,
+      "seconds": 1,
+      "year": 1915
+    },
+    {
+      "film": "6f4c9b92a406923b894721e3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 675,
+      "pairs": 693,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "17d45197ac79712c3b3f0d48",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 982,
+      "pairs": 989,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "73aee3213cd93f2b7ea94e47",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 730,
+      "pairs": 737,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "525580940588d98af2084721",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 645,
+      "pairs": 655,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "f94f5f5f0db14247683f368e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 509,
+      "pairs": 519,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "4994889ee4a40ac3e2c6f22e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 952,
+      "pairs": 960,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "13631f1ebc43de85f88a853e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1025,
+      "pairs": 1033,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "78faeebb9408d3118782e992",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1769,
+      "pairs": 1776,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "fc5bf285593fa2a03762abaf",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 655,
+      "pairs": 664,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "b1f83b6be9a38f14eae9a5b9",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 847,
+      "pairs": 858,
+      "seconds": 1,
+      "year": 1920
+    },
+    {
+      "film": "20875b41cd4742e97993199b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 762,
+      "pairs": 771,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "191d3abcaff99a516e957836",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1042,
+      "pairs": 1068,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "5c121d5839a224cc0af4ab50",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 622,
+      "pairs": 631,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "5c6cc15265e9a40e098676a7",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 571,
+      "pairs": 579,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "c48caf90619166e7a5df1bb8",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 488,
+      "pairs": 496,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "1cace3a431e80e4632e34348",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 838,
+      "pairs": 846,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "ec84df98067253cb0a6c8ee0",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1006,
+      "pairs": 1014,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "39621c849717ed79de0e2c82",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 896,
+      "pairs": 905,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "7a1a39dc596dcfe091e60a40",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1089,
+      "pairs": 1097,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "853b0596c96a06402b733a14",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 728,
+      "pairs": 738,
+      "seconds": 1,
+      "year": 1925
+    },
+    {
+      "film": "b28ddf098531bff22ecc4ee6",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 443,
+      "pairs": 454,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "48dfbc29366745de0d17cc29",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 834,
+      "pairs": 847,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "998f54b3cfd372638852139b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 282,
+      "pairs": 292,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "73ea561886630acb62a61a02",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 490,
+      "pairs": 499,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "f1c857596983b236ae67ea70",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1150,
+      "pairs": 1166,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "0973e74b75b5dfa2a71eb9f5",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 592,
+      "pairs": 600,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "b5b1c7c5017f5fa818514ad3",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 510,
+      "pairs": 521,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "7d2bda395d5ed61109def415",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 434,
+      "pairs": 446,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "7ffc1f1cfd7af15dbcce774c",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 688,
+      "pairs": 700,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "07d4abfbc79bf98d89187db8",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 403,
+      "pairs": 414,
+      "seconds": 1,
+      "year": 1930
+    },
+    {
+      "film": "d93116d3426fdd946ae1d2a3",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 577,
+      "pairs": 582,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "e19c0d9cb255bd20bc8b3393",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 573,
+      "pairs": 579,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "e1d96e374b498e44a1741d2b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 595,
+      "pairs": 600,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "1fb89f14cf185c5995209709",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 817,
+      "pairs": 822,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "e42b463d8e679965d5522f44",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1171,
+      "pairs": 1177,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "52ab9e3df3a0a51803b0c706",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 806,
+      "pairs": 812,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "3a02dc74b7d79e0ca298bed8",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 988,
+      "pairs": 993,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "2aaf2b17faf0f0d1b4517972",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 559,
+      "pairs": 564,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "25c05da6416e1fce8c2759b3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 503,
+      "pairs": 508,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "ea943afae2cfc55735e57fa4",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 536,
+      "pairs": 543,
+      "seconds": 2,
+      "year": 1935
+    },
+    {
+      "film": "a79ff030222b8d1174716e82",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 686,
+      "pairs": 692,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "a11d272bfb17607c5121feaa",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 991,
+      "pairs": 997,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "2bed505b9bca451e026bf189",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 751,
+      "pairs": 753,
+      "seconds": 1,
+      "year": 1940
+    },
+    {
+      "film": "3d2a5ee415d69ee79e5e7932",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 503,
+      "pairs": 503,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "67da15033ae785e4b543df16",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 934,
+      "pairs": 940,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "c4e7181ec4997e27bad655d3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 820,
+      "pairs": 825,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "71e985e23b47f4f740d88e58",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 976,
+      "pairs": 976,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "4b2d5d4dbc2dfe153b6053f7",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 589,
+      "pairs": 596,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "0e1ea84409f6e0c707b28034",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 417,
+      "pairs": 423,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "9d84893f22abb2f442934dbb",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1182,
+      "pairs": 1188,
+      "seconds": 2,
+      "year": 1940
+    },
+    {
+      "film": "ee755b28174d6159713d3932",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 631,
+      "pairs": 637,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "f52e2c8bcb2520d761ea5e2b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 445,
+      "pairs": 451,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "b852c0ad9478dd505f32140f",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 682,
+      "pairs": 687,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "719a912e0398b1ecd913ee73",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 346,
+      "pairs": 351,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "956210b0e6a33edcae4cd38d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 270,
+      "pairs": 275,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "588181a1fe31b5ca96a719eb",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 489,
+      "pairs": 494,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "5131333940cdc6579bede5dc",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 631,
+      "pairs": 636,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "605e224a9c33dcdf6a0d852b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 325,
+      "pairs": 330,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "584f325a67f780a97df5f2d4",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 629,
+      "pairs": 634,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "b3dd02cae6dd80b658af56fc",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 624,
+      "pairs": 629,
+      "seconds": 2,
+      "year": 1945
+    },
+    {
+      "film": "1c67ed443620f2555796161b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 775,
+      "pairs": 779,
+      "seconds": 1,
+      "year": 1950
+    },
+    {
+      "film": "7ada9509bd0a41fe6ed2acba",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 622,
+      "pairs": 627,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "cd7fc17a374fabb7ae0d453f",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 437,
+      "pairs": 442,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "bb02763732078d637240bfd5",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 360,
+      "pairs": 365,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "4d7af14ccb3299c82984a605",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 381,
+      "pairs": 387,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "a259d3b226b29eafc11f64fc",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1082,
+      "pairs": 1088,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "98099c8a00da85dd58e5f133",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 798,
+      "pairs": 805,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "868a6d14e03a323f1c04254e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 281,
+      "pairs": 288,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "f8764c2e77467defd27fa712",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1105,
+      "pairs": 1110,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "b202b80d897a18e42474d302",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 421,
+      "pairs": 427,
+      "seconds": 2,
+      "year": 1950
+    },
+    {
+      "film": "ffc67e06a8d815e22f95fa5a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 907,
+      "pairs": 912,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "e605684d7b66eb0a13a3e5dc",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 682,
+      "pairs": 687,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "eaa1a846cdfbcd6f68b03eb3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 676,
+      "pairs": 681,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "3647b15461f2d6c0778f2b9c",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 917,
+      "pairs": 923,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "88e5cf8b0c162018eae414eb",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 591,
+      "pairs": 596,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "e0587903ed14d9d4b9ce4415",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 730,
+      "pairs": 736,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "705c9a952050e8cc8ffe5f03",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 853,
+      "pairs": 859,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "4d4f03bdc2eac9aa4dd1affe",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 233,
+      "pairs": 239,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "ba7835eb2240b662c6d5bc7c",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 978,
+      "pairs": 984,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "0104d9e872c02591719f5ffa",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 686,
+      "pairs": 692,
+      "seconds": 2,
+      "year": 1955
+    },
+    {
+      "film": "702a02f8836d585236445c66",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 548,
+      "pairs": 554,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "c8e2c479f730a39e2e00605e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 548,
+      "pairs": 557,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "3665e62f0ddbf6cb2feed74f",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 513,
+      "pairs": 520,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "eba792a3aedffd48f634249d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1099,
+      "pairs": 1105,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "967430461a95fc1dca58a0eb",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 606,
+      "pairs": 612,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "f1a68880d3cbd82b9e5afb24",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 653,
+      "pairs": 658,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "9aa9a7926af0cf83f88c2249",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1302,
+      "pairs": 1350,
+      "seconds": 1,
+      "year": 1960
+    },
+    {
+      "film": "5cadb52acea30afcc03fc67b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1619,
+      "pairs": 1625,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "4d89bb5d9192307247094fb7",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 460,
+      "pairs": 465,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "d650e07c8355270e5e0db8e8",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 984,
+      "pairs": 989,
+      "seconds": 2,
+      "year": 1960
+    },
+    {
+      "film": "92619fe8368b86e4c6e9ee55",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1123,
+      "pairs": 1130,
+      "seconds": 1,
+      "year": 1960
+    },
+    {
+      "film": "0f6a5cb8a5355064a1dc8034",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 987,
+      "pairs": 996,
+      "seconds": 1,
+      "year": 1960
+    },
+    {
+      "film": "bb30f4403c13738d5f366653",
+      "fps": 24,
+      "frame": 1,
+      "offset": 0,
+      "ok": 1292,
+      "pairs": 1300,
+      "seconds": 3,
+      "year": 1965
+    },
+    {
+      "film": "96f2435655fd342a80af93b6",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1730,
+      "pairs": 1736,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "2c186c842ff784d4d0185698",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1157,
+      "pairs": 1164,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "4889e4c1aa3fc809c4d54f92",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1263,
+      "pairs": 1269,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "3c094a2b38958ccb2d5b2410",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1471,
+      "pairs": 1478,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "6267f242d9ff457b80ff83cd",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1039,
+      "pairs": 1044,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "f1fe3e334f283fbd72c9832e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1506,
+      "pairs": 1511,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "77261d717aade1333afc4688",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1373,
+      "pairs": 1379,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "11b7ae052ace4118cf620ed2",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1050,
+      "pairs": 1056,
+      "seconds": 1,
+      "year": 1965
+    },
+    {
+      "film": "fcf206906f0d51368d5d27cf",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1974,
+      "pairs": 1980,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "332ec123fbc52b153cafa5c8",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 944,
+      "pairs": 951,
+      "seconds": 2,
+      "year": 1965
+    },
+    {
+      "film": "1563e1118e3ee7e6e0b85d5a",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 975,
+      "pairs": 982,
+      "seconds": 1,
+      "year": 1965
+    },
+    {
+      "film": "ff20467c43d0b23a8cf2b2b7",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1450,
+      "pairs": 1456,
+      "seconds": 1,
+      "year": 1965
+    },
+    {
+      "film": "0bbdfd9069e4c0ea4099c780",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 781,
+      "pairs": 784,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "89a3072d305a785d3a302f00",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1037,
+      "pairs": 1042,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "c30becee8c183c70184a3926",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1142,
+      "pairs": 1148,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "c4f897cd4452f703a072f393",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1231,
+      "pairs": 1237,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "ae4f5d19f90433beba8f31c2",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 537,
+      "pairs": 542,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "b9a57512dde441e870da7ec5",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1366,
+      "pairs": 1371,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "c65a16e3ce6a3d8a40a5143d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2464,
+      "pairs": 2470,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "4d3144712437d9c0421fd457",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 965,
+      "pairs": 970,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "b6c19fbd6f2a9277032c329e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1118,
+      "pairs": 1124,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "74c81ddaca0f8a6752b369aa",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1165,
+      "pairs": 1171,
+      "seconds": 2,
+      "year": 1970
+    },
+    {
+      "film": "060865de3b8362df5e3f1496",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 643,
+      "pairs": 650,
+      "seconds": 1,
+      "year": 1970
+    },
+    {
+      "film": "839caa332c0eb9c3630a273f",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 771,
+      "pairs": 777,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "df844fbdefe591c54cefe8cd",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1211,
+      "pairs": 1216,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "6d61163bb528bfb7ec85b0be",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1515,
+      "pairs": 1521,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "1c9181361cc0959f21762f16",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1449,
+      "pairs": 1454,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "76a30b0d9853bda8cc12f0a6",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1076,
+      "pairs": 1082,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "abbc2e97c9b14dfb441d5511",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1014,
+      "pairs": 1020,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "0330e763b581912bd61a48d7",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 965,
+      "pairs": 972,
+      "seconds": 3,
+      "year": 1975
+    },
+    {
+      "film": "e8ab78d071661683cc83746d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 800,
+      "pairs": 805,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "b063fcfa03cab0bb70af0c3b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 967,
+      "pairs": 972,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "9e61e7ba82cdc5dfeb4b69f7",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 681,
+      "pairs": 686,
+      "seconds": 2,
+      "year": 1975
+    },
+    {
+      "film": "7e585c51d430e09b8f78f6d5",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 750,
+      "pairs": 757,
+      "seconds": 1,
+      "year": 1975
+    },
+    {
+      "film": "6cb998b9280bed8addc7305d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1068,
+      "pairs": 1075,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "33448606200c5225bb028dcb",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 691,
+      "pairs": 697,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "0f83f7385e1edb3bedd6d0f3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1256,
+      "pairs": 1262,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "43564d4a146792fe66083d68",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 711,
+      "pairs": 717,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "f599540062e2081940ab4f6e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1783,
+      "pairs": 1789,
+      "seconds": 1,
+      "year": 1980
+    },
+    {
+      "film": "5a92a1a9e8aac492b63b9d4f",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1163,
+      "pairs": 1169,
+      "seconds": 1,
+      "year": 1980
+    },
+    {
+      "film": "5ee51e3cbcdeb52656767b8a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1329,
+      "pairs": 1335,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "df32a47ff9f51a06ecd2ef7a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1885,
+      "pairs": 1891,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "73942bf7bea2a28836a06bd3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 945,
+      "pairs": 951,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "d8350994fdeb678eacd7b4e8",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1350,
+      "pairs": 1356,
+      "seconds": 2,
+      "year": 1980
+    },
+    {
+      "film": "05fbda07db10f31229303307",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1319,
+      "pairs": 1324,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "e4412513f9803ab86dfb3552",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1124,
+      "pairs": 1129,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "496f3e75f85c273b6e173fd4",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1178,
+      "pairs": 1184,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "56a718d4594ad3b023d86994",
+      "fps": 24,
+      "frame": 0,
+      "offset": 1,
+      "ok": 1548,
+      "pairs": 1554,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "9e28f45f427d9b1a374dce65",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1838,
+      "pairs": 1843,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "bcf69e7e1f6a28797302a8fe",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 977,
+      "pairs": 982,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "dcea12a8678ce294924bd616",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1849,
+      "pairs": 1854,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "bebd492b9e98425e72e7da84",
+      "fps": 24,
+      "frame": 0,
+      "offset": 1,
+      "ok": 2268,
+      "pairs": 2274,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "426a1ee2f6ab9647430cf05e",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1504,
+      "pairs": 1510,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "4c27072e1051cc83d741f0fd",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1012,
+      "pairs": 1017,
+      "seconds": 2,
+      "year": 1985
+    },
+    {
+      "film": "ad0d61a3cdee7c07b68f367d",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1355,
+      "pairs": 1362,
+      "seconds": 1,
+      "year": 1985
+    },
+    {
+      "film": "c8b01850c8627b9b094f10ad",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1489,
+      "pairs": 1495,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "63594650fc5feb687fc9d781",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2444,
+      "pairs": 2450,
+      "seconds": 1,
+      "year": 1990
+    },
+    {
+      "film": "538e3ca863baa6857e6d2fe0",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2485,
+      "pairs": 2493,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "4cc338059f9876635ebf9cb9",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1219,
+      "pairs": 1222,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "eedd21d05bb602ee3e3a23dc",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1118,
+      "pairs": 1124,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "b39018d624fddb7b9ecfecb6",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1173,
+      "pairs": 1179,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "4f75094fec6f71bb0d6ce596",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1149,
+      "pairs": 1155,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "21536b4781aeca21f16e2b82",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1748,
+      "pairs": 1754,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "779ff266612fb6bca57b7675",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1419,
+      "pairs": 1427,
+      "seconds": 1,
+      "year": 1990
+    },
+    {
+      "film": "a4193cbb988c9d27b9a328f5",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1405,
+      "pairs": 1413,
+      "seconds": 2,
+      "year": 1990
+    },
+    {
+      "film": "30b12e38a1cbcd5a52b6a66a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1362,
+      "pairs": 1367,
+      "seconds": 1,
+      "year": 1990
+    },
+    {
+      "film": "4dadecf2cd23bd85377572d9",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1103,
+      "pairs": 1109,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "e7aacdc582232b3edf26df74",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1868,
+      "pairs": 1876,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "60cca59d59d4c704e9a39c7d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 853,
+      "pairs": 860,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "1b379bbc4175bbfc4e484166",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2101,
+      "pairs": 2108,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "77a26e11f0cbf8b36226ccba",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1658,
+      "pairs": 1663,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "937984564d59ec32b1e7d882",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1284,
+      "pairs": 1290,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "4f7b3ba1c8921822b5979ec9",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1208,
+      "pairs": 1214,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "3dd2b3fed85715e404c7f0b9",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1531,
+      "pairs": 1537,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "22cb7c3e479f66dcd04f64de",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1637,
+      "pairs": 1643,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "cee83afc337e1dafeda0284a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1133,
+      "pairs": 1142,
+      "seconds": 2,
+      "year": 1995
+    },
+    {
+      "film": "393d90f34af963bc5d903595",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 856,
+      "pairs": 863,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "457238fc4bd25621eddac3d3",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1707,
+      "pairs": 1712,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "b5e318b02413cb6589eecce0",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1226,
+      "pairs": 1231,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "b15f4882b79edf3085bb87d5",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1351,
+      "pairs": 1356,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "91cf2522425d9d330ec1fa5c",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1431,
+      "pairs": 1436,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "92a04366310a7432cf1abc43",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2835,
+      "pairs": 2843,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "425ca3c72a203aca377fcc79",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1279,
+      "pairs": 1285,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "bb8111fbcacc3f8ae038e541",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1521,
+      "pairs": 1526,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "35863aaab338f7761f53d17f",
+      "fps": 25,
+      "frame": 0,
+      "offset": 0,
+      "ok": 349,
+      "pairs": 1854,
+      "seconds": 1,
+      "year": 2000
+    },
+    {
+      "film": "d5800dad61e466708ab70a2a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2091,
+      "pairs": 2096,
+      "seconds": 2,
+      "year": 2000
+    },
+    {
+      "film": "3b901903f4f495cbc497509a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1340,
+      "pairs": 1347,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "fbe7edad77996170d918250b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1752,
+      "pairs": 1760,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "208835d98a8edec9a02a7474",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2094,
+      "pairs": 2102,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "6a64be00e79c2282ed6bd5aa",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 3077,
+      "pairs": 3084,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "b2e65ed6afd544ad2ce0aadd",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1895,
+      "pairs": 1900,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "a1a41a88f44da20ba6dea09c",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1624,
+      "pairs": 1630,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "9bc5a4a21f3b45306e569649",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2119,
+      "pairs": 2125,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "cec9599b0198de15f01f445b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1310,
+      "pairs": 1316,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "581d43fcb655b235cb73096b",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2194,
+      "pairs": 2200,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "97cf5a1e0be861b202d12b2c",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 959,
+      "pairs": 966,
+      "seconds": 1,
+      "year": 2005
+    },
+    {
+      "film": "fd92755c2b83ecf5b029be96",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1121,
+      "pairs": 1128,
+      "seconds": 2,
+      "year": 2005
+    },
+    {
+      "film": "b4b929adf7f7e79ae5124d76",
+      "fps": 24,
+      "frame": 2,
+      "offset": 0,
+      "ok": 1837,
+      "pairs": 2085,
+      "seconds": 3,
+      "year": 2010
+    },
+    {
+      "film": "c97db37674512b1c89830e99",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2032,
+      "pairs": 2040,
+      "seconds": 2,
+      "year": 2010
+    },
+    {
+      "film": "292484eb5e63bf072ee2e7a5",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1428,
+      "pairs": 1434,
+      "seconds": 1,
+      "year": 2010
+    },
+    {
+      "film": "4c9fedb3cd97a7ae7544b0aa",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2006,
+      "pairs": 2012,
+      "seconds": 2,
+      "year": 2010
+    },
+    {
+      "film": "c906a3f5017cb909126c3aa4",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1807,
+      "pairs": 1813,
+      "seconds": 2,
+      "year": 2010
+    },
+    {
+      "film": "d27c225f070402b62f31a604",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2755,
+      "pairs": 2761,
+      "seconds": 3,
+      "year": 2010
+    },
+    {
+      "film": "7d90e6a3699f87c9d24f564d",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2290,
+      "pairs": 2295,
+      "seconds": 2,
+      "year": 2010
+    },
+    {
+      "film": "7c55da8225e958ab73253f4a",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1720,
+      "pairs": 1727,
+      "seconds": 1,
+      "year": 2010
+    },
+    {
+      "film": "1baf3499dfaad0758f251935",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1903,
+      "pairs": 1909,
+      "seconds": 1,
+      "year": 2010
+    },
+    {
+      "film": "c9581d8eee89af5fe4217421",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1519,
+      "pairs": 1526,
+      "seconds": 2,
+      "year": 2010
+    },
+    {
+      "film": "1e3643733dabe54c36cb99ad",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 3213,
+      "pairs": 3221,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "4244cb85179fd92c7c7ff2f1",
+      "fps": 24,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2159,
+      "pairs": 2162,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "80fb85da08b0d6a1936643ea",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1420,
+      "pairs": 1420,
+      "seconds": 2,
+      "year": 2015
+    },
+    {
+      "film": "4ac03bc7503a797d20283de9",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1450,
+      "pairs": 1455,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "b680f5ae93464357eb927a5e",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1908,
+      "pairs": 1916,
+      "seconds": 2,
+      "year": 2015
+    },
+    {
+      "film": "c8337e44560016f0470cae68",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2915,
+      "pairs": 2922,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "102ea722179e00fc6897944b",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1884,
+      "pairs": 1887,
+      "seconds": 2,
+      "year": 2015
+    },
+    {
+      "film": "4ab69835fe192c6ea4e5d60c",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2245,
+      "pairs": 2251,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "e8ace9239030d9b2dd4923bd",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 1158,
+      "pairs": 1166,
+      "seconds": 1,
+      "year": 2015
+    },
+    {
+      "film": "e0e7ff97e7ba726863c8fcb1",
+      "fps": 30,
+      "frame": 0,
+      "offset": 0,
+      "ok": 2437,
+      "pairs": 2448,
+      "seconds": 1,
+      "year": 2015
+    }
+  ]
+}

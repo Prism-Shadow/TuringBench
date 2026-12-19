@@ -1,0 +1,38 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "equal": 321,
+        "generation": {
+          "glm9": {
+            "clipped": 0,
+            "mean_tokens": 13.197297297297297,
+            "ok": 370
+          },
+          "ministral14": {
+            "clipped": 0,
+            "mean_tokens": 43.002702702702706,
+            "ok": 370
+          },
+          "qwen9": {
+            "clipped": 0,
+            "mean_tokens": 36.70540540540541,
+            "ok": 370
+          }
+        },
+        "private": "a3a00df69bf72f8f6d406f920bcdab92f805020f8aef7f1b1da6ef56080763d0",
+        "rows": 370,
+        "sha256": "cfcfa3ffd585aa370a36290c45076307f7d00420d94c4bbe1f8f5fd207d43d86"
+      },
+      "domain": "context-recall",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "6c61fa273eca010e21d3edc2a42b849f3f1ae98077e36c218927ca8be42f72a9",
+    "queries": 6089,
+    "samples": 1480,
+    "tasks": "12bfd61c3c4dd00c1512ce3801f7b73576417326a1f0ad9bbe35b47e4f54a283"
+  },
+  "sha256": "565e03dfe99518bb561fa5278032703c09122b76aecb2c3bbdfc20178d5531af"
+}

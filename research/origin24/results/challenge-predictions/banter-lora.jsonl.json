@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "banter",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+      "novel_phrases": 256,
+      "pairs": 701,
+      "sha256": "f69e317799205478e1a92fc4e9a27fcdb2779c4fc33f5476aa43a4f632617575"
+    },
+    "ref": "3f8353e437125c937899840e1000dcdd76f5ebecba4dc37421360a07df8df31f"
+  },
+  "sha256": "3fdd93f6aaf3eaaa4da5aca0b0bac2b5ba906aa1577cc98cb2ba857c4e1210b1"
+}

@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "planned_articles": 12,
+  "actual_calls": 18,
+  "max_calls": 18,
+  "plan_sha256": "d66e7208cb37350dc7238da2d35dcbc59dccf52de89726d3036fee224eab78a5",
+  "validator_sha256": "605c7b3f79aa22ab9fb5eca15b89184def44f9115ffdbdb5e9442c001af4c994",
+  "scope": "Bindings and budgets verified; no assertion of human authorship, preference alignment, model-family independence or classifier accuracy."
+}

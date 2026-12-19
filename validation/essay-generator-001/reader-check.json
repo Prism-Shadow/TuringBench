@@ -1,0 +1,21 @@
+{
+  "readers": [
+    {
+      "reader": "private",
+      "rendered": true,
+      "filter_and_search": true,
+      "desktop_mobile": true,
+      "js_errors": [],
+      "network_requests": 0
+    },
+    {
+      "reader": "public",
+      "rendered": true,
+      "filter_and_search": true,
+      "desktop_mobile": true,
+      "js_errors": [],
+      "network_requests": 0
+    }
+  ],
+  "public_body_leak_checks": true
+}

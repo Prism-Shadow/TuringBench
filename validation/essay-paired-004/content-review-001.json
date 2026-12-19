@@ -1,0 +1,13 @@
+{
+  "unique_source_works": 5,
+  "source_reviewers": 1,
+  "conditions_confirmed": 5,
+  "conditions_pending": 0,
+  "current_generations": 10,
+  "regenerated_drafts": 4,
+  "bundle_sha256": "2b2e1a045b7cde47b05c1268542d48e49b88c6db4b986c03c4f807ad8743ebc8",
+  "issues": 5,
+  "method": "unblinded_generated_content_checks",
+  "formal_accepted": 0,
+  "source_blind_trials": 0
+}

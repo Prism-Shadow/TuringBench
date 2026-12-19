@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "copywriting-014",
+  "domain_id": "copywriting",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-03",
+  "scenario_variant": 4,
+  "prompt": "任务领域：品牌与产品文案。\n已知材料（虚构评测情境）：\n河边观鸟记录：三次观察分别看到 8、11、7 只鸟，观察时长分别为 20、40、20 分钟；有人把数量变化误当作种群趋势。记录工具必须同时保存时长和位置。\n本题要求：沿时间变化组织信息，区分当时知道的事与后来得知的事。\n交付：一句标题、80–150 字正文及一条行动提示。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一句标题、80–150 字正文及一条行动提示",
+  "rubric_id": "copywriting-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "3bb10efb1698e336b79accbc6fde4a1af560e9c9ad54525cbb00838e38e684dc"
+}

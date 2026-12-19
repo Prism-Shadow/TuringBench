@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "storyboard-015",
+  "domain_id": "storyboard",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-03",
+  "scenario_variant": 5,
+  "prompt": "任务领域：视频分镜。\n已知材料（虚构评测情境）：\n小型展览导览：主题是旧物的修补痕迹，展期 12 月 6–20 日，成人票 20 元、学生票 10 元；三展区人数为 45、30、25。\n本题要求：面向看过上一版的读者，突出变化与下一步，不重复等权堆砌全部信息。\n交付：6 镜分镜表，含时长、画面、声音、转场及示意图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "6 镜分镜表，含时长、画面、声音、转场及示意图",
+  "rubric_id": "storyboard-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "a8aff91d6125188a1022ecd05fdf84cc92a1c2dfbc58093dc404f3a7864cee45"
+}

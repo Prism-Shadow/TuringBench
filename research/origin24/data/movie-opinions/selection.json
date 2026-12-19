@@ -1,0 +1,301 @@
+{
+  "archive_rows": 2125056,
+  "archives": {
+    "CReD_film_review_claude-3.5-haiku.csv": "517c28351661b8316d95f1d62df94949f6b7847595c00afc4386ad60feff2e2a",
+    "CReD_film_review_deepseek-r1.csv": "98b5486929211acef4125b5871a37dfb3c6c6b4762b2df359dc523c5a1d92f2c",
+    "CReD_film_review_deepseek-v3.csv": "8b1cbd49188fdbd770ed190abf9b23f812db78371d472b3acb873619b5acfb86",
+    "CReD_film_review_doubao-1.5-pro.csv": "00f4b701a011ad6da6eb027850ccf04f31bc80ba9952521545735de38160e30c",
+    "CReD_film_review_gemini-2.5-flash.csv": "4a81ad82f4e48949d765e4498e31819d7026eed6d2a48cf240ad05fbf93cec54",
+    "CReD_film_review_gpt-3.5-turbo.csv": "a6974972d668b6ee6d15f1c25942da401403006da64da4b246e948567d93a4e3",
+    "CReD_film_review_gpt-4o.csv": "b613dca493682bf39af15b64317b57eae61af6ac50e01be5f788454e78a67a56",
+    "CReD_film_review_human.csv": "74c735b8ec4686fd555bb91898d1b4594f1f28b9b347fc97bae0db8f14316d75",
+    "CReD_film_review_qwen-2.5.csv": "77d4dae3541c6306012b6d3aeaa3f45f0e8f213ea54e6f2bb077bb333b19a3b7",
+    "CReD_film_review_qwen-3.csv": "7ccf4059fd8ca9503e6bac92539792ca92df5391594df988ad2dffe99eb02486",
+    "DMSC-v2.zip": "ab9e933b6531851bcf2848f25bb142a782f55e20c30bba9c796f419b746bf6e6"
+  },
+  "candidates": 2960,
+  "collection": {
+    "2016": 141,
+    "2017": 2470
+  },
+  "editions": {
+    "claude-3.5-haiku": {
+      "prompts": {
+        "director": 321,
+        "emotion": 281,
+        "guide": 287,
+        "implicit": 309,
+        "personal": 286,
+        "professional": 280,
+        "setup": 266,
+        "symbol": 289,
+        "technical": 309,
+        "viewer": 332
+      },
+      "rows": 2960
+    },
+    "deepseek-r1": {
+      "prompts": {
+        "director": 283,
+        "emotion": 308,
+        "guide": 305,
+        "implicit": 297,
+        "personal": 320,
+        "professional": 283,
+        "setup": 284,
+        "symbol": 278,
+        "technical": 281,
+        "viewer": 321
+      },
+      "rows": 2960
+    },
+    "deepseek-v3": {
+      "prompts": {
+        "director": 290,
+        "emotion": 293,
+        "guide": 312,
+        "implicit": 299,
+        "personal": 287,
+        "professional": 281,
+        "setup": 287,
+        "symbol": 307,
+        "technical": 294,
+        "viewer": 310
+      },
+      "rows": 2960
+    },
+    "doubao-1.5-pro": {
+      "prompts": {
+        "director": 266,
+        "emotion": 298,
+        "guide": 322,
+        "implicit": 296,
+        "personal": 311,
+        "professional": 276,
+        "setup": 306,
+        "symbol": 281,
+        "technical": 279,
+        "viewer": 325
+      },
+      "rows": 2960
+    },
+    "gemini-2.5-flash": {
+      "prompts": {
+        "director": 332,
+        "emotion": 307,
+        "guide": 316,
+        "implicit": 292,
+        "personal": 294,
+        "professional": 271,
+        "setup": 285,
+        "symbol": 293,
+        "technical": 267,
+        "viewer": 303
+      },
+      "rows": 2960
+    },
+    "gpt-3.5-turbo": {
+      "prompts": {
+        "director": 296,
+        "emotion": 335,
+        "guide": 278,
+        "implicit": 315,
+        "personal": 274,
+        "professional": 307,
+        "setup": 277,
+        "symbol": 294,
+        "technical": 271,
+        "viewer": 312
+      },
+      "rows": 2959
+    },
+    "gpt-4o": {
+      "prompts": {
+        "director": 294,
+        "emotion": 292,
+        "guide": 309,
+        "implicit": 280,
+        "personal": 283,
+        "professional": 314,
+        "setup": 321,
+        "symbol": 331,
+        "technical": 253,
+        "viewer": 283
+      },
+      "rows": 2960
+    },
+    "qwen-2.5": {
+      "prompts": {
+        "director": 299,
+        "emotion": 292,
+        "guide": 289,
+        "implicit": 315,
+        "personal": 323,
+        "professional": 286,
+        "setup": 320,
+        "symbol": 270,
+        "technical": 252,
+        "viewer": 314
+      },
+      "rows": 2960
+    },
+    "qwen-3": {
+      "prompts": {
+        "director": 304,
+        "emotion": 308,
+        "guide": 312,
+        "implicit": 302,
+        "personal": 315,
+        "professional": 278,
+        "setup": 300,
+        "symbol": 285,
+        "technical": 277,
+        "viewer": 279
+      },
+      "rows": 2960
+    }
+  },
+  "exclusion": "db4869ef5e85fcd432e8bbc94474f3e1d1b1e2804afecddc1d4daf86687f2efb",
+  "films": {
+    "0a450b2a5cec4aaf68ae83bb": {
+      "contrasts": 20,
+      "controls": 123
+    },
+    "0c8871b0071e26d9d4aa5238": {
+      "contrasts": 20,
+      "controls": 183
+    },
+    "17a0118fe3b7d4e1692988cf": {
+      "contrasts": 9,
+      "controls": 72
+    },
+    "19d4cb87a4844460b6e4e50e": {
+      "contrasts": 3,
+      "controls": 85
+    },
+    "1e185b25dd898912b9a2c10e": {
+      "contrasts": 16,
+      "controls": 130
+    },
+    "2dfb273e0300a79e11c130bb": {
+      "contrasts": 9,
+      "controls": 36
+    },
+    "389f42cd011de1c7ae677742": {
+      "contrasts": 9,
+      "controls": 210
+    },
+    "3a10d5dd43bcc68e9c722adc": {
+      "contrasts": 2,
+      "controls": 29
+    },
+    "3a7beaf72f228082e5f8041e": {
+      "contrasts": 20,
+      "controls": 111
+    },
+    "4340d6d47f5d3e53b1a706af": {
+      "contrasts": 2,
+      "controls": 18
+    },
+    "552f780d8d381088e5481aaf": {
+      "contrasts": 5,
+      "controls": 35
+    },
+    "6d5ea0441a730a6aef13c081": {
+      "contrasts": 7,
+      "controls": 49
+    },
+    "6fdf8879d199801e9be2e98d": {
+      "contrasts": 2,
+      "controls": 40
+    },
+    "8629ff114b382c16b0bd2579": {
+      "contrasts": 12,
+      "controls": 72
+    },
+    "893dd7d023bdf52c5aa3e8d3": {
+      "contrasts": 9,
+      "controls": 41
+    },
+    "8ec4ed56e99da07dde3bfdd7": {
+      "contrasts": 3,
+      "controls": 141
+    },
+    "9071094cdd27bba5d40864c8": {
+      "contrasts": 20,
+      "controls": 53
+    },
+    "93204ab48e6cdd9879bffbdd": {
+      "contrasts": 1,
+      "controls": 138
+    },
+    "a2fa09fc455db5a00137209e": {
+      "contrasts": 4,
+      "controls": 53
+    },
+    "a80fb1b87ae6e95cc9a1f87b": {
+      "contrasts": 1,
+      "controls": 105
+    },
+    "aa703cc58a8bdd8254967604": {
+      "contrasts": 9,
+      "controls": 48
+    },
+    "c32319c33d838808af15af4a": {
+      "contrasts": 20,
+      "controls": 133
+    },
+    "c3382b2a19b8f206f5c6dd1f": {
+      "contrasts": 1,
+      "controls": 46
+    },
+    "d8249953813bbaa441d94511": {
+      "contrasts": 20,
+      "controls": 175
+    },
+    "de69794fbf5a53406f382af2": {
+      "contrasts": 4,
+      "controls": 101
+    },
+    "e1bc208cbbae53710ffa1b29": {
+      "contrasts": 0,
+      "controls": 9
+    },
+    "f74f0daa7b04da4847a43269": {
+      "contrasts": 20,
+      "controls": 154
+    },
+    "fc96178eb4d911bfc2d1ed6d": {
+      "contrasts": 7,
+      "controls": 221
+    }
+  },
+  "matched": 255,
+  "pairs": "9304945608b669abcc51aadafe8378d43a113fab218ad529aa02ac0f00f40b51",
+  "sample": "87f06047a84db4246c58c997d8a32090fbcdd306e5c8c4193dbc46f412b61577",
+  "selection": {
+    "content": 55,
+    "different": 133,
+    "duplicate_user": 47,
+    "included": 2611,
+    "many": 9,
+    "missing": 105
+  },
+  "stars": {
+    "1": 192,
+    "2": 206,
+    "3": 506,
+    "4": 843,
+    "5": 864
+  },
+  "tasks": "ceb06784d7c2b08841f4d8cade45fce5410fb6c2a036ea552dede015bf97ac3c",
+  "version": "movie-opinions-1",
+  "years": {
+    "2012": 83,
+    "2013": 211,
+    "2014": 253,
+    "2015": 611,
+    "2016": 1084,
+    "2017": 369
+  }
+}

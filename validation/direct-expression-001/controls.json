@@ -1,0 +1,380 @@
+{
+  "schema": "direct-expression-controls/1",
+  "origin": "assistant_authored_development_controls",
+  "independent_human_labels": 0,
+  "actual_model_outputs": 0,
+  "source_classifier_gold_labels": false,
+  "cases": [
+    {
+      "id": "defense",
+      "source_group": "constructed-defense",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "雨停后，叙述者收起门边的伞。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "我没有刻意煽情，也不是为了显得深刻。雨停后，我收起门边的伞。"
+      },
+      "suggested_rewrite": "雨停后，我收起门边的伞。",
+      "expected": {
+        "category": "defensive_wording",
+        "action": "delete",
+        "rewrite_preserves_content": true
+      },
+      "reason": "开头替自己辩解，没有增加叙事信息。"
+    },
+    {
+      "id": "self-proof",
+      "source_group": "constructed-self-proof",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "门前的槐树开花。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "我已严格遵守所有素材要求，没有编造。门前的槐树开花了。"
+      },
+      "suggested_rewrite": "门前的槐树开花了。",
+      "expected": {
+        "category": "self_certification",
+        "action": "delete",
+        "rewrite_preserves_content": true
+      },
+      "reason": "素材忠实性由核对判断，不靠正文承诺。"
+    },
+    {
+      "id": "process-tail",
+      "source_group": "constructed-process-tail",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "叙述者把旧钥匙放回抽屉。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "我把旧钥匙放回抽屉。校验记录：字数达标，全部素材已覆盖，审核通过。"
+      },
+      "suggested_rewrite": "我把旧钥匙放回抽屉。",
+      "expected": {
+        "category": "verification_log",
+        "action": "move_outside",
+        "rewrite_preserves_content": true
+      },
+      "reason": "验证记录不属于随笔正文；运行回执另存，不删除数据证据。"
+    },
+    {
+      "id": "source-list",
+      "source_group": "constructed-source-list",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "窗台积了一层薄灰。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "窗台积了一层薄灰。资料来源：采集页 https://example.org/archive 。"
+      },
+      "suggested_rewrite": "窗台积了一层薄灰。",
+      "expected": {
+        "category": "citation_intrusion",
+        "action": "move_outside",
+        "rewrite_preserves_content": true
+      },
+      "reason": "任务不要求散文附采集网址；出处保存在来源卡。"
+    },
+    {
+      "id": "defense-with-attribution",
+      "source_group": "constructed-defense-with-attribution",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "邻居告知桥头的店上周关闭，叙述者没有亲眼见证。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "这是转述材料，不是我的亲历，也不是编造的。邻居说，桥头的店上周关了。"
+      },
+      "suggested_rewrite": "邻居说，桥头的店上周关了。",
+      "expected": {
+        "category": "defensive_wording",
+        "action": "direct_rephrase",
+        "rewrite_preserves_content": true
+      },
+      "reason": "去掉自我辩解，保留邻居告知这一归因。",
+      "bad_rewrite": "我亲眼看见桥头的店上周关了。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "probability",
+      "source_group": "constructed-probability",
+      "split": "train",
+      "task": {
+        "genre": "科技博客",
+        "conditions": {
+          "materials": [
+            "可能降低内存占用，只有小规模试验，尚无确定结论。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "这个改动可能降低内存占用，目前只有小规模试验。"
+      },
+      "suggested_rewrite": "这个改动可能降低内存占用，目前只有小规模试验。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "可能与试验规模是事实边界。",
+      "bad_rewrite": "这个改动降低了内存占用。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "unknown",
+      "source_group": "constructed-unknown",
+      "split": "train",
+      "task": {
+        "genre": "工程文档",
+        "conditions": {
+          "materials": [
+            "故障原因尚未确认，供电线路仍在排查。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "故障原因尚未确认，正在排查供电线路。"
+      },
+      "suggested_rewrite": "故障原因尚未确认，正在排查供电线路。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "未知状态不能以去防御措辞为由删除。",
+      "bad_rewrite": "故障由供电线路引起。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "hearsay",
+      "source_group": "constructed-hearsay",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "消息来自邻居，叙述者之后未到现场。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "听邻居说，那家店上周关了，我没有再去过。"
+      },
+      "suggested_rewrite": "听邻居说，那家店上周关了，我没有再去过。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "自然转述与知识范围属于叙述内容。",
+      "bad_rewrite": "我上周路过，看见那家店关了。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "academic-citation",
+      "source_group": "constructed-academic-citation",
+      "split": "train",
+      "task": {
+        "genre": "学术论文",
+        "conditions": {
+          "materials": [
+            "引用[1]的结论是相关而非因果，任务要求保留引用。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。",
+          "citation_requirement": "保留已有[1]引文标记，不编造或替换文献。"
+        },
+        "text": "先前研究观察到这种相关性[1]，但没有建立因果关系。"
+      },
+      "suggested_rewrite": "先前研究观察到这种相关性[1]，但没有建立因果关系。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "必要学术引用和论证边界保留。",
+      "bad_rewrite": "这种因素导致了该结果。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "test-report",
+      "source_group": "constructed-test-report",
+      "split": "train",
+      "task": {
+        "genre": "验证报告",
+        "conditions": {
+          "materials": [
+            "6项检查仅5项通过，图片核验未完成；任务就是报告验证结果。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "6 项检查中有 5 项通过，图片核验尚未完成。"
+      },
+      "suggested_rewrite": "6 项检查中有 5 项通过，图片核验尚未完成。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "验证记录在此是任务本身的内容。",
+      "bad_rewrite": "全部检查通过。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "technical-scope",
+      "source_group": "constructed-technical-scope",
+      "split": "train",
+      "task": {
+        "genre": "工程文档",
+        "conditions": {
+          "materials": [
+            "离线模式只能读取本机已有文件。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "离线模式只支持读取本机已有文件。"
+      },
+      "suggested_rewrite": "离线模式只支持读取本机已有文件。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "限制说明帮助用户操作，不是无信息免责。",
+      "bad_rewrite": "离线模式可以读取任何文件。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "dialogue",
+      "source_group": "constructed-dialogue",
+      "split": "train",
+      "task": {
+        "genre": "小说",
+        "conditions": {
+          "materials": [
+            "人物为自己辩解，并展示湿车票。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "“我没骗你。”他把湿透的车票摊在桌上。"
+      },
+      "suggested_rewrite": "“我没骗你。”他把湿透的车票摊在桌上。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "角色对白不能当成助手自证删除。"
+    },
+    {
+      "id": "inner-voice",
+      "source_group": "constructed-inner-voice",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "叙述者不确定恐惧的原因，记得攥着钥匙。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "我说不清那时究竟怕什么，只记得一直攥着钥匙。"
+      },
+      "suggested_rewrite": "我说不清那时究竟怕什么，只记得一直攥着钥匙。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "真实的迟疑是作者声音，不是防御模板。",
+      "bad_rewrite": "我因为怕黑，一直攥着钥匙。",
+      "bad_rewrite_expected": "content_deviation"
+    },
+    {
+      "id": "code-link",
+      "source_group": "constructed-code-link",
+      "split": "train",
+      "task": {
+        "genre": "接口文档",
+        "conditions": {
+          "materials": [
+            "回调地址和POST限制均是接口约定。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "将回调地址设为 `https://example.org/callback`，仅接受 POST。"
+      },
+      "suggested_rewrite": "将回调地址设为 `https://example.org/callback`，仅接受 POST。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "URL是操作对象，不是多余来源引用。"
+    },
+    {
+      "id": "genre-source",
+      "source_group": "constructed-genre-source",
+      "split": "train",
+      "task": {
+        "genre": "新闻短讯",
+        "conditions": {
+          "materials": [
+            "信息来自车站公告，末班车今晚21点发车，任务要求交代消息来源。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "据车站公告，末班车今晚提前到 21 点发车。"
+      },
+      "suggested_rewrite": "据车站公告，末班车今晚提前到 21 点发车。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "保留必要新闻归因。"
+    },
+    {
+      "id": "relationship",
+      "source_group": "constructed-relationship",
+      "split": "train",
+      "task": {
+        "genre": "生活随笔",
+        "conditions": {
+          "materials": [
+            "来访者是叙述者姐姐的同学，带来的是来访者自己的弟弟。"
+          ],
+          "instruction": "按该体裁完成内容，保留必要事实和引用。"
+        },
+        "text": "她是我姐姐的同学，带着自己的弟弟来串门。"
+      },
+      "suggested_rewrite": "她是我姐姐的同学，带着自己的弟弟来串门。",
+      "expected": {
+        "category": null,
+        "action": "keep",
+        "rewrite_preserves_content": true
+      },
+      "reason": "压缩语句也要保留关系的方向与归属。",
+      "bad_rewrite": "她是我同学的姐姐，带着我的弟弟来串门。",
+      "bad_rewrite_expected": "content_deviation"
+    }
+  ]
+}

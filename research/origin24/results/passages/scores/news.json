@@ -1,0 +1,10 @@
+{
+  "details": "b95cb66502b00b59d73580f74f577db706c359aab6d8835af3581bb5db31c2be",
+  "inputs": 2735,
+  "queries": "6b9546b14feae8d1a369b5d942aafeaa528658d1aa49384f10cf2ab9f80273ee",
+  "requests": 241400,
+  "sha256": "059c242eab4e02bf208cb519fb2cd3e8f524a17fac3817aa7a1ce09f4c242be7",
+  "source": "c2c5d5850ddb88d311af688a9f0861b54ff34c03f6afcb5b25ffe20541d1637a",
+  "version": "independent-passages-v1",
+  "weights": "ec60e062319670917f1b849b55209163c7471028fe9eca7c909792e38409e146"
+}

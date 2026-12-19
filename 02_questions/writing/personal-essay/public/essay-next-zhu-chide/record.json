@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-chide",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-chide/record.json",
+  "source": {
+    "title": "吃的",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E5%80%AB%E6%95%A6%E9%9B%9C%E8%A8%98/%E5%90%83%E7%9A%84",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%80%AB%E6%95%A6%E9%9B%9C%E8%A8%98/%E5%90%83%E7%9A%84&oldid=2576396",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1935年2月4日作。原載1935年3月1日《中學生》第53號",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "e97d7f0d65e472e8a5552bc10ad45eba3b0b13779c7f3d8118e14cc16234fb16",
+    "snapshot_bytes": 60132,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.593047+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 8,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "7c87eefb981c131119099ace2b5eb021941e836019c3124cc971e8784332adfd"
+  },
+  "cache_filename": "zhu-chide.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 2496,
+      "minimum": 2247,
+      "maximum": 2745,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-chide/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"吃的\" 朱自清 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "30d05637afa1b6f21dbda4c6c6501d26de6d93710d8d532f378a5813cee71298",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1920年代至1930年代初（文中明确提及1926年、1931年12月、1932年）",
+    "recollection_period": "1930年代前期",
+    "point_of_view": "第一人称回忆性叙述，叙述者以旅居伦敦的中国人视角记录饮食见闻",
+    "materials": [
+      "叙述者比较英法两国煎山药蛋的做法与口感，认为法国切块油香，英国条状干冷无味。",
+      "叙述者回忆在伦敦一户人家住过四个月，期间只吃过一次煎小牛肝作为新花样，其余主菜多为煎炸牛肉排羊排骨配两样素菜。",
+      "1926年华衣脱女士组织英国民间烹调社，搜求各地食谱；1931年12月该社举办晚餐会，从十八世纪以来食谱中选五样菜，报纸因国货年而加以宣扬。",
+      "叙述者去过牛津街一家义大利馆子，晚饭时有女杂耍和跳舞，第一道菜是生蚝，用特制盘子分格盛放；另一家在由斯敦路的小馆子，通心细粉和炸搦气蚝做得好。",
+      "伦敦茶饭店中拉衣恩司、快车奶房、ABC面包房三家连锁最多，叙述者认为快车奶房烧鸭块用木炭火有中国风味，ABC点心烤得好，拉衣恩司角店规模大、需付小费。",
+      "叙述者描述甜烧饼与窝儿饼的形制和吃法，提到从前小贩在祝来巷用盘子顶在头上卖甜烧饼，后来窝儿饼更受欢迎，一位女士曾写信给《泰晤士报》为甜烧饼抱不平。",
+      "叙述者记录英国人每日下午四时半左右喝下午茶，配烤面包黄油，茶会时另有火腿夹面包、生豌豆苗夹面包、茶馒头等；并比较印度茶与中国红茶在伦敦的接受差异。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "351bdd4e1c6e95685362b897e74065924534abc5406ee2fc31e6b58ca616c178",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "ee7ffee7333e8608efd7ddee2b197aac220227b822724c90c13ff7b645f7fdba",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "b8d95cf275272de5c2bff70943902305c4b07043363be026073a1a89810a0a27",
+  "generator_input_sha256": "83ae11fd85f8a505895ffaa4207149cddf4946ba9af573f3a17681007cd36e9c",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "social-banter-val",
+  "domain": "social",
+  "scenario": "banter",
+  "split": "val",
+  "source_group": "original-social-banter-val",
+  "language": "zh",
+  "prompt": "你在朋友烘焙群。m1 阿禾：今天的饼干有点硬。m2 林：是能吃的那种硬还是装修的那种？m3 阿禾：@你 你上次那盘后来怎么处理的？已知你上次把烤得过硬的饼干敲碎拌进了酸奶。对m3发一条不超过80字的自然回复，接住上下文，不编造事故或他人经历。输出turns/actions JSON。",
+  "output_kind": "chat",
+  "requirements": {
+    "min_assets": {
+      "events": 1
+    },
+    "max_messages": 1,
+    "max_reply_chars": 180,
+    "must_respond_to": [
+      "m3"
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

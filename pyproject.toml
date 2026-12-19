@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "penguin-turingbench"
+version = "0.2.0"
+description = "Quality-gated, evidence-grounded human-likeness evaluation for agent artifacts and behavior"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "opencc-python-reimplemented==0.1.7", "beautifulsoup4>=4.12,<5"]
+curation = ["opencc-python-reimplemented==0.1.7", "beautifulsoup4>=4.12,<5"]
+render = ["playwright>=1.50,<2", "Pillow>=10,<13"]
+origin-pdf = ["PyMuPDF>=1.26,<3"]
+origin-archive = ["pyarrow>=22,<26"]
+origin = [
+    "numpy>=2.1,<3", "scipy>=1.14,<2", "threadpoolctl>=3.5,<4",
+    "Pillow>=11,<13", "opencv-python>=4.11,<5", "imageio-ffmpeg>=0.6,<1",
+    "soundfile>=0.13,<1", "requests>=2.32,<3",
+]
+origin-model = [
+    "torch>=2.8,<2.11", "transformers==5.3.0", "peft==0.18.1",
+    "safetensors>=0.6,<1", "accelerate>=1.10,<2", "scikit-learn>=1.7.2,<2",
+]
+
+[project.scripts]
+turingbench = "turingbench.cli:main"
+turingbench-pipeline = "turingbench.pipeline:main"
+turingbench-origin = "turingbench.origin.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"turingbench.origin" = ["view/*.css", "view/*.html", "view/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

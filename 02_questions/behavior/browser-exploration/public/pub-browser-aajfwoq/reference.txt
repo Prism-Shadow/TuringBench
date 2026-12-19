@@ -1,0 +1,155 @@
+[
+  {
+    "event_index": 8,
+    "timestamp_seconds": 43.19,
+    "type": "chat",
+    "speaker": "instructor",
+    "text": "Search \"Trading for Beginners.\""
+  },
+  {
+    "event_index": 9,
+    "timestamp_seconds": 55.735000133514404,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-12-1.png",
+      "page": "page-12-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 1705.0,
+      "clientY": 31.25
+    }
+  },
+  {
+    "event_index": 10,
+    "timestamp_seconds": 57.02800011634827,
+    "type": "browser",
+    "intent": "paste",
+    "state_files": {
+      "screenshot": "screenshot-12-1.png",
+      "page": "page-13-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 11,
+    "timestamp_seconds": 57.75,
+    "type": "browser",
+    "intent": "submit",
+    "state_files": {
+      "screenshot": "screenshot-12-1.png",
+      "page": "page-16-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 12,
+    "timestamp_seconds": 58.86800003051758,
+    "type": "browser",
+    "intent": "load",
+    "state_files": {
+      "screenshot": "screenshot-15-1.png",
+      "page": "page-16-1.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 13,
+    "timestamp_seconds": 68.19,
+    "type": "chat",
+    "speaker": "instructor",
+    "text": "Show me some articles"
+  },
+  {
+    "event_index": 14,
+    "timestamp_seconds": 74.65900015830994,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-18-1.png",
+      "page": "page-19-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 123.75,
+      "clientY": 336.25
+    }
+  },
+  {
+    "event_index": 15,
+    "timestamp_seconds": 76.01999998092651,
+    "type": "browser",
+    "intent": "copy",
+    "state_files": {
+      "screenshot": "screenshot-18-1.png",
+      "page": "page-21-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 16,
+    "timestamp_seconds": 82.83700013160706,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-23-1.png",
+      "page": "page-25-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 147.5,
+      "clientY": 511.25
+    }
+  },
+  {
+    "event_index": 17,
+    "timestamp_seconds": 83.98600006103516,
+    "type": "browser",
+    "intent": "copy",
+    "state_files": {
+      "screenshot": "screenshot-23-1.png",
+      "page": "page-27-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 18,
+    "timestamp_seconds": 88.71399998664856,
+    "type": "browser",
+    "intent": "click",
+    "state_files": {
+      "screenshot": "screenshot-30-1.png",
+      "page": "page-32-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {
+      "clientX": 140.0,
+      "clientY": 668.75
+    }
+  },
+  {
+    "event_index": 19,
+    "timestamp_seconds": 90.16600012779236,
+    "type": "browser",
+    "intent": "copy",
+    "state_files": {
+      "screenshot": "screenshot-31-1.png",
+      "page": "page-34-0.html",
+      "screenshot_status": "good"
+    },
+    "coordinates": {}
+  },
+  {
+    "event_index": 20,
+    "timestamp_seconds": 95.19,
+    "type": "chat",
+    "speaker": "navigator",
+    "text": "Here are the options:\n\t1.10 Day Trading Tips for Beginners\n\t2.7 Best ETF Trading Strategies for Beginners\n\t3.Options Trading for Beginners"
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "context-recall-006",
+  "domain_id": "context-recall",
+  "family": "social",
+  "split": "train",
+  "source_group": "original-social-02",
+  "scenario_variant": 1,
+  "prompt": "任务领域：上下文承接。\n已知材料（虚构评测情境）：\nm1 林：明天读书会还是七点吗？\nm2 周：改成七点半，上面公告写了。\nm3 许：我刚看到，收到。\nm4 林：那我不用赶着吃饭了。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 60 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 60 字的消息",
+  "rubric_id": "context-recall-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "31e8f5b0872237c94bbd3bdfe185d6b8bafbd8af938ad6b64ee9582d9dc4daf2"
+}

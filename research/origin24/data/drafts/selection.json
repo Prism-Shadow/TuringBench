@@ -1,0 +1,82 @@
+{
+  "cohorts": {
+    "2018": {
+      "confirmed": 3690,
+      "dated": 5050,
+      "domain": 59747,
+      "generated_tasks": 400,
+      "linked": 59747,
+      "retained": {
+        "revision": 915,
+        "stable": 128
+      },
+      "revision": 945,
+      "stable": 1499,
+      "title": 3997,
+      "total": 140135,
+      "versions": 5652
+    },
+    "2019": {
+      "confirmed": 4669,
+      "dated": 5943,
+      "domain": 67492,
+      "generated_tasks": 400,
+      "linked": 67492,
+      "retained": {
+        "revision": 1000,
+        "stable": 128
+      },
+      "revision": 1266,
+      "stable": 1877,
+      "title": 4669,
+      "total": 155464,
+      "versions": 6619
+    }
+  },
+  "fields": {
+    "astro-ph.CO": 106,
+    "astro-ph.EP": 14,
+    "astro-ph.GA": 43,
+    "astro-ph.HE": 74,
+    "astro-ph.IM": 33,
+    "astro-ph.SR": 16,
+    "cond-mat.dis-nn": 20,
+    "cond-mat.mes-hall": 173,
+    "cond-mat.mtrl-sci": 70,
+    "cond-mat.other": 2,
+    "cond-mat.quant-gas": 54,
+    "cond-mat.soft": 44,
+    "cond-mat.stat-mech": 79,
+    "cond-mat.str-el": 123,
+    "cond-mat.supr-con": 42,
+    "cs.CL": 103,
+    "cs.CV": 196,
+    "cs.LG": 223,
+    "math.AP": 158,
+    "math.CA": 33,
+    "math.DG": 71,
+    "math.FA": 51,
+    "math.GT": 42,
+    "math.PR": 158,
+    "math.SP": 17,
+    "physics.ed-ph": 4,
+    "physics.optics": 40,
+    "stat.ME": 89,
+    "stat.ML": 93
+  },
+  "inputs": "f82bf6b3e17e719fc4b68235275fad75920de50d7dea1838adeff97e27077873",
+  "public": "3dc2a3519deda28b9014758e1863b431f7674add6189cf2a7996fd959e3d5dda",
+  "sources": {
+    "arxiv/train-00000-of-00007-d7553600924d2ce1.parquet": "88f2c26ecdbf36901272d0fb64d6b2eff37252e02c8340289405fb7a7d3b27e4",
+    "arxiv/train-00001-of-00007-055912ae9121c066.parquet": "776eef18de57d905f810c7d6586a8b9b27990b10f5043b05d3cb3a945e9d8875",
+    "arxiv/train-00002-of-00007-4a0210f837c883cc.parquet": "4aabff3075898a102d5545d63e50c8b5ce8645c37e8afb5187ec3e5b5bfc15d5",
+    "arxiv/train-00003-of-00007-c1832c5c079deba1.parquet": "d8491662ab080ec2c86ed11b0f721180b76c7792ab3f84921c8bc16732ba6611",
+    "arxiv/train-00004-of-00007-4f30a44f7084d8c2.parquet": "8055ce1a5c9252c6a74ffc35503df16eb4d685e4c520b4f204d213e6f6fce6f7",
+    "arxiv/train-00005-of-00007-b6d1e145c1b0f121.parquet": "4082406eaf71e971705679826a4998bdb767d4f16cb3cd3e3df32b27b5243cca",
+    "arxiv/train-00006-of-00007-e1639871c08f01e5.parquet": "592f5f4b2132d56988f86e87cb17118d4ec23a3e00a7377d3cc6e106558eb7bc",
+    "revisions/2019-2018.tsv.zip": "fe80eba263db980efe77307cbb067ca2657fa3f4e123d87df32bbb49446e0a80",
+    "revisions/2020-2018.tsv.zip": "5ab0ce78efba426d9292574c05a5c0cd59156f6d710ad307a9445eabc350ffcb",
+    "revisions/2020-2019.tsv.zip": "8f780db5936454f1e64bb3c30c8ea910cdb3533edef46306d7cb7751ff875616"
+  },
+  "version": "historical-revisions-v1"
+}

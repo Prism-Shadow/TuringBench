@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "storyboard",
+    "records": "42a4bc0f2b9729e1c2281cb3",
+    "study": "73a521da11d570a095f396d684158c9285ad3eec3a11d787d2b10d1d8023a11b"
+  },
+  "sha256": "0ee7fada214330dd4941df27c4c2b2b7e49dbef787139590a037301662640b87"
+}

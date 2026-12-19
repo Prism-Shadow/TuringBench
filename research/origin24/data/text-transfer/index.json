@@ -1,0 +1,103 @@
+{
+  "archives": {
+    "crosswoz": {
+      "equal": 321,
+      "generation": {
+        "glm9": {
+          "clipped": 0,
+          "mean_tokens": 13.197297297297297,
+          "ok": 370
+        },
+        "ministral14": {
+          "clipped": 0,
+          "mean_tokens": 43.002702702702706,
+          "ok": 370
+        },
+        "qwen9": {
+          "clipped": 0,
+          "mean_tokens": 36.70540540540541,
+          "ok": 370
+        }
+      },
+      "private": "a3a00df69bf72f8f6d406f920bcdab92f805020f8aef7f1b1da6ef56080763d0",
+      "rows": 370,
+      "sha256": "cfcfa3ffd585aa370a36290c45076307f7d00420d94c4bbe1f8f5fd207d43d86"
+    },
+    "d2l-en": {
+      "equal": 748,
+      "generation": {
+        "glm9": {
+          "clipped": 0,
+          "mean_tokens": 44.01604278074866,
+          "ok": 748
+        },
+        "ministral14": {
+          "clipped": 8,
+          "mean_tokens": 72.36497326203208,
+          "ok": 748
+        },
+        "qwen9": {
+          "clipped": 0,
+          "mean_tokens": 47.55748663101604,
+          "ok": 748
+        }
+      },
+      "private": "06fc27260d7bf5743dbdfa0db04da52e4a9c17ec451c59441f59923400500ab2",
+      "rows": 748,
+      "sha256": "a39803b5a6dc770c54eb9b5d1b1eeb8f38911a58e265b2b574837544b6bce92d"
+    },
+    "d2l-zh": {
+      "equal": 330,
+      "generation": {
+        "glm9": {
+          "clipped": 2,
+          "mean_tokens": 88.78787878787878,
+          "ok": 330
+        },
+        "ministral14": {
+          "clipped": 315,
+          "mean_tokens": 176.5818181818182,
+          "ok": 330
+        },
+        "qwen9": {
+          "clipped": 0,
+          "mean_tokens": 59.74545454545454,
+          "ok": 330
+        }
+      },
+      "private": "f560064a0d00bb6884cadb2c64a17795c0d63c9dcf34e07e8ed9e7155eba76a1",
+      "rows": 330,
+      "sha256": "f9c615ef6d362783ede13ca43dc2fafe01b6c0a192c865d60f68c4b8d4416993"
+    },
+    "wp2018": {
+      "equal": 750,
+      "generation": {
+        "glm9": {
+          "clipped": 1,
+          "mean_tokens": 52.946666666666665,
+          "ok": 750
+        },
+        "ministral14": {
+          "clipped": 6,
+          "mean_tokens": 87.21466666666667,
+          "ok": 750
+        },
+        "qwen9": {
+          "clipped": 0,
+          "mean_tokens": 56.55866666666667,
+          "ok": 750
+        }
+      },
+      "private": "6374832686ab66308b12b9acfb5d15503ddecbdc0c864c0e476ae317ece7ad1f",
+      "rows": 750,
+      "sha256": "c1bdef40efa4b0301a2c8e54f2de67da2f5627d126b0ea2f99b8c89e5e076751"
+    }
+  },
+  "cards": "739d76f70a594c4bf59ddba4c24f1421dd57b9881caacfb9777b3c3292d6154a",
+  "outputs": {
+    "glm9": "eefba3ed53d4a75fb3b4504e5b403c50ca3c373fb8cdb6ce62f6cfbbe2fe15b5",
+    "ministral14": "f6bf3bc1011a6f206e6fc463994f0a56ca69ffa30a25e6a3f3d7360ba7705233",
+    "qwen9": "cb8fe8732fd41f5cded57b405f15c2a31c695a9727c7ac013b767680d3a8ec8d"
+  },
+  "tasks": 445
+}

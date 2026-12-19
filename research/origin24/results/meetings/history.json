@@ -1,0 +1,379 @@
+{
+  "history": {
+    "all": {
+      "acts": {
+        "11": 66,
+        "13": 22,
+        "5": 73,
+        "8": 42
+      },
+      "cases": 203,
+      "groups": 9,
+      "sessions": 19,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 23,
+          "counted": 85,
+          "extracted": 23,
+          "first": 85,
+          "linked": 23,
+          "rate": 0.4187192118226601,
+          "recent": {
+            "among_available": 0.32142857142857145,
+            "available": 84,
+            "hits": 27,
+            "of_first": 0.3176470588235294
+          },
+          "stays": 118,
+          "visible": {
+            "among_available": 0.27692307692307694,
+            "available": 65,
+            "hits": 18,
+            "of_first": 0.21176470588235294
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 31,
+          "counted": 126,
+          "extracted": 32,
+          "first": 126,
+          "linked": 31,
+          "rate": 0.6206896551724138,
+          "recent": {
+            "among_available": 0.4,
+            "available": 125,
+            "hits": 50,
+            "of_first": 0.3968253968253968
+          },
+          "stays": 77,
+          "visible": {
+            "among_available": 0.3894736842105263,
+            "available": 95,
+            "hits": 37,
+            "of_first": 0.29365079365079366
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 41,
+          "counted": 151,
+          "extracted": 42,
+          "first": 151,
+          "linked": 41,
+          "rate": 0.7438423645320197,
+          "recent": {
+            "among_available": 0.37583892617449666,
+            "available": 149,
+            "hits": 56,
+            "of_first": 0.3708609271523179
+          },
+          "stays": 52,
+          "visible": {
+            "among_available": 0.36036036036036034,
+            "available": 111,
+            "hits": 40,
+            "of_first": 0.26490066225165565
+          }
+        }
+      }
+    },
+    "single": {
+      "acts": {
+        "11": 48,
+        "13": 11,
+        "5": 175,
+        "8": 18
+      },
+      "cases": 252,
+      "groups": 8,
+      "sessions": 18,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": 0.8472222222222222,
+            "available": 144,
+            "hits": 122,
+            "of_first": 0.8472222222222222
+          },
+          "both": 28,
+          "counted": 22,
+          "extracted": 30,
+          "first": 144,
+          "linked": 28,
+          "rate": 0.5714285714285714,
+          "recent": {
+            "among_available": 0.6111111111111112,
+            "available": 144,
+            "hits": 88,
+            "of_first": 0.6111111111111112
+          },
+          "stays": 108,
+          "visible": {
+            "among_available": 0.6131386861313869,
+            "available": 137,
+            "hits": 84,
+            "of_first": 0.5833333333333334
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": 0.8531073446327684,
+            "available": 177,
+            "hits": 151,
+            "of_first": 0.8531073446327684
+          },
+          "both": 42,
+          "counted": 26,
+          "extracted": 44,
+          "first": 177,
+          "linked": 42,
+          "rate": 0.7023809523809523,
+          "recent": {
+            "among_available": 0.6214689265536724,
+            "available": 177,
+            "hits": 110,
+            "of_first": 0.6214689265536724
+          },
+          "stays": 75,
+          "visible": {
+            "among_available": 0.625,
+            "available": 168,
+            "hits": 105,
+            "of_first": 0.5932203389830508
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": 0.8469387755102041,
+            "available": 196,
+            "hits": 166,
+            "of_first": 0.8469387755102041
+          },
+          "both": 49,
+          "counted": 30,
+          "extracted": 51,
+          "first": 196,
+          "linked": 49,
+          "rate": 0.7777777777777778,
+          "recent": {
+            "among_available": 0.6173469387755102,
+            "available": 196,
+            "hits": 121,
+            "of_first": 0.6173469387755102
+          },
+          "stays": 56,
+          "visible": {
+            "among_available": 0.6203208556149733,
+            "available": 187,
+            "hits": 116,
+            "of_first": 0.5918367346938775
+          }
+        }
+      }
+    },
+    "support": {
+      "acts": {
+        "9": 630
+      },
+      "cases": 630,
+      "groups": 35,
+      "sessions": 130,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 55,
+          "counted": 279,
+          "extracted": 61,
+          "first": 279,
+          "linked": 55,
+          "rate": 0.44285714285714284,
+          "recent": {
+            "among_available": 0.4659498207885305,
+            "available": 279,
+            "hits": 130,
+            "of_first": 0.4659498207885305
+          },
+          "stays": 351,
+          "visible": {
+            "among_available": 0.4690909090909091,
+            "available": 275,
+            "hits": 129,
+            "of_first": 0.46236559139784944
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 77,
+          "counted": 365,
+          "extracted": 85,
+          "first": 365,
+          "linked": 77,
+          "rate": 0.5793650793650794,
+          "recent": {
+            "among_available": 0.4575342465753425,
+            "available": 365,
+            "hits": 167,
+            "of_first": 0.4575342465753425
+          },
+          "stays": 265,
+          "visible": {
+            "among_available": 0.4596100278551532,
+            "available": 359,
+            "hits": 165,
+            "of_first": 0.4520547945205479
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 97,
+          "counted": 439,
+          "extracted": 108,
+          "first": 439,
+          "linked": 97,
+          "rate": 0.6968253968253968,
+          "recent": {
+            "among_available": 0.4646924829157175,
+            "available": 439,
+            "hits": 204,
+            "of_first": 0.4646924829157175
+          },
+          "stays": 191,
+          "visible": {
+            "among_available": 0.46635730858468677,
+            "available": 431,
+            "hits": 201,
+            "of_first": 0.45785876993166286
+          }
+        }
+      }
+    },
+    "unmarked": {
+      "acts": {
+        "11": 189,
+        "13": 17,
+        "5": 341,
+        "8": 66
+      },
+      "cases": 613,
+      "groups": 35,
+      "sessions": 116,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 56,
+          "counted": 312,
+          "extracted": 59,
+          "first": 312,
+          "linked": 57,
+          "rate": 0.5089722675367048,
+          "recent": {
+            "among_available": 0.5961538461538461,
+            "available": 312,
+            "hits": 186,
+            "of_first": 0.5961538461538461
+          },
+          "stays": 301,
+          "visible": {
+            "among_available": 0.6204379562043796,
+            "available": 274,
+            "hits": 170,
+            "of_first": 0.5448717948717948
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 99,
+          "counted": 426,
+          "extracted": 105,
+          "first": 426,
+          "linked": 100,
+          "rate": 0.6949429037520392,
+          "recent": {
+            "among_available": 0.5542452830188679,
+            "available": 424,
+            "hits": 235,
+            "of_first": 0.5516431924882629
+          },
+          "stays": 187,
+          "visible": {
+            "among_available": 0.5698924731182796,
+            "available": 372,
+            "hits": 212,
+            "of_first": 0.49765258215962443
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 116,
+          "counted": 477,
+          "extracted": 124,
+          "first": 477,
+          "linked": 117,
+          "rate": 0.7781402936378466,
+          "recent": {
+            "among_available": 0.5473684210526316,
+            "available": 475,
+            "hits": 260,
+            "of_first": 0.5450733752620545
+          },
+          "stays": 136,
+          "visible": {
+            "among_available": 0.5655339805825242,
+            "available": 412,
+            "hits": 233,
+            "of_first": 0.48846960167714887
+          }
+        }
+      }
+    }
+  },
+  "rows": 1698,
+  "version": "four-person-meetings-1"
+}

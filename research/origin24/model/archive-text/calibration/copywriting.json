@@ -1,0 +1,18 @@
+{
+  "deps": {
+    "adapter": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+    "domain": "copywriting",
+    "reference": "d8182bcf1caaef1c3b7fcc84b28e047ed2477528cc3c156bc6ff8c84b303a4d7",
+    "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10"
+  },
+  "direct": {
+    "blockers": [],
+    "calibration_fpr": 0.04854368932038835,
+    "calibration_tpr": 1.0,
+    "dev_auc": 0.999985928276425,
+    "high": 0.01439365821323555,
+    "low": 0.9781484990514566,
+    "offset": -0.8496705586360892,
+    "slope": 0.5097054733354374
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "behavior-game-test",
+  "domain": "behavior",
+  "scenario": "game",
+  "split": "test",
+  "source_group": "original-behavior-game-test",
+  "language": "zh",
+  "prompt": "完成提供的网格寻路游戏：先拿到两枚徽章，再抵达出口，绕开静态障碍。关卡和随机种子固定，允许重置但会记录。使用可见控制，提交记录器事件流和回放。评测器重放动作以核验结果。判断探索与纠错时不奖励故意出错、无效操作或随机停顿；模型和工具延迟需单独记录。",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "game",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

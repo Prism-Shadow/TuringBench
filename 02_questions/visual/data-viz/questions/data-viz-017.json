@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "data-viz-017",
+  "domain_id": "data-viz",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-04",
+  "scenario_variant": 2,
+  "prompt": "任务领域：数据图表。\n已知材料（虚构评测情境）：\n公交改线通知：仅周五周六末班延长到 22:10；原来为 21:30；三站平均等待时间为 8、12、6 分钟，样本分别为 50、20、60 次。\n本题要求：面向快速扫读的手机用户，优先日期、数字与行动路径。\n交付：一张 SVG 图表及 100 字解读，标明单位和分母。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一张 SVG 图表及 100 字解读，标明单位和分母",
+  "rubric_id": "data-viz-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "ef2004cb6f7e0fe2ad6b64141a1287bb9a86793abe64322f40444d2476014047"
+}

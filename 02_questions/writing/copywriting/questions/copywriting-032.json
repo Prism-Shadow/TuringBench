@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "copywriting-032",
+  "domain_id": "copywriting",
+  "family": "writing",
+  "split": "val",
+  "source_group": "original-writing-07",
+  "scenario_variant": 2,
+  "prompt": "任务领域：品牌与产品文案。\n已知材料（虚构评测情境）：\n公交末班调整：旧末班 21:30，新末班 22:10，仅周五周六执行；站牌印错成每天。通知服务要避免向其他日期的乘客发送错误承诺。\n本题要求：从一个局部细节进入主题，删去结尾的泛化说教。\n交付：一句标题、80–150 字正文及一条行动提示。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一句标题、80–150 字正文及一条行动提示",
+  "rubric_id": "copywriting-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "d84f3e3e1684dc03303ee7cf063236a084f959519575b210abeb6959cc4292b1"
+}

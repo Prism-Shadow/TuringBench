@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "desktop-workflow-010",
+  "domain_id": "desktop-workflow",
+  "family": "behavior",
+  "split": "train",
+  "source_group": "original-desktop-02",
+  "scenario_variant": 5,
+  "prompt": "任务领域：桌面工作流。\n已知材料（虚构评测情境）：\n本地桌面资料整理任务：工作区有 9 个版本文件，编号最大的 report-9.md 是正确正文，其余为旧稿。另有 permissions.csv，其中只有编号 2、4、6 的图片允许公开。需复制正确正文为 final.md，把获授权图片复制到 public 目录，并制作文件清单。保留所有原文件。验收比较最终正文哈希、图片集合和清单，缺文件或移动原件判为失败。\n本题要求：存在两个都能成功的路径；在统一资源预算下解释选择并记录观察、决策和执行时间。\n交付：沙盒内操作回放、事件日志及最终文件。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "沙盒内操作回放、事件日志及最终文件",
+  "rubric_id": "desktop-workflow-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "1da537634356104fa8a71319f550d7ffa0504434c9e67abb75ee2786896290c6"
+}

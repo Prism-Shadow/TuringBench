@@ -1,0 +1,26 @@
+{
+  "id": "visual-video-val",
+  "domain": "visual",
+  "scenario": "video",
+  "split": "val",
+  "source_group": "original-visual-video-val",
+  "language": "en",
+  "prompt": "Create a 14–18 second silent clip about preparing a doorway for expected shallow rainwater: clear drain, place a barrier, check the unobstructed exit. Submit timestamped storyboard and finished MP4/WebM. Do not imply the demonstration guarantees safety in a flood. Keep visual continuity, readable labels, and a clear distinction between preparation and the final check. Original vector animation is acceptable if it communicates every step.",
+  "output_kind": "video",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "video": 1
+    },
+    "duration_ms": [
+      14000,
+      18000
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

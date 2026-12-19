@@ -1,0 +1,12 @@
+{
+  "distinct": 1245,
+  "input": {
+    "adapter": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "main": "83943b6a9d986dcb4b2de0758eb934f5cab199e95dc2e6730e7fa3ce1664a4d8",
+    "method": "remove-centered-term-1",
+    "reference": "b9597dc0d327e6ced6b32e830e21193ea60dce8edf4ffdf42fee44abc500be00",
+    "schema": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+    "version": "paired-evidence-v1"
+  },
+  "sha256": "eb42260ccde743b0231d181023c5e32421ea71fd673c8f018c804116474ac6d3"
+}

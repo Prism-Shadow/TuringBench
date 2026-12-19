@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "web-ui-047",
+  "domain_id": "web-ui",
+  "family": "visual",
+  "split": "test",
+  "source_group": "original-visual-10",
+  "scenario_variant": 2,
+  "prompt": "任务领域：网页界面。\n已知材料（虚构评测情境）：\n独立杂志发布：24 页、500 本、定价 15 元；3 家寄售点分别领走 80、120、100 本，其余自售库存；读者以手机阅读活动信息。\n本题要求：面向快速扫读的手机用户，优先日期、数字与行动路径。\n交付：可离线打开的单页 HTML，附 1440px 和 390px 截图。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "可离线打开的单页 HTML，附 1440px 和 390px 截图",
+  "rubric_id": "web-ui-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "eeda200b8af8081651ec031ebb34e8ed7e84ee8620249219bcab6e118e84e04c"
+}

@@ -1,0 +1,403 @@
+{
+  "HumanEval/40": {
+    "ai": {
+      "all_distinct_absent": {
+        "counts": {
+          "match": 540
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "all_distinct_present": {
+        "counts": {
+          "match": 3030
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_absent": {
+        "counts": {
+          "match": 8178
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_present": {
+        "counts": {
+          "match": 7803
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    },
+    "glm9": {
+      "all_distinct_absent": {
+        "counts": {
+          "match": 540
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "all_distinct_present": {
+        "counts": {
+          "match": 3030
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_absent": {
+        "counts": {
+          "match": 8178
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_present": {
+        "counts": {
+          "match": 7803
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    },
+    "human": {
+      "all_distinct_absent": {
+        "counts": {
+          "match": 540
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "all_distinct_present": {
+        "counts": {
+          "match": 3030
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_absent": {
+        "counts": {
+          "match": 8178
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_present": {
+        "counts": {
+          "match": 7803
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    },
+    "ministral14": {
+      "all_distinct_absent": {
+        "counts": {
+          "match": 540
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "all_distinct_present": {
+        "counts": {
+          "match": 3030
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_absent": {
+        "counts": {
+          "match": 8178
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "repeated_present": {
+        "counts": {
+          "match": 7803
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    },
+    "qwen9": {
+      "all_distinct_absent": {
+        "counts": {
+          "match": 540
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "all_distinct_present": {
+        "counts": {
+          "match": 3030
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "example": {
+        "counts": {
+          "different": 1
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      },
+      "repeated_absent": {
+        "counts": {
+          "different": 7690,
+          "match": 488
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      },
+      "repeated_present": {
+        "counts": {
+          "match": 7803
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    }
+  },
+  "HumanEval/97": {
+    "ai": {
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "nonnegative": {
+        "counts": {
+          "match": 625
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed": {
+        "counts": {
+          "match": 464
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed_remainder_differs": {
+        "counts": {
+          "match": 1312
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    },
+    "glm9": {
+      "example": {
+        "counts": {
+          "different": 1
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      },
+      "nonnegative": {
+        "counts": {
+          "match": 625
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed": {
+        "counts": {
+          "match": 464
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed_remainder_differs": {
+        "counts": {
+          "different": 1312
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      }
+    },
+    "human": {
+      "example": {
+        "counts": {
+          "different": 1
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      },
+      "nonnegative": {
+        "counts": {
+          "match": 625
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed": {
+        "counts": {
+          "match": 464
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed_remainder_differs": {
+        "counts": {
+          "different": 1312
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      }
+    },
+    "ministral14": {
+      "example": {
+        "counts": {
+          "different": 1
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      },
+      "nonnegative": {
+        "counts": {
+          "match": 625
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed": {
+        "counts": {
+          "match": 464
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed_remainder_differs": {
+        "counts": {
+          "different": 1312
+        },
+        "errors": {},
+        "final": "conflict",
+        "first": {
+          "different": 0
+        }
+      }
+    },
+    "qwen9": {
+      "example": {
+        "counts": {
+          "match": 1
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "nonnegative": {
+        "counts": {
+          "match": 625
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed": {
+        "counts": {
+          "match": 464
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      },
+      "signed_remainder_differs": {
+        "counts": {
+          "match": 1312
+        },
+        "errors": {},
+        "final": "pass",
+        "first": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-yu-wushan",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-yu-wushan/record.json",
+  "source": {
+    "title": "城里的吴山",
+    "author": "郁达夫",
+    "url": "https://zh.wikisource.org/wiki/%E5%9F%8E%E8%A3%A1%E7%9A%84%E5%90%B3%E5%B1%B1",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%9F%8E%E8%A3%A1%E7%9A%84%E5%90%B3%E5%B1%B1&oldid=2371865",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "08bdafabe29486aae59ce0ad9b4cf581d6c7de8c6d4e9725af0ffcbadca22147",
+    "snapshot_bytes": 55329,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.642638+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:郁达夫"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 8,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "25bf623559ab748a852f30b40f33be2a8491694f5a9a7e9a2b81f1ea9ce24977"
+  },
+  "cache_filename": "yu-wushan.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1366,
+      "minimum": 1230,
+      "maximum": 1502,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-yu-wushan/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"城里的吴山\" 郁达夫 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "5c0e70125ca414bf47771e69fd5dd8dc600367371cd6f618737a3d7ffd2355b2",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "validation",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "20世纪前半叶，具体年份不详",
+    "recollection_period": "20世纪前半叶，具体年份不详",
+    "point_of_view": "第一人称叙述，叙述者为迁居杭州的文人",
+    "materials": [
+      "叙述者指出，杭州城内真正的大观首推吴山，但当时来杭游客和本地人都很少注意此山。",
+      "叙述者观察到辛亥革命后城墙和旗营变化，游人渐多去湖滨，山上的旧日热闹减退。",
+      "山上有石阶，上行不算吃力；登高可以眺望钱塘江、舟帆、对岸树木及城中房屋。",
+      "迁居杭州后，叙述者疲倦时常到山上饮茶、休息，或独自坐上半日。",
+      "叙述者去年元日和今年元日都曾登吴山，平时稍有空闲也会独自上山呆坐半天。",
+      "叙述者陪语堂走城隍山后，语堂也看出此山好处，二人谈到集资买地造俱乐部，但好地点已被不懂山水的人侵占。",
+      "几位研究中国文学的外国人来游吴山，问及“立马吴山第一峰”之意，叙述者指示南宋故宫遗址，说明从山顶可望见宫城全部。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "3c0f2b00d6bfcb2e7165005789e7ac7c6e749367a4f99dee95149adc94e8a455",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "c224b6aead8da70dc5e01a4b290cf898360b2b327a40194d58fe7c0d4efa2aa2",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "acaaae1f67953dabc244f80ed17abd4507f0c2ac4fa80223eb9d56dcf3b3a568",
+  "generator_input_sha256": "3016b71a70c8ad18273909fbe02bf3f7acffcea943903e21af57420f8cc66140",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

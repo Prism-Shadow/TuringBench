@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>TuringBench · 两版对读</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ed;color:#182d29;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1060px;margin:auto;padding:26px 24px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{border-bottom:1px solid #bec9bf;padding-bottom:15px}strong{letter-spacing:.04em}h1{font:600 clamp(24px,3.5vw,36px)/1.3 Georgia,"Songti SC",serif;margin:22px 0 4px}
+#domain,#count{color:#14644e;font-weight:600}p{margin:.4em 0 1em}small,details,.muted{font-size:14px;color:#51615a}
+article{border:1px solid #ccd4cc;border-radius:12px;background:#fffefa;padding:22px 24px 16px;min-width:0}
+article strong{color:#15715a;font-size:18px}article p{font:19px/1.65 Georgia,"Songti SC","SimSun",serif;white-space:pre-wrap;overflow-wrap:anywhere}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}fieldset{border:0;padding:0;margin:16px 0;min-width:0}
+legend{padding:0;font-weight:650;margin-bottom:6px}label{display:inline-block;margin:4px 6px 2px 0;cursor:pointer}
+label span,button{display:inline-block;padding:8px 17px;background:white;border:1px solid #bccac0;border-radius:8px;font:inherit;color:inherit;cursor:pointer}
+input{position:absolute;opacity:0;width:1px;height:1px}input:focus-visible+span,button:focus-visible{outline:3px solid #ca832d}
+input:checked+span,button.primary{background:#115b4a;color:white;border-color:#115b4a}
+textarea{padding:10px 14px;font:inherit;border:1px solid #bccac0;border-radius:8px;background:#fffefa;width:100%;resize:vertical}
+button:disabled{opacity:.42;cursor:default}nav{padding:15px 0 25px;border-bottom:1px solid #bec9bf}details{margin-top:1em}summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{accent-color:#14644e;width:120px;height:10px}
+@media(max-width:700px){.pair{grid-template-columns:1fr}main{padding:17px}article{padding:15px}article p{font-size:17px}button,label span{padding:8px 11px}}
+</style>
+<main>
+<header><strong>TuringBench <span class="muted">／ 两版对读</span></strong>
+<div class="row"><span id="count" aria-live="polite"></span><progress id="progress" max="16" value="0"></progress></div></header>
+<div class="row"><h1>哪一版读起来更自然？</h1><span id="domain"></span></div>
+<p class="muted">只看这一对的措辞、连贯性和语境。两版都可能有问题，不必猜作者。看不懂的语言可以选“无法判断”。</p>
+<div class="pair"><article><strong>A</strong><p id="left"></p></article><article><strong>B</strong><p id="right"></p></article></div>
+<fieldset id="choice"><legend>读起来更自然的是</legend></fieldset>
+<fieldset id="meaning"><legend>两版的关键信息一致吗？</legend></fieldset>
+<label for="why">可选 · 哪个词句影响了你的判断？</label>
+<textarea id="why" rows="2" maxlength="240" placeholder="例如，说明动作先后或使用条件的地方。请勿填写个人信息。"></textarea>
+<nav><button id="back">上一对</button><small id="status" role="status"></small><button class="primary" id="next">下一对</button></nav>
+<p class="muted">评阅只在当前页面进行，不联网。刷新会重置进度。完成后下载一份匿名记录，由你决定是否交给研究者。</p>
+<details><summary>材料来源与许可</summary><p>研究用对照片段。原作仅作为上文来源，后续文字和编辑不代表原作者。转发时保留本说明及以下声明。</p><pre><!--NOTES--></pre></details>
+</main>
+<script id="materials" type="application/json"><!--DATA--></script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const {version,questions} = JSON.parse(el("materials").textContent);
+function shuffle(items) {
+  for (let i=items.length-1;i>0;i--) {
+    const j=Math.floor(Math.random()*(i+1));
+    [items[i],items[j]]=[items[j],items[i]];
+  }
+  return items;
+}
+shuffle(questions);
+const ratings=questions.map(q=>({token:q.token,order:shuffle(q.versions).map(v=>v.key),choice:"",meaning:"",note:""}));
+let pos=0;
+function options(id, entries) {
+  entries.forEach(([value,title])=>{
+    const lab=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");
+    input.type="radio";input.value=value;input.name=id;span.textContent=title;
+    input.onchange=()=>{ratings[pos][id]=value;update()};
+    lab.append(input,span);el(id).append(lab);
+  });
+}
+options("choice",[["A","A 更自然"],["B","B 更自然"],["tie","差不多"],["skip","无法判断"]]);
+options("meaning",[["same","一致"],["different","有出入"],["unsure","无法判断"]]);
+el("why").oninput=()=>{ratings[pos].note=el("why").value};
+function update(){
+  const answered=ratings.filter(v=>v.choice&&v.meaning).length;
+  el("progress").value=answered;
+  el("status").textContent="已完成 "+answered+" / "+ratings.length;
+  el("next").disabled=!(ratings[pos].choice&&ratings[pos].meaning);
+}
+function show(){
+  const current=questions[pos];
+  el("left").textContent=current.versions[0].body;
+  el("right").textContent=current.versions[1].body;
+  el("domain").textContent=current.domain;
+  el("count").textContent="第 "+(pos+1)+" 对 / "+ratings.length;
+  el("back").disabled=!pos;
+  el("next").textContent=pos===ratings.length-1?"下载评阅记录":"下一对";
+  document.querySelectorAll("input").forEach(input=>input.checked=input.value===ratings[pos][input.name]);
+  el("why").value=ratings[pos].note;
+  update();window.scrollTo(0,0);
+}
+el("back").onclick=()=>{if(pos){pos--;show()}};
+el("next").onclick=()=>{
+  if(pos<ratings.length-1){pos++;show();return}
+  if(!ratings.every(v=>v.choice&&v.meaning))return;
+  const url=URL.createObjectURL(new Blob([JSON.stringify({version,ratings},null,2)],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="turingbench-ratings.json";a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+  el("status").textContent="已完成。请保存下载的 JSON 文件。";
+};
+show();
+</script>
+</html>

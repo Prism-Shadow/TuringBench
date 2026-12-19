@@ -1,0 +1,107 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-xiao-chudong",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "hold",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-xiao-chudong/record.json",
+  "source": {
+    "title": "初冬",
+    "author": "萧红",
+    "url": "https://zh.wikisource.org/wiki/%E5%88%9D%E5%86%AC",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%88%9D%E5%86%AC&oldid=12877976",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "一九三五年，初冬，上海",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "b319757a896a966f7670e08da79d70a045d039080e011a752f055d94f0e579ee",
+    "snapshot_bytes": 56086,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.764543+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:萧红"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 38,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "fabfd1e7b0103df363b20b647144b0644916f4842579c7436f7a9258153b6e3c"
+  },
+  "cache_filename": "xiao-chudong.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1221,
+      "minimum": 1099,
+      "maximum": 1343,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-xiao-chudong/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "matched_exam",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"初冬\" 萧红 阅读 试题",
+    "evidence_url": "https://m.intowz.com/writer/8666.html",
+    "result": "检索到该篇阅读练习与答案线索，转为风险储备。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "fabfd1e7b0103df363b20b647144b0644916f4842579c7436f7a9258153b6e3c",
+  "generation_ready": false,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "train",
+  "pending_checks": [
+    "已检索到试题使用；从新主测剔除，仅保留采集审计与替换线索。",
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1935年初冬（上海）",
+    "recollection_period": "1935年初冬前后，具体回忆时间未明",
+    "point_of_view": "第一人称限知视角，叙述者为“我”（莹姐）",
+    "materials": [
+      "初冬的上海街头，“我”在清凉的街道上行走时遇见弟弟。",
+      "弟弟提议去喝咖啡，两人进入咖啡店，店内窗子帘幕下挂着霜层，“我”把脱毛的外衣搭在衣架上。",
+      "两人搅动杯子，弟弟说天冷且孤寂，劝“我”回家，“我”摇头，转而问起弟弟学校篮球队的情况。",
+      "弟弟说自己篮球打得更好了，想请姐姐去看球；姐姐却心不在焉，没有听清后面的话。",
+      "咖啡喝完后弟弟让再来一杯，女侍者过来又离开；店内清早天寒没有其他客人，暖气管的嘶鸣声都能听见。",
+      "弟弟再次劝“我”回家，认为长久心情不好无益，“我”反问为何说心情不好；此时有外国人进店，近旁女人的香气让“我”感到与全人类更疏远。",
+      "弟弟劝“我”不要再漂流，并提到“我”头发太长该去理发店；“我”被这话激动，表示不想回那样的家，弟弟担心地称“我”为“女浪人”。",
+      "两人离开咖啡店，在结着薄碎冰雪的地上走，朝晨红日照着头发；停在荒败的枣树园前告别，弟弟要去学校上课，又回头劝“我”回家并问是否需要钱，“我”拒绝。",
+      "分别后叙述者仍独自游荡，感到冷，也记得弟弟的关切；不用规定文章如何收尾。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "78fedda484c9ba660c4b6fa327836f4deb8b599a27fb5bec3c34196dfd8f723d",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "3ee0f4685e18ca2dc55bd6da5c8d11eb04f810381af63c324e4ba9fc65f9b042",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "65913f5d1aca84a9941f631b818f888d49ba5a6c6ba8d5aed3323e33030ac828",
+  "generator_input_sha256": "271dd676e07f7e44f0a35b5142f612c52cae9097c95fd548277e944d613fe38b",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

@@ -1,0 +1,43 @@
+{
+  "audit": {
+    "en": {
+      "both_units": 695,
+      "dialogues": 7509,
+      "dialogues_eligible": 1960,
+      "eligible": 3612,
+      "excluded_dialogues": 199,
+      "links_checked": 7089,
+      "missing_number": 168,
+      "paired_units": 111,
+      "unique_id": 7498,
+      "unique_text": 7489,
+      "utterances": 39298
+    },
+    "zh": {
+      "both_units": 805,
+      "dialogues": 11200,
+      "dialogues_eligible": 5571,
+      "eligible": 11733,
+      "id_mismatch": 41,
+      "links_checked": 21352,
+      "paired_units": 1012,
+      "prefix_mismatch": 1493,
+      "utterances": 151982
+    }
+  },
+  "n": 3746,
+  "questions": "4aea58dcdd6d704ecb3cc23195944c62292eeab259bf4a07cae1ca175ce18813",
+  "sources": {
+    "mudoco_calling.json": "73328d3f7d4035a400ccdb9c05e5f1d724c0768c767ea8cb929dc5883d0004e0",
+    "mudoco_messaging.json": "8d8a5a61c409110008870ae991cced0f28ab85a0ea8ce15b5e3569252edc8951",
+    "mudoco_music.json": "4b9253c49a460ca1a86dd546560ec2d836827946c139012dc084eac3923513e5",
+    "mudoco_news.json": "2db846a78847edf878276b2f4c2338d71ac50472ef536ddee7aca2cbae5f6745",
+    "mudoco_reminders.json": "2047b0ac4e890767ce9bb8879bce100820e5d2ad7019d16959bd1f140627445e",
+    "mudoco_weather.json": "7be4c6469c072385d926fe80fd4e2bb888aef18bcf7b4aa5ebbf6bd74d2bb032",
+    "source-data.zip": "8f2396b96a5254df06ff7d856f78ff1f5438e1ce7d037e7a7f40152bb6e0c1cd",
+    "task4.zip": "726e9a9a94a21bd308617d601028eda100595e5e59083c60d6734a5d60f34eae",
+    "task5.zip": "9ea1107e1503e9f6adcf62d593880b53405f269e5212a2d4585210738cd79991"
+  },
+  "tasks": "ebd720fde7af94387c71ccf327abecd9f62f7134e10c25233e161c7fb78964e9",
+  "version": "referent-v1"
+}

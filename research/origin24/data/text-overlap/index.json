@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "ai_materials": 21326,
+    "ai_units": 1226915,
+    "human_materials": 21326,
+    "human_units": 1150677
+  },
+  "files": {
+    "crosswoz": "71f5619149ee3ca4e83796bf2b4d988412b0f46dd81c92713bed46fd6d896829",
+    "d2l-en": "c2a9b8311ba5bf5126d71be85e370db8ac92f0060170fd9983ed1ac3732b55e2",
+    "d2l-zh": "8cb60a31bdc2fd46ba9f2c7befa48e87ba97b7ca7b7716379464772b82ad7b1f",
+    "held-abstract": "9a83d2736b5be79474afaaaf3a8889b7a20347b9ffeff5ff796887068371ad97",
+    "held-architecture": "04447fd922c4f5b5d105b60667fe06ebaacdcdb2b561ed300a6a203751d1f81a",
+    "held-banter": "b4b0411088ad92018977d3ee97e9c220989a88e1192768082ec3b90697d9b7a6",
+    "held-context-recall": "dc0162140b59c61532f982267aefeda039ce4429369fdca6b8e1debf385dec1b",
+    "held-copywriting": "9cf6fc87ae6fb59b0b38d2fc928af217e2dc35327853f88b9f0cc82549aae2b2",
+    "held-disagreement": "56f5b2b57b5ae9c8c74f87b1490a90fcf775b4259d7c2631ce18bebcb089a1f9",
+    "held-empathy": "a5daabede051e6b082803e691798a035c728fb073f838cd01a84460f01e6fedf",
+    "held-fiction": "b0ff20999fbc7f32960ae47722dba11764b03c630782649533767419673d51be",
+    "held-localization": "5b33d397f7636b38ea2fb1bb0ab02e94ba28c1a4bd7276b3ae3a6768a373e107",
+    "held-open-qa": "eaac2db4f2429a2e9830b9e59f4c66bfc4000b0cbec8ce7ad8d5ebc5e67323e3",
+    "held-personal-essay": "f2e26e41ef59af0c96ef0edfde1d5a8c265f9b1a9a74779e6936215017c7e2e1",
+    "held-technical-blog": "e603a2b5322c61018f38aa6d9e0f7b044de38b8d50bbe14cc4b80ed34a4a4d86",
+    "wp2018": "4813acd6b671f90b62ed22ed427bd9209307683d6f88153336c5a81b57422115"
+  },
+  "pairs": {
+    "abstract": 799,
+    "architecture": 1827,
+    "banter": 2000,
+    "context-recall": 1597,
+    "copywriting": 2000,
+    "disagreement": 2000,
+    "empathy": 2000,
+    "fiction": 2000,
+    "localization": 1925,
+    "open-qa": 2000,
+    "personal-essay": 1753,
+    "technical-blog": 1425
+  },
+  "reader": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+  "version": "direct-fragments-v1",
+  "windows": [
+    6,
+    12
+  ]
+}

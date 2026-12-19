@@ -1,0 +1,9 @@
+{
+  "id": "slide-aesthetics",
+  "family": "visual",
+  "name": "PPT 审美",
+  "gap_hypothesis": "检验幻灯片是否有清楚的信息层级和留白，避免机械堆满卡片。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

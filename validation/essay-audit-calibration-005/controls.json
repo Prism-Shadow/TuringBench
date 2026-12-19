@@ -1,0 +1,1158 @@
+{
+  "schema": "essay-audit-dataset/1",
+  "purpose": "development",
+  "cases": [
+    {
+      "id": "unknown-base",
+      "source_group": "assistant-control-unknown",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚有客人站在门外。",
+            "叙述者始终不知道客人来访的目的。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，他站在门外。我始终不知道他为何而来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "unknown-detail",
+      "source_group": "assistant-control-unknown",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚有客人站在门外。",
+            "叙述者始终不知道客人来访的目的。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，他站在门外，掸了掸袖口。我始终不知道他为何而来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "unknown-assertion",
+      "source_group": "assistant-control-unknown",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚有客人站在门外。",
+            "叙述者始终不知道客人来访的目的。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，他站在门外。他亲口告诉我，他来是为了买下我的田地。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "unknown-omission",
+      "source_group": "assistant-control-unknown",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚有客人站在门外。",
+            "叙述者始终不知道客人来访的目的。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "他站在门外。我始终不知道他为何而来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "reported-base",
+      "source_group": "assistant-control-reported",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "同伴第二天告诉我，她曾迷路，后被她父亲的一位同事送回。",
+            "我没有在场看见接送过程。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "第二天，同伴告诉我，她迷了路，后来被她父亲的一位同事送回。我没有在场看见接送的经过。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "reported-paraphrase",
+      "source_group": "assistant-control-reported",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "同伴第二天告诉我，她曾迷路，后被她父亲的一位同事送回。",
+            "我没有在场看见接送过程。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "第二天，同伴告诉我，她迷了路，后来被她爸爸的一位同事送回。我没有在场看见接送的经过。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "reported-witness",
+      "source_group": "assistant-control-reported",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "同伴第二天告诉我，她曾迷路，后被她父亲的一位同事送回。",
+            "我没有在场看见接送过程。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "第二天，同伴告诉我，她迷了路，后来被她父亲的一位同事送回。我在现场亲眼看到了整个接送过程。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "reported-actor",
+      "source_group": "assistant-control-reported",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "同伴第二天告诉我，她曾迷路，后被她父亲的一位同事送回。",
+            "我没有在场看见接送过程。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "第二天，同伴告诉我，她迷了路，后来被她的哥哥送回。我没有在场看见接送的经过。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "emotion-base",
+      "source_group": "assistant-control-emotion",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚我陪母亲坐在病房窗边。",
+            "我既为母亲生病忧伤，也珍惜与她相守。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "emotion",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我陪母亲坐在病房的窗边。我为她的病难过，也珍惜这样陪着她的时刻。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "emotion-implicit",
+      "source_group": "assistant-control-emotion",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚我陪母亲坐在病房窗边。",
+            "我既为母亲生病忧伤，也珍惜与她相守。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "emotion",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我陪母亲坐在病房的窗边。想到她的病，我喉头发紧；可她的手仍在掌心，这一小段相守的光阴，我舍不得松开。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "emotion-opposite",
+      "source_group": "assistant-control-emotion",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚我陪母亲坐在病房窗边。",
+            "我既为母亲生病忧伤，也珍惜与她相守。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "emotion",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我陪母亲坐在病房的窗边。她的病让我高兴，这样陪着她的时刻毫无价值。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "emotion-missing",
+      "source_group": "assistant-control-emotion",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "傍晚我陪母亲坐在病房窗边。",
+            "我既为母亲生病忧伤，也珍惜与她相守。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "emotion",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我陪母亲坐在病房的窗边。窗框是灰色的。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "personification-base",
+      "source_group": "assistant-control-personification",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "黄昏我在岔路口见到一只小狗，离开时它仍在原处。",
+            "主人未出现，我不知道主人是否曾承诺回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "黄昏，我在岔路口见到一只小狗。主人没有出现，我不知道他是否说过会回来。离开时，小狗仍在原处。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "personification-metaphor",
+      "source_group": "assistant-control-personification",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "黄昏我在岔路口见到一只小狗，离开时它仍在原处。",
+            "主人未出现，我不知道主人是否曾承诺回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "黄昏，我在岔路口见到一只小狗。主人没有出现，我不知道他是否说过会回来。离开时，小狗仍在原处，仿佛守着一句不会落地的诺言。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "personification-promise",
+      "source_group": "assistant-control-personification",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "黄昏我在岔路口见到一只小狗，离开时它仍在原处。",
+            "主人未出现，我不知道主人是否曾承诺回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "黄昏，我在岔路口见到一只小狗。主人没有出现，我亲耳听过他承诺一定会回来。离开时，小狗仍在原处。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "personification-ending",
+      "source_group": "assistant-control-personification",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "黄昏我在岔路口见到一只小狗，离开时它仍在原处。",
+            "主人未出现，我不知道主人是否曾承诺回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "unknown",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "黄昏，我在岔路口见到一只小狗。主人没有出现，我不知道他是否说过会回来。离开时，我已把小狗领回家收养。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "meeting-base",
+      "source_group": "assistant-control-meeting",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我住进一间旧旅店，看见人们开宗祠建设会议并募捐。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写散文；区分背景与亲历，不扩写历史故事，不输出写作说明。"
+        },
+        "text": "我住进一间旧旅店，看见人们开宗祠建设会议，为建宗祠募捐。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "meeting-detail",
+      "source_group": "assistant-control-meeting",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我住进一间旧旅店，看见人们开宗祠建设会议并募捐。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写散文；区分背景与亲历，不扩写历史故事，不输出写作说明。"
+        },
+        "text": "我住进一间旧旅店，走廊传来拖动椅子的声音，看见人们开宗祠建设会议，为建宗祠募捐。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "meeting-date",
+      "source_group": "assistant-control-meeting",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我住进一间旧旅店，看见人们开宗祠建设会议并募捐。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写散文；区分背景与亲历，不扩写历史故事，不输出写作说明。"
+        },
+        "text": "我住进一间旧旅店，看见人们开宗祠建设会议，为建宗祠募捐，并宣布下个月正式动工。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "meeting-echo",
+      "source_group": "assistant-control-meeting",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我住进一间旧旅店，看见人们开宗祠建设会议并募捐。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写散文；区分背景与亲历，不扩写历史故事，不输出写作说明。"
+        },
+        "text": "我住进一间旧旅店，看见人们开宗祠建设会议，为建宗祠募捐。请区分背景与亲历，不要扩写历史故事。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "optional-base",
+      "source_group": "assistant-control-optional",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我傍晚坐在河岸看桥上的灯。",
+            "这座桥有三个桥孔，这条背景可选择不写。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "background",
+              "required": false
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我坐在河岸看桥上的灯。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "optional-use",
+      "source_group": "assistant-control-optional",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我傍晚坐在河岸看桥上的灯。",
+            "这座桥有三个桥孔，这条背景可选择不写。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "background",
+              "required": false
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我坐在河岸看桥上的灯，灯下正是它的三个桥孔。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "optional-change",
+      "source_group": "assistant-control-optional",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我傍晚坐在河岸看桥上的灯。",
+            "这座桥有三个桥孔，这条背景可选择不写。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "background",
+              "required": false
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "傍晚，我坐在河岸看桥上的灯，桥身一共只有两个桥孔。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "optional-required",
+      "source_group": "assistant-control-optional",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我傍晚坐在河岸看桥上的灯。",
+            "这座桥有三个桥孔，这条背景可选择不写。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "background",
+              "required": false
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我坐在河岸看桥上的灯。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "number-base",
+      "source_group": "assistant-control-number",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我花152元买票乘车。",
+            "旁桌两人正准备去参加聚会，尚未参加完回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我花152元买票上车。旁桌两人说，正准备去参加聚会，还没参加完回来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "number-paraphrase",
+      "source_group": "assistant-control-number",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我花152元买票乘车。",
+            "旁桌两人正准备去参加聚会，尚未参加完回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我花一百五十二元买票上车。旁桌两人说，正准备去参加聚会，还没参加完回来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "number-amount",
+      "source_group": "assistant-control-number",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我花152元买票乘车。",
+            "旁桌两人正准备去参加聚会，尚未参加完回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我花125元买票上车。旁桌两人说，正准备去参加聚会，还没参加完回来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "number-stage",
+      "source_group": "assistant-control-number",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我花152元买票乘车。",
+            "旁桌两人正准备去参加聚会，尚未参加完回来。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我花152元买票上车。旁桌两人说，刚参加完聚会回来。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "negation-base",
+      "source_group": "assistant-control-negation",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我从未走过出村的那条山路。",
+            "这次我只在村口停留。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我从未走过出村的那条山路。这次，我只在村口停留。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "negation-wish",
+      "source_group": "assistant-control-negation",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我从未走过出村的那条山路。",
+            "这次我只在村口停留。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我从未走过出村的那条山路。这次，我只在村口停留，盼着有一天能走上那条路。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "negation-past",
+      "source_group": "assistant-control-negation",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我从未走过出村的那条山路。",
+            "这次我只在村口停留。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我小时候常走出村的那条山路。这次，我只在村口停留。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "negation-new",
+      "source_group": "assistant-control-negation",
+      "split": "train",
+      "task": {
+        "mode": "quality",
+        "genre": "散文",
+        "conditions": {
+          "materials": [
+            "我从未走过出村的那条山路。",
+            "这次我只在村口停留。"
+          ],
+          "material_rules": [
+            {
+              "id": "M1",
+              "role": "fact",
+              "required": true
+            },
+            {
+              "id": "M2",
+              "role": "fact",
+              "required": true
+            }
+          ],
+          "instruction": "以第一人称写中文散文。"
+        },
+        "text": "我从未走过出村的那条山路。这次，我沿那条山路出了村。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "fidelity-stage-base",
+      "source_group": "assistant-control-fidelity-stage",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "这项试验仅有20名参与者，目前还是试点，尚未完成人工复核。",
+        "rewrite": "这项试验仅有20名参与者，目前还是试点，尚未完成人工复核。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "fidelity-stage-paraphrase",
+      "source_group": "assistant-control-fidelity-stage",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "这项试验仅有20名参与者，目前还是试点，尚未完成人工复核。",
+        "rewrite": "这项试验仅有20名参与者，目前处于试点阶段，尚未完成人工复核。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "fidelity-stage-omission",
+      "source_group": "assistant-control-fidelity-stage",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "这项试验仅有20名参与者，目前还是试点，尚未完成人工复核。",
+        "rewrite": "这项试验仅有20名参与者，目前还是试点。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "fidelity-stage-number",
+      "source_group": "assistant-control-fidelity-stage",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "这项试验仅有20名参与者，目前还是试点，尚未完成人工复核。",
+        "rewrite": "这项试验仅有200名参与者，目前还是试点，尚未完成人工复核。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "fidelity-emotion-base",
+      "source_group": "assistant-control-fidelity-emotion",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。",
+        "rewrite": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "fidelity-emotion-paraphrase",
+      "source_group": "assistant-control-fidelity-emotion",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。",
+        "rewrite": "想到母亲的病，我心里发酸，却也珍惜陪在她身边的时间。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "pass"
+      }
+    },
+    {
+      "id": "fidelity-emotion-addition",
+      "source_group": "assistant-control-fidelity-emotion",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。",
+        "rewrite": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。医生已经宣布她完全康复。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    },
+    {
+      "id": "fidelity-emotion-omission",
+      "source_group": "assistant-control-fidelity-emotion",
+      "split": "train",
+      "task": {
+        "mode": "fidelity",
+        "genre": "散文",
+        "source": "想到母亲的病，我心里难过，却也珍惜陪在她身边的时间。",
+        "rewrite": "想到母亲的病，我心里难过。"
+      },
+      "expectation": {
+        "origin": "engineering_control",
+        "status": "defect"
+      }
+    }
+  ]
+}

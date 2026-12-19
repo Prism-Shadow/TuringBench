@@ -1,0 +1,90 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-browser-aajfwoq",
+  "collection": "public-001",
+  "family": "behavior",
+  "domain": "browser-exploration",
+  "domain_name": "浏览器探索",
+  "title": "站内寻找入门文章",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX-full/tree/main/demonstrations/aajfwoq",
+    "fetched_at": "2026-12-06T03:02:52.492392+00:00",
+    "sha256": "27c545db60b8490d25e82cb235cf2ec3a531ba26a9ec32806f8ac955f3463b9d",
+    "bytes": 2121405,
+    "github_blob_sha": null,
+    "cache_file": "weblinx-aajfwoq.json",
+    "title": "WebLINX demonstration aajfwoq",
+    "author": "研究招募的 instructor / navigator；McGill-NLP 数据集团队",
+    "publication_date": "2024（数据集论文）",
+    "license": "CC BY-NC-SA 4.0（主数据卡）；网页第三方内容另有原权利。",
+    "license_url": "https://huggingface.co/datasets/McGill-NLP/WebLINX",
+    "source_group": "session:weblinx-aajfwoq",
+    "human_evidence": "数据卡描述人类导航员与指导者；原 replay 包含实际对话、浏览器动作、时间与状态文件引用。",
+    "event_type": "elicited_browser_demonstration",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "任务、具体人类动作和时间字段可逐条核对。",
+    "limitations": [
+      "没有下载并恢复全部页面快照，当前不可作为可执行 benchmark。",
+      "轨迹经过简化，仅保存观察顺序与部分动作字段，不宣称是完整可回放日志。",
+      "需进一步核查 AI 辅助工具使用；同数据集已发现别的示例明确用 ChatGPT。",
+      "时间包含思考、网络和等待指令，不等同纯运动反应时间。"
+    ],
+    "inspection": "raw_replay_events_read"
+  },
+  "reference": {
+    "locator": "data[8:21]，索引从 0 开始",
+    "files": [
+      {
+        "path": "02_questions/behavior/browser-exploration/public/pub-browser-aajfwoq/reference.txt",
+        "sha256": "b7e5af4e7079461db107080557a85456679c2ced65b78d42f289dae0255e0af7",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/behavior/browser-exploration/public/pub-browser-aajfwoq/prompt.md",
+    "materials": [],
+    "prompt_origin": "observed_instruction_translated_and_scoped",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "结果能回溯到所见页面",
+      "真实执行、保留时间和动作，不生成虚构 JSON 轨迹",
+      "成功率和无效操作先于拟人度计分"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/behavior/browser-exploration/public/pub-browser-aajfwoq/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

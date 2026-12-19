@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "fiction-007",
+  "domain_id": "fiction",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-02",
+  "scenario_variant": 2,
+  "prompt": "任务领域：小说叙事。\n已知材料（虚构评测情境）：\n小城夜间图书室：闭馆延后到 22:00，夜间只有一位管理员；一名读者每周二来还一本同样的书。预约系统每天最多处理 80 笔，不能保存读者的借阅正文。\n本题要求：从一个局部细节进入主题，删去结尾的泛化说教。\n交付：800–1200 字短篇。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "800–1200 字短篇",
+  "rubric_id": "fiction-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "0a5049c60247e905940003472ee24746ae34942d52c642704c53fa740fcfd9a3"
+}

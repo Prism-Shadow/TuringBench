@@ -1,0 +1,60 @@
+{
+  "checks": {
+    "arrival": "窗口内到达目标",
+    "drift": "离目标更远的步数占比",
+    "efficiency": "每步缩短的最短路径距离",
+    "revisit": "重复页比例"
+  },
+  "columns": [
+    "arrival",
+    "back",
+    "category",
+    "degree_max",
+    "degree_mid",
+    "drift",
+    "efficiency",
+    "finish_dist",
+    "late_effort",
+    "lost_ground",
+    "n_events",
+    "offcourse",
+    "progress",
+    "revisit",
+    "sideways"
+  ],
+  "counts": {
+    "cal": 1205,
+    "dev": 863,
+    "test": 1227,
+    "train": 4905
+  },
+  "description": {
+    "arrival": "窗口内到达目标",
+    "back": "返回操作比例",
+    "category": "与目标同类页面比例",
+    "degree_max": "经过页面的最大出链数",
+    "degree_mid": "经过页面的出链数中位数",
+    "drift": "离目标更远的步数占比",
+    "efficiency": "每步缩短的最短路径距离",
+    "finish_dist": "最后一步距目标的跳数",
+    "late_effort": "后半段接近目标的步数占比",
+    "lost_ground": "最接近目标后退回的距离",
+    "n_events": "记录步数",
+    "offcourse": "连续未接近目标的最长步数",
+    "progress": "向目标靠近的步数占比",
+    "revisit": "重复页比例",
+    "sideways": "目标距离不变比例"
+  },
+  "domain": "browser-exploration",
+  "family": "behavior",
+  "groups": {
+    "cal": 1205,
+    "dev": 863,
+    "test": 1227,
+    "train": 4905
+  },
+  "label": "浏览器探索",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "746e0d1a1075f262fb512a6a599f078f30c0d576f6b21084e1aef3bc1cf71bc4"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "essay-revision-curator-summary/1",
+  "plan_sha256": "c6ac85899ac743394a63c89d9870d62815ea29f7c8acecd3bc6e1657cbdd5d2d",
+  "notes_sha256": "364398849aa015ceed7bc778a40abd1355ca69ad3919d787a5435b3bdb3c719e",
+  "origin": "assistant_curator_observation",
+  "possible_content_issues": 1,
+  "expression_observations": 2,
+  "human_decisions": 0,
+  "machine_scores_changed": false,
+  "formal_accepted": 0
+}

@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "personal-essay",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+      "novel_phrases": 194,
+      "pairs": 430,
+      "sha256": "6694ba2686041279f45289bb8e4a2a229fd8432c6240a02fa1c07474bb9b3ee7"
+    },
+    "ref": "3ce9e6a033febe3090c4c3a83c8d978c12a2424b1cb374bf78d8cf71e077ce46"
+  },
+  "sha256": "0eb415849c6a7cc441c1f06289f0a88659e0213015e5f2286ddafc935933afd2"
+}

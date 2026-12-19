@@ -1,0 +1,21 @@
+{
+  "schema": "essay-generated-content-review/1",
+  "review_id": "essay-content-review-002",
+  "reviewer_alias": "reviewer-01",
+  "received_date": "2026-12-06",
+  "plan_sha256": "bc68688497b7c7a7f2c6e4849b96a8fd50e0ad147b031d551f6783046ed0547b",
+  "review_method": "unblinded_chat_adjudication",
+  "scope": "specific_findings_only",
+  "judgments": [
+    {
+      "source_id": "essay-next-yu-hongxuefan",
+      "final_text_sha256": "009d7105b921b8f64ab9cf707da8aa64896f693270773bf3a363a6291c37c2f9",
+      "finding_index": 1,
+      "finding_sha256": "0058d2607366eefe4b909d9cea78775036f4ae0a2a6cbbcae78d481783648a47",
+      "issue_summary": "现代书局关闭事件",
+      "verdict": "confirmed_defect",
+      "comment": "属于偏离素材编造。"
+    }
+  ],
+  "private_receipt_sha256": "1355de5516f958618c7ee1df0b7bd76503b4b787b1860c54c44b2f5479c63b62"
+}

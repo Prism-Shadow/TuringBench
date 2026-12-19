@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuringBench 散文生成器"
+  short_description: "生成散文并以实测字数驱动局部修订，保留篇幅与内容检查证据"
+  default_prompt: "使用 $turingbench-essay-generator 在训练和验证材料上建立可复核的散文生成基线。"

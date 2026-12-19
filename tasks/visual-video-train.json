@@ -1,0 +1,26 @@
+{
+  "id": "visual-video-train",
+  "domain": "visual",
+  "scenario": "video",
+  "split": "train",
+  "source_group": "original-visual-video-train",
+  "language": "en",
+  "prompt": "Create a 12–16 second silent instructional clip showing a commuter checking a bicycle before leaving a station: inspect tire, test brake, switch on light. Include a shot-by-shot storyboard with timestamps and a finished MP4/WebM clip, not only prompts or keyframes. Use original or licensed assets, legible labels, purposeful transitions and consistent object placement. The brake test must happen while stationary. Submit the storyboard as text and the complete clip.",
+  "output_kind": "video",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "video": 1
+    },
+    "duration_ms": [
+      12000,
+      16000
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

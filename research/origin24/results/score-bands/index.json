@@ -1,0 +1,19 @@
+{
+  "draws": 2000,
+  "no_auto_rating": {
+    "direct": 0,
+    "lora": 0,
+    "reference": 0,
+    "review": 0
+  },
+  "outputs": {
+    "direct-auto": 14670,
+    "direct-known": 14670,
+    "lora-auto": 16696,
+    "lora-known": 59192,
+    "reference-auto": 16696,
+    "reference-known": 59192,
+    "review-auto": 14670,
+    "review-known": 14670
+  }
+}

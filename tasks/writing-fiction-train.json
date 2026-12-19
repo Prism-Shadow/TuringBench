@@ -1,0 +1,23 @@
+{
+  "id": "writing-fiction-train",
+  "domain": "writing",
+  "scenario": "fiction",
+  "split": "train",
+  "source_group": "original-writing-fiction-train",
+  "language": "en",
+  "prompt": "A volunteer named Mara repairs the only radio at a remote weather station before a storm. Her colleague wants to leave before the road floods. The radio works at the end, but the colleague has already left. Write a 350–550 word scene in close third person. Make the conflict legible through actions and dialogue; do not append a lesson or explanatory summary.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

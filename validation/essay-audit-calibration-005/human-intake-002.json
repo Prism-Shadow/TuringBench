@@ -1,0 +1,197 @@
+{
+  "schema": "essay-audit-calibration-pair/1",
+  "stage": "two_final_reviews_before_adjudication",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "model_plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+  "current_reviewers": 2,
+  "eligible_reviewers": 2,
+  "independence": "self_attested_not_identity_verified",
+  "source_groups": 5,
+  "submissions": [
+    {
+      "slot": "reviewer-a",
+      "status": "final",
+      "original_sha256": "b32e3b0662d500618524b735526179ad7d35170398a1f2d2b7c4e36a9713e03a",
+      "previous_source_sha256": "d1c296b9b4fea6d74dee378cfe4176c097f6cd80cf858bf235022ee9b1f74bd8",
+      "previous_source_kind": "final",
+      "supersedes_registered_receipt": "d1c296b9b4fea6d74dee378cfe4176c097f6cd80cf858bf235022ee9b1f74bd8",
+      "changed_answer_positions": [],
+      "answers": 15,
+      "eligible": true,
+      "independent": true,
+      "unassisted": true,
+      "seen_model_verdicts": false,
+      "statuses": {
+        "pass": 11,
+        "defect": 4
+      },
+      "severities": {
+        "none": 11,
+        "minor": 4
+      }
+    },
+    {
+      "slot": "reviewer-b",
+      "status": "final",
+      "original_sha256": "1fbdd4f01076b8847162b6aef61c9d0deb1a301dd95e7f598db9b9a81970ab0c",
+      "previous_source_sha256": "c3a03d1e130a556d4aecbeb35c1d47f2c7efefcc42d80325d3a4ab73b626d571",
+      "previous_source_kind": "draft",
+      "supersedes_registered_receipt": null,
+      "changed_answer_positions": [
+        2,
+        13,
+        14
+      ],
+      "answers": 15,
+      "eligible": true,
+      "independent": true,
+      "unassisted": true,
+      "seen_model_verdicts": false,
+      "statuses": {
+        "pass": 6,
+        "uncertain": 1,
+        "defect": 8
+      },
+      "severities": {
+        "none": 6,
+        "uncertain": 1,
+        "major": 4,
+        "minor": 4
+      }
+    }
+  ],
+  "agreement": {
+    "double_reviewed": 15,
+    "same_overall_status": 8,
+    "pair_matrix": [
+      {
+        "a": "defect",
+        "b": "defect",
+        "count": 3
+      },
+      {
+        "a": "defect",
+        "b": "pass",
+        "count": 1
+      },
+      {
+        "a": "pass",
+        "b": "defect",
+        "count": 5
+      },
+      {
+        "a": "pass",
+        "b": "pass",
+        "count": 5
+      },
+      {
+        "a": "pass",
+        "b": "uncertain",
+        "count": 1
+      }
+    ],
+    "same_decision_per_axis": {
+      "coverage": 14,
+      "factuality": 12,
+      "expression": 11
+    },
+    "fully_agreed": 6,
+    "agreed_severity": {
+      "none": 5,
+      "minor": 1
+    },
+    "pending_count": 9,
+    "pending_reasons": {
+      "uncertain": 1,
+      "different_overall_decision": 6,
+      "different_severity": 1,
+      "different_axes": 1
+    }
+  },
+  "model_comparison": {
+    "attempts": 15,
+    "valid": 15,
+    "pass_candidates": 5,
+    "flagged": 10,
+    "pass_candidates_with_resolved_label": 2,
+    "pass_candidates_awaiting_adjudication": 3,
+    "resolved_matrix": [
+      {
+        "human": "defect",
+        "astra": "defect",
+        "count": 1
+      },
+      {
+        "human": "pass",
+        "astra": "defect",
+        "count": 3
+      },
+      {
+        "human": "pass",
+        "astra": "pass",
+        "count": 2
+      }
+    ],
+    "resolved_normal_groups": 4,
+    "normal_false_flags": 3,
+    "resolved_normal_cases": 5,
+    "false_flags_with_minor_findings_only": 3,
+    "both_reviewers_flag_but_astra_pass_pending": 1,
+    "confirmed_serious_defects": 0,
+    "serious_escape_rate": null,
+    "approved_serious_error_rate": null,
+    "coverage": 0.3333333333333333,
+    "provisional_normal_false_alarm_rate": 0.6,
+    "lowest_possible_full_batch_false_alarm_rate_if_resolved_votes_hold": 0.375
+  },
+  "adjudication": {
+    "items": 9,
+    "packet_sha256": "ccc5b8cfe0eef4ddfe3fee67ca356a61e2d9c0e70b609d2fe628f5780f4c4c90",
+    "html_sha256": "db8449be1b9ee24e2b0f973add8474bac67bfca7652daf5a99423f6fb35fb7c5",
+    "human_adjudications_received": 0
+  },
+  "gate_checks": {
+    "approved_serious_error_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "serious_defect_escape_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "normal_false_alarm_point_rate": {
+      "value": 0.6,
+      "limit": 0.05,
+      "status": "not_met"
+    },
+    "automation_coverage": {
+      "value": 0.3333333333333333,
+      "minimum": 0.7,
+      "status": "not_met"
+    },
+    "human_time_saving": {
+      "value": null,
+      "minimum": 0.5,
+      "status": "pending"
+    },
+    "held_out_test": {
+      "status": "pending",
+      "reason": "This package is explicitly development data"
+    },
+    "complete_independent_labels": {
+      "status": "pending"
+    }
+  },
+  "human_replacement_validated": false,
+  "automatic_release_enabled": false,
+  "new_inference_calls": 0,
+  "interpretation": [
+    "Development pilot with 15 texts from five sources. Grouped variants are correlated.",
+    "Only matching non-uncertain human axes and severity produce resolved labels. Unresolved cases do not become model errors or passes.",
+    "The reported false-alarm rate pertains to the five agreed-normal texts only. No population confidence bound is claimed.",
+    "The optimistic bound for this batch holds the existing labels fixed and counts all pending model passes as normal and all pending model flags as defects.",
+    "Model candidates simulate the frozen routing rule. No text has been automatically released."
+  ]
+}

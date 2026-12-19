@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "banter",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+          "novel_phrases": 256,
+          "pairs": 701,
+          "sha256": "f69e317799205478e1a92fc4e9a27fcdb2779c4fc33f5476aa43a4f632617575"
+        },
+        "ref": "3f8353e437125c937899840e1000dcdd76f5ebecba4dc37421360a07df8df31f"
+      },
+      "domain": "banter",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "95c3c95f4300b8202840ae6a9badef1d0ace5504ae1e3cb10796ab53634333be",
+    "queries": 2984,
+    "samples": 3505,
+    "tasks": "201af8cc60e3fc9e5364c2d06ec98884859aec5f62ea1c3ea50d223fd75538e8"
+  },
+  "sha256": "9e662dfffe0cf31aa9cd2de6aa9b803e4a263a9d9e638c9eeae13bb9857710e3"
+}

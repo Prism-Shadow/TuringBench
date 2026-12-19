@@ -1,0 +1,24 @@
+{
+  "schema": "provider-access-observations/1",
+  "source": "agent tool observations; no raw credential or response body",
+  "endpoint": "https://cf.api.fan/v1/models",
+  "before_run": {
+    "catalog_request_succeeded": true,
+    "catalog_count": 9,
+    "target_listed": true
+  },
+  "after_run": {
+    "http_status": 401
+  },
+  "inference_failures": [
+    {
+      "job_id": "job-00011",
+      "failure": "Provider HTTP 401; response body withheld"
+    },
+    {
+      "job_id": "job-00012",
+      "failure": "Provider HTTP 401; response body withheld"
+    }
+  ],
+  "cause": "Authentication rejection observed; specific cause not established; no inference retries."
+}

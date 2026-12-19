@@ -1,0 +1,77 @@
+[
+  {
+    "source_id": "mit-marketing-1-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-2-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-3-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-4-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-5-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-6-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-marketing-7-pdf",
+    "reason": "多张幻灯片排在同一 PDF 讲义页；未拆分归一化，暂不作单页审美参照。",
+    "decision": "exclude_current_pairing"
+  },
+  {
+    "source_id": "mit-policy-8-pdf",
+    "reason": "已见页面明确标记第三方 All rights reserved；不可直接按整套 CC 许可重新分发。",
+    "decision": "exclude_redistribution"
+  },
+  {
+    "source_id": "mit-policy-3-pdf",
+    "reason": "第 7 页含 Elsevier 排除许可图片；本次仅收录物理页 2—6。",
+    "decision": "exclude_page_7"
+  },
+  {
+    "source_id": "weblinx-aaabtsd",
+    "reason": "event 36 的参与者明确说明摘要来自 ChatGPT，不能标为纯真人写作。未收录该会话为正样本。",
+    "decision": "reject_mixed_authorship"
+  },
+  {
+    "source_id": "videocua-Conky",
+    "reason": "task 106653 要求检查版本，但动作日志只有 MOVE_TO，缺少命令与结果。",
+    "decision": "reject_task_106653"
+  },
+  {
+    "source_id": "videocua-GrassGIS",
+    "reason": "本轮小包仅见菜单打开/展开工具等单次点击，不能充当跨文件完整桌面工作流。",
+    "decision": "exclude_scope_mismatch"
+  },
+  {
+    "source_id": "sintel-animatic",
+    "reason": "作者说明早期打斗分镜不连贯；保留开发过程候选，不作优质完成稿。",
+    "decision": "hold_quality"
+  },
+  {
+    "source_id": "wiki-空山靈雨",
+    "reason": "下载的是版本导航页，不能当作作品正文；另取得 1925 版，但本批未完成具体篇目筛选。",
+    "decision": "exclude_index_page"
+  },
+  {
+    "source_id": "luxun-text",
+    "reason": "此电子版未检出《从百草园到三味书屋》《父亲的病》章节，不以书名推定包含全部篇目。",
+    "decision": "do_not_invent_missing_chapters"
+  }
+]

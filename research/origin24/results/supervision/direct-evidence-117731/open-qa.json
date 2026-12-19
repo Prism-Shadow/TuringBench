@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "open-qa",
+  "run": "direct-evidence-117731",
+  "sha256": "b7ea4fb2da5cbba215e9ed49107be2cf1b2296c660a3ceff9e0b1fd1607c6213",
+  "source": "e2b5fe231344ff6bf12b25ea3e3d283417e09f52baf9f57eddc13636650260ef",
+  "weights": "e79f7fa13a13c6242544e632526d62ad117c460f2aeea8dca2123560f4a95934"
+}

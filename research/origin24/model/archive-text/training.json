@@ -1,0 +1,675 @@
+{
+  "adapter_sha256": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+  "base": "Qwen/Qwen3-0.6B",
+  "best": "epoch-2",
+  "complete": true,
+  "data": {
+    "abstract": {
+      "dev_pairs": 96,
+      "input_set_sha256": "8fcb773446de3c71badda1c1af2ff0b69f7a5a65b16660dcabc81803efeee201",
+      "supervision_sha256": "d8dfec7a494285317661b8ffb566d13eb83ba187ce4e70b310c1d8f32ac7a136",
+      "train_pairs": 799
+    },
+    "architecture": {
+      "dev_pairs": 96,
+      "input_set_sha256": "7f91f4f6639b5f991df81bbe5fc8a8d61757db68ea8853d05493c6797581dd75",
+      "supervision_sha256": "02dee4fae2620004c11bb308f3074fe01d2d955c05a138a8ece85ce7d3a0314e",
+      "train_pairs": 1827
+    },
+    "banter": {
+      "dev_pairs": 96,
+      "input_set_sha256": "628126a553479d4d7b86ff6ed0ff1a94281ff1859a93cfbd3b669164b0975a2e",
+      "supervision_sha256": "72dac481a2d8ca55d99dc7d55699e6e89f9f6f2c2a4227eb30485c95d16dcf4b",
+      "train_pairs": 2000
+    },
+    "context-recall": {
+      "dev_pairs": 96,
+      "input_set_sha256": "fc16a505ab48e1440f6d1e6341c8360a9ea69c59eacf6c2a931b85f54f30e0ea",
+      "supervision_sha256": "a16275a082e94634730d4c3ebd3bf581bf32c1dc62cce093731acd8f967605fc",
+      "train_pairs": 1597
+    },
+    "copywriting": {
+      "dev_pairs": 96,
+      "input_set_sha256": "73ee5f2479647e7c87af136027b1d03ace043ef1627c507fe371d17401bac8de",
+      "supervision_sha256": "7d103d6c52972b765dc47d5a018afa1f963066ce89aa875aa71a44f3a2cae65a",
+      "train_pairs": 2000
+    },
+    "disagreement": {
+      "dev_pairs": 96,
+      "input_set_sha256": "10fd60e7afe378a0241e94173db62750c726381a61f2dcc31301407353c1c340",
+      "supervision_sha256": "53ef98400d1dab4e855f058a90cde0560b23f2b605ae944c215d18168c450ec8",
+      "train_pairs": 2000
+    },
+    "empathy": {
+      "dev_pairs": 96,
+      "input_set_sha256": "378db822774670f1e1b221310cc97ea6dbedcb398538d656bc426ae5f8f1215e",
+      "supervision_sha256": "1cb3948d25e42e309361b3ae4acb0dd9d2390a605c7ca31216f6ca3102e9a270",
+      "train_pairs": 2000
+    },
+    "fiction": {
+      "dev_pairs": 96,
+      "input_set_sha256": "aee4301afca7b3684973e1d3d98c0cefcb0107c4c67d176f6d00729d95200844",
+      "supervision_sha256": "cf95122da78d644dbf3ce8cfcc5b875edadccae131fe108e9613e768b872377e",
+      "train_pairs": 2000
+    },
+    "localization": {
+      "dev_pairs": 96,
+      "input_set_sha256": "24301e1e23739873ffb868338a4bd433fafb1b0b27506f56c999b3fbf66aa8f8",
+      "supervision_sha256": "9c967bc92328470b3b6cd165200a4382dfcde67e697ed6f6bc914cbd64f08c72",
+      "train_pairs": 1925
+    },
+    "open-qa": {
+      "dev_pairs": 96,
+      "input_set_sha256": "243d538ea967d901d10ac3bb7a8c041f4a5221284f31300015977c20e5a2dea2",
+      "supervision_sha256": "eaa72dd945707d2da920ca38a46d86d936ca29c7f92a1287e2513cb9683a22d1",
+      "train_pairs": 2000
+    },
+    "personal-essay": {
+      "dev_pairs": 96,
+      "input_set_sha256": "7bd7fd87b5d13358a0a124ec469e256df66114244021a13cdc88bc8da485c5d1",
+      "supervision_sha256": "ec7988b8bffafc3def043acf80a436809cee533e2e36439ad6b97a81fff78a95",
+      "train_pairs": 1451
+    },
+    "technical-blog": {
+      "dev_pairs": 83,
+      "input_set_sha256": "984cbdbeb392900717b06ec95d0e854980c4639be554fcc3f99c17b0483e434d",
+      "supervision_sha256": "3bdc86f94b5a68c3a7ab5d3338de2fa27629ce453b1ee801bb4149cb7e202297",
+      "train_pairs": 1174
+    }
+  },
+  "device": "NVIDIA GeForce RTX 5070",
+  "epochs": {
+    "epoch-1": {
+      "dev": {
+        "domains": {
+          "abstract": {
+            "auc": 0.9628363715277779,
+            "evidence_exact": 0.005208333333333333,
+            "evidence_recall": 0.2669270833333333,
+            "grammar": 1.0,
+            "log_loss": 0.24498909027439683,
+            "n": 192
+          },
+          "architecture": {
+            "auc": 0.9985894097222222,
+            "evidence_exact": 0.109375,
+            "evidence_recall": 0.5568576388888888,
+            "grammar": 1.0,
+            "log_loss": 0.04276155236089194,
+            "n": 192
+          },
+          "banter": {
+            "auc": 0.9431423611111112,
+            "evidence_exact": 0.734375,
+            "evidence_recall": 0.8828125,
+            "grammar": 1.0,
+            "log_loss": 0.31799883938800044,
+            "n": 192
+          },
+          "context-recall": {
+            "auc": 0.9441731770833334,
+            "evidence_exact": 0.4895833333333333,
+            "evidence_recall": 0.8072916666666666,
+            "grammar": 1.0,
+            "log_loss": 0.3265449173216434,
+            "n": 192
+          },
+          "copywriting": {
+            "auc": 1.0,
+            "evidence_exact": 0.052083333333333336,
+            "evidence_recall": 0.4092881944444445,
+            "grammar": 1.0,
+            "log_loss": 0.0005884846519435062,
+            "n": 192
+          },
+          "disagreement": {
+            "auc": 0.9675021701388888,
+            "evidence_exact": 0.625,
+            "evidence_recall": 0.8203125,
+            "grammar": 1.0,
+            "log_loss": 0.23326135280943927,
+            "n": 192
+          },
+          "empathy": {
+            "auc": 0.9685872395833334,
+            "evidence_exact": 0.703125,
+            "evidence_recall": 0.8741319444444445,
+            "grammar": 1.0,
+            "log_loss": 0.2631263735698044,
+            "n": 192
+          },
+          "fiction": {
+            "auc": 0.9824761284722222,
+            "evidence_exact": 0.171875,
+            "evidence_recall": 0.5611979166666666,
+            "grammar": 1.0,
+            "log_loss": 0.10968263509380956,
+            "n": 192
+          },
+          "localization": {
+            "auc": 0.7793511284722222,
+            "evidence_exact": 0.09375,
+            "evidence_recall": 0.4461805555555555,
+            "grammar": 1.0,
+            "log_loss": 0.565335956120805,
+            "n": 192
+          },
+          "open-qa": {
+            "auc": 0.9985351562500001,
+            "evidence_exact": 0.052083333333333336,
+            "evidence_recall": 0.3611111111111111,
+            "grammar": 1.0,
+            "log_loss": 0.048025336588331136,
+            "n": 192
+          },
+          "personal-essay": {
+            "auc": 0.9939236111111112,
+            "evidence_exact": 0.08854166666666667,
+            "evidence_recall": 0.46527777777777785,
+            "grammar": 1.0,
+            "log_loss": 0.11297747928357359,
+            "n": 192
+          },
+          "technical-blog": {
+            "auc": 0.9827260850631441,
+            "evidence_exact": 0.04819277108433735,
+            "evidence_recall": 0.4141566265060241,
+            "grammar": 1.0,
+            "log_loss": 0.12800252452109573,
+            "n": 166
+          }
+        },
+        "macro": {
+          "auc": 0.9601535698779472,
+          "evidence_exact": 0.2644327309236948,
+          "evidence_recall": 0.5721287929495761,
+          "grammar": 1.0,
+          "log_loss": 0.1994412118319779
+        },
+        "utility": 1.0239772674459973
+      },
+      "loss": [
+        [
+          1,
+          7.368227
+        ],
+        [
+          25,
+          4.620566
+        ],
+        [
+          50,
+          1.041163
+        ],
+        [
+          75,
+          0.755373
+        ],
+        [
+          100,
+          0.68438
+        ],
+        [
+          125,
+          0.695994
+        ],
+        [
+          150,
+          0.632438
+        ],
+        [
+          175,
+          0.539577
+        ],
+        [
+          200,
+          0.482617
+        ],
+        [
+          225,
+          0.457729
+        ],
+        [
+          250,
+          0.483653
+        ],
+        [
+          275,
+          0.468296
+        ],
+        [
+          300,
+          0.448414
+        ],
+        [
+          325,
+          0.435014
+        ],
+        [
+          350,
+          0.428749
+        ],
+        [
+          375,
+          0.434732
+        ],
+        [
+          400,
+          0.391505
+        ],
+        [
+          425,
+          0.416664
+        ],
+        [
+          450,
+          0.417595
+        ],
+        [
+          475,
+          0.377463
+        ],
+        [
+          500,
+          0.406458
+        ],
+        [
+          525,
+          0.423722
+        ],
+        [
+          550,
+          0.406926
+        ],
+        [
+          575,
+          0.380456
+        ],
+        [
+          600,
+          0.393966
+        ],
+        [
+          625,
+          0.391686
+        ],
+        [
+          650,
+          0.379474
+        ],
+        [
+          675,
+          0.379986
+        ],
+        [
+          693,
+          0.352399
+        ]
+      ]
+    },
+    "epoch-2": {
+      "dev": {
+        "domains": {
+          "abstract": {
+            "auc": 0.985568576388889,
+            "evidence_exact": 0.010416666666666666,
+            "evidence_recall": 0.2921006944444445,
+            "grammar": 1.0,
+            "log_loss": 0.16395330371792435,
+            "n": 192
+          },
+          "architecture": {
+            "auc": 0.9981553819444444,
+            "evidence_exact": 0.13020833333333334,
+            "evidence_recall": 0.6093749999999999,
+            "grammar": 1.0,
+            "log_loss": 0.03529275623478354,
+            "n": 192
+          },
+          "banter": {
+            "auc": 0.9452582465277778,
+            "evidence_exact": 0.7447916666666666,
+            "evidence_recall": 0.8854166666666666,
+            "grammar": 1.0,
+            "log_loss": 0.31998789251421406,
+            "n": 192
+          },
+          "context-recall": {
+            "auc": 0.9590386284722223,
+            "evidence_exact": 0.5572916666666666,
+            "evidence_recall": 0.8224826388888888,
+            "grammar": 1.0,
+            "log_loss": 0.25949536262684986,
+            "n": 192
+          },
+          "copywriting": {
+            "auc": 1.0,
+            "evidence_exact": 0.041666666666666664,
+            "evidence_recall": 0.49262152777777773,
+            "grammar": 1.0,
+            "log_loss": 0.0001923830437639697,
+            "n": 192
+          },
+          "disagreement": {
+            "auc": 0.9814995659722221,
+            "evidence_exact": 0.7135416666666666,
+            "evidence_recall": 0.8576388888888888,
+            "grammar": 1.0,
+            "log_loss": 0.18409546916159622,
+            "n": 192
+          },
+          "empathy": {
+            "auc": 0.9728732638888888,
+            "evidence_exact": 0.7135416666666666,
+            "evidence_recall": 0.8723958333333334,
+            "grammar": 1.0,
+            "log_loss": 0.23647258895404574,
+            "n": 192
+          },
+          "fiction": {
+            "auc": 0.9869791666666667,
+            "evidence_exact": 0.20833333333333334,
+            "evidence_recall": 0.584201388888889,
+            "grammar": 1.0,
+            "log_loss": 0.09022530002768041,
+            "n": 192
+          },
+          "localization": {
+            "auc": 0.829806857638889,
+            "evidence_exact": 0.140625,
+            "evidence_recall": 0.4904513888888889,
+            "grammar": 1.0,
+            "log_loss": 0.5047131481107017,
+            "n": 192
+          },
+          "open-qa": {
+            "auc": 0.999294704861111,
+            "evidence_exact": 0.057291666666666664,
+            "evidence_recall": 0.38715277777777773,
+            "grammar": 1.0,
+            "log_loss": 0.031735294895700226,
+            "n": 192
+          },
+          "personal-essay": {
+            "auc": 0.9951714409722222,
+            "evidence_exact": 0.06770833333333333,
+            "evidence_recall": 0.4470486111111111,
+            "grammar": 1.0,
+            "log_loss": 0.09029992509435163,
+            "n": 192
+          },
+          "technical-blog": {
+            "auc": 0.9839599361300624,
+            "evidence_exact": 0.04216867469879518,
+            "evidence_recall": 0.4302208835341365,
+            "grammar": 1.0,
+            "log_loss": 0.10488561941961506,
+            "n": 166
+          }
+        },
+        "macro": {
+          "auc": 0.9698004807886164,
+          "evidence_exact": 0.28563211178045517,
+          "evidence_recall": 0.5975921916834003,
+          "grammar": 1.0,
+          "log_loss": 0.1684457536501022
+        },
+        "utility": 1.0367005027514677
+      },
+      "loss": [
+        [
+          700,
+          0.353333
+        ],
+        [
+          725,
+          0.362896
+        ],
+        [
+          750,
+          0.358
+        ],
+        [
+          775,
+          0.357073
+        ],
+        [
+          800,
+          0.340481
+        ],
+        [
+          825,
+          0.355081
+        ],
+        [
+          850,
+          0.346773
+        ],
+        [
+          875,
+          0.348634
+        ],
+        [
+          900,
+          0.338394
+        ],
+        [
+          925,
+          0.355117
+        ],
+        [
+          950,
+          0.353963
+        ],
+        [
+          975,
+          0.322107
+        ],
+        [
+          1000,
+          0.343322
+        ],
+        [
+          1025,
+          0.313291
+        ],
+        [
+          1050,
+          0.328237
+        ],
+        [
+          1075,
+          0.33827
+        ],
+        [
+          1100,
+          0.314464
+        ],
+        [
+          1125,
+          0.341772
+        ],
+        [
+          1150,
+          0.320177
+        ],
+        [
+          1175,
+          0.327349
+        ],
+        [
+          1200,
+          0.320302
+        ],
+        [
+          1225,
+          0.347187
+        ],
+        [
+          1250,
+          0.335436
+        ],
+        [
+          1275,
+          0.339956
+        ],
+        [
+          1300,
+          0.308459
+        ],
+        [
+          1325,
+          0.335408
+        ],
+        [
+          1350,
+          0.35219
+        ],
+        [
+          1375,
+          0.345181
+        ],
+        [
+          1386,
+          0.322599
+        ]
+      ]
+    }
+  },
+  "experiment": "archive-text-1",
+  "length_sum": 5010567,
+  "overlap": "252f4e3fa3bdafda00fca1e61e3a5293107e7326e0996f8d31adbd9970fa355f",
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 743359,
+  "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+  "settings": {
+    "accumulate": 10,
+    "batch": 6,
+    "cap": 2000,
+    "checkpointing": false,
+    "dev_cap": 96,
+    "device": "cuda",
+    "direct": true,
+    "epochs": 2,
+    "lr": 0.0001,
+    "passages": false,
+    "rank": 16,
+    "skip_zero": false,
+    "threads": 4
+  },
+  "software": {
+    "peft": "0.18.1",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.3.0"
+  },
+  "trainable": 8257536,
+  "untrained": {
+    "domains": {
+      "abstract": {
+        "auc": 0.37093098958333337,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.2886284722222222,
+        "grammar": 0.3989583333333333,
+        "log_loss": 1.3413833673359192,
+        "n": 192
+      },
+      "architecture": {
+        "auc": 0.2886827256944444,
+        "evidence_exact": 0.015625,
+        "evidence_recall": 0.4244791666666667,
+        "grammar": 0.3520833333333333,
+        "log_loss": 1.9759633626036723,
+        "n": 192
+      },
+      "banter": {
+        "auc": 0.4728732638888889,
+        "evidence_exact": 0.546875,
+        "evidence_recall": 0.859375,
+        "grammar": 0.3989583333333333,
+        "log_loss": 2.5206517809351654,
+        "n": 192
+      },
+      "context-recall": {
+        "auc": 0.4839952256944445,
+        "evidence_exact": 0.24479166666666666,
+        "evidence_recall": 0.5008680555555556,
+        "grammar": 0.3833333333333333,
+        "log_loss": 2.822289667849964,
+        "n": 192
+      },
+      "copywriting": {
+        "auc": 0.41048177083333337,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.3038194444444444,
+        "grammar": 0.3968749999999999,
+        "log_loss": 1.2106277850306923,
+        "n": 192
+      },
+      "disagreement": {
+        "auc": 0.4807942708333333,
+        "evidence_exact": 0.328125,
+        "evidence_recall": 0.7057291666666666,
+        "grammar": 0.37395833333333334,
+        "log_loss": 2.8274814225619616,
+        "n": 192
+      },
+      "empathy": {
+        "auc": 0.5061848958333333,
+        "evidence_exact": 0.5572916666666666,
+        "evidence_recall": 0.84375,
+        "grammar": 0.39375,
+        "log_loss": 2.811794224960702,
+        "n": 192
+      },
+      "fiction": {
+        "auc": 0.33273654513888895,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.4288194444444444,
+        "grammar": 0.3812499999999999,
+        "log_loss": 1.898203544303741,
+        "n": 192
+      },
+      "localization": {
+        "auc": 0.4745008680555555,
+        "evidence_exact": 0.015625,
+        "evidence_recall": 0.3619791666666667,
+        "grammar": 0.3614583333333334,
+        "log_loss": 2.0080366300226684,
+        "n": 192
+      },
+      "open-qa": {
+        "auc": 0.6716037326388888,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.29340277777777773,
+        "grammar": 0.3895833333333332,
+        "log_loss": 0.9452021533544525,
+        "n": 192
+      },
+      "personal-essay": {
+        "auc": 0.2750108506944445,
+        "evidence_exact": 0.015625,
+        "evidence_recall": 0.43359375,
+        "grammar": 0.3697916666666667,
+        "log_loss": 1.8730763691069245,
+        "n": 192
+      },
+      "technical-blog": {
+        "auc": 0.30534184932501085,
+        "evidence_exact": 0.018072289156626505,
+        "evidence_recall": 0.44628514056224905,
+        "grammar": 0.3771084337349397,
+        "log_loss": 1.6784565014911488,
+        "n": 166
+      }
+    },
+    "macro": {
+      "auc": 0.4227614156844916,
+      "evidence_exact": 0.14516921854082995,
+      "evidence_recall": 0.49089413208389115,
+      "grammar": 0.3814257028112449,
+      "log_loss": 1.9927639007964173
+    },
+    "utility": 0.4754800593564015
+  },
+  "version": "direct-fragments-v1"
+}

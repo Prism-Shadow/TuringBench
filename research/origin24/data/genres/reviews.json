@@ -1,0 +1,489 @@
+{
+  "available": [
+    737,
+    622,
+    636,
+    592,
+    723,
+    727,
+    726,
+    720,
+    722,
+    690,
+    703,
+    674,
+    736,
+    732,
+    738,
+    731,
+    707,
+    635,
+    684,
+    564,
+    690,
+    579,
+    693,
+    624,
+    733,
+    736,
+    684,
+    682,
+    655,
+    670,
+    487,
+    515,
+    736,
+    751
+  ],
+  "columns": [
+    "abbr",
+    "advice",
+    "affect",
+    "apology",
+    "brackets",
+    "chars",
+    "clause_cv",
+    "clause_mean",
+    "collective",
+    "colon",
+    "comma",
+    "conclusion",
+    "condition",
+    "contraction",
+    "coord",
+    "dash",
+    "demonstrative",
+    "digits",
+    "dots",
+    "emphasis",
+    "ending",
+    "exclaim",
+    "filler",
+    "first",
+    "generic",
+    "han",
+    "head_echo",
+    "hedge",
+    "humor",
+    "latin",
+    "local_unique",
+    "long_words",
+    "markup",
+    "max_freq",
+    "modal_zh",
+    "number_phrases",
+    "opposition",
+    "punct",
+    "punct_run",
+    "query",
+    "quote",
+    "reason",
+    "refusal",
+    "rhetoric",
+    "second",
+    "self_mark",
+    "sense",
+    "sent_cv",
+    "sent_mean",
+    "sent_range",
+    "sentence_reuse",
+    "sentences",
+    "singletons",
+    "specific",
+    "structure",
+    "tech_terms",
+    "third",
+    "time_words",
+    "title_tokens",
+    "typo_space",
+    "unique",
+    "units",
+    "upper",
+    "word_len",
+    "word_repeat2",
+    "word_repeat3",
+    "word_repeat4"
+  ],
+  "complete": {
+    "cal": 4,
+    "dev": 5,
+    "test": 7,
+    "train": 20
+  },
+  "configurations": [
+    [
+      "gpt2",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt2",
+      "greedy",
+      "yes"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "chatgpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "chatgpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt3",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt3",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt4",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt4",
+      "sampling",
+      "no"
+    ]
+  ],
+  "counts": {
+    "cal": 102,
+    "dev": 82,
+    "test": 135,
+    "train": 442
+  },
+  "cross_archive": {},
+  "data": "19545d93fc0711d9bca26e67743ef3ffd535af0c73755e2e4b971219cce4a36d",
+  "domain": "reviews",
+  "exclusions": [
+    {
+      "filter": 24
+    },
+    {
+      "filter": 123,
+      "multiple_questions": 6,
+      "short": 10
+    },
+    {
+      "filter": 98,
+      "short": 27
+    },
+    {
+      "filter": 105,
+      "short": 64
+    },
+    {
+      "filter": 38
+    },
+    {
+      "filter": 34
+    },
+    {
+      "filter": 35
+    },
+    {
+      "filter": 41
+    },
+    {
+      "filter": 39
+    },
+    {
+      "filter": 69,
+      "short": 2
+    },
+    {
+      "filter": 57,
+      "short": 1
+    },
+    {
+      "filter": 77,
+      "short": 10
+    },
+    {
+      "filter": 25
+    },
+    {
+      "filter": 29
+    },
+    {
+      "filter": 20,
+      "short": 3
+    },
+    {
+      "filter": 26,
+      "short": 4
+    },
+    {
+      "filter": 54
+    },
+    {
+      "filter": 78,
+      "short": 47,
+      "unstable_window": 1
+    },
+    {
+      "filter": 67,
+      "short": 10
+    },
+    {
+      "filter": 72,
+      "language": 2,
+      "short": 122,
+      "unstable_window": 1
+    },
+    {
+      "filter": 27,
+      "short": 44
+    },
+    {
+      "filter": 17,
+      "short": 165
+    },
+    {
+      "filter": 30,
+      "short": 38
+    },
+    {
+      "filter": 23,
+      "short": 114
+    },
+    {
+      "filter": 28
+    },
+    {
+      "filter": 25
+    },
+    {
+      "filter": 51,
+      "short": 26
+    },
+    {
+      "filter": 52,
+      "short": 27
+    },
+    {
+      "filter": 52,
+      "short": 54
+    },
+    {
+      "filter": 35,
+      "short": 56
+    },
+    {
+      "filter": 47,
+      "short": 227
+    },
+    {
+      "filter": 38,
+      "short": 208
+    },
+    {
+      "filter": 25
+    },
+    {
+      "filter": 10
+    }
+  ],
+  "groups": {
+    "cal": 102,
+    "dev": 82,
+    "test": 135,
+    "train": 442
+  },
+  "human": {
+    "filter": 74,
+    "kept": 761,
+    "not_linked": 23,
+    "same_title": 1,
+    "short": 84
+  },
+  "paired": {
+    "cal": 102,
+    "dev": 82,
+    "test": 135,
+    "train": 442
+  },
+  "primary": {
+    "0": 36,
+    "1": 25,
+    "10": 39,
+    "11": 23,
+    "12": 34,
+    "13": 31,
+    "14": 43,
+    "15": 38,
+    "16": 37,
+    "17": 39,
+    "18": 34,
+    "19": 23,
+    "2": 28,
+    "20": 30,
+    "21": 20,
+    "22": 30,
+    "23": 29,
+    "3": 21,
+    "4": 33,
+    "5": 35,
+    "6": 43,
+    "7": 31,
+    "8": 28,
+    "9": 31
+  },
+  "raidsource": "52f04ceebc126064e68fbd22d8b736964065745464f4bfd52e488150b49f84e4",
+  "repeats": {
+    "available": 23034,
+    "excess_in_same_question": 7
+  },
+  "source": {
+    "candidates": 943,
+    "databases": {
+      "ebiswas.zip": 920,
+      "imdb.tgz": 45,
+      "spoiler.zip": 360
+    },
+    "domain": "reviews",
+    "examined": {
+      "ebiswas.zip": 5571499,
+      "imdb.tgz": 100000,
+      "spoiler.zip": 573913
+    },
+    "verified": 920
+  },
+  "version": "genres-80-v1"
+}

@@ -1,0 +1,122 @@
+{
+  "schema": "essay-quality-fresh-source/1",
+  "id": "quality-fresh-su-guang",
+  "created_at": "2026-12-06T12:04:38.623137+00:00",
+  "source": {
+    "title": "有一束光",
+    "author": "苏沧桑",
+    "url": "https://www.chinawriter.com.cn/n1/2018/0512/c404018-29984323.html",
+    "publication": "人民日报海外版",
+    "publication_date": "2018-05-12",
+    "web_date": "2018-05-12",
+    "scope": "完整散文正文，含原作引用诗行；引用诗的权利亦未授予"
+  },
+  "source_group": "author:苏沧桑",
+  "prior_author_overlap": false,
+  "provenance": "中国作家网公开署名转载，原刊年代早于当前生成式模型；据此支持真人来源，私人经历未经独立逐条核实。",
+  "rights": {
+    "status": "permission_not_established",
+    "redistribute_full_text": false,
+    "storage": "ignored local outputs only"
+  },
+  "extraction": {
+    "page_selector": ".end_article",
+    "paragraph_selector": "p",
+    "nonempty_only": true,
+    "start": 0,
+    "stop_exclusive": 30,
+    "raw_html_sha256": "eb15756cdf5946ff09f8c5c5be1a569feb9f6304e99d10ca32288624a8b963bf",
+    "body_sha256": "aca26173601af4f2538b15b6303defb36f2c2deac4e67df1ed67c1ec05ee04b8",
+    "presentation_sha256": "aca26173601af4f2538b15b6303defb36f2c2deac4e67df1ed67c1ec05ee04b8"
+  },
+  "length": {
+    "metric": "NFC then count characters for which str.isalnum() is True",
+    "reference_body_count": 2488,
+    "minimum": 2240,
+    "maximum": 2736,
+    "tolerance": 0.1,
+    "status": "frozen_before_generation",
+    "title_and_byline_counted": false,
+    "body_subheadings_counted": true
+  },
+  "conditions": {
+    "instruction": "依据共同条件和素材独立写一篇中文散文，只输出正文，不加标题、署名、来源或创作说明。",
+    "narrative_period": "2018年或此前的暮春，一次当代城市访谈",
+    "recollection_period": "访问后不久记述当天见闻，回溯受访者此前三年与童年",
+    "point_of_view": "第一人称",
+    "materials": [
+      "叙述者在上午十点探访未满三十岁的尘有心。他观察租住房中光线移动三年，按光的位置改造四层房子，安排植物、工作和休息空间。",
+      "家中有两只狗和二十多只加菲猫，猫最多二十五只；他把采光最好的三楼房间让给猫，亲自照料。中庭有植物、水池、矮家具，朋友在这里喝茶。",
+      "他毕业于中国美术学院，曾赴英国留学，做过摄影、教学与艺术指导。地下室由摄影棚改作精油蜡烛储藏空间；销售蜡烛、设计与授课支撑生活。",
+      "叙述者也在为自己和留英归来的女儿思考生活方式，访问时追问这份理想生活背后的经历与困难。",
+      "他童年因家庭原因寄居不同家庭，因而看重拥有自己的家和熟悉的气息。父母来过且喜欢这里，也希望他有安定工作；他盼望与父母同住，现实中仍有经营琐事和时间压力。",
+      "叙述者告别时想到一首有关庭院、气息与日常诗意的诗，却没有当面念出。十一点离开，看见他与同伴搬四百斤精油桶，还要赶十二点赴上海的动车谈项目。"
+    ],
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "minimum": 2240,
+      "maximum": 2736
+    },
+    "material_scope": "私人经历只作为本次写作设定，并非独立史实核实。各条核心信息均须覆盖，可改变顺序并补足合理动作和感官，不新增关键事件、人物关系、精确史实或疗效断言。"
+  },
+  "material_source_paragraphs": [
+    [
+      0,
+      1,
+      2,
+      3,
+      11
+    ],
+    [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    [
+      10,
+      12
+    ],
+    [
+      11,
+      13
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  ],
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "queries": [
+      "\"有一束光\" \"苏沧桑\" \"阅读答案\""
+    ],
+    "result": "所列搜索未发现同篇明确阅读试题；不等于不存在试题或评审不熟悉。"
+  },
+  "review": {
+    "brief_author": "assistant_reverse_brief",
+    "source_quality": "pending_human",
+    "familiarity": "pending_human",
+    "material_fairness": "pending_human",
+    "accepted": false
+  },
+  "created_after_version_sha256": "60bccafad11c0813ae3b4c397b9d9052d38a0f2c182c04e364e7dd17c28021ae"
+}

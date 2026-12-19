@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>四声部听辨室 · Origin24</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="wrap banner">
+<div class="brand"><svg aria-hidden="true" width="30" height="26" viewBox="0 0 30 26"><g stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M3 11v9M11 8v6M19 3v16M27 11v11"/></g></svg> Origin24 <i>音乐研究</i></div>
+<div class="switch"><button id="library" aria-pressed="true">盲听曲库</button><button id="own" aria-pressed="false">读入 MIDI</button></div>
+</div></header>
+<main class="wrap">
+<section class="start"><div>
+<h1>四声部听辨室</h1>
+<p id="intro">两段中只有一段出自历史曲谱。听过以后，选出你认为由模型创作的一段。</p>
+</div><span class="scale">24 拍　/　120 BPM　/　12 秒</span></section>
+<p id="status" role="status">正在本机展开曲库…</p>
+<noscript>此页需要在浏览器中启用 JavaScript。打开后无需联网。</noscript>
+<section id="upload" hidden>
+<label class="picker">选择本机 MIDI<input id="file" type="file" accept=".mid,.midi,audio/midi"></label>
+<div><b id="filename">文件只在本页读取，最大 2 MB。</b><p>标准格式 1，全程四四拍。发声轨依次为女高、女低、男高、男低，每轨单音。按十六分音符量化，不含弯音、延音踏板或打击乐。取距中心最近且四声部连续 24 拍都有音的片段。</p></div>
+</section>
+<section id="quiz" hidden>
+<div class="line controls">
+<label>生成曲库 <select id="source"><option value="ks">KS_Chorus · 首批</option><option value="extension">KS_Chorus · 扩展</option><option value="coco">Coconet</option></select></label>
+<div class="jump"><label>题号 <input type="number" id="number" min="1" max="489" value="1"></label><span id="total"></span><button id="go">转到</button></div>
+<div class="navigation"><button id="previous">上一题</button><button id="random">随机</button><button id="next" class="ink">下一题 →</button></div>
+</div>
+<div class="tracks" id="tracks"></div>
+<div class="line prompt" id="answer"><b>哪一段由模型创作？</b><div class="choices"><button id="a">选择 A</button><button id="b">选择 B</button><button id="show">直接揭晓</button></div></div>
+<div id="result" class="outcome" role="status" hidden></div>
+</section>
+<section id="detail" hidden>
+<div class="scorebox">
+<div class="line heading">
+<div><div class="small" id="score-title">谱面复核</div><h2 id="title"></h2></div>
+<div id="which" class="switch"><button id="first">查看 A</button><button id="second">查看 B</button></div>
+</div>
+<p id="description"></p>
+<div class="plot">
+<canvas width="1632" height="350" id="piano" aria-label="各声部的音高随时间变化，横向每格为四分之一拍，竖向越高音越高。"></canvas>
+<span class="needle" id="needle"></span>
+</div>
+<input id="seek" type="range" min="0" max="95" step="1" value="0" aria-label="选择播放起点">
+<div class="line tools">
+<button id="play" class="ink">播放</button><button id="rewind">回开头</button><output id="clock">0.0 / 12.0 秒</output>
+<div id="voices" class="legend"></div>
+</div>
+<div id="motions" class="line">
+<div><b id="motion"></b><p id="notes"></p></div>
+<div class="choices"><button id="back" aria-label="上一处平行进行">←</button><button id="sample">听这一处</button><button id="forward" aria-label="下一处平行进行">→</button></div>
+</div>
+</div>
+<div class="line subheading"><h2>换一套训练材料</h2><button id="save">保存核查记录 ↓</button></div>
+<p id="judgment" role="status"></p>
+<div id="models" class="predictions"></div>
+<p id="validation" class="footnote"></p>
+<p>同一段分别和两种模型的风格对照。训练时生成侧和历史侧各占一半。读数不含真实使用场景中的来源比例，也没有经过外部校准。高于或等于 80% 记为偏向生成，低于或等于 20% 记为偏向历史。其余保留意见。</p>
+<details id="math"><summary>逐项核对八个读数与分数的计算</summary>
+<p>每项贡献为标准化读数乘相应斜率。正数推向生成侧，负数推向历史侧。把截距与贡献相加记为总和，分数等于 1 ÷（1 ＋ exp（−总和））。零分母按零计算。屏幕数值经过取整，下载记录保留计算精度。</p>
+<div class="scroll"><table><thead><tr><th>项目</th><th>计数</th><th>读数</th><th>KS 贡献</th><th>Coconet 贡献</th></tr></thead><tbody id="numbers"></tbody></table></div>
+</details>
+</section>
+<div id="lookup" class="line" hidden>
+<div class="jump"><label>片段编号 <input type="text" id="key" placeholder="ks-011" maxlength="24" spellcheck="false"></label><button id="find">查看</button></div>
+<button id="example">直接看两种判断相反的历史片段 ↗</button>
+</div>
+<details id="method"><summary>曲库、统计口径与使用条件</summary>
+<p>片段来自 301 首历史曲、489 首 KS_Chorus 首批曲、684 首同系统扩展曲和 24,000 首 Coconet 曲。每道题按独立于分数的固定顺序配一首历史曲与一首生成曲。历史曲会重复出现。仅供观察，未控制上一次听题带来的记忆。没有观众排行或数据上报。</p>
+<p>同音延长和再次按键合并。用同一合成音色按 120 拍每分钟播放。真实听众的统计来自原研究中对完整生成曲的单曲听辨，与这里的题目、音色、切片和两选一操作不同。票数小，不能当作稳定的喜欢程度。</p>
+<p>将同一对声部均平移相同非零半音数，且间隔为同度、五度、八度或相应复音程的地方标出。经过音、切分、曲调和声部功能会影响判断。谱面标记不能替代音乐评价。</p>
+<p>五折按女高声部共享连续十二步音程或完整音程串合组。每折只看其他组拟合两套逻辑回归。自带片段使用未见过该组的折。对新材料，匹配单折时只用该折，全无匹配时平均五个模型的对数几率，跨折匹配或没有两个声部同时换音时不为新文件评分。音符次序或编码错误会干扰估计。勿凭分数认定来源。</p>
+<h3>出处与许可</h3>
+<p>历史片段取自 J. S. Bach 曲集。数字本 © 2009 Craig Stuart Sapp，<a href="https://github.com/craigsapp/bach-370-chorales/tree/a7bbe606798babc370983eed6cb094852042bbba">370 Chorales</a>。本页所含的改编谱例按 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 提供，供非商业研究并保留署名。另用 Omar Peracha 的 <a href="https://github.com/omarperacha/js-fakes/tree/68b476d5b265e579d87c74a68f2160f26007fa56">JS Fake Chorales</a> 与 Yusong Wu、Josh Gardner、Ethan Manilow、Ian Simon、Curtis Hawthorne、Jesse Engel 的 <a href="https://magenta.tensorflow.org/datasets/cocochorales">CocoChorales</a>，原生成曲与汇总票数适用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。均已转写、量化与截取。本页不含实录，原作者未审定本研究。</p>
+</details>
+<footer>Origin24　·　四声部合唱曲对照研究　/　仅在浏览器内运行</footer>
+</main>
+<script type="application/json" id="meta">@@META@@</script>
+<script type="application/octet-stream" id="archive">@@DATA@@</script>
+<script>@@READER@@</script>
+<script>@@AUDIO@@</script>
+</body>
+</html>

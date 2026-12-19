@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 484,
+    "dev": 330,
+    "test": 8628
+  },
+  "dependencies": {
+    "cross": "eb015be7f98a49453011fe81ab054c44e50ee8e8d54341650b4eea334e355f51",
+    "data": "3dc1226a69a028ade5bb6f13b7d9ecd17a1c8fa09429dabe48af63bbe8ce3841",
+    "domain": "news",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "181f400f9b1c83c0d143c33883291680c3299741d4b2253b95f34a5f27e87ea8",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "512aa72bfb2ff5b65093f449cc77c38905c22e682897c0e96b3c5addf1aeec2c",
+  "totals": {
+    "free": 24,
+    "items": 9442,
+    "prompts": 26698,
+    "tokens": 829750
+  }
+}

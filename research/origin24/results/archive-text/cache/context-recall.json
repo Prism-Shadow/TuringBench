@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "ab73b64edb0ee33447284b4f90ee0baabf1210c667d9f723192e9a933b5bc742",
+      "domain": "context-recall",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "73609d0bd66c5f8104e9c775827cd5af4d07ef8770b38afd05eee8cacb9d552c"
+    },
+    "inputs": "078e5136e8e38367e563eae8f7b963ea231ee757372ece191114111cf410e5e6",
+    "queries": 7345,
+    "samples": 3579,
+    "tasks": "010d82df94c3ac232c9923ed1c2f22563774acc72829cb9c668c5f078091ee98"
+  },
+  "sha256": "60e2e10ba63d84ad2d07e090f7bc17792f6f80d89afa3c70ffbb5c426bf8acf3"
+}

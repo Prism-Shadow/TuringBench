@@ -1,0 +1,43 @@
+{
+  "schema": "essay-expansion-revision-report/1",
+  "review_id": "expansion-004-revision-001",
+  "proposal_sha256": "090ff49107f907791bd30ea7e8d7782ed4e5edeab883d98cff98985d6f3eb340",
+  "private_original_sha256": "0f7ea08eb4842ae9bdb240aee52a06b362a88d06968199769dcf425116276fb6",
+  "method": "unblinded_conditions_reconfirmation",
+  "reviewers_in_this_submission": 1,
+  "new_reviewers_added_to_collection": 0,
+  "reviewed_works": 2,
+  "approved_conditions": 1,
+  "pending_conditions": 1,
+  "formal_accepted": 0,
+  "blind_source_trials": 0,
+  "rows": [
+    {
+      "source_id": "essay-004-city-memory",
+      "author": "王安忆",
+      "title": "南陌复东阡",
+      "submitted_decision": "revise",
+      "has_note": true,
+      "conditions_sha256": "6ad691d4100aa7259e3832ece27c5d6a0c1869c61db491119a757210a73cf57c",
+      "reference_sha256": "bd90d459a27bdba5058049e231ace0fdca0c5a408d41383571e1a6f6140c64da",
+      "conditions_and_scope_approved": false,
+      "curator_action": "followup_needed"
+    },
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "author": "黑陶",
+      "title": "在江南凝视·过大庾岭（首日行程）",
+      "submitted_decision": "approve",
+      "has_note": false,
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "reference_sha256": "c279193f5e9415acbf369d8c5f0f4b001baaa6efca76e361bf9e742c8dfc76ca",
+      "conditions_and_scope_approved": true,
+      "curator_action": "regenerate_both_models"
+    }
+  ],
+  "notes": [
+    "保留实际选项；有修改备注的认可仍需处理，不自动放行。",
+    "同一位来源评审的后续复核，不增加独立评审人数。",
+    "认可共同写作条件与正文范围，不等于认可尚未生成的稿件或校准判别器。"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "info": {
+    "deps": {
+      "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1",
+      "rows": "1f8dea4ffea8db3c820ce595e9a60f46a84bac4099e85c34fbadca6266a4c563",
+      "version": "output-limit-v1"
+    },
+    "inputs": "b311b520647fed0028fbfadd459d00f7c5b54963339640e450e00c48f97d3132",
+    "queries": 18381,
+    "samples": 1331,
+    "tasks": "0ec1e1838e9a4d6e131f82ad186f55bb1f930aa0cf8290571eda72da2a278974"
+  },
+  "sha256": "09b79aa646aa299ba3484eff829cb244548557aca358a8f204b1c9d76669f359"
+}

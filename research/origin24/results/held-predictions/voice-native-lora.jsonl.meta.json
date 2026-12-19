@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "speech",
+    "records": "ac9de08571b986853158c2d6",
+    "study": "bfe35fabe37925944dbff29644355d134898161f2e90b6b497a3fbdb14036a75"
+  },
+  "sha256": "59dd7d84cdbd519b8e641a2952f86b3b25a95f393afde29f4798aef62e98a172"
+}

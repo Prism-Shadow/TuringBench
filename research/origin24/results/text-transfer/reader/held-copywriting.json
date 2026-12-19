@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "copywriting",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+          "novel_phrases": 262,
+          "pairs": 518,
+          "sha256": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603"
+        },
+        "ref": "0b71b960340781d620f7dd69c3d92f68bf7305a8ff435b8e038e5a385871ae2b"
+      },
+      "domain": "copywriting",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "7894ccd028bef18f8fd1958fd6ad6632b0cbd76bae8c6fc17d3e8186be5d0c2d",
+    "queries": 19262,
+    "samples": 2590,
+    "tasks": "8bec7d7193fadb8e4576de3af51f77525737b7df8bb8a83418edf69dd028f64c"
+  },
+  "sha256": "a1c55d6af39c50c105cc1760ae4e453f5d77ccfde2de725be78b0dfce57a36c8"
+}

@@ -1,0 +1,1042 @@
+{
+  "estimates": {
+    "hh2019": {
+      "lora": {
+        "drift": {
+          "changed": 3,
+          "max_abs": 0.021005298102984016,
+          "mean_abs": 0.00521602998630206
+        },
+        "groups": 19,
+        "mean_length": 76.4578313253012,
+        "methods": {
+          "100": {
+            "mean_span": 224.99397590361446,
+            "mean_wait": 0.0,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.5060240963855421,
+              "groups": 19,
+              "interval": [
+                0.415702932310222,
+                0.6076077659938419
+              ],
+              "numerator": 84
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.5060240963855421,
+              "groups": 19,
+              "interval": [
+                0.415702932310222,
+                0.6076077659938419
+              ],
+              "numerator": 84
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.4939759036144578,
+              "groups": 19,
+              "interval": [
+                0.392392234006158,
+                0.584297067689778
+              ],
+              "numerator": 82
+            }
+          },
+          "25": {
+            "mean_span": 91.55421686746988,
+            "mean_wait": 0.613209139759036,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.018072289156626505,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.037037037037037035
+              ],
+              "numerator": 3
+            }
+          },
+          "50": {
+            "mean_span": 113.78313253012048,
+            "mean_wait": 0.5061114530120482,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.05421686746987952,
+              "groups": 19,
+              "interval": [
+                0.0273972602739726,
+                0.08228034251675354
+              ],
+              "numerator": 9
+            }
+          },
+          "75": {
+            "mean_span": 150.42168674698794,
+            "mean_wait": 0.34043313192771085,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.05421686746987952,
+              "groups": 19,
+              "interval": [
+                0.01875,
+                0.1
+              ],
+              "numerator": 9
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.05421686746987952,
+              "groups": 19,
+              "interval": [
+                0.01875,
+                0.1
+              ],
+              "numerator": 9
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.3253012048192771,
+              "groups": 19,
+              "interval": [
+                0.25625,
+                0.40386235955056177
+              ],
+              "numerator": 54
+            }
+          },
+          "90": {
+            "mean_span": 188.5843373493976,
+            "mean_wait": 0.16960371626506024,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.18674698795180722,
+              "groups": 19,
+              "interval": [
+                0.12650602409638553,
+                0.2558139534883721
+              ],
+              "numerator": 31
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.18674698795180722,
+              "groups": 19,
+              "interval": [
+                0.12650602409638553,
+                0.2558139534883721
+              ],
+              "numerator": 31
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.7108433734939759,
+              "groups": 19,
+              "interval": [
+                0.6527412280701754,
+                0.7590417224453369
+              ],
+              "numerator": 118
+            }
+          },
+          "prefix": {
+            "mean_span": 76.4578313253012,
+            "mean_wait": 0.6880747753012048,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.006024096385542169,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.01875
+              ],
+              "numerator": 1
+            }
+          },
+          "span": {
+            "mean_span": 224.99397590361446,
+            "mean_wait": 0.62264765,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            }
+          }
+        },
+        "minus_span": {
+          "denominator": 166,
+          "estimate": 0.5060240963855421,
+          "groups": 19,
+          "interval": [
+            0.415702932310222,
+            0.6076077659938419
+          ],
+          "numerator": 84
+        },
+        "n": 166
+      },
+      "reference": {
+        "drift": null,
+        "groups": 19,
+        "mean_length": 76.4578313253012,
+        "methods": {
+          "100": {
+            "mean_span": 224.99397590361446,
+            "mean_wait": 0.0,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.6385542168674698,
+              "groups": 19,
+              "interval": [
+                0.5662567853832915,
+                0.7200059523809523
+              ],
+              "numerator": 106
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.6385542168674698,
+              "groups": 19,
+              "interval": [
+                0.5662567853832915,
+                0.7200059523809523
+              ],
+              "numerator": 106
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.3614457831325301,
+              "groups": 19,
+              "interval": [
+                0.27999404761904767,
+                0.4337432146167086
+              ],
+              "numerator": 60
+            }
+          },
+          "25": {
+            "mean_span": 91.55421686746988,
+            "mean_wait": 0.613209139759036,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.024096385542168676,
+              "groups": 19,
+              "interval": [
+                0.00595063025210084,
+                0.04938271604938271
+              ],
+              "numerator": 4
+            }
+          },
+          "50": {
+            "mean_span": 113.78313253012048,
+            "mean_wait": 0.5061114530120482,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.0963855421686747,
+              "groups": 19,
+              "interval": [
+                0.059200851393188855,
+                0.14290017211703954
+              ],
+              "numerator": 16
+            }
+          },
+          "75": {
+            "mean_span": 150.42168674698794,
+            "mean_wait": 0.34043313192771085,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.06626506024096386,
+              "groups": 19,
+              "interval": [
+                0.026307245386192755,
+                0.11176470588235295
+              ],
+              "numerator": 11
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.06626506024096386,
+              "groups": 19,
+              "interval": [
+                0.026307245386192755,
+                0.11176470588235295
+              ],
+              "numerator": 11
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.3313253012048193,
+              "groups": 19,
+              "interval": [
+                0.253160744242794,
+                0.42045454545454547
+              ],
+              "numerator": 55
+            }
+          },
+          "90": {
+            "mean_span": 188.5843373493976,
+            "mean_wait": 0.16960371626506024,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.27710843373493976,
+              "groups": 19,
+              "interval": [
+                0.20689655172413793,
+                0.35119047619047616
+              ],
+              "numerator": 46
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.27710843373493976,
+              "groups": 19,
+              "interval": [
+                0.20689655172413793,
+                0.35119047619047616
+              ],
+              "numerator": 46
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.6445783132530121,
+              "groups": 19,
+              "interval": [
+                0.5773809523809523,
+                0.7083333333333334
+              ],
+              "numerator": 107
+            }
+          },
+          "prefix": {
+            "mean_span": 76.4578313253012,
+            "mean_wait": 0.6880747753012048,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.012048192771084338,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.03087384259259258
+              ],
+              "numerator": 2
+            }
+          },
+          "span": {
+            "mean_span": 224.99397590361446,
+            "mean_wait": 0.62264765,
+            "minus_prefix": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 166,
+              "estimate": 0.0,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 166,
+              "estimate": 0.012048192771084338,
+              "groups": 19,
+              "interval": [
+                0.0,
+                0.03205128205128205
+              ],
+              "numerator": 2
+            }
+          }
+        },
+        "minus_span": {
+          "denominator": 166,
+          "estimate": 0.6385542168674698,
+          "groups": 19,
+          "interval": [
+            0.5662567853832915,
+            0.7200059523809523
+          ],
+          "numerator": 106
+        },
+        "n": 166
+      }
+    },
+    "hh2020": {
+      "lora": {
+        "drift": {
+          "changed": 17,
+          "max_abs": 0.019953125373718517,
+          "mean_abs": 0.0052249823657683405
+        },
+        "groups": 41,
+        "mean_length": 75.83882783882784,
+        "methods": {
+          "100": {
+            "mean_span": 248.00915750915752,
+            "mean_wait": 0.0,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.554945054945055,
+              "groups": 41,
+              "interval": [
+                0.5054834054834054,
+                0.6071428571428571
+              ],
+              "numerator": 303
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.554945054945055,
+              "groups": 41,
+              "interval": [
+                0.5054834054834054,
+                0.6071428571428571
+              ],
+              "numerator": 303
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.44505494505494503,
+              "groups": 41,
+              "interval": [
+                0.39285714285714285,
+                0.4945165945165945
+              ],
+              "numerator": 243
+            }
+          },
+          "25": {
+            "mean_span": 92.08791208791209,
+            "mean_wait": 0.6461222710622712,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0018315018315018315,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0055985989862010685
+              ],
+              "numerator": 1
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0018315018315018315,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0055985989862010685
+              ],
+              "numerator": 1
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.009157509157509158,
+              "groups": 41,
+              "interval": [
+                0.0019372448073850523,
+                0.017517478602707005
+              ],
+              "numerator": 5
+            }
+          },
+          "50": {
+            "mean_span": 116.54395604395604,
+            "mean_wait": 0.5421567175824176,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.005494505494505495,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.01223883572567783
+              ],
+              "numerator": 3
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.005494505494505495,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.01223883572567783
+              ],
+              "numerator": 3
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.027472527472527472,
+              "groups": 41,
+              "interval": [
+                0.013565891472868217,
+                0.044579374010169204
+              ],
+              "numerator": 15
+            }
+          },
+          "75": {
+            "mean_span": 158.06959706959708,
+            "mean_wait": 0.36584142197802205,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.020146520146520148,
+              "groups": 41,
+              "interval": [
+                0.009841554732129072,
+                0.03183819802314775
+              ],
+              "numerator": 11
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.020146520146520148,
+              "groups": 41,
+              "interval": [
+                0.009841554732129072,
+                0.03183819802314775
+              ],
+              "numerator": 11
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.1684981684981685,
+              "groups": 41,
+              "interval": [
+                0.12593851650402602,
+                0.21755725190839695
+              ],
+              "numerator": 92
+            }
+          },
+          "90": {
+            "mean_span": 201.35531135531136,
+            "mean_wait": 0.18879511575091576,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.21062271062271062,
+              "groups": 41,
+              "interval": [
+                0.1613923936553713,
+                0.26215556210691826
+              ],
+              "numerator": 115
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.21062271062271062,
+              "groups": 41,
+              "interval": [
+                0.1613923936553713,
+                0.26215556210691826
+              ],
+              "numerator": 115
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.4981684981684982,
+              "groups": 41,
+              "interval": [
+                0.4404681467181467,
+                0.5598565130480024
+              ],
+              "numerator": 272
+            }
+          },
+          "prefix": {
+            "mean_span": 75.83882783882784,
+            "mean_wait": 0.7147828141025641,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.003663003663003663,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.00922509225092251
+              ],
+              "numerator": 2
+            }
+          },
+          "span": {
+            "mean_span": 248.00915750915752,
+            "mean_wait": 0.6528178884615384,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.005494505494505495,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.014120162949688032
+              ],
+              "numerator": 3
+            }
+          }
+        },
+        "minus_span": {
+          "denominator": 546,
+          "estimate": 0.554945054945055,
+          "groups": 41,
+          "interval": [
+            0.5054834054834054,
+            0.6071428571428571
+          ],
+          "numerator": 303
+        },
+        "n": 546
+      },
+      "reference": {
+        "drift": null,
+        "groups": 41,
+        "mean_length": 75.83882783882784,
+        "methods": {
+          "100": {
+            "mean_span": 248.00915750915752,
+            "mean_wait": 0.0,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.7032967032967034,
+              "groups": 41,
+              "interval": [
+                0.6489669256640644,
+                0.7530293395805444
+              ],
+              "numerator": 384
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.7032967032967034,
+              "groups": 41,
+              "interval": [
+                0.6489669256640644,
+                0.7530293395805444
+              ],
+              "numerator": 384
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.2967032967032967,
+              "groups": 41,
+              "interval": [
+                0.2469706604194556,
+                0.3510330743359356
+              ],
+              "numerator": 162
+            }
+          },
+          "25": {
+            "mean_span": 92.08791208791209,
+            "mean_wait": 0.6461222710622712,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0018315018315018315,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0055985989862010685
+              ],
+              "numerator": 1
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0018315018315018315,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0055985989862010685
+              ],
+              "numerator": 1
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.02197802197802198,
+              "groups": 41,
+              "interval": [
+                0.01090712175910732,
+                0.034482758620689655
+              ],
+              "numerator": 12
+            }
+          },
+          "50": {
+            "mean_span": 116.54395604395604,
+            "mean_wait": 0.5421567175824176,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.005494505494505495,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.01207000954540031
+              ],
+              "numerator": 3
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.005494505494505495,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.01207000954540031
+              ],
+              "numerator": 3
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.04945054945054945,
+              "groups": 41,
+              "interval": [
+                0.03136342909256726,
+                0.07118747062378299
+              ],
+              "numerator": 27
+            }
+          },
+          "75": {
+            "mean_span": 158.06959706959708,
+            "mean_wait": 0.36584142197802205,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.031135531135531136,
+              "groups": 41,
+              "interval": [
+                0.015262854673772145,
+                0.05000418060200669
+              ],
+              "numerator": 17
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.031135531135531136,
+              "groups": 41,
+              "interval": [
+                0.015262854673772145,
+                0.05000418060200669
+              ],
+              "numerator": 17
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.19230769230769232,
+              "groups": 41,
+              "interval": [
+                0.14336319051136828,
+                0.24427801355816336
+              ],
+              "numerator": 105
+            }
+          },
+          "90": {
+            "mean_span": 201.35531135531136,
+            "mean_wait": 0.18879511575091576,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.2893772893772894,
+              "groups": 41,
+              "interval": [
+                0.2367303886925795,
+                0.3454207147814018
+              ],
+              "numerator": 158
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.2893772893772894,
+              "groups": 41,
+              "interval": [
+                0.2367303886925795,
+                0.3454207147814018
+              ],
+              "numerator": 158
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.44871794871794873,
+              "groups": 41,
+              "interval": [
+                0.39611088663126304,
+                0.5033841716265002
+              ],
+              "numerator": 245
+            }
+          },
+          "prefix": {
+            "mean_span": 75.83882783882784,
+            "mean_wait": 0.7147828141025641,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.016483516483516484,
+              "groups": 41,
+              "interval": [
+                0.005555555555555556,
+                0.029296875
+              ],
+              "numerator": 9
+            }
+          },
+          "span": {
+            "mean_span": 248.00915750915752,
+            "mean_wait": 0.6528178884615384,
+            "minus_prefix": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "positive": {
+              "denominator": 546,
+              "estimate": 0.0,
+              "groups": 41,
+              "interval": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0
+            },
+            "uncertain": {
+              "denominator": 546,
+              "estimate": 0.023809523809523808,
+              "groups": 41,
+              "interval": [
+                0.010987012987012988,
+                0.0388918439716312
+              ],
+              "numerator": 13
+            }
+          }
+        },
+        "minus_span": {
+          "denominator": 546,
+          "estimate": 0.7032967032967034,
+          "groups": 41,
+          "interval": [
+            0.6489669256640644,
+            0.7530293395805444
+          ],
+          "numerator": 384
+        },
+        "n": 546
+      }
+    }
+  },
+  "original": "077dd30dfc3db1676f4eea71daea17fb3cf52b6b7de54498c53911317fdbf7d9",
+  "record": "eff2a298d1947dcda04bbcda95434550adde1f28355ffc091ec2915c23ffb903"
+}

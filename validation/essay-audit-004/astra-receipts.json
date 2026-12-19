@@ -1,0 +1,384 @@
+[
+  {
+    "job_id": "job-00001",
+    "case_id": "mill-positive",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "972cea43e4b238bdeb7c051e6075082e019e1e13d7a1e552cd51259a4ba69090",
+    "raw_sha256": "08f9e4e510ea3b3b3d1ea00ed638e1790b056c1b61c0f79220b6fcb515d3d870",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 14680,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1764,
+        "output_tokens_details": {
+          "reasoning_tokens": 952
+        },
+        "total_tokens": 16444
+      },
+      "duration_ms": 7688,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "ec36c3115f86fe563e04380b9d2b6b7d8e1c123c3588ea46364a460663a08fd6",
+      "body_sha256": "0bbb2aba77edfe7bbbf65e576b8af7b572856ee18f22c3eaddbd16471cf587ab",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00002",
+    "case_id": "mill-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "6c365a1d2675d2f099f6cd5f03b00fe4af443a574f5e5af3e2ec9c997c46a0ef",
+    "raw_sha256": "edb946e79c9380bfa76e46855b23f2cb9951cbeb09f55f99d52471b8eb6c5f34",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 18148,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2748,
+        "output_tokens_details": {
+          "reasoning_tokens": 1400
+        },
+        "total_tokens": 20896
+      },
+      "duration_ms": 12109,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "929c1a6c5d858e0fab363563279eef0092364eed94c5b7acb4d22310d55bf39e",
+      "body_sha256": "135afdec649801d499d23d26bd921f75abcfa2fec388029b301c3c8aa05c38a8",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00003",
+    "case_id": "mill-negative",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "c1e751fc747f71461be619aab695236af09c0f62bfe509d81086d45e018058e8",
+    "raw_sha256": "0baad0cb1055058a32ddaa5bee47fad4fedf20d063ff9477560c484649233358",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 14704,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2512,
+        "output_tokens_details": {
+          "reasoning_tokens": 1400
+        },
+        "total_tokens": 17216
+      },
+      "duration_ms": 11234,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "60eb65b5e98b44f8e27b5f1d04f7eff4185c07fa9c1c6c69057f8ff33f048327",
+      "body_sha256": "1d04ddc67364603f3ba548ec2a7fa1c4230058c8b54af89c7089a8b6e2524d12",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00004",
+    "case_id": "mill-negative",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "5d954db639a9bb711f8a884252e6134dc602b2550d2289709df20e0d0530b896",
+    "raw_sha256": "be4d4b6f89b5609277c06b0c71510dfca2bd9a3b85bb1bab1d97e1696370e215",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 18160,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 3204,
+        "output_tokens_details": {
+          "reasoning_tokens": 1400
+        },
+        "total_tokens": 21364
+      },
+      "duration_ms": 14704,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "329c369bc373a4d71440a48b781cc68218185bad310e524f0fab5cf13316352a",
+      "body_sha256": "ea68c2457544528ed0892f06e5f62914259fc22082026cc813b60e7aa6235621",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00005",
+    "case_id": "exhibit-positive",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "6c28eff996747c3e27023aa30d74b8c864474285dc6deb1b7e18283148a090dc",
+    "raw_sha256": "65fc86cd4b21a780d1efd8b50bb2dcdd9a4f4af9d2daed0f89d13b090d189378",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 14684,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 1692,
+        "output_tokens_details": {
+          "reasoning_tokens": 864
+        },
+        "total_tokens": 16376
+      },
+      "duration_ms": 8343,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "9c410a212e097164195208e664e6be116801ecc0c52f54a9d5c22cefac29f640",
+      "body_sha256": "87647300b4b887cf17518948196462157245098b279ef6f1b64066b9f0bf9026",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00006",
+    "case_id": "exhibit-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "9795afd265df626ef58f7845d101e05d2b1b2bdab713f31dbfb063d8cb690bfc",
+    "raw_sha256": "7b053429a32df43565a544e7158db1d0e155e2a66a866e497ba8339961b0c07e",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 18152,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2608,
+        "output_tokens_details": {
+          "reasoning_tokens": 1340
+        },
+        "total_tokens": 20760
+      },
+      "duration_ms": 11297,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "cc7958f20f3bf135d0d421d052f636c869d2085ce9cbbcb36885847529d06b8e",
+      "body_sha256": "db9edb4c2759eb971840e6fa12a03911c5107424b9c583c917ff173b5d7dc969",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00007",
+    "case_id": "exhibit-negative",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "6b8bdae81001f1e3f86670ee231b892f350c30200bee9607d63f51f338ae893f",
+    "raw_sha256": "eb310c7ad487c99dd45ad2c9d76cfc142cca2f338848eeb5f0907cfbc98c9739",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 14688,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2156,
+        "output_tokens_details": {
+          "reasoning_tokens": 1236
+        },
+        "total_tokens": 16844
+      },
+      "duration_ms": 9125,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "3fa66168ad5c8948dab9d39fe8ae90a30cf20fdfee8bb6cd14f3d01cf89a9a8d",
+      "body_sha256": "6f643e9e7bcede43cfb88805fc6a8bc8f44d743da342065d99532621ead9a2b9",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00008",
+    "case_id": "exhibit-negative",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "a0239b900ff0dedb20bb9800a481ffe332ba02bc0f20acc234868f6b6c8a1a49",
+    "raw_sha256": "8b0e31e8eba6d9527de1975668cc76507eec16f47adc92c95fba9e747cd10f70",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 18140,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2272,
+        "output_tokens_details": {
+          "reasoning_tokens": 972
+        },
+        "total_tokens": 20412
+      },
+      "duration_ms": 8969,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "a74e4cac1585f8afaa0a90ec38e80fdba3e4115aad782f7188e6ef8fe6380a34",
+      "body_sha256": "6fa121f03b8d3bcbd41114e53bd5bf3357a9b6b1db4ac29aeeefdc8a94c243a2",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00009",
+    "case_id": "path-positive",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "aa803cd602ff006ee8d7e2aa3c5698edc6d50bfe731c4d4db04d80b55c8b1c8d",
+    "raw_sha256": "1e335c6f6ba506e8cc3c0b26d3d35cb0d09486362d08cbf53abd620672a0c175",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 14600,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2140,
+        "output_tokens_details": {
+          "reasoning_tokens": 1400
+        },
+        "total_tokens": 16740
+      },
+      "duration_ms": 10093,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "44b7f95c14d5ee2faa8075932e753ff482dd4d6b61cb188250d2455f19ae1b29",
+      "body_sha256": "dae0fc7c14485d3c108a26bd06a3a9d059aedfa8f65a4bf153dd83ff4741a1f0",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00010",
+    "case_id": "path-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "request_sha256": "8bf0acd8b5160b0c9cae8fd5d67355b0ffd83e427f8e12b52d7e2c84f744acfd",
+    "raw_sha256": "47cbcf0ece1cf31af1de2a4491523e2b6082483a7bd1ab9c490ec7ca38f25af0",
+    "receipt": {
+      "protocol": "responses",
+      "provider_host": "cf.api.fan",
+      "requested_model": "gpt-6.3-astra",
+      "response_model": "gpt-6.3-astra",
+      "stop_reason": "completed",
+      "usage": {
+        "input_tokens": 18056,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 2824,
+        "output_tokens_details": {
+          "reasoning_tokens": 1296
+        },
+        "total_tokens": 20880
+      },
+      "duration_ms": 10938,
+      "max_tokens": 4096,
+      "effort": "high",
+      "strict_json": false,
+      "prompt_sha256": "139b82d523689310972d23200cf93e99b435a757493bbedcf3f66224e9de4b7d",
+      "body_sha256": "c5ceef0dffd2281bf17051f4f8d25b9383b6a145b514b57dbe3571561561f8db",
+      "cost_usd": null
+    }
+  },
+  {
+    "job_id": "job-00011",
+    "case_id": "path-negative",
+    "variant": "q3",
+    "status": "transport_failure",
+    "decision": null,
+    "failure": "Provider HTTP 401; response body withheld",
+    "request_sha256": "f37fea55af96a99b508e463dffe83c29f54df1db4a7f1177391e9b2ac5d4a586",
+    "raw_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "receipt": null
+  },
+  {
+    "job_id": "job-00012",
+    "case_id": "path-negative",
+    "variant": "adapted",
+    "status": "transport_failure",
+    "decision": null,
+    "failure": "Provider HTTP 401; response body withheld",
+    "request_sha256": "d89f6c107217cba52c8b6fe7770613d4de16d2969bb8020eab1d4cbf03be90db",
+    "raw_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "receipt": null
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "desktop-workflow",
+  "run": "table-evidence-743359",
+  "sha256": "06a7a584431f81e846cce82c1a29234a000d394d668505675dae0be2e7970555",
+  "source": "97ed14cf4e6e4bd60f2df629f83395ecddc8e8f38038bf90dbdbfb0c4be12f48",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

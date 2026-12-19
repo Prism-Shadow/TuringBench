@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "domain": "localization",
+    "engine": "direct",
+    "observations": {
+      "measurement_sha256": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+      "novel_phrases": 292,
+      "pairs": 623,
+      "sha256": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12"
+    },
+    "ref": "b9597dc0d327e6ced6b32e830e21193ea60dce8edf4ffdf42fee44abc500be00"
+  },
+  "sha256": "55cbfd573b6ba051b280112312aad947b8f524c9c9540b25557e24233e8f9d5b"
+}

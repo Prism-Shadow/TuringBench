@@ -1,0 +1,37 @@
+{
+  "schema": "essay-qualitative-feedback/1",
+  "review_id": "essay-qualitative-001",
+  "reviewer_alias": "reviewer-01",
+  "received_date": "2026-12-06",
+  "corpus_sha256": "aa56ef56019166d94dca5c18ea45653a337deca80db675478a230b769c85ad54",
+  "source_ids": [
+    "essay-next-chuxia-tianye",
+    "essay-next-gongchen-qiaobian",
+    "essay-next-boru-chanyi",
+    "essay-next-niaoqi-hewan",
+    "essay-next-zhu-hangchuan",
+    "essay-next-zhu-lvxing",
+    "essay-next-zhu-nanjing",
+    "essay-next-zhu-chide",
+    "essay-next-zhu-gongyuan",
+    "essay-next-zhu-tanzhe",
+    "essay-next-yu-wushan",
+    "essay-next-yu-liukaiqu",
+    "essay-next-yu-zengmengpu",
+    "essay-next-yu-hongxuefan",
+    "essay-next-yu-wangyuqi",
+    "essay-next-yu-xuye",
+    "essay-next-xiao-shimian",
+    "essay-next-xiao-chudong",
+    "essay-next-xiao-laixin",
+    "essay-next-xiao-xiaye-real"
+  ],
+  "review_method": "unblinded_source_selection_chat",
+  "scope_confirmation": "explicit_source_ids_confirmed_by_reviewer",
+  "findings": {
+    "quality_label": "good",
+    "prior_familiarity": "unfamiliar",
+    "materials_fair": true
+  },
+  "private_receipt_sha256": "9af62ffa12d0223b074a306abdf1bf3b7137c8bb57b07856098a95f8e92e8f9d"
+}

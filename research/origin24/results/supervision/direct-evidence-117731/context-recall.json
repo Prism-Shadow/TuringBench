@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "context-recall",
+  "run": "direct-evidence-117731",
+  "sha256": "99a3caad63608e7eca8e40c2a60b1fd305a352b7c066325318842e96d3c69b68",
+  "source": "1f454498cc540a7bc963920824561fe1a43f1694eaa635ca1c18a2b920a08e8a",
+  "weights": "e79f7fa13a13c6242544e632526d62ad117c460f2aeea8dca2123560f4a95934"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "finished-video-012",
+  "domain_id": "finished-video",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-03",
+  "scenario_variant": 2,
+  "prompt": "任务领域：视频成片。\n已知材料（虚构评测情境）：\n小型展览导览：主题是旧物的修补痕迹，展期 12 月 6–20 日，成人票 20 元、学生票 10 元；三展区人数为 45、30、25。\n本题要求：面向快速扫读的手机用户，优先日期、数字与行动路径。\n交付：20–30 秒 MP4 及分镜，素材需原创或有授权。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "20–30 秒 MP4 及分镜，素材需原创或有授权",
+  "rubric_id": "finished-video-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "116fb11da9792298c9e3b6a4c05d5bb999a320af24411fb308015fa7d0030cea"
+}

@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "architecture",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+      "novel_phrases": 268,
+      "pairs": 478,
+      "sha256": "403b3d544e73ec95036836698153c0170401c8f90f780f365255751de3f34d8b"
+    },
+    "ref": "1e31da3c3861a21c7104db3d13e0b7fe739eeb32d461e7f1bce49d28303b276d"
+  },
+  "sha256": "7f08aa1e6fd90a2bbb75d0db14f756ddfa2468eab5f5eff56c64ea2e7ce9fb7b"
+}

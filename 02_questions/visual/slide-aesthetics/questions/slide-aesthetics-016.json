@@ -1,0 +1,29 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "slide-aesthetics-016",
+  "domain_id": "slide-aesthetics",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-04",
+  "scenario_variant": 1,
+  "prompt": "虚构评测情境。\n已知材料：虚构公交线路仅周五、周六把末班发车时间由 21:30 延长到 22:10，其他日子不变。三个站点的平均等车时间依次为 8、12、6 分钟，样本量依次为 50、20、60 次；这些是调整前的独立候车记录，不能证明调整后的效果。\n任务：面向晚归乘客制作四页通知，优先让人看清哪些日子变、末班几点发。站点名称、票价和新线路图均未提供，不得编造。候车数据若使用，应保留“调整前”的含义，不要让图表压过出行信息。\n提交恰好 4 页的 HTML Slides 或 PPTX，画布为 16:9；附 4 张 1280×720 的完整页面截图。\nHTML 必须能离线渲染；PPTX 需附可打开的文件。文字、图表和元素不得溢出画布或彼此遮挡。\n只使用题目给出的事实；建议、概念示意与待确认信息在相应页注明，不编造照片、来源、联系方式或效果数据。\n评分须查看实际截图，兼顾内容准确、阅读顺序、字体层级、留白与页间推进；不规定配色模板或装饰元素数量。",
+  "deliverable": "4 页可渲染 HTML Slides 或 PPTX，附每页截图",
+  "rubric_id": "slide-aesthetics-v1",
+  "quality_requirements": [
+    "提交恰好 4 页的 HTML Slides 或 PPTX，画布为 16:9；附 4 张 1280×720 的完整页面截图。",
+    "HTML 必须能离线渲染；PPTX 需附可打开的文件。文字、图表和元素不得溢出画布或彼此遮挡。",
+    "只使用题目给出的事实；建议、概念示意与待确认信息在相应页注明，不编造照片、来源、联系方式或效果数据。",
+    "评分须查看实际截图，兼顾内容准确、阅读顺序、字体层级、留白与页间推进；不规定配色模板或装饰元素数量。"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "efc42ffc156c8c0d38793cc1cc7605ddf4215e73106507b9dc9d14a46194f000"
+}

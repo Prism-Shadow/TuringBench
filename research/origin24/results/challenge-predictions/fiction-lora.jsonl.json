@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "fiction",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+      "novel_phrases": 609,
+      "pairs": 906,
+      "sha256": "1dfbb5e92bd680c2f1586196159e4c3c6d5f1deb67b8c8be12478b3945727629"
+    },
+    "ref": "51571e5be07f89c09d6644d27c314f1a193edf129319945ebe4bae7651c49311"
+  },
+  "sha256": "81f15389495ab02795e58e2f1484fcb1f449aaa83ef88d18e5120997c81ee0c4"
+}

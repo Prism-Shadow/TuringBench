@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 1492,
+    "dev": 1008,
+    "test": 1482
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "b04951183c39c5148a806cb941f6b2524c4f61c5c69c46bbfd7057e6e2508fd9",
+    "domain": "photo",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "3c4860107266dee6a1f4b4a9fe510be1f00a5a9f61ebb4536501f65de448bf89",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "d7787cb71fcbef1cf0e614003817142ec3f70d31164480afdd9ad64527130138",
+  "totals": {
+    "free": 24,
+    "items": 3982,
+    "prompts": 6944,
+    "tokens": 390141
+  }
+}

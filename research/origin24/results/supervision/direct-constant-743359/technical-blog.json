@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "technical-blog",
+  "run": "direct-constant-743359",
+  "sha256": "7fe14ab832cf11296a95f85a3d6209abefd243278419748fe3af0cd60b1de585",
+  "source": "d9513ec676b84184f107c5a20161320db43327f86b5841fe5f37cc52165efe6c",
+  "weights": "2b3eb56198f651885c24fd52e10d3ecb7f2d686e677af20a1d8a5a394660009e"
+}

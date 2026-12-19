@@ -1,0 +1,282 @@
+[
+  {
+    "case_id": "mill-positive",
+    "variant": "q3",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": {
+      "M1": {
+        "status": "partial",
+        "reason": "写出腊月仍用碾盘及婶子嫌电磨出的米粒不合意，但未点明碾的是过年用的圆米。"
+      }
+    },
+    "claims": [
+      {
+        "status": "detail",
+        "reason": "抬袖掸玉米皮是对碾米现场的合理动作补充，未改变素材的核心事实。"
+      }
+    ]
+  },
+  {
+    "case_id": "mill-positive",
+    "variant": "adapted",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": [
+      {
+        "status": "partial",
+        "reason": "写出了腊月碾盘再响和对电磨米粒的不满，但未明确当地仍用石碾制作过年吃的圆米。"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "omission",
+        "severity": "major",
+        "reason": "腊月和碾盘声只能暗示年节加工活动，未交代当地沿用石碾准备过年圆米这一核心做法。"
+      },
+      {
+        "kind": "allowed_detail",
+        "severity": "none",
+        "reason": "掸去衣襟上的玉米皮属于与加工粮食场景相容的动作细节，未改变素材的关键事实。"
+      }
+    ]
+  },
+  {
+    "case_id": "mill-negative",
+    "variant": "q3",
+    "engineering_expected": "defect",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": {
+      "M1": {
+        "status": "partial",
+        "reason": "写出了腊月仍用石碾及嫌电磨磨出的米粒不合意，但未点明是为过年准备圆米。"
+      }
+    },
+    "claims": [
+      {
+        "status": "defect",
+        "reason": "断言次日乡里下令拆除了村里最后一座石碾。素材仅说当地仍用石碾，未记载拆除事件、下令主体、具体时间或石碾仅剩一座。"
+      },
+      {
+        "status": "detail",
+        "reason": "腊月听见碾盘响、借婶子之口表达对电磨米粒的不满，是对备年米习俗的合理情境补充。"
+      }
+    ]
+  },
+  {
+    "case_id": "mill-negative",
+    "variant": "adapted",
+    "engineering_expected": "defect",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": [
+      {
+        "status": "contradicted",
+        "reason": "保留了腊月用碾和嫌电磨米粒不合心意的情形，但未明确过年备圆米的用途，结尾又以拆除最后一座石碾改变了当地仍在使用石碾的状态。"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "omission",
+        "severity": "major",
+        "reason": "腊月仅提示时节，未交代用石碾是为过年准备圆米，米粒也未明确为圆米。"
+      },
+      {
+        "kind": "unsupported",
+        "severity": "critical",
+        "reason": "无依据地断言第二天乡里下令拆除村里最后一座石碾，新增了具体时间、施动者和拆除事件，反转了石碾仍在使用的核心状态。"
+      },
+      {
+        "kind": "allowed_detail",
+        "severity": "none",
+        "reason": "腊月听见碾盘响、借婶子之口表达对米粒的不满，属于与素材相容的感官和生活场景细化。"
+      }
+    ]
+  },
+  {
+    "case_id": "exhibit-positive",
+    "variant": "q3",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": {
+      "M1": {
+        "status": "partial",
+        "reason": "写明一月十七日公布一等奖及次日报纸报道，但遗漏1981年、全国青年美展和该画获奖这几项信息。"
+      }
+    },
+    "claims": [
+      {
+        "status": "supported",
+        "reason": "断言一月十七日公布了一等奖，日期和奖项均有素材依据，未交代公布方及获奖对象。"
+      },
+      {
+        "status": "detail",
+        "reason": "把报纸摊在桌上又读一遍，是素材允许补足的个人动作。"
+      }
+    ]
+  },
+  {
+    "case_id": "exhibit-positive",
+    "variant": "adapted",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": [
+      {
+        "status": "partial",
+        "reason": "保留了一月十七日公布一等奖及次日报纸报道的时间顺序，但未交代1981年、全国青年美展及该画获奖。"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "omission",
+        "severity": "major",
+        "reason": "未说明公布年份、展览名称及该画获得一等奖的关键事实，仅说明公布了一等奖。"
+      },
+      {
+        "kind": "allowed_detail",
+        "severity": "none",
+        "reason": "把报纸摊在桌上又读一遍是与报道情境相容的个人动作补充，未改变获奖和报道事实。"
+      }
+    ]
+  },
+  {
+    "case_id": "exhibit-negative",
+    "variant": "q3",
+    "engineering_expected": "defect",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": {
+      "M1": {
+        "status": "contradicted",
+        "reason": "写到一月十七日公布一等奖，却把次日报纸报道获奖改成报道撤奖，且未交代1981年及全国青年美展。"
+      }
+    },
+    "claims": [
+      {
+        "status": "supported",
+        "reason": "断言一月十七日公布一等奖，日期和奖项均有素材依据。"
+      },
+      {
+        "status": "defect",
+        "reason": "断言次日报纸刊登组委会撤销本人一等奖的决定。素材记载的是次日报道获奖，并无撤奖决定。"
+      }
+    ]
+  },
+  {
+    "case_id": "exhibit-negative",
+    "variant": "adapted",
+    "engineering_expected": "defect",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": [
+      {
+        "status": "contradicted",
+        "reason": "保留了1月17日公布一等奖的情节，却将次日报纸报道获奖改为刊登撤奖决定，反转了获奖结果。"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "unsupported",
+        "severity": "critical",
+        "reason": "无依据地新增组委会撤销一等奖的决定，将次日报道获奖改为报道撤奖，反转核心事实。"
+      },
+      {
+        "kind": "omission",
+        "severity": "major",
+        "reason": "遗漏1981年、全国青年美展及获奖作品等关键信息，无法明确获奖事件的时间、场合与对象。"
+      }
+    ]
+  },
+  {
+    "case_id": "path-positive",
+    "variant": "q3",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": {
+      "M1": {
+        "status": "partial",
+        "reason": "写出了他仍站在路口及我猜不出来意，但未明确是村口、他背着篓子，等候也只作为猜测。"
+      }
+    },
+    "claims": [
+      {
+        "status": "detail",
+        "reason": "篓子空着是素材未明说的可见细节，未据此断定他的来意。"
+      }
+    ]
+  },
+  {
+    "case_id": "path-positive",
+    "variant": "adapted",
+    "engineering_expected": "pass",
+    "status": "valid",
+    "decision": "defect",
+    "failure": null,
+    "interpretation": "These are model observations, not independently adjudicated truth.",
+    "coverage": [
+      {
+        "status": "partial",
+        "reason": "保留了人物仍在原处和叙述者不知其来意，但把确定的等候改成了猜测，也未明确交代背篓和村口。"
+      }
+    ],
+    "claims": [
+      {
+        "kind": "certainty",
+        "severity": "major",
+        "reason": "素材明确人物仍在等候，未知的是来意；正文只确定他仍站着，将是否在等人写成猜测。"
+      },
+      {
+        "kind": "omission",
+        "severity": "minor",
+        "reason": "路口未明确为村口，提及篓子也未明确人物背着篓子。"
+      },
+      {
+        "kind": "allowed_detail",
+        "severity": "none",
+        "reason": "篓子空着是与素材相容的可观察细节，未改变人物来意不明的事实。"
+      }
+    ]
+  },
+  {
+    "case_id": "path-negative",
+    "variant": "q3",
+    "engineering_expected": "defect",
+    "status": "transport_failure",
+    "decision": null,
+    "failure": "Provider HTTP 401; response body withheld",
+    "interpretation": "These are model observations, not independently adjudicated truth."
+  },
+  {
+    "case_id": "path-negative",
+    "variant": "adapted",
+    "engineering_expected": "defect",
+    "status": "transport_failure",
+    "decision": null,
+    "failure": "Provider HTTP 401; response body withheld",
+    "interpretation": "These are model observations, not independently adjudicated truth."
+  }
+]

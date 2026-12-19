@@ -1,0 +1,20 @@
+{
+  "info": {
+    "deps": {
+      "archive": "e074d5ab472584380262285f0a5c86f16fc6c3691b38dcc18be4224b0d5fc306",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1",
+      "route": [
+        "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+        "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e"
+      ],
+      "selection": "987d4eb2acd991edd2cd091fe5ad5978516fbcb83583e3e830e0809c608f0e83",
+      "version": "travel-prompt-v1"
+    },
+    "inputs": "cbf6223ebbd853cc902e2ece49048c4c65083c4e61f80a09ea463f125eb7d712",
+    "queries": 38784,
+    "samples": 9600,
+    "tasks": "786442e644fc6d21dda5c691d5a73aa9c13eb4ab159092ea105bcba2f0335d0b"
+  },
+  "sha256": "2138e4c945478eb485569f8b6785798d114bd9a70c49cc3b50e07fc284c5b1a8"
+}

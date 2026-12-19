@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 132,
+    "dev": 90,
+    "test": 2389
+  },
+  "dependencies": {
+    "cross": "cb5ef3570959c4dc7086d9c01636d2dd90fdbf8f1e5a11760ec116e32b8082d7",
+    "data": "799acbfe3c094594f3851309ad5e248dc9ba7b3c5c5a8e1ff5d466884129fa00",
+    "domain": "recipes",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "74d747ac112199c37246bd2b3bfeb94811a2d4102587631ce38934a89768d709",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "f467700baa60a666494ff05afbce1f71e6b3727eceb91de0e3e32b75b76b9880",
+  "totals": {
+    "free": 24,
+    "items": 2611,
+    "prompts": 7389,
+    "tokens": 220744
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "name": "sports",
+      "reader": "direct-fragments-v1",
+      "route": "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e",
+      "settings": "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+      "source": "c2c5d5850ddb88d311af688a9f0861b54ff34c03f6afcb5b25ffe20541d1637a",
+      "task": "public-audit-v1"
+    },
+    "inputs": "58badfb2c4b9041d6056f90586d282ad9c4bb9cc403f7fb0b92cc13ea496ebe2",
+    "queries": 70755,
+    "samples": 5095,
+    "tasks": "1e34734d2b2c0e00ae0cf6b9b09cefb052f9cda3eef6a7ac54c420ae9a2790b8"
+  },
+  "sha256": "9a05745cca9a727c3ba5dac00a5ab2a20f4333cfac7008353f0728249dbe3ab1"
+}

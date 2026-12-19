@@ -1,0 +1,32 @@
+{
+  "id": "visual-web-val",
+  "domain": "visual",
+  "scenario": "web",
+  "split": "val",
+  "source_group": "original-visual-web-val",
+  "language": "en",
+  "prompt": "Build an offline single-file bicycle repair booking page. Services: puncture repair, 20 minutes, $15; brake adjustment, 30 minutes, $25; annual service, 90 minutes, $80. Let users select a service and an available time, show the correct total, and confirm a local booking without sending data. Times are Tuesday 10:00 and 14:00, Wednesday 11:00. Use semantic accessible controls, a responsive layout and no remote assets.",
+  "output_kind": "web",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 2
+    },
+    "render_viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

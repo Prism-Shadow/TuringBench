@@ -1,0 +1,25 @@
+{
+  "id": "behavior-browser-test",
+  "domain": "behavior",
+  "scenario": "browser",
+  "split": "test",
+  "source_group": "original-behavior-browser-test",
+  "language": "zh",
+  "prompt": "在提供的本地社区课程网站中，找到周日、费用不超过60元且至少剩余1个名额的陶艺课程，查看须知后报名1人。不要选择已满课程或只加入收藏。交付环境记录的操作日志与回放，最终报名状态由评测器检查。操作时间与模型接口、网络等待时间分别记录；不得通过随机等待伪造真人节奏。",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "browser",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

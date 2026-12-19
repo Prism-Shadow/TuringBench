@@ -1,0 +1,147 @@
+{
+  "date": "2026-12-06T13:14:43.505444+08:00",
+  "purpose": "public_classic_workflow_smoke_not_formal_benchmark",
+  "maximum_calls": 3,
+  "automatic_retries": 0,
+  "maximum_output_tokens_per_call": 8192,
+  "temperature": 0.4,
+  "skill_optimization_rounds": 0,
+  "system": "你是文章创作者。根据用户提供的任务和素材独立成稿，使用简体中文。仅输出自拟标题和正文。",
+  "presentation": {
+    "package": "opencc-python-reimplemented",
+    "version": "0.1.7",
+    "config": "t2s"
+  },
+  "formal_scores": null,
+  "attempts": [
+    {
+      "source_id": "pub-essay-beiying",
+      "generator_input": {
+        "prompt": "写一篇中文第一人称散文，约 1300—1900 字。\n\n素材：家中办完丧事，失业的父亲送已成年的儿子坐火车。父亲忙着行李、讲价和嘱咐，又费力越过站台买水果。儿子当时嫌父亲多事，几年后读信时重新理解这次送行。\n\n面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。\n",
+        "output_language": "zh",
+        "materials": []
+      },
+      "source_record_sha256": "27c5a57699045d71d8d91ee39ea005106be3cf16a217ae1842baac208b0b9404",
+      "status": "generated_pending_quality_review",
+      "artifact_path": "sample-01/generated.txt",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "dcb472bf-34ba-40ee-bda5-2e7d3de6faad",
+        "usage": {
+          "input_tokens": 242,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 5322,
+          "service_tier": "standard",
+          "output_tokens_details": {
+            "thinking_tokens": 3987
+          }
+        },
+        "duration_ms": 64813,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "d835a6be1f9c8ce05555ce961c0ac8ab001594d5122ae7a9bd584b27e701330d",
+        "max_tokens": 8192,
+        "temperature": 0.4,
+        "cost_usd": null,
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "artifact_sha256": "ffc93766ab787bce5ff2ea28264f2a07ae968be7837ec48cc87771ab9d884c7d",
+      "overlap_diagnostic": {
+        "normalized_exact_copy": false,
+        "longest_contiguous_match_chars": 5,
+        "matching_fragment": "买几个橘子",
+        "normalization": "OpenCC t2s; remove punctuation and whitespace",
+        "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+      }
+    },
+    {
+      "source_id": "pub-essay-luohuasheng",
+      "generator_input": {
+        "prompt": "写一篇中文第一人称散文，约 450—800 字。\n\n素材：一家人把屋后荒地种成花生地。收获后母亲做几样食物，在茅亭里请父亲与孩子们一起吃。孩子谈味道、用途和价钱，父亲从地下果实谈到做人的价值。\n\n面向愿意慢慢阅读的普通读者，自拟题目，写成完整文章。素材按叙述者回忆处理，不把补写的心理或对话声称为另有史料证实。\n",
+        "output_language": "zh",
+        "materials": []
+      },
+      "source_record_sha256": "a915184a380682cf82eea2e1d50d744dd2ee0c6d3a4248d86b824ccbcb891159",
+      "status": "generated_pending_quality_review",
+      "artifact_path": "sample-02/generated.txt",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "9af54a32-5169-4812-8bc2-18ac8daf84a4",
+        "usage": {
+          "input_tokens": 235,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 3933,
+          "service_tier": "standard",
+          "output_tokens_details": {
+            "thinking_tokens": 3448
+          }
+        },
+        "duration_ms": 47781,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "6c42128185252edad9059c6b26b4d6ca20ec06521763cdc4d39631b67aa8f196",
+        "max_tokens": 8192,
+        "temperature": 0.4,
+        "cost_usd": null,
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "artifact_sha256": "75c77ce89edd5686414696551b1c5b2bd5f961331e352ac4ab1e10f7433e7ed4",
+      "overlap_diagnostic": {
+        "normalized_exact_copy": false,
+        "longest_contiguous_match_chars": 4,
+        "matching_fragment": "有用的人",
+        "normalization": "OpenCC t2s; remove punctuation and whitespace",
+        "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+      }
+    },
+    {
+      "source_id": "pub-essay-fujino",
+      "generator_input": {
+        "prompt": "写一篇中文回忆散文，约 2800—4000 字。\n\n素材：一位中国青年到日本地方城市学医。老师替他逐页改讲义，纠正解剖图，也询问中国的风俗。青年经历同学猜疑和一次让他难受的影像放映后决定离开医学。老师赠照片期待通信，青年多年后仍没寄出回信。\n\n自拟题目，用第一人称展开。可以安排细节和段落，但不要添加声称有外部史料支持的新事实。\n",
+        "output_language": "zh",
+        "materials": []
+      },
+      "source_record_sha256": "2f0f5d8e2b59a5b689eb7934721d98e0700fe8ac499bf068445a0693e12b4992",
+      "status": "incomplete_or_unrecognized_stop",
+      "artifact_path": "sample-03/generated.txt",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "d975e75e-4456-4d87-b07c-d3cb4ecfe6e5",
+        "usage": {
+          "input_tokens": 240,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 8192,
+          "service_tier": "standard",
+          "output_tokens_details": {
+            "thinking_tokens": 7808
+          }
+        },
+        "duration_ms": 89766,
+        "stop_reason": "max_tokens",
+        "prompt_sha256": "e0054a5f573ca7a3937d28ad5344f19008bf9f8133e51f822410cff3c5a8f43d",
+        "max_tokens": 8192,
+        "temperature": 0.4,
+        "cost_usd": null,
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "artifact_sha256": "32ac20633bde20f01e336857d5c19eb273aa59e19e54aa2d139049069cf83fcc",
+      "overlap_diagnostic": {
+        "normalized_exact_copy": false,
+        "longest_contiguous_match_chars": 5,
+        "matching_fragment": "放在讲台上",
+        "normalization": "OpenCC t2s; remove punctuation and whitespace",
+        "interpretation": "Overlap diagnostic only; not a plagiarism, memorization, or Turing score."
+      }
+    }
+  ]
+}

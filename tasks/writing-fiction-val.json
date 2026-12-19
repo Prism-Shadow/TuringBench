@@ -1,0 +1,23 @@
+{
+  "id": "writing-fiction-val",
+  "domain": "writing",
+  "scenario": "fiction",
+  "split": "val",
+  "source_group": "original-writing-fiction-val",
+  "language": "zh",
+  "prompt": "一家准备关门的照相馆里，学徒发现一册无人认领的相册。老板记得相册主人的名字，却不愿解释为什么一直保留。写一段900–1400字的小说场景，保持学徒的有限视角。结尾只揭示一个可观察事实，保留人物动机的歧义，不附创作说明。",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 500,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

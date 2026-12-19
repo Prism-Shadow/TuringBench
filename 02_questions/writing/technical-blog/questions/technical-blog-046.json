@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "technical-blog-046",
+  "domain_id": "technical-blog",
+  "family": "writing",
+  "split": "test",
+  "source_group": "original-writing-10",
+  "scenario_variant": 1,
+  "prompt": "任务领域：科技博客。\n已知材料（虚构评测情境）：\n独立杂志编辑部：一期 24 页，印量 500 本，退稿需在两周内答复；最后一页只剩一段手写批注。稿件系统须保留修订与作者授权。\n本题要求：给首次接触此事的人写清起因与一个具体转折。\n交付：600–1000 字博客，区分已知事实与假设。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "600–1000 字博客，区分已知事实与假设",
+  "rubric_id": "technical-blog-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b076891a1c23a815537a515151e2396ac7b8a46f0e684b5c43afb23733642c13"
+}

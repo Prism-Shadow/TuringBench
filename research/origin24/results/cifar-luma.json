@@ -1,0 +1,57 @@
+{
+  "archive": 60000,
+  "distinct_luma": 60000,
+  "mapping_sha256": "a7fff9648f0f7eb62d96ea4d2ce8119e69d162afc89fa11bfa05ea482737025f",
+  "matched_once": 60000,
+  "matched_repeatedly": 0,
+  "matches": {
+    "all_human": {
+      "n": 60000,
+      "unique": 60000,
+      "unique_same_partition": 60000
+    },
+    "all_model": {
+      "missing": 60000,
+      "n": 60000,
+      "unique_same_partition": 0
+    },
+    "inside_rgb": {
+      "n": 58627,
+      "same_as_prior_location": 58627,
+      "unique": 58627,
+      "unique_same_partition": 58627
+    },
+    "outside_rgb": {
+      "n": 26,
+      "same_as_prior_location": 26,
+      "unique": 26,
+      "unique_same_partition": 26
+    },
+    "released": {
+      "n": 58653,
+      "same_as_prior_location": 58653,
+      "unique": 58653,
+      "unique_same_partition": 58653
+    },
+    "test_human": {
+      "n": 10000,
+      "unique": 10000,
+      "unique_same_partition": 10000
+    },
+    "test_model": {
+      "missing": 10000,
+      "n": 10000,
+      "unique_same_partition": 0
+    },
+    "train_human": {
+      "n": 50000,
+      "unique": 50000,
+      "unique_same_partition": 50000
+    },
+    "train_model": {
+      "missing": 50000,
+      "n": 50000,
+      "unique_same_partition": 0
+    }
+  }
+}

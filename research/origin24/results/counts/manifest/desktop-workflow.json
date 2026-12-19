@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 850,
+    "dev": 752,
+    "test": 802
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "00fc648717220d153944d31bf3030bb7935575299e89dbba8c44a2a81ecc7849",
+    "domain": "desktop-workflow",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "a5e9592ecf922a2a0558c0b9048fde9f6300aec76a79102c4d1528fa51500ec1",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "1ac8875546089e848bc5789b76127e835df697963e07d768b4cf5972d7d6b0dc",
+  "totals": {
+    "free": 24,
+    "items": 2404,
+    "prompts": 4004,
+    "tokens": 221695
+  }
+}

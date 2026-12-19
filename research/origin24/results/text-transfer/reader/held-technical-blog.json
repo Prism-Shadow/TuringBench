@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "technical-blog",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65",
+          "novel_phrases": 178,
+          "pairs": 643,
+          "sha256": "d02e3b57153cc07179088802ba71f1b31d23129602214f969e62429ec16644ae"
+        },
+        "ref": "d9513ec676b84184f107c5a20161320db43327f86b5841fe5f37cc52165efe6c"
+      },
+      "domain": "technical-blog",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "03913e4f15eaa97d8836c15535b19704c8e7038d2510b97503679dbed1c50385",
+    "queries": 24515,
+    "samples": 3215,
+    "tasks": "0ecbac0da4bf56b66b2756064ce117efd45eee0f95bf0806cc569c77b2864963"
+  },
+  "sha256": "ecdf683a7b0d978c9f3eb664249f35d9672ff751380af3497112e8a4edd84919"
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "essay-audit-calibration-readiness/1",
+  "date": "2026-12-14",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "real_cases": 15,
+  "author_groups": 5,
+  "engineering_controls": 40,
+  "engineering_control_groups": 10,
+  "new_human_content_labels": 0,
+  "new_model_inference_calls": 0,
+  "api_access_observation": {
+    "operation": "GET /v1/models",
+    "http_status": 401,
+    "cause": "unknown"
+  },
+  "plans": {
+    "controls": {
+      "plan_sha256": "dc74735a7040fbe055c112d774bba13097fc0aaaabd51440364816b4ac9cb1ca",
+      "planned_calls": 40,
+      "max_output_tokens_per_call": 4096,
+      "native_strict_json": true,
+      "attempted_calls": 0
+    },
+    "real_pilot": {
+      "plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+      "planned_calls": 15,
+      "max_output_tokens_per_call": 4096,
+      "native_strict_json": true,
+      "attempted_calls": 0
+    }
+  },
+  "review_pages": {
+    "reviewer-a": "293e440065691192acfb248dbdec72c4cd7076b1bafaa2247080117c3672574a",
+    "reviewer-b": "9b57a9cae3efabf374b26580a9b71db0d01b5710ce896717ac2a4f703cd6cdb7"
+  },
+  "automatic_release_enabled": false,
+  "human_replacement_validated": false,
+  "other_chat_followup": "Five targeted observations remain separate development feedback; not full independent calibration labels."
+}

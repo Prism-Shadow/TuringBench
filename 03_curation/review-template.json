@@ -1,0 +1,12 @@
+{
+  "question_id": "",
+  "question_sha256": "",
+  "reviewer_id": "",
+  "reviewer_kind": "human",
+  "reviewer_version": "curation-v1",
+  "decision": "revise",
+  "ratings": {"clarity": null, "solvability": null, "scorability": null, "preference_relevance": null, "diversity": null},
+  "issues": [],
+  "rationale": "",
+  "created_at": ""
+}

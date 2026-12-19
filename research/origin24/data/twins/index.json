@@ -1,0 +1,36 @@
+{
+  "audit": {
+    "dev": {
+      "matched": 284,
+      "singles": 699,
+      "total": 1267
+    },
+    "train_xl": {
+      "duplicate_pair": 4,
+      "matched": 20199,
+      "total": 40398
+    },
+    "zh": {
+      "total": 154,
+      "variable_answers": 6
+    }
+  },
+  "counts": {
+    "dev": 284,
+    "train_xl": 5000,
+    "zh": 148
+  },
+  "groups": {
+    "dev": 284,
+    "train_xl": 5000,
+    "zh": 146
+  },
+  "labels": "7d0bc5bcf13aa3e5c4163b56e960fae4142862f54f90959d16b685ace349f02c",
+  "queries": "da067cd8f1167c2411663b02f58d4fa90d5e13e0fecd9bb88c2572cb0e55a944",
+  "sources": {
+    "collection.xml": "032cf2471f99e110239dc942a5e69c88aeed7d60db2e8d559ea6a07ab855ed3a",
+    "main_file.json": "3d256babd077805c8ff140cf704a26764c8cf7c4261a901fb59f90112bd714db",
+    "winogrande_1.1.zip": "3619ab104d8be2977b25c90ff420cb42d491707dcc75362a1e5d22bc082b7318"
+  },
+  "version": "paired-cues-v1"
+}

@@ -1,0 +1,30 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 470,
+    "dev": 166,
+    "external": 1155,
+    "test": 1525
+  },
+  "dependencies": {
+    "cross": "d02e3b57153cc07179088802ba71f1b31d23129602214f969e62429ec16644ae",
+    "data": "b9aa24f57ae5f1b8d57831b2f4d87c53f65ce6be73d686e638bb55cae0dbe70d",
+    "domain": "technical-blog",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "7eaea3cd98ed547f809028c981a339b1b737539f46a2c804c9f82139045e4d1d",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "bf27dcbe0d1df787cf988daa18e9bd3fe73f601aa38163569beebb55001019b7",
+  "totals": {
+    "free": 24,
+    "items": 3316,
+    "prompts": 8676,
+    "tokens": 288471
+  }
+}

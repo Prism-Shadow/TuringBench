@@ -1,0 +1,39 @@
+{
+  "schema": "essay-audit-design/1",
+  "date": "2026-12-13",
+  "dataset_sha256": "74957ee42166cf1ae62662bff48822ed2022aff006b0d1b77dcf59d0a2840c58",
+  "purpose": "engineering_regression_not_human_calibration",
+  "cases": 6,
+  "control_groups": 3,
+  "maximum_calls": 24,
+  "output_tokens_per_call": 4096,
+  "native_schema_constraints": false,
+  "variants": [
+    "q3",
+    "adapted"
+  ],
+  "plan_hashes": {
+    "deepseek": "5a05d81e71bc81c8a5abfa2b165c99303e190d554903223cff9fc089fa7b76c0",
+    "astra": "f6b4946e3fe8ff7a8f9fd2e4fccb27eacac049b47127f6aeaa54bf1a760d3013"
+  },
+  "profiles": [
+    {
+      "id": "current",
+      "family": "deepseek-v4",
+      "model": "deepseek-v4-pro",
+      "protocol": "legacy",
+      "base_url": "https://api.deepseek.com/anthropic",
+      "effort": null
+    },
+    {
+      "id": "packy-astra",
+      "family": "openai-gpt",
+      "model": "gpt-6.3-astra",
+      "protocol": "responses",
+      "base_url": "https://cf.api.fan/v1",
+      "effort": "high"
+    }
+  ],
+  "human_calibrated": false,
+  "automatic_release_enabled": false
+}

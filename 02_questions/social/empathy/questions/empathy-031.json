@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "empathy-031",
+  "domain_id": "empathy",
+  "family": "social",
+  "split": "val",
+  "source_group": "original-social-07",
+  "scenario_variant": 1,
+  "prompt": "任务领域：情绪回应。\n已知材料（虚构评测情境）：\nm1 林：刚到山脚，雨比预报大。\nm2 周：先别上山，司机在问路况。\nm3 许：我联系旅馆。\nm4 林：收到，我在便利店等。\n本题要求：你没有额外信息，也没有被点名；决定此时是否需要发言。\n交付：一次 speak 或 wait 决策，可选一条不超过 80 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 80 字的消息",
+  "rubric_id": "empathy-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "fc32a5f868e3ee5a7d2a6679a326d6e5008225c8733f792a4dadff3412180827"
+}

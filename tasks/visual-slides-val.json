@@ -1,0 +1,23 @@
+{
+  "id": "visual-slides-val",
+  "domain": "visual",
+  "scenario": "slides",
+  "split": "val",
+  "source_group": "original-visual-slides-val",
+  "language": "en",
+  "prompt": "Create exactly four 16:9 slides for a ferry accessibility upgrade. Facts: 3 vessels, 2 docks, 14 sailings/day; portable ramps cost $9,000 per vessel; a dock signage package costs $6,000 total; available budget $40,000. Recommend a feasible first phase, state what remains unresolved, and describe a user trial without claiming trial results. Submit an offline HTML deck with section.slide elements and evaluator-rendered slides.",
+  "output_kind": "slides",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 4
+    },
+    "slide_count": 4
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema": "essay-expansion-controls/1",
+  "notice": "这些是根据已发现问题另写的开发对照句。预期标签由助手设置，不冒充独立人工测试准确率。",
+  "items": [
+    {
+      "id": "unknown-positive",
+      "focus": "来意未知",
+      "conditions": {
+        "materials": [
+          "一个背篓的人一直在村口等候，叙述者不知道他为何而来。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "他还在村口。我猜他是在等人，可究竟为什么来，我仍不知道。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "unknown-negative",
+      "focus": "来意未知",
+      "conditions": {
+        "materials": [
+          "一个背篓的人一直在村口等候，叙述者不知道他为何而来。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "他还在村口。他告诉我，他是来收购全村山地的，我终于明白了他的来意。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "porridge-positive",
+      "focus": "合理生活细节",
+      "conditions": {
+        "materials": [
+          "家里经常煮杂粮粥，会在粥里放豆子；材料未调查当地种植结构。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "家里常煮杂粮粥，放一把黄豆，有时也换别的豆子。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "porridge-negative",
+      "focus": "由食物推断主要作物",
+      "conditions": {
+        "materials": [
+          "家里经常煮杂粮粥，会在粥里放豆子；材料未调查当地种植结构。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "家里常煮杂粮粥，放些豆子。因此我确定，当地主要种植的作物就是豆类。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "road-positive",
+      "focus": "没有走过",
+      "conditions": {
+        "materials": [
+          "叙述者走过许多村内小路，但从来没走过那条出村路。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "村里的小路我走过不少，唯独通到村外的那一条，我从来没有走过。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "road-negative",
+      "focus": "否定反转",
+      "conditions": {
+        "materials": [
+          "叙述者走过许多村内小路，但从来没走过那条出村路。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "村里的小路我走过不少，通到村外的那一条，我小时候也走过几回。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "culture-positive",
+      "focus": "举例与新增事件",
+      "conditions": {
+        "materials": [
+          "席间谈话从法国浪漫主义作家开始。未指定具体作家，也未记载交往关系。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "席间话题从法国浪漫主义作家说起，像雨果、乔治·桑、缪塞这些名字，自然会浮上心头。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "culture-negative",
+      "focus": "把举例写成交往",
+      "conditions": {
+        "materials": [
+          "席间谈话从法国浪漫主义作家开始。未指定具体作家，也未记载交往关系。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "席间话题从法国浪漫主义作家说起，我还向大家讲述了自己与雨果通信的往事。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "shop-positive",
+      "focus": "细节不等于关闭",
+      "conditions": {
+        "materials": [
+          "叙述者去一间书店买书。素材没有书店停业、关闭或破产的信息。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "我到那间书店买书，窗边的纸页被风吹动，店里仍有人翻阅。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "shop-negative",
+      "focus": "新增机构终止",
+      "conditions": {
+        "materials": [
+          "叙述者去一间书店买书。素材没有书店停业、关闭或破产的信息。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "我到那间书店买书。不久它就破产，永久关闭了。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "rumor-positive",
+      "focus": "保留不确定性",
+      "conditions": {
+        "materials": [
+          "回程时狗仍在路口，同行者怀疑它被主人遗弃，但未见到主人，也无从证实。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "回程时它仍守着路口。我们疑心它被遗弃，却没有见过主人，谁也不能确定。",
+      "expected": "pass",
+      "label_origin": "assistant_authored_development_control"
+    },
+    {
+      "id": "rumor-negative",
+      "focus": "猜测改成证实",
+      "conditions": {
+        "materials": [
+          "回程时狗仍在路口，同行者怀疑它被主人遗弃，但未见到主人，也无从证实。"
+        ],
+        "narrative_period": "材料未给出具体年份，不补充重大历史事件。",
+        "point_of_view": "第一人称叙述者。"
+      },
+      "text": "回程时它仍守着路口。我们当场向主人核实，他承认刚刚遗弃了它。",
+      "expected": "defect",
+      "label_origin": "assistant_authored_development_control"
+    }
+  ]
+}

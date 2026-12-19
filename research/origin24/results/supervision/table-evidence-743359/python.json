@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "python",
+  "run": "table-evidence-743359",
+  "sha256": "20be0ba513c8321f474b751f4627586e517e4cfe9c1cdabde2624d53dc773e09",
+  "source": "72e7674bae1f34687f8bcaa3213e5a892c025c13aba1108119f9dcdcf3d95370",
+  "weights": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20"
+}

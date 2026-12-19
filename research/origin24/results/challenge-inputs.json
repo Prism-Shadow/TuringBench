@@ -1,0 +1,95 @@
+{
+  "digest": "f3fbdb9029447c5071708e4a9727f965474f5d0a6e51d7d27100fff9889056e4",
+  "models": {
+    "glm9": "8027e1089273e8817b2df0d91c9aa17c5ea467246dcdacac34989f8919fe6540",
+    "ministral14": "76ce697c065f2e40f1e8e958118b02cab38e2c10a6015f7d7908036a292dc8c8",
+    "qwen9": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8"
+  },
+  "outputs": {
+    "glm9": "c07542abf0c2a931dd79405514855d5a46a4204d1b7db4ff9d878d9ded64c2ec",
+    "ministral14": "d9e95f240e30c01630a22919e09c0871d52f5d6cfa009a85cfa902e13d86abfc",
+    "qwen9": "6c2c477ccb23deec2268367137f7ca2d7ebaa154b8905855468e84b077844de8"
+  },
+  "totals": {
+    "abstract": {
+      "glm9_tasks": 191,
+      "ministral14_tasks": 191,
+      "qwen9_tasks": 191
+    },
+    "architecture": {
+      "glm9_tasks": 478,
+      "ministral14_clipped": 36,
+      "ministral14_tasks": 478,
+      "qwen9_tasks": 478
+    },
+    "banter": {
+      "glm9_tasks": 701,
+      "ministral14_tasks": 701,
+      "qwen9_tasks": 701
+    },
+    "context-recall": {
+      "glm9_tasks": 441,
+      "ministral14_tasks": 441,
+      "qwen9_tasks": 441
+    },
+    "copywriting": {
+      "glm9_tasks": 518,
+      "ministral14_clipped": 152,
+      "ministral14_tasks": 518,
+      "qwen9_tasks": 518
+    },
+    "disagreement": {
+      "glm9_clipped": 1,
+      "glm9_tasks": 715,
+      "ministral14_clipped": 4,
+      "ministral14_tasks": 715,
+      "qwen9_tasks": 715
+    },
+    "empathy": {
+      "glm9_tasks": 831,
+      "ministral14_clipped": 1,
+      "ministral14_tasks": 831,
+      "qwen9_tasks": 831
+    },
+    "fiction": {
+      "glm9_tasks": 906,
+      "ministral14_clipped": 89,
+      "ministral14_tasks": 906,
+      "qwen9_clipped": 1,
+      "qwen9_tasks": 906
+    },
+    "localization": {
+      "glm9_tasks": 623,
+      "ministral14_clipped": 2,
+      "ministral14_tasks": 623,
+      "qwen9_tasks": 623
+    },
+    "open-qa": {
+      "glm9_clipped": 2,
+      "glm9_tasks": 1089,
+      "ministral14_clipped": 388,
+      "ministral14_tasks": 1089,
+      "qwen9_tasks": 1089
+    },
+    "personal-essay": {
+      "glm9_clipped": 1,
+      "glm9_tasks": 430,
+      "ministral14_clipped": 27,
+      "ministral14_tasks": 430,
+      "qwen9_tasks": 430
+    },
+    "python": {
+      "glm9_tasks": 305,
+      "ministral14_tasks": 305,
+      "qwen9_clipped": 3,
+      "qwen9_tasks": 305
+    },
+    "technical-blog": {
+      "glm9_clipped": 1,
+      "glm9_tasks": 643,
+      "ministral14_clipped": 294,
+      "ministral14_tasks": 643,
+      "qwen9_tasks": 643
+    }
+  }
+}

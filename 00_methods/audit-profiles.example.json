@@ -1,0 +1,12 @@
+[
+  {
+    "id": "packy-astra",
+    "family": "openai-gpt",
+    "protocol": "responses",
+    "base_url": "https://cf.api.fan/v1",
+    "model": "gpt-6.3-astra",
+    "key_env": "PACKYCODE_OPENAI_API_KEY",
+    "strict_json": true,
+    "effort": "high"
+  }
+]

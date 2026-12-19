@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>散文盲评与素材核对结果 · TuringBench</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#24352d;background:#f6f5ef;font:16px/1.65 "Source Sans 3","Microsoft YaHei",sans-serif}
+main{max-width:850px;margin:auto;padding:32px clamp(16px,5vw,48px) 72px}header{border-bottom:2px solid #315c4c;padding:18px 0}
+h1,h2,h3{color:#203b30}h1,h2{font-family:"Source Han Serif SC","SimSun",serif}h1{font-size:clamp(30px,5vw,46px);line-height:1.28;margin:.22em 0}
+h2{font-size:27px;margin:1.35em 0 .3em}h3{font-size:18px;margin:1em 0 .3em}p{margin:.5em 0 1em}small{color:#536658}
+nav{display:flex;gap:24px;margin-top:12px}a{color:#205d47;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid #3c7557;outline-offset:2px}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fffefa}caption{text-align:left;font-weight:600;padding:.5em 0}
+th,td{padding:9px 12px;border-bottom:1px solid #d5dcd1;text-align:left}th{font-size:.93em;color:#3b5446}
+.interpretation{padding:12px 16px;background:#e6ede5;border-left:3px solid #486e52}.interpretation p{margin:0}
+details{margin:8px 0;background:#fffefa;border:1px solid #d5dcd1;border-radius:6px;padding:10px 14px}
+summary{cursor:pointer;font-weight:600;color:#284737}summary small{display:block;padding-left:16px;font-weight:400}
+blockquote{font-family:"Source Han Serif SC","SimSun",serif;margin:.5rem 0 1rem;padding:.7rem 1rem;border-left:3px solid #9baa92;background:#f3f3eb}
+ol{padding-left:1.6rem}.note{white-space:pre-wrap;overflow-wrap:anywhere;color:#47584c}.foot{margin-top:2rem;color:#536658;font-size:.92em}
+@media(max-width:540px){main{padding-top:12px}th,td{padding:6px 5px}th{font-size:.84em}nav{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main>
+<header><small>TuringBench · 2026 年 12 月 13 日</small><h1>散文盲评与素材核对结果</h1>
+<p id="intake">完整的逐项结果在本机 <code>private/essay-paired-003/human-review-001.html</code> 中。请打开该文件查阅答卷。</p><nav aria-label="页内导航"><a href="#blind">盲评</a><a href="#facts">素材核对</a><a href="#next">下一轮怎么改</a></nav></header>
+<noscript>请在浏览器中启用 JavaScript，以读取本页内嵌的评审结果。</noscript>
+<section id="blind"><h2>盲评</h2><p id="blind-summary"></p>
+<div class="tablewrap"><table><caption>两位评审各自怎么选</caption><thead><tr><th>评审</th><th>来源猜对</th><th>更愿读 AI</th><th>更愿读真人</th><th>两篇相当</th></tr></thead><tbody id="reader-rows"></tbody></table></div>
+<p id="quality"></p><p id="fairness"></p>
+<div class="interpretation"><p>三组散文的真人作品都排在同一侧，两位评审看到的是同一版面。阅读偏好和来源判断都可能受到位置影响。这一批也只有一个生成模型，无法据此推算它在新作品上骗过真人的比例。</p></div>
+<h3>逐组查看</h3><div id="work-rows"></div></section>
+<section id="facts"><h2>素材核对</h2><p id="fact-summary"></p>
+<p>展开每条可查看原句、素材、两位评审的选择和选填说明。七处原句均由机器从真人作品中标出。评审判断的是素材能否支持原句中的说法。</p>
+<div id="fact-rows"></div></section>
+<section id="next"><h2>下一轮怎么改</h2><ul>
+<li>画作影响扩展到哪些地方、持续多久，两人都选了「素材应补这条信息」。下一版可给两篇同样的素材，明确这是作者回忆中对影响范围的判断。</li>
+<li>圆米粥里有哪些豆子，两人都接受为可补充的细节。用粥的配料推断当地主要种植哪些作物，两人都认为缺少依据。这两条可用来检验素材检查器能否区分细节和关键事实。</li>
+<li>一位评审在出村路一组指出，正文写叙述者小时候走过几回。现有素材只交代他觉得没必要走这条路，真人原句明确说从来没走过。下一版应在共同写作条件中写清这段经历，再让双方按同一条件比较。</li>
+<li>下一轮把同一组作品做成左右对调的两份盲评，同一位评审只读其中一份。把仍有分歧的素材核对项留作复核。</li>
+</ul></section>
+<p class="foot">本页供完成盲评后的项目复核使用，选填说明保留评审提交时的写法。</p>
+</main><script id="data" type="application/json">__RESULTS__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent);
+const s=data.summary;
+const byId=id=>document.getElementById(id);
+const el=(tag,text)=>{const x=document.createElement(tag);if(text!==undefined)x.textContent=text;return x};
+const names=["评审一","评审二"];
+const titles={exhibit:"画作见报",path:"出村路",mill:"圆米粥"};
+const verdict={brief_gap:"素材应补这条信息",detail:"可自由补充的细节或感受",defect:"正文无依据地改变或新增关键事实",supported:"现有素材已支持",unsure:"判断不了"};
+const words={human:"真人作品",ai:"AI 作品",tie:"两篇相当",unsure:"判断不了",pass:"完成",issue:"有实质偏离或缺漏",fair:"都公平",unequal:"至少一篇吃亏"};
+const topics={exhibit:{S0014:"作品在国内外的长期影响",S0008:"报纸的覆盖面与画作的知名度",S0010:"画作在全国的反响",S0017:"在报纸发表作品的荣誉感"},mill:{S0007:"煮粥时配哪几种豆子",S0009:"锅的大小与粥的口感",S0008:"从配料推断当地的主要作物"}};
+const relation={same_verdict:"两人选项一致",includes_unsure:"一人选了「判断不了」",different_substantive_verdicts:"两人给出不同的明确判断"};
+function appendRow(host,cells){const tr=el("tr");for(const cell of cells)tr.append(el("td",cell));host.append(tr)}
+function panel(host,title,sub){const d=el("details");const label=el("summary",title);if(sub)label.append(el("small",sub));d.append(label);host.append(d);return d}
+function materials(host,values){host.append(el("h3","素材"));const ol=el("ol");for(const value of values)ol.append(el("li",value));host.append(ol)}
+function note(host,value){if(value){const n=el("p",value);n.className="note";host.append(n)}}
+byId("intake").textContent="收到 "+s.exports_received+" 次导出，归入 "+s.complete_reviewers+" 位评审的完整答卷。两位都完成了 "+s.works+" 组盲评和 "+s.material_sentences+" 处素材核对。";
+const src=s.source_identification, pref=s.reading_preference;
+byId("blind-summary").textContent="两位都填了「没提前看过」，三组作品也都选了「两篇都不熟悉」。"+src.decided+" 次来源判断中，猜对 "+src.correct+" 次。阅读偏好共选 AI 作品 "+pref.ai+" 次、真人作品 "+pref.human+" 次、两篇相当 "+pref.tie+" 次。";
+data.readers.forEach((r,i)=>appendRow(byId("reader-rows"),[names[i],r.identification.correct+" / "+r.identification.decided,r.preference.ai,r.preference.human,r.preference.tie]));
+byId("quality").textContent="按共同写作条件判断，真人作品获评「完成」"+s.quality_by_source.human.pass+" / "+src.eligible_pairs+" 次，AI 作品获评「完成」"+s.quality_by_source.ai.pass+" / "+src.eligible_pairs+" 次。另两次「有实质偏离或缺漏」都来自评审二，分别在出村路、圆米粥两组。";
+byId("fairness").textContent="共同写作条件是否公平，两人合计选「都公平」"+s.fairness.fair+" 次、「至少一篇吃亏」"+s.fairness.unequal+" 次、「判断不了」"+s.fairness.unsure+" 次。两人都认定两篇完成且条件公平的有 "+s.pairs_all_approved_both_works_and_fairness+" / "+s.pairs_eligible_for_all_reviewers+" 组。";
+for(const w of data.blind){const d=panel(byId("work-rows"),titles[w.work]);materials(d,w.materials);
+ w.answers.forEach((a,i)=>{d.append(el("h3",names[i]),el("p","觉得出自真人的是"+words[a.source]+"。整体更愿意读的选择为「"+words[a.preference]+"」。"),
+ el("p","真人作品「"+words[a.human]+"」，AI 作品「"+words[a.ai]+"」。对共同写作条件公平性的判断为「"+words[a.fairness]+"」。"));
+ const dims=[["ease","阅读省力"],["structure","组织清楚"],["flow","句间衔接自然"]].filter(([k])=>k in a);
+ if(dims.length)d.append(el("p",dims.map(([k,label])=>label+"选「"+words[a[k]]+"」").join("，")+"。"));note(d,a.note)})}
+const ag=s.material_agreement;
+byId("fact-summary").textContent=s.material_judgments+" 个判断对应 "+s.material_sentences+" 处原句。其中 "+ag.same_verdict+" 处两人选项一致，"+ag.includes_unsure+" 处有一人选「判断不了」，"+ag.different_substantive_verdicts+" 处两人给出不同的明确判断。";
+for(const f of data.facts){const d=panel(byId("fact-rows"),titles[f.work]+" · "+topics[f.work][f.sentence],relation[f.agreement]);d.append(el("h3","原句"),el("blockquote",f.quote));materials(d,f.materials);
+ f.answers.forEach((a,i)=>{d.append(el("h3",names[i]),el("p",verdict[a.verdict]));note(d,a.note)});
+ if(f.work==="exhibit"&&f.sentence==="S0008")d.append(el("p","复核时请保留这一处区别。两人都选「现有素材已支持」，其中一人注明依据来自自己的背景知识。现有素材写了报纸刊登该画，未明确给出全国知名度。"))}
+</script></body></html>

@@ -1,0 +1,47 @@
+{
+  "cal": 319,
+  "calibration": "7378900eb3c4a9301a090faef72fa26aa7a9970fbfbc4356888e6434c4a35782",
+  "domain": "technical-blog",
+  "order": [
+    "shape",
+    "characters"
+  ],
+  "parameters": {
+    "characters": {
+      "calibration": {
+        "offset": -0.11636315192040825,
+        "slope": 2.0773397885789304
+      },
+      "features": 32259,
+      "optimizer": {
+        "gradient": 6.3757282440235485e-06,
+        "iterations": 99,
+        "value": 781.9665216026737
+      }
+    },
+    "shape": {
+      "calibration": {
+        "offset": -0.1461248630067371,
+        "slope": 0.9540629813070673
+      },
+      "features": 2299,
+      "intercept": -2.4780720299005004,
+      "optimizer": {
+        "gradient": 8.331582709919516e-05,
+        "iterations": 160,
+        "value": 1279.1157848241235
+      },
+      "sha256": "900d67686dc24a70bd36bf0690214421fd63e4938a4917251a1124b6b7de5523"
+    }
+  },
+  "scores": "85f3d8ed2fa266925ca9f0df89cfcca7a5876d354a5002942ae480707882e3d5",
+  "test": 412,
+  "train_groups": 168,
+  "training": {
+    "dev_pairs": 96,
+    "input_set_sha256": "69d4f1ba220f4a4a6ff0047de75945b8decf7b19a3a7bd1226d1abfe2a5bad32",
+    "supervision_sha256": "bc8b26506c6fb2b5fe3c461725066fccbeec895e5dd81f97b2dd116905aacd02",
+    "train_pairs": 1425
+  },
+  "version": "sequence-check-v1"
+}

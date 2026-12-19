@@ -1,0 +1,5802 @@
+{
+  "details": "fa4ac9cfcc6da13460abdbff77fa17167980d399d38c0594e02743213f3f6036",
+  "draws": 2000,
+  "results": {
+    "fiction/check/10/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2468,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2468,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2468,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 2468,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/10/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 314,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 475,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 382,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 407,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1054,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1220,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1174,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1048,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1219,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1171,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1048,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1219,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1171,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 2616,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2616,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 2616,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2616,
+          "windows": 1
+        }
+      }
+    },
+    "fiction/check/6/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1048,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1219,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1171,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1048,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1219,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1171,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/6/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1048,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1219,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1158,
+          "windows": 3
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1171,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 722,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 721,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 721,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2542,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2542,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2542,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 2542,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 721,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 721,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/check/8/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 603,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 774,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 700,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 721,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2521,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2521,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2521,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 2521,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/10/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 346,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 463,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 333,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 366,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1114,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1214,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1121,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1108,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1213,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1120,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1108,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1213,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1120,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 2669,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2669,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 2669,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2669,
+          "windows": 1
+        }
+      }
+    },
+    "fiction/main/6/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1108,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1213,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1120,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1108,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1213,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1120,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/6/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.02702702702702703,
+          "ai_higher": 0.02702702702702703,
+          "diff": 0.02702702702702703,
+          "group_mean": 0.02702702702702703,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.08108108108108109
+          ],
+          "n": 37,
+          "same": 0.972972972972973
+        },
+        "ministral14": {
+          "ai": 0.05405405405405406,
+          "ai_higher": 0.05405405405405406,
+          "diff": 0.05405405405405406,
+          "group_mean": 0.05405405405405406,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.13513513513513514
+          ],
+          "n": 37,
+          "same": 0.9459459459459459
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 1,
+          "positions": 1108,
+          "windows": 1
+        },
+        "human": {
+          "matches": 0,
+          "positions": 1213,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 2,
+          "positions": 1120,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 1170,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2595,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 2595,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2595,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 2595,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "fiction/main/8/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 37,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 37,
+          "same": 1.0
+        }
+      },
+      "n": 37,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 651,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 768,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 652,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 0,
+          "positions": 690,
+          "windows": 0
+        }
+      }
+    },
+    "personal-essay/check/10/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1900,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2472,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1865,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2458,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1865,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2458,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 4,
+          "positions": 15543,
+          "windows": 8
+        },
+        "human": {
+          "matches": 0,
+          "positions": 15543,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 15543,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 15543,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1865,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2458,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1865,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2458,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/10/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.009389671361502348,
+          "ai_higher": 0.009389671361502348,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.023474178403755867
+          ],
+          "n": 213,
+          "same": 0.9906103286384976
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 2,
+          "positions": 1865,
+          "windows": 2
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3168,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2175,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2458,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/check/6/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.3004694835680751,
+          "ai_higher": 0.29577464788732394,
+          "diff": 0.29577464788732394,
+          "group_mean": 0.29577464788732394,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.2347417840375587,
+            0.3615023474178404
+          ],
+          "n": 213,
+          "same": 0.704225352112676
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            -0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9765258215962441
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.09859154929577464,
+          "group_mean": 0.09859154929577464,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.056338028169014086,
+            0.14084507042253522
+          ],
+          "n": 213,
+          "same": 0.892018779342723
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 64,
+          "positions": 6645,
+          "windows": 163
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7612,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 6855,
+          "windows": 5
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7493,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/6/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.3004694835680751,
+          "ai_higher": 0.3004694835680751,
+          "diff": 0.3004694835680751,
+          "group_mean": 0.3004694835680751,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.23943661971830985,
+            0.36619718309859156
+          ],
+          "n": 213,
+          "same": 0.6995305164319249
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06103286384976526,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 64,
+          "positions": 6537,
+          "windows": 162
+        },
+        "human": {
+          "matches": 0,
+          "positions": 7602,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 6855,
+          "windows": 5
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7422,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/6/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.29107981220657275,
+          "ai_higher": 0.29107981220657275,
+          "diff": 0.29107981220657275,
+          "group_mean": 0.29107981220657275,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.2300469483568075,
+            0.352112676056338
+          ],
+          "n": 213,
+          "same": 0.7089201877934272
+        },
+        "ministral14": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06103286384976526,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 62,
+          "positions": 6537,
+          "windows": 156
+        },
+        "human": {
+          "matches": 0,
+          "positions": 7602,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 3,
+          "positions": 6855,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7422,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/6/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.3474178403755869,
+          "ai_higher": 0.3427230046948357,
+          "diff": 0.3427230046948357,
+          "group_mean": 0.3427230046948357,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.28169014084507044,
+            0.4084507042253521
+          ],
+          "n": 213,
+          "same": 0.6572769953051644
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            -0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9765258215962441
+        },
+        "qwen9": {
+          "ai": 0.11267605633802817,
+          "ai_higher": 0.11267605633802817,
+          "diff": 0.107981220657277,
+          "group_mean": 0.107981220657277,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.06572769953051644,
+            0.15492957746478872
+          ],
+          "n": 213,
+          "same": 0.8826291079812206
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 74,
+          "positions": 16395,
+          "windows": 222
+        },
+        "human": {
+          "matches": 1,
+          "positions": 16395,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 16395,
+          "windows": 5
+        },
+        "qwen9": {
+          "matches": 24,
+          "positions": 16395,
+          "windows": 40
+        }
+      }
+    },
+    "personal-essay/check/6/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.28169014084507044,
+          "ai_higher": 0.28169014084507044,
+          "diff": 0.28169014084507044,
+          "group_mean": 0.28169014084507044,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.22065727699530516,
+            0.3427230046948357
+          ],
+          "n": 213,
+          "same": 0.7183098591549296
+        },
+        "ministral14": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06103286384976526,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 60,
+          "positions": 6537,
+          "windows": 146
+        },
+        "human": {
+          "matches": 0,
+          "positions": 7602,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 3,
+          "positions": 6855,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7422,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/6/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.23943661971830985,
+          "ai_higher": 0.23943661971830985,
+          "diff": 0.23943661971830985,
+          "group_mean": 0.23943661971830985,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.18309859154929578,
+            0.3004694835680751
+          ],
+          "n": 213,
+          "same": 0.7605633802816901
+        },
+        "ministral14": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06103286384976526,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 51,
+          "positions": 6537,
+          "windows": 111
+        },
+        "human": {
+          "matches": 0,
+          "positions": 7602,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 3,
+          "positions": 6855,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7422,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/6/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.3004694835680751,
+          "ai_higher": 0.3004694835680751,
+          "diff": 0.3004694835680751,
+          "group_mean": 0.3004694835680751,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.23943661971830985,
+            0.36619718309859156
+          ],
+          "n": 213,
+          "same": 0.6995305164319249
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06103286384976526,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 64,
+          "positions": 6537,
+          "windows": 163
+        },
+        "human": {
+          "matches": 0,
+          "positions": 7602,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 6855,
+          "windows": 5
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7422,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/check/8/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.11737089201877934
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3769,
+          "windows": 28
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5021,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4545,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/check/8/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.11737089201877934
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3709,
+          "windows": 28
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5020,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4509,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/check/8/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.11737089201877934
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3709,
+          "windows": 28
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5020,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4509,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/check/8/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.06572769953051644,
+            0.14553990610328638
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 22,
+          "positions": 15969,
+          "windows": 44
+        },
+        "human": {
+          "matches": 0,
+          "positions": 15969,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 15969,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 15969,
+          "windows": 6
+        }
+      }
+    },
+    "personal-essay/check/8/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07511737089201878,
+          "ai_higher": 0.07511737089201878,
+          "diff": 0.07511737089201878,
+          "group_mean": 0.07511737089201878,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.04225352112676056,
+            0.11267605633802817
+          ],
+          "n": 213,
+          "same": 0.9248826291079812
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 16,
+          "positions": 3709,
+          "windows": 27
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5020,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4509,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/check/8/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07511737089201878,
+          "ai_higher": 0.07511737089201878,
+          "diff": 0.07511737089201878,
+          "group_mean": 0.07511737089201878,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.04225352112676056,
+            0.11267605633802817
+          ],
+          "n": 213,
+          "same": 0.9248826291079812
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 16,
+          "positions": 3709,
+          "windows": 27
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5020,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4509,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/check/8/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.11737089201877934
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.014084507042253521,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3709,
+          "windows": 28
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5020,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4045,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 3,
+          "positions": 4509,
+          "windows": 5
+        }
+      }
+    },
+    "personal-essay/main/10/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2057,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3148,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2389,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2028,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3146,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2383,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2028,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3146,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2383,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.023474178403755867,
+          "ai_higher": 0.023474178403755867,
+          "diff": 0.023474178403755867,
+          "group_mean": 0.023474178403755867,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.046948356807511735
+          ],
+          "n": 213,
+          "same": 0.9765258215962441
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 5,
+          "positions": 15989,
+          "windows": 9
+        },
+        "human": {
+          "matches": 0,
+          "positions": 15989,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 15989,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 15989,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2028,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3146,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2383,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2028,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3146,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2383,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/10/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 0,
+          "positions": 2028,
+          "windows": 0
+        },
+        "human": {
+          "matches": 0,
+          "positions": 3146,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 2222,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 1,
+          "positions": 2383,
+          "windows": 1
+        }
+      }
+    },
+    "personal-essay/main/6/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.27699530516431925,
+          "ai_higher": 0.27699530516431925,
+          "diff": 0.2676056338028169,
+          "group_mean": 0.2676056338028169,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            0.20657276995305165,
+            0.3333333333333333
+          ],
+          "n": 213,
+          "same": 0.7136150234741784
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.009389671361502348,
+          "group_mean": 0.009389671361502348,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            -0.009389671361502348,
+            0.028169014084507043
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        },
+        "qwen9": {
+          "ai": 0.12206572769953052,
+          "ai_higher": 0.12206572769953052,
+          "diff": 0.11267605633802817,
+          "group_mean": 0.11267605633802817,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            0.07042253521126761,
+            0.1596244131455399
+          ],
+          "n": 213,
+          "same": 0.8685446009389671
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 59,
+          "positions": 6850,
+          "windows": 153
+        },
+        "human": {
+          "matches": 2,
+          "positions": 7784,
+          "windows": 2
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7026,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 26,
+          "positions": 7558,
+          "windows": 42
+        }
+      }
+    },
+    "personal-essay/main/6/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.27699530516431925,
+          "ai_higher": 0.27699530516431925,
+          "diff": 0.27230046948356806,
+          "group_mean": 0.27230046948356806,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.2112676056338028,
+            0.3380281690140845
+          ],
+          "n": 213,
+          "same": 0.7183098591549296
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.12206572769953052,
+          "ai_higher": 0.12206572769953052,
+          "diff": 0.11737089201877934,
+          "group_mean": 0.11737089201877934,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.07511737089201878,
+            0.1643192488262911
+          ],
+          "n": 213,
+          "same": 0.8732394366197183
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 59,
+          "positions": 6762,
+          "windows": 152
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7770,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7022,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 26,
+          "positions": 7532,
+          "windows": 41
+        }
+      }
+    },
+    "personal-essay/main/6/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.26291079812206575,
+          "ai_higher": 0.26291079812206575,
+          "diff": 0.25821596244131456,
+          "group_mean": 0.25821596244131456,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.19718309859154928,
+            0.3192488262910798
+          ],
+          "n": 213,
+          "same": 0.7323943661971831
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.107981220657277,
+          "ai_higher": 0.107981220657277,
+          "diff": 0.10328638497652583,
+          "group_mean": 0.10328638497652583,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.06103286384976526,
+            0.15023474178403756
+          ],
+          "n": 213,
+          "same": 0.8873239436619719
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 56,
+          "positions": 6762,
+          "windows": 136
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7770,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7022,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 23,
+          "positions": 7532,
+          "windows": 37
+        }
+      }
+    },
+    "personal-essay/main/6/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.3427230046948357,
+          "ai_higher": 0.3380281690140845,
+          "diff": 0.3333333333333333,
+          "group_mean": 0.3333333333333333,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            0.2676056338028169,
+            0.39906103286384975
+          ],
+          "n": 213,
+          "same": 0.6572769953051644
+        },
+        "ministral14": {
+          "ai": 0.023474178403755867,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            -0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9765258215962441
+        },
+        "qwen9": {
+          "ai": 0.12206572769953052,
+          "ai_higher": 0.12206572769953052,
+          "diff": 0.11267605633802817,
+          "group_mean": 0.11267605633802817,
+          "groups": 213,
+          "human": 0.009389671361502348,
+          "interval": [
+            0.07042253521126761,
+            0.1596244131455399
+          ],
+          "n": 213,
+          "same": 0.8685446009389671
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 73,
+          "positions": 16841,
+          "windows": 225
+        },
+        "human": {
+          "matches": 2,
+          "positions": 16841,
+          "windows": 2
+        },
+        "ministral14": {
+          "matches": 5,
+          "positions": 16841,
+          "windows": 9
+        },
+        "qwen9": {
+          "matches": 26,
+          "positions": 16841,
+          "windows": 46
+        }
+      }
+    },
+    "personal-essay/main/6/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.24413145539906103,
+          "ai_higher": 0.24413145539906103,
+          "diff": 0.23943661971830985,
+          "group_mean": 0.23943661971830985,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.1784037558685446,
+            0.3004694835680751
+          ],
+          "n": 213,
+          "same": 0.7511737089201878
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.10328638497652583,
+          "ai_higher": 0.10328638497652583,
+          "diff": 0.09859154929577464,
+          "group_mean": 0.09859154929577464,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.06103286384976526,
+            0.14084507042253522
+          ],
+          "n": 213,
+          "same": 0.892018779342723
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 52,
+          "positions": 6762,
+          "windows": 121
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7770,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7022,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 22,
+          "positions": 7532,
+          "windows": 36
+        }
+      }
+    },
+    "personal-essay/main/6/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.20657276995305165,
+          "ai_higher": 0.20657276995305165,
+          "diff": 0.20187793427230047,
+          "group_mean": 0.20187793427230047,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.14553990610328638,
+            0.25821596244131456
+          ],
+          "n": 213,
+          "same": 0.7887323943661971
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.09859154929577464,
+          "ai_higher": 0.09859154929577464,
+          "diff": 0.09389671361502347,
+          "group_mean": 0.09389671361502347,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.056338028169014086,
+            0.13615023474178403
+          ],
+          "n": 213,
+          "same": 0.8967136150234741
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 44,
+          "positions": 6762,
+          "windows": 100
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7770,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7022,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 21,
+          "positions": 7532,
+          "windows": 35
+        }
+      }
+    },
+    "personal-essay/main/6/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.27699530516431925,
+          "ai_higher": 0.27699530516431925,
+          "diff": 0.27230046948356806,
+          "group_mean": 0.27230046948356806,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.2112676056338028,
+            0.3380281690140845
+          ],
+          "n": 213,
+          "same": 0.7183098591549296
+        },
+        "ministral14": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.014084507042253521,
+          "diff": 0.014084507042253521,
+          "group_mean": 0.014084507042253521,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.0,
+            0.03286384976525822
+          ],
+          "n": 213,
+          "same": 0.9859154929577465
+        },
+        "qwen9": {
+          "ai": 0.12206572769953052,
+          "ai_higher": 0.12206572769953052,
+          "diff": 0.11737089201877934,
+          "group_mean": 0.11737089201877934,
+          "groups": 213,
+          "human": 0.004694835680751174,
+          "interval": [
+            0.07511737089201878,
+            0.1643192488262911
+          ],
+          "n": 213,
+          "same": 0.8732394366197183
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 59,
+          "positions": 6762,
+          "windows": 152
+        },
+        "human": {
+          "matches": 1,
+          "positions": 7770,
+          "windows": 1
+        },
+        "ministral14": {
+          "matches": 4,
+          "positions": 7022,
+          "windows": 4
+        },
+        "qwen9": {
+          "matches": 26,
+          "positions": 7532,
+          "windows": 42
+        }
+      }
+    },
+    "personal-essay/main/8/compact": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.08450704225352113,
+          "ai_higher": 0.08450704225352113,
+          "diff": 0.08450704225352113,
+          "group_mean": 0.08450704225352113,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.1267605633802817
+          ],
+          "n": 213,
+          "same": 0.9154929577464789
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 18,
+          "positions": 3933,
+          "windows": 27
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5052,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4535,
+          "windows": 7
+        }
+      }
+    },
+    "personal-essay/main/8/drop1": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.08450704225352113,
+          "ai_higher": 0.08450704225352113,
+          "diff": 0.08450704225352113,
+          "group_mean": 0.08450704225352113,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.1267605633802817
+          ],
+          "n": 213,
+          "same": 0.9154929577464789
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 18,
+          "positions": 3882,
+          "windows": 27
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5047,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4525,
+          "windows": 7
+        }
+      }
+    },
+    "personal-essay/main/8/drop10": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.12206572769953052
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3882,
+          "windows": 24
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5047,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4525,
+          "windows": 7
+        }
+      }
+    },
+    "personal-essay/main/8/loose": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.11737089201877934,
+          "ai_higher": 0.11737089201877934,
+          "diff": 0.11737089201877934,
+          "group_mean": 0.11737089201877934,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.07511737089201878,
+            0.1643192488262911
+          ],
+          "n": 213,
+          "same": 0.8826291079812206
+        },
+        "ministral14": {
+          "ai": 0.004694835680751174,
+          "ai_higher": 0.004694835680751174,
+          "diff": 0.004694835680751174,
+          "group_mean": 0.004694835680751174,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.014084507042253521
+          ],
+          "n": 213,
+          "same": 0.9953051643192489
+        },
+        "qwen9": {
+          "ai": 0.028169014084507043,
+          "ai_higher": 0.028169014084507043,
+          "diff": 0.028169014084507043,
+          "group_mean": 0.028169014084507043,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.009389671361502348,
+            0.051643192488262914
+          ],
+          "n": 213,
+          "same": 0.971830985915493
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 25,
+          "positions": 16415,
+          "windows": 52
+        },
+        "human": {
+          "matches": 0,
+          "positions": 16415,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 1,
+          "positions": 16415,
+          "windows": 2
+        },
+        "qwen9": {
+          "matches": 6,
+          "positions": 16415,
+          "windows": 10
+        }
+      }
+    },
+    "personal-essay/main/8/singleton": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07981220657276995,
+          "ai_higher": 0.07981220657276995,
+          "diff": 0.07981220657276995,
+          "group_mean": 0.07981220657276995,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.12206572769953052
+          ],
+          "n": 213,
+          "same": 0.92018779342723
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 17,
+          "positions": 3882,
+          "windows": 24
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5047,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4525,
+          "windows": 7
+        }
+      }
+    },
+    "personal-essay/main/8/strict": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.07511737089201878,
+          "ai_higher": 0.07511737089201878,
+          "diff": 0.07511737089201878,
+          "group_mean": 0.07511737089201878,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.04225352112676056,
+            0.11267605633802817
+          ],
+          "n": 213,
+          "same": 0.9248826291079812
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 16,
+          "positions": 3882,
+          "windows": 23
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5047,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4525,
+          "windows": 7
+        }
+      }
+    },
+    "personal-essay/main/8/unprompted": {
+      "comparisons": {
+        "glm9": {
+          "ai": 0.08450704225352113,
+          "ai_higher": 0.08450704225352113,
+          "diff": 0.08450704225352113,
+          "group_mean": 0.08450704225352113,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.046948356807511735,
+            0.1267605633802817
+          ],
+          "n": 213,
+          "same": 0.9154929577464789
+        },
+        "ministral14": {
+          "ai": 0.0,
+          "ai_higher": 0.0,
+          "diff": 0.0,
+          "group_mean": 0.0,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "n": 213,
+          "same": 1.0
+        },
+        "qwen9": {
+          "ai": 0.018779342723004695,
+          "ai_higher": 0.018779342723004695,
+          "diff": 0.018779342723004695,
+          "group_mean": 0.018779342723004695,
+          "groups": 213,
+          "human": 0.0,
+          "interval": [
+            0.004694835680751174,
+            0.03755868544600939
+          ],
+          "n": 213,
+          "same": 0.9812206572769953
+        }
+      },
+      "n": 213,
+      "observations": {
+        "glm9": {
+          "matches": 18,
+          "positions": 3882,
+          "windows": 27
+        },
+        "human": {
+          "matches": 0,
+          "positions": 5047,
+          "windows": 0
+        },
+        "ministral14": {
+          "matches": 0,
+          "positions": 4185,
+          "windows": 0
+        },
+        "qwen9": {
+          "matches": 4,
+          "positions": 4525,
+          "windows": 7
+        }
+      }
+    }
+  }
+}
