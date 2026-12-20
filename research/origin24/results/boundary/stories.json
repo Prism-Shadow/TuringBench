@@ -1,0 +1,528 @@
+{
+  "by_source": {
+    "davinci": {
+      "decisions": {
+        "human": 0,
+        "model": 0,
+        "uncertain": 7
+      },
+      "groups": 7,
+      "interval": {
+        "adjacent_change": [
+          -1.1071428571428572,
+          1.000446428571426
+        ],
+        "equal": [
+          0.0,
+          0.42857142857142855
+        ],
+        "first_higher": [
+          0.07142857142857142,
+          0.7142857142857143
+        ],
+        "fraction": [
+          0.4516772215774335,
+          0.8821224146039539
+        ],
+        "human": [
+          0.0,
+          0.0
+        ],
+        "immediately_repeats": [
+          0.0,
+          0.0
+        ],
+        "largest_hit": [
+          0.0,
+          0.0
+        ],
+        "max_jump": [
+          3.8665665584415585,
+          6.858035714285709
+        ],
+        "model": [
+          0.0,
+          0.0
+        ],
+        "more_generated_higher": [
+          0.5156292517006802,
+          0.8530612244897959
+        ],
+        "probability": [
+          0.1857431383497181,
+          0.6251336989399839
+        ],
+        "seen_sentence": [
+          0.0,
+          0.0
+        ],
+        "seen_whole": [
+          0.0,
+          0.0
+        ],
+        "uncertain": [
+          1.0,
+          1.0
+        ],
+        "windows": [
+          3.4285714285714284,
+          5.428571428571429
+        ]
+      },
+      "means": {
+        "adjacent_change": -0.19642857142857142,
+        "equal": 0.14285714285714285,
+        "first_higher": 0.35714285714285715,
+        "fraction": 0.6789362118566217,
+        "human": 0.0,
+        "immediately_repeats": 0.0,
+        "largest_hit": 0.0,
+        "max_jump": 5.331493506493507,
+        "model": 0.0,
+        "more_generated_higher": 0.6863945578231292,
+        "probability": 0.3986713816756256,
+        "seen_sentence": 0.0,
+        "seen_whole": 0.0,
+        "uncertain": 1.0,
+        "windows": 4.285714285714286
+      },
+      "n": 7,
+      "valid": {
+        "adjacent_change": 7,
+        "equal": 7,
+        "first_higher": 7,
+        "fraction": 7,
+        "human": 7,
+        "immediately_repeats": 7,
+        "largest_hit": 7,
+        "max_jump": 7,
+        "model": 7,
+        "more_generated_higher": 7,
+        "probability": 7,
+        "seen_sentence": 7,
+        "seen_whole": 7,
+        "uncertain": 7,
+        "windows": 7
+      }
+    },
+    "gpt2": {
+      "decisions": {
+        "human": 5,
+        "model": 3,
+        "uncertain": 948
+      },
+      "groups": 956,
+      "interval": {
+        "adjacent_change": [
+          -0.6692673626789729,
+          -0.2093281967902405
+        ],
+        "equal": [
+          0.005274122660762161,
+          0.01914984618238411
+        ],
+        "first_higher": [
+          0.4112950215246109,
+          0.4730728616684266
+        ],
+        "fraction": [
+          0.42039935599373535,
+          0.4542293124172578
+        ],
+        "human": [
+          0.0010460251046025104,
+          0.010460251046025104
+        ],
+        "immediately_repeats": [
+          0.007376185458377239,
+          0.022175876418466235
+        ],
+        "largest_hit": [
+          0.08412698412698413,
+          0.12302311803729285
+        ],
+        "max_jump": [
+          5.148586776508464,
+          5.423689915718781
+        ],
+        "model": [
+          0.0,
+          0.007322175732217573
+        ],
+        "more_generated_higher": [
+          0.4280567486153362,
+          0.4708821379316862
+        ],
+        "probability": [
+          0.19021908016187694,
+          0.21394787384217437
+        ],
+        "seen_sentence": [
+          0.0,
+          0.0
+        ],
+        "seen_whole": [
+          0.0,
+          0.0
+        ],
+        "uncertain": [
+          0.9853556485355649,
+          0.9968619246861925
+        ],
+        "windows": [
+          4.049163179916318,
+          4.179916317991632
+        ]
+      },
+      "means": {
+        "adjacent_change": -0.4460201166788246,
+        "equal": 0.011603375527426161,
+        "first_higher": 0.44251054852320676,
+        "fraction": 0.4368029596493781,
+        "human": 0.005230125523012552,
+        "immediately_repeats": 0.014767932489451477,
+        "largest_hit": 0.10284810126582279,
+        "max_jump": 5.282758004181039,
+        "model": 0.0031380753138075313,
+        "more_generated_higher": 0.4500220416581669,
+        "probability": 0.20209949926693788,
+        "seen_sentence": 0.0,
+        "seen_whole": 0.0,
+        "uncertain": 0.9916317991631799,
+        "windows": 4.114016736401673
+      },
+      "n": 956,
+      "valid": {
+        "adjacent_change": 948,
+        "equal": 948,
+        "first_higher": 948,
+        "fraction": 956,
+        "human": 956,
+        "immediately_repeats": 948,
+        "largest_hit": 948,
+        "max_jump": 948,
+        "model": 956,
+        "more_generated_higher": 955,
+        "probability": 956,
+        "seen_sentence": 956,
+        "seen_whole": 956,
+        "uncertain": 956,
+        "windows": 956
+      }
+    },
+    "gpt2-xl": {
+      "decisions": {
+        "human": 2,
+        "model": 18,
+        "uncertain": 348
+      },
+      "groups": 368,
+      "interval": {
+        "adjacent_change": [
+          0.4425957441400473,
+          1.2477019057169967
+        ],
+        "equal": [
+          0.008152173913043478,
+          0.035326086956521736
+        ],
+        "first_higher": [
+          0.5353260869565217,
+          0.6331521739130435
+        ],
+        "fraction": [
+          0.4095159953834578,
+          0.46803419950278924
+        ],
+        "human": [
+          0.0,
+          0.01358695652173913
+        ],
+        "immediately_repeats": [
+          0.005434782608695652,
+          0.029891304347826088
+        ],
+        "largest_hit": [
+          0.12496603260869565,
+          0.1983695652173913
+        ],
+        "max_jump": [
+          5.405946455039525,
+          5.855816049245786
+        ],
+        "model": [
+          0.029823369565217396,
+          0.07336956521739131
+        ],
+        "more_generated_higher": [
+          0.5513885126988048,
+          0.6268933009736338
+        ],
+        "probability": [
+          0.3182656897593965,
+          0.37980226201988493
+        ],
+        "seen_sentence": [
+          0.0,
+          0.0
+        ],
+        "seen_whole": [
+          0.0,
+          0.0
+        ],
+        "uncertain": [
+          0.9211956521739131,
+          0.967391304347826
+        ],
+        "windows": [
+          3.4184782608695654,
+          3.608695652173913
+        ]
+      },
+      "means": {
+        "adjacent_change": 0.8521971741595189,
+        "equal": 0.019021739130434784,
+        "first_higher": 0.5855978260869565,
+        "fraction": 0.43855195409399295,
+        "human": 0.005434782608695652,
+        "immediately_repeats": 0.016304347826086956,
+        "largest_hit": 0.15896739130434784,
+        "max_jump": 5.629057685327095,
+        "model": 0.04891304347826087,
+        "more_generated_higher": 0.5882796815201707,
+        "probability": 0.3478632587826235,
+        "seen_sentence": 0.0,
+        "seen_whole": 0.0,
+        "uncertain": 0.9456521739130435,
+        "windows": 3.516304347826087
+      },
+      "n": 368,
+      "valid": {
+        "adjacent_change": 368,
+        "equal": 368,
+        "first_higher": 368,
+        "fraction": 368,
+        "human": 368,
+        "immediately_repeats": 368,
+        "largest_hit": 368,
+        "max_jump": 368,
+        "model": 368,
+        "more_generated_higher": 368,
+        "probability": 368,
+        "seen_sentence": 368,
+        "seen_whole": 368,
+        "uncertain": 368,
+        "windows": 368
+      }
+    },
+    "human": {
+      "decisions": {
+        "human": 2,
+        "model": 2,
+        "uncertain": 283
+      },
+      "groups": 287,
+      "interval": {
+        "fraction": [
+          0.0,
+          0.0
+        ],
+        "human": [
+          0.0,
+          0.017421602787456445
+        ],
+        "max_jump": [
+          5.757741724738676,
+          6.300990853658536
+        ],
+        "model": [
+          0.0,
+          0.017421602787456445
+        ],
+        "probability": [
+          0.22579041672830433,
+          0.2816343780555609
+        ],
+        "seen_sentence": [
+          0.0,
+          0.0
+        ],
+        "seen_whole": [
+          0.0,
+          0.0
+        ],
+        "uncertain": [
+          0.9720383275261324,
+          0.9965156794425087
+        ],
+        "windows": [
+          3.557404181184669,
+          3.8118466898954706
+        ]
+      },
+      "means": {
+        "fraction": 0.0,
+        "human": 0.006968641114982578,
+        "max_jump": 6.013501742160279,
+        "model": 0.006968641114982578,
+        "probability": 0.2534995236399821,
+        "seen_sentence": 0.0,
+        "seen_whole": 0.0,
+        "uncertain": 0.9860627177700348,
+        "windows": 3.6759581881533103
+      },
+      "n": 287,
+      "valid": {
+        "fraction": 287,
+        "human": 287,
+        "max_jump": 287,
+        "model": 287,
+        "probability": 287,
+        "seen_sentence": 287,
+        "seen_whole": 287,
+        "uncertain": 287,
+        "windows": 287
+      }
+    },
+    "mixed": {
+      "decisions": {
+        "human": 7,
+        "model": 21,
+        "uncertain": 1303
+      },
+      "groups": 1281,
+      "interval": {
+        "adjacent_change": [
+          -0.29265961744042046,
+          0.1333873985052835
+        ],
+        "equal": [
+          0.008289218479040503,
+          0.021164421391350285
+        ],
+        "first_higher": [
+          0.4544731004606871,
+          0.508686458619427
+        ],
+        "fraction": [
+          0.42324186716001905,
+          0.453734656832075
+        ],
+        "human": [
+          0.0015094339622641509,
+          0.009097801364670205
+        ],
+        "immediately_repeats": [
+          0.008345190208944815,
+          0.021804921445826755
+        ],
+        "largest_hit": [
+          0.10067689329892321,
+          0.1360552598598196
+        ],
+        "max_jump": [
+          5.2562751748361265,
+          5.504257273469556
+        ],
+        "model": [
+          0.008988764044943821,
+          0.02337902330743618
+        ],
+        "more_generated_higher": [
+          0.47114670570093364,
+          0.5092826733729631
+        ],
+        "probability": [
+          0.23020235043475046,
+          0.2563286975926613
+        ],
+        "seen_sentence": [
+          0.0,
+          0.0
+        ],
+        "seen_whole": [
+          0.0,
+          0.0
+        ],
+        "uncertain": [
+          0.9705843330508852,
+          0.9865370231862378
+        ],
+        "windows": [
+          3.895872327134283,
+          4.006028863516799
+        ]
+      },
+      "means": {
+        "adjacent_change": -0.08359297847378895,
+        "equal": 0.01436130007558579,
+        "first_higher": 0.481859410430839,
+        "fraction": 0.43855995643455326,
+        "human": 0.005259203606311044,
+        "immediately_repeats": 0.015117157974300832,
+        "largest_hit": 0.11791383219954649,
+        "max_jump": 5.379341096530196,
+        "model": 0.015777610818933134,
+        "more_generated_higher": 0.4895208529982965,
+        "probability": 0.2434346357647844,
+        "seen_sentence": 0.0,
+        "seen_whole": 0.0,
+        "uncertain": 0.9789631855747558,
+        "windows": 3.949661908339594
+      },
+      "n": 1331,
+      "valid": {
+        "adjacent_change": 1323,
+        "equal": 1323,
+        "first_higher": 1323,
+        "fraction": 1331,
+        "human": 1331,
+        "immediately_repeats": 1323,
+        "largest_hit": 1323,
+        "max_jump": 1323,
+        "model": 1331,
+        "more_generated_higher": 1330,
+        "probability": 1331,
+        "seen_sentence": 1331,
+        "seen_whole": 1331,
+        "uncertain": 1331,
+        "windows": 1331
+      }
+    }
+  },
+  "counts": {
+    "davinci": 7,
+    "gpt2": 956,
+    "gpt2-xl": 368,
+    "human": 287
+  },
+  "draws": 2000,
+  "matched_null": {
+    "difference": {
+      "estimate": 0.008832630535905042,
+      "interval": [
+        -0.008614502574060498,
+        0.02622416262198358
+      ]
+    },
+    "groups": 1273,
+    "hit": {
+      "estimate": 0.11791383219954649,
+      "interval": [
+        0.10052159510576449,
+        0.1349206349206349
+      ]
+    },
+    "matched": {
+      "estimate": 0.10908120166364145,
+      "interval": [
+        0.10601628143132116,
+        0.1120281373646565
+      ]
+    },
+    "n": 1323
+  },
+  "n": 1618,
+  "scores": "4e7c260160df761a2caf0b498bfa7c2ea29e33d123b5f8d05d2306fb7a6fd389",
+  "source": "30f3cfbc81872619d93205bb0ec9ec92f46bec4db6ed8020d5b306647e840db2"
+}

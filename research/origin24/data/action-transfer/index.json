@@ -1,0 +1,42 @@
+{
+  "browser-exploration": {
+    "base": "746e0d1a1075f262fb512a6a599f078f30c0d576f6b21084e1aef3bc1cf71bc4",
+    "sha256": "aa0f397062bb6acbc272dae9c6e8596082e17a3a5469e3f3dcef82b8ecb59eb8",
+    "windows": 1227
+  },
+  "desktop-workflow": {
+    "base": "db7759afbdf830f9dfeccfc8f68d922bb4f0de9c5b77d7575bac4d6bbdc91d52",
+    "sha256": "b721b84c30e79803b72b994fd86320c7e3745ed7af81a1c2adc5174710b2883c",
+    "windows": 401
+  },
+  "error-recovery": {
+    "base": "719b5603bad6e74bd13c4706be0232eb7a31d75f38123aa5c823e2f497e71298",
+    "sha256": "85e6b96aba5c5c583233d5935ae0a34fd90def0cce4947ca2daa8324c7b6eb58",
+    "windows": 1326
+  },
+  "game-cooperation": {
+    "base": "59525680e93cb0a67f7cf6746ee45f3973c302dbfd0cb07133934065d6a3b54e",
+    "sha256": "9c0d11b8f891e7e418a810b8a02fc95ae7782f5c3f1fb48e403e56740d0d365e",
+    "windows": 40
+  },
+  "game-exploration": {
+    "base": "6b397819460e9b0f19dae433e4035c72cc5643fb8b4ddc9b63634a76d1c638f7",
+    "sha256": "6a653087137687c6058c2d4d6991ef4154a0b185ae293a8a6bde96206133677a",
+    "windows": 96
+  },
+  "interaction-pace": {
+    "base": "fa5fc2b38e7be7c90539b613798a0648737e1e117fe450c97ba7d0fe4312f0e3",
+    "sha256": "9afeb0e74e5d92bf8e8bcedfa724f792ec45dcf4ff4f07b6cb6e0fb77925662b",
+    "windows": 1323
+  },
+  "proactive-speaking": {
+    "base": "25bfd25e6cefb7662e46e39655e6078aac35adde37c14a8cc9ff341e625c5e37",
+    "sha256": "c7d9462477f0af4a80a7f8046e67b64093c69ba38e3cd65654b63e63ff48b9ce",
+    "windows": 198
+  },
+  "restraint": {
+    "base": "667322f4fa68b234eac7a0c07ca5f497a12bda6e9a50ea136296c966f8d5357c",
+    "sha256": "5ae43c617d19f78418dd3dd91f9a18ad2df77f7323b32d31427ed32c44bbdc00",
+    "windows": 809
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "archive": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d",
+  "cap": 18,
+  "counts": {
+    "acts": 115388,
+    "candidates": 14096,
+    "edge": 101,
+    "extractive": 19154,
+    "extractive_only": 1590,
+    "extractive_timed": 19148,
+    "linked": 17602,
+    "linked_only": 38,
+    "overlap": 7769,
+    "reversed_endpoints_only": 1,
+    "sessions": 137,
+    "substantive": 73983,
+    "tied_next": 7,
+    "timed": 108081,
+    "untyped": 27,
+    "without_timed_words": 7280
+  },
+  "eligible": {
+    "all": 203,
+    "single": 252,
+    "support": 2796,
+    "unmarked": 2968
+  },
+  "groups": 35,
+  "labels": "cecfc45e8681c230d6fb49cb3b26eb03ac36d20fbd19ec09636cb9475f3681ae",
+  "private": "791cf839e96c63c153c49220d704d67c8a435a7e62e6de30edba16c77a81374a",
+  "retained": {
+    "all": 203,
+    "single": 252,
+    "support": 630,
+    "unmarked": 613
+  },
+  "selection": {
+    "all": {
+      "edge": 7,
+      "eligible": 203,
+      "end_other": 1,
+      "end_other+ongoing_other": 1,
+      "end_other+start_other": 1,
+      "initial": 443,
+      "ongoing_other": 72,
+      "ongoing_other+start_self": 26,
+      "overlap": 233,
+      "start_other": 1,
+      "start_self": 131
+    },
+    "single": {
+      "edge": 1,
+      "eligible": 252,
+      "end_other+start_other": 2,
+      "end_other+start_self": 1,
+      "initial": 504,
+      "ongoing_other": 126,
+      "ongoing_other+start_self": 29,
+      "overlap": 251,
+      "start_other": 3,
+      "start_self": 90
+    },
+    "support": {
+      "edge": 39,
+      "eligible": 2796,
+      "end_other": 3,
+      "end_other+ongoing_other": 1,
+      "end_other+ongoing_other+start_other": 1,
+      "end_other+ongoing_other+start_other+start_self": 2,
+      "end_other+ongoing_other+start_self": 1,
+      "end_other+start_other": 4,
+      "end_other+start_self": 1,
+      "initial": 6879,
+      "ongoing_other": 2220,
+      "ongoing_other+start_other": 3,
+      "ongoing_other+start_self": 402,
+      "overlap": 4041,
+      "start_other": 14,
+      "start_other+start_self": 3,
+      "start_self": 1386,
+      "tied_next": 3
+    },
+    "unmarked": {
+      "edge": 54,
+      "eligible": 2968,
+      "end_other": 6,
+      "end_other+ongoing_other": 1,
+      "end_other+start_other": 4,
+      "end_other+start_self": 5,
+      "initial": 6270,
+      "ongoing_other": 1374,
+      "ongoing_other+start_other": 4,
+      "ongoing_other+start_other+start_self": 2,
+      "ongoing_other+start_self": 477,
+      "overlap": 3244,
+      "start_other": 23,
+      "start_other+start_self": 5,
+      "start_self": 1343,
+      "tied_next": 4
+    }
+  },
+  "version": "ami-floor-1"
+}

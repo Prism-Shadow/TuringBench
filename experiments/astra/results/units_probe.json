@@ -1,0 +1,230 @@
+{
+  "all_astra": {
+    "documents": 120,
+    "flips": 39,
+    "generated": 60,
+    "groups": 54,
+    "intervals": {
+      "auc_difference_95": {
+        "p_units": [
+          0.01623,
+          0.0878
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_units": {
+        "auc_95": [
+          0.9122,
+          0.98377
+        ],
+        "balanced_accuracy_95": [
+          0.61029,
+          0.74108
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.000164,
+        "ece10": 0.002297,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.002385,
+        "tpr": 1.0
+      },
+      "p_units": {
+        "auc": 0.952778,
+        "balanced_accuracy": 0.675,
+        "brier": 0.274232,
+        "ece10": 0.316427,
+        "fpr": 0.016667,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.25116,
+        "tpr": 0.366667
+      }
+    },
+    "sources": 60
+  },
+  "main": {
+    "documents": 658,
+    "flips": 162,
+    "generated": 329,
+    "groups": 137,
+    "intervals": {
+      "auc_difference_95": {
+        "p_units": [
+          0.05471,
+          0.09071
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.99212,
+          0.99898
+        ],
+        "balanced_accuracy_95": [
+          0.90701,
+          0.94865
+        ]
+      },
+      "p_units": {
+        "auc_95": [
+          0.90407,
+          0.94197
+        ],
+        "balanced_accuracy_95": [
+          0.6688,
+          0.71217
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.996221,
+        "balanced_accuracy": 0.929245,
+        "brier": 0.068757,
+        "ece10": 0.070199,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.58943,
+        "tpr": 0.858491
+      },
+      "p_units": {
+        "auc": 0.924196,
+        "balanced_accuracy": 0.690776,
+        "brier": 0.293235,
+        "ece10": 0.306383,
+        "fpr": 0.002096,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.939709,
+        "tpr": 0.383648
+      }
+    },
+    "sources": 159
+  },
+  "main_en": {
+    "documents": 352,
+    "flips": 110,
+    "generated": 176,
+    "groups": 62,
+    "intervals": {
+      "auc_difference_95": {
+        "p_units": [
+          0.00629,
+          0.03377
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_units": {
+        "auc_95": [
+          0.96623,
+          0.99371
+        ],
+        "balanced_accuracy_95": [
+          0.66025,
+          0.72048
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 1e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2e-06,
+        "tpr": 1.0
+      },
+      "p_units": {
+        "auc": 0.980025,
+        "balanced_accuracy": 0.69246,
+        "brier": 0.291555,
+        "ece10": 0.306846,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2.188953,
+        "tpr": 0.384921
+      }
+    },
+    "sources": 84
+  },
+  "main_zh": {
+    "documents": 306,
+    "flips": 52,
+    "generated": 153,
+    "groups": 75,
+    "intervals": {
+      "auc_difference_95": {
+        "p_units": [
+          0.03786,
+          0.09793
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.96997,
+          0.99425
+        ],
+        "balanced_accuracy_95": [
+          0.81664,
+          0.88333
+        ]
+      },
+      "p_units": {
+        "auc_95": [
+          0.88057,
+          0.94971
+        ],
+        "balanced_accuracy_95": [
+          0.66222,
+          0.71444
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.984084,
+        "balanced_accuracy": 0.85,
+        "brier": 0.145764,
+        "ece10": 0.14882,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.249589,
+        "tpr": 0.7
+      },
+      "p_units": {
+        "auc": 0.91703,
+        "balanced_accuracy": 0.688889,
+        "brier": 0.295116,
+        "ece10": 0.307078,
+        "fpr": 0.004444,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.660556,
+        "tpr": 0.382222
+      }
+    },
+    "sources": 75
+  }
+}

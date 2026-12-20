@@ -1,0 +1,105 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-tanzhe",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "hold",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-tanzhe/record.json",
+  "source": {
+    "title": "潭柘寺戒坛寺",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E6%BD%AD%E6%9F%98%E5%AF%BA%E6%88%92%E5%A3%87%E5%AF%BA",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E6%BD%AD%E6%9F%98%E5%AF%BA%E6%88%92%E5%A3%87%E5%AF%BA&oldid=2571831",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1934年8月3日作。原載1934年8月6日《清華暑期週刊》第9卷第3、4合刊",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "73bdb03fd05a3475e1fabf0cb680f49e3a1c79868b17bc1ac6d4d930a9279dba",
+    "snapshot_bytes": 59752,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.626079+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 9,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "08a8e4de750a4cc2d83dc9225d3ff5ace558d0ed56436082cef48e6962f50b18"
+  },
+  "cache_filename": "zhu-tanzhe.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 2141,
+      "minimum": 1927,
+      "maximum": 2355,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-tanzhe/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "matched_exam",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"潭柘寺戒坛寺\" 朱自清 阅读 试题",
+    "evidence_url": "https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202405/20240520063201_DoLYye.pdf",
+    "result": "已发现阅读试题使用该篇，转为熟悉度风险储备，不参加新主测。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "fa24bed70f6bbf757c542c1e85eaf66a9c13d4b25a46a7a6731631242cd6ffce",
+  "generation_ready": false,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "已检索到试题使用；从新主测剔除，仅保留采集审计与替换线索。",
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1930年代初期（文中未标明具体年份，据内容推断为1934年早春）",
+    "recollection_period": "1930年代（写作与所记游历时间相近，具体年份不确定）",
+    "point_of_view": "第一人称",
+    "materials": [
+      "叙述者因对“潭柘寺”一名感到好奇，又听人提起戒台松，决定在早春前往两寺。",
+      "出发前多方打听路线与住宿，得知道路难行、轿夫可能中途罢工，最终决定骑驴并住潭柘。",
+      "从门头沟下车后，叙述者先步行，因路面布满石子且煤尘弥漫，走约一小时便体力不支，改雇驴骑行。",
+      "骑驴途中遇大风，山路狭窄，驴夫将驴拉上东路，仍险些被风吹倒，叙述者需同时照管帽子、眼镜并擦泪。",
+      "行至东边山路坎儿多，无法骑驴，众人步行，叙述者反觉精神好转，与同行者竞赛前行，直至潭柘寺后门。",
+      "在潭柘寺外见密而粗的竹子，进门后见角门旁两竿粗竹紧贴墙壁，又见正殿鸱吻、层层殿宇及寺前石桥、马尾松等。",
+      "次日二十余人骑牲口翻罗喉岭往戒坛，途中道路窄而曲折，叙述者骑骡，觉略险。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "8252e4d34b68a998ea5de55d55fc6b360df042502fcf97eddc567643fa496f94",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "ff3f4dc63f7ce7393e09f0c9dd768b81c39685cbaf2f3bc10676ae17b59a7151",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "e5d863ab0469b727de39f14bada395b6015ea4f74ca428cad87576380fbc99ea",
+  "generator_input_sha256": "bb2ee09d63557b526e82d8ddca70de717cfd7350ddd3af74ad2c0d69b6869d6d",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

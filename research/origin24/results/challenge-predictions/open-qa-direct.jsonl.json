@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "domain": "open-qa",
+    "engine": "direct",
+    "observations": {
+      "measurement_sha256": "09fbe323b0f93b71ce29634ba7c401f28ad005d8520debcf0c3919a8548c2724",
+      "novel_phrases": 557,
+      "pairs": 1089,
+      "sha256": "8899af4b01fd615b4238135d378b187e9aedbedf6c066e661232d823d0680961"
+    },
+    "ref": "e2b5fe231344ff6bf12b25ea3e3d283417e09f52baf9f57eddc13636650260ef"
+  },
+  "sha256": "88a091b2f2d75407fb9f75928266773a1b7334acc928abd2ccf166ba3efa11cf"
+}

@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "copywriting",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+      "novel_phrases": 262,
+      "pairs": 518,
+      "sha256": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603"
+    },
+    "ref": "0b71b960340781d620f7dd69c3d92f68bf7305a8ff435b8e038e5a385871ae2b"
+  },
+  "sha256": "1a1aa80bf41827b1cd8de1a4f6e758750c5a18848ca640c66bd91e5678cfee0e"
+}

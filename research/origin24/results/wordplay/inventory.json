@@ -1,0 +1,42 @@
+{
+  "complete": 140,
+  "file": "d691c3ca6ec744ea90443f8690423ece595a06a7ea1034e9a31bdb945cb7eea6",
+  "human_matched": 156,
+  "pages": 78,
+  "questions": "ea773c8a46a2720b6e846f1987fb93613a382f1b3a5de5241cb5acfa8ad33f51",
+  "surveys": {
+    "fun": {
+      "assignments": 370,
+      "forms": 74,
+      "ratings": 4440,
+      "readers_per_page": {
+        "3": 1,
+        "4": 14,
+        "5": 59
+      },
+      "workers": 93
+    },
+    "grammar": {
+      "assignments": 370,
+      "forms": 74,
+      "ratings": 4440,
+      "readers_per_page": {
+        "3": 1,
+        "4": 25,
+        "5": 48
+      },
+      "workers": 66
+    },
+    "pun": {
+      "assignments": 222,
+      "forms": 74,
+      "ratings": 2664,
+      "readers_per_page": {
+        "3": 74
+      },
+      "workers": 65
+    }
+  },
+  "total": 156,
+  "version": "puns-2019-v1"
+}

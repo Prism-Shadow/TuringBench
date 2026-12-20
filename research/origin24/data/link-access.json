@@ -1,0 +1,14 @@
+{
+  "browser": "159.0.8154.59",
+  "changes": 0,
+  "missing": {},
+  "repeats": 36,
+  "sha256": "79e510d122a9dcc8b99b693bafae87f01a510a2ce1661e4ebea25776ddf45d51",
+  "systems": 750,
+  "themes": 218,
+  "viewports": {
+    "320": 568,
+    "390": 844,
+    "1280": 900
+  }
+}

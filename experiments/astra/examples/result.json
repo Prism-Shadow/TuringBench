@@ -1,0 +1,217 @@
+{
+  "analysis": "每千单位逗号数为78.125，同档模型稿占28%。段长变异系数为0.59，同档模型稿占28%。前两项在人工稿中更常见。反向线索是每千单位冒号数为0，同档模型稿占69%。这些比例来自同语种训练样本，不能单独证明来源。",
+  "class_token_mass": 0.999933,
+  "decision": "偏向模型稿",
+  "evidence": [
+    {
+      "ai": 26.0,
+      "count": 65,
+      "examples": [
+        {
+          "end": 35,
+          "match_end": 9,
+          "match_start": 8,
+          "quote": "我做了十来年解说，最怕观众问那枚行军奖章背面的小窟窿。\n\n窟窿是锥子扎",
+          "start": 0
+        },
+        {
+          "end": 63,
+          "match_end": 37,
+          "match_start": 36,
+          "quote": "怕观众问那枚行军奖章背面的小窟窿。\n\n窟窿是锥子扎的，边上翻着一圈毛刺，借着展柜里的灯光，仔细看，能看出两",
+          "start": 10
+        }
+      ],
+      "fraction": 0.279743,
+      "high": null,
+      "human": 71.6667,
+      "key": "comma",
+      "low": 76.0,
+      "metric": "每千单位逗号数",
+      "percent": 28,
+      "value": 78.125
+    },
+    {
+      "ai": 26.4167,
+      "count": 13,
+      "examples": [
+        {
+          "end": 412,
+          "match_end": 412,
+          "match_start": 393,
+          "quote": "底下有个新来的姑娘问，那件信送到了吗？",
+          "start": 393
+        },
+        {
+          "end": 508,
+          "match_end": 508,
+          "match_start": 443,
+          "quote": "散会回来，他闷闷不乐，把那只脚收进门房，板凳也踢到床底下去了。我问他为啥没讲排长背着他追赶队伍的那段。这是他平常最乐意跟我讲的地方",
+          "start": 443
+        }
+      ],
+      "fraction": 0.281724,
+      "high": 0.593,
+      "human": 72.0,
+      "key": "para_spread",
+      "low": 0.447,
+      "metric": "段长变异系数",
+      "percent": 28,
+      "value": 0.59
+    },
+    {
+      "ai": 121.25,
+      "count": 0,
+      "examples": [],
+      "fraction": 0.694134,
+      "high": 0.0,
+      "human": 51.75,
+      "key": "colon",
+      "low": null,
+      "metric": "每千单位冒号数",
+      "percent": 69,
+      "value": 0.0
+    }
+  ],
+  "free_generation": {
+    "closed": true,
+    "faithful": true,
+    "generated_tokens": 92,
+    "label": "模型",
+    "parseable": true,
+    "verified": true
+  },
+  "lang": "zh",
+  "leading_cues_conflict": true,
+  "model": "Qwen3-0.6B + Astra LoRA",
+  "native_thinking": true,
+  "p_ai": 0.9999492915040955,
+  "p_display": "高于 99.9%",
+  "paragraph_check": {
+    "crossed_threshold": false,
+    "method": "依次删除相邻整段，重算统计并重新评分。正差表示含该段时原文得分较高。篇幅和上下文也在变化，不能据此判定单段作者。",
+    "results": [
+      {
+        "change_when_present": 4.812634396089699e-05,
+        "end": 27,
+        "excerpt": "我做了十来年解说，最怕观众问那枚行军奖章背面的小窟窿。",
+        "margin_change_when_present": 0.625,
+        "paragraphs": [
+          1,
+          1
+        ],
+        "probability_without": 0.9999011651601346,
+        "remaining_text_sha256": "d7c23f62a9cca3a9c8fc4e3b08f0b341209ee20207ffa51a1c9485ca7d5731f6",
+        "start": 0,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": -1.1880426786792242e-05,
+        "end": 256,
+        "excerpt": "窟窿是锥子扎的，边上翻着一圈毛刺，借着展柜里的灯光，仔细看，能看出两三根捻在一起的棉线。打窟窿的人是我大伯。说明牌上写了他的名字、部队番号，还有行军的起讫地点。至于为什么好好一枚奖",
+        "margin_change_when_present": -0.25,
+        "paragraphs": [
+          2,
+          3
+        ],
+        "probability_without": 0.9999611719308823,
+        "remaining_text_sha256": "0446cee27fc82c63316fd910edccfcfc6799b07886db3e92183ff51a8c0b2608",
+        "start": 29,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": -6.336043384069789e-06,
+        "end": 391,
+        "excerpt": "这只脚怎么伤的，他有好几种讲法。跟小孩说，是夜里行军踩到了一只刺猬。跟我爹说是鞋小，硬挤的。有一年邮电所招了一批新人，请他去讲当通信员的事，才听他说起，过一条河，从对岸上来，脚板底",
+        "margin_change_when_present": -0.125,
+        "paragraphs": [
+          4,
+          4
+        ],
+        "probability_without": 0.9999556275474796,
+        "remaining_text_sha256": "163713826ee1fe8c774fcbea660b23006ebb685b1689848ec4078abc55de12d0",
+        "start": 258,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": -6.336043384069789e-06,
+        "end": 441,
+        "excerpt": "底下有个新来的姑娘问，那件信送到了吗？\n\n大伯愣了愣，说，到了呀。紧跟着又说，信得管人家叫文件。",
+        "margin_change_when_present": -0.125,
+        "paragraphs": [
+          5,
+          6
+        ],
+        "probability_without": 0.9999556275474796,
+        "remaining_text_sha256": "10c022d22386f71e40e0a10e89f8912174f4ec897c89ed10965b395e165d1000",
+        "start": 393,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": 6.22383170588714e-05,
+        "end": 609,
+        "excerpt": "散会回来，他闷闷不乐，把那只脚收进门房，板凳也踢到床底下去了。我问他为啥没讲排长背着他追赶队伍的那段。这是他平常最乐意跟我讲的地方。他趴在人家背上，肚子饿得叫，排长说你别吵，听听我",
+        "margin_change_when_present": 0.75,
+        "paragraphs": [
+          7,
+          8
+        ],
+        "probability_without": 0.9998870531870366,
+        "remaining_text_sha256": "dad970982e2e4767eae2d1f8d3959ae048c6c21932597a94527443a06fe41feb",
+        "start": 443,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": -6.336043384069789e-06,
+        "end": 667,
+        "excerpt": "往后好久我没再听他说这件事。大伯去世，家里人把奖章捐给了县里，我调到纪念馆，头一回在柜子里见到它，竟觉着很陌生。",
+        "margin_change_when_present": -0.125,
+        "paragraphs": [
+          9,
+          9
+        ],
+        "probability_without": 0.9999556275474796,
+        "remaining_text_sha256": "c92da835cc9957a3135b65351bd497150ba3609bced8168aeae509fd4f0d2090",
+        "start": 611,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": 0.00016942070703174217,
+        "end": 817,
+        "excerpt": "前年夏天，有个从外地来的老阿姨，一进展厅就往我们这面墙上看。她带来一只巴掌大的布袋子，里面是半双鞋垫。鞋垫上密密缝了许多小口袋，一格里存着一颗纽扣，一格里有半截铅笔头。当年队伍走散",
+        "margin_change_when_present": 1.375,
+        "paragraphs": [
+          10,
+          11
+        ],
+        "probability_without": 0.9997798707970638,
+        "remaining_text_sha256": "a80a1ee99ca95ae2e2191895c302ff9edcff9bfeca0f9aaab2e0d909aa48a6bc",
+        "start": 669,
+        "threshold_flip": false
+      },
+      {
+        "change_when_present": 6.22383170588714e-05,
+        "end": 956,
+        "excerpt": "隔着玻璃，我们比画了一下，大小正合适。她问这是不是那一枚，我摇摇头。她说那也不要紧，先把我们家里这个放在你们这里，哪天有人来认，就让他把两样东西摆在一块儿看看。\n\n如今我带人走到这",
+        "margin_change_when_present": 0.75,
+        "paragraphs": [
+          12,
+          13
+        ],
+        "probability_without": 0.9998870531870366,
+        "remaining_text_sha256": "fa89858a4698192618a10906cb1207bb9b0336a267082acd9fbf29b3c79e2e19",
+        "start": 819,
+        "threshold_flip": false
+      }
+    ],
+    "skipped": 0,
+    "tested": 8
+  },
+  "raw_margin": 9.25,
+  "reference_sources": 246,
+  "score_method": "核验后的分析前缀下，模型与人工两个词元的对数几率差，经独立校准集缩放",
+  "source": "Qwen3 自由生成，已通过逐项核对",
+  "text_sha256": "d3b2784e0c71c9786af13f9a741edc696c119bcfdfcfff1c979b22be38f38fcb",
+  "units": 832,
+  "warning": "前两项统计线索与模型分数的方向相反，建议查看原文。按同语种参考库和本次人工、模型各半的样本校准。训练题材仅含散文、小说、算法教程、工程博客和设计提案。跨题材复测中，英文问答漏判较多，论文摘要有误报。只供复核，不能据此认定作者使用了 AI。"
+}

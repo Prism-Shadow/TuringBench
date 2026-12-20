@@ -1,0 +1,519 @@
+{
+  "available": [
+    1550,
+    1430,
+    1433,
+    1377,
+    1528,
+    1522,
+    1536,
+    1529,
+    1467,
+    1445,
+    1470,
+    1416,
+    1525,
+    1515,
+    1527,
+    1443,
+    1532,
+    1059,
+    1465,
+    1169,
+    1528,
+    1482,
+    1505,
+    1318,
+    1546,
+    1542,
+    1466,
+    1448,
+    1357,
+    1288,
+    742,
+    717,
+    1547,
+    1545
+  ],
+  "columns": [
+    "abbr",
+    "advice",
+    "affect",
+    "apology",
+    "brackets",
+    "chars",
+    "clause_cv",
+    "clause_mean",
+    "collective",
+    "colon",
+    "comma",
+    "conclusion",
+    "condition",
+    "contraction",
+    "coord",
+    "dash",
+    "demonstrative",
+    "digits",
+    "dots",
+    "emphasis",
+    "ending",
+    "exclaim",
+    "filler",
+    "first",
+    "generic",
+    "han",
+    "head_echo",
+    "hedge",
+    "humor",
+    "latin",
+    "local_unique",
+    "long_words",
+    "markup",
+    "max_freq",
+    "modal_zh",
+    "number_phrases",
+    "opposition",
+    "punct",
+    "punct_run",
+    "query",
+    "quote",
+    "reason",
+    "refusal",
+    "rhetoric",
+    "second",
+    "self_mark",
+    "sense",
+    "sent_cv",
+    "sent_mean",
+    "sent_range",
+    "sentence_reuse",
+    "sentences",
+    "singletons",
+    "specific",
+    "structure",
+    "tech_terms",
+    "third",
+    "time_words",
+    "title_tokens",
+    "typo_space",
+    "unique",
+    "units",
+    "upper",
+    "word_len",
+    "word_repeat2",
+    "word_repeat3",
+    "word_repeat4"
+  ],
+  "complete": {
+    "cal": 12,
+    "dev": 4,
+    "test": 6,
+    "train": 30
+  },
+  "configurations": [
+    [
+      "gpt2",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt2",
+      "greedy",
+      "yes"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "chatgpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "chatgpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt3",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt3",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt4",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt4",
+      "sampling",
+      "no"
+    ]
+  ],
+  "counts": {
+    "cal": 296,
+    "dev": 133,
+    "test": 264,
+    "train": 877
+  },
+  "cross_archive": {},
+  "data": "52ce8246223e0ad31c915e4c0c52bc1684d6cb4872238cbff4f010c69cd711a5",
+  "domain": "poetry",
+  "exclusions": [
+    {
+      "filter": 2,
+      "historical_copy": 1,
+      "language": 1,
+      "multiple_questions": 16
+    },
+    {
+      "filter": 56,
+      "multiple_questions": 49,
+      "short": 35
+    },
+    {
+      "filter": 59,
+      "language": 1,
+      "multiple_questions": 1,
+      "short": 76
+    },
+    {
+      "filter": 77,
+      "short": 116
+    },
+    {
+      "filter": 35,
+      "multiple_questions": 6,
+      "short": 1
+    },
+    {
+      "filter": 43,
+      "multiple_questions": 4,
+      "short": 1
+    },
+    {
+      "filter": 34
+    },
+    {
+      "filter": 34,
+      "short": 7
+    },
+    {
+      "filter": 18,
+      "historical_copy": 2,
+      "multiple_questions": 23,
+      "short": 60
+    },
+    {
+      "filter": 66,
+      "historical_copy": 1,
+      "multiple_questions": 8,
+      "short": 50
+    },
+    {
+      "filter": 87,
+      "short": 13
+    },
+    {
+      "filter": 97,
+      "short": 57
+    },
+    {
+      "filter": 33,
+      "multiple_questions": 8,
+      "short": 4
+    },
+    {
+      "filter": 37,
+      "multiple_questions": 7,
+      "short": 11
+    },
+    {
+      "filter": 28,
+      "multiple_questions": 2,
+      "short": 13
+    },
+    {
+      "filter": 36,
+      "multiple_questions": 3,
+      "short": 88
+    },
+    {
+      "filter": 29,
+      "historical_copy": 1,
+      "multiple_questions": 8
+    },
+    {
+      "filter": 53,
+      "language": 5,
+      "multiple_questions": 2,
+      "short": 451
+    },
+    {
+      "filter": 95,
+      "short": 10
+    },
+    {
+      "filter": 121,
+      "language": 2,
+      "short": 278
+    },
+    {
+      "filter": 28,
+      "short": 14
+    },
+    {
+      "filter": 26,
+      "short": 62
+    },
+    {
+      "filter": 30,
+      "short": 35
+    },
+    {
+      "filter": 21,
+      "language": 1,
+      "short": 230
+    },
+    {
+      "filter": 18,
+      "historical_copy": 6
+    },
+    {
+      "filter": 17,
+      "historical_copy": 3,
+      "short": 8
+    },
+    {
+      "filter": 67,
+      "short": 37
+    },
+    {
+      "filter": 62,
+      "short": 60
+    },
+    {
+      "filter": 34,
+      "multiple_questions": 4,
+      "short": 175
+    },
+    {
+      "filter": 33,
+      "short": 249
+    },
+    {
+      "filter": 22,
+      "historical_copy": 1,
+      "multiple_questions": 4,
+      "short": 801
+    },
+    {
+      "filter": 24,
+      "historical_copy": 1,
+      "multiple_questions": 1,
+      "short": 827
+    },
+    {
+      "filter": 23
+    },
+    {
+      "filter": 23,
+      "short": 2
+    }
+  ],
+  "groups": {
+    "cal": 128,
+    "dev": 72,
+    "test": 127,
+    "train": 462
+  },
+  "human": {
+    "filter": 132,
+    "kept": 1570,
+    "same_text": 3,
+    "same_title": 61,
+    "short": 2,
+    "similar": 3
+  },
+  "paired": {
+    "cal": 296,
+    "dev": 133,
+    "test": 264,
+    "train": 877
+  },
+  "primary": {
+    "0": 74,
+    "1": 56,
+    "10": 59,
+    "11": 68,
+    "12": 78,
+    "13": 55,
+    "14": 72,
+    "15": 63,
+    "16": 65,
+    "17": 44,
+    "18": 63,
+    "19": 51,
+    "2": 55,
+    "20": 57,
+    "21": 81,
+    "22": 67,
+    "23": 69,
+    "3": 66,
+    "4": 79,
+    "5": 64,
+    "6": 69,
+    "7": 71,
+    "8": 68,
+    "9": 76
+  },
+  "raidsource": "52f04ceebc126064e68fbd22d8b736964065745464f4bfd52e488150b49f84e4",
+  "repeats": {
+    "available": 47969,
+    "excess_in_same_question": 395
+  },
+  "source": {
+    "candidates": 1771,
+    "databases": {
+      "poetry.zip": 1771
+    },
+    "domain": "poetry",
+    "examined": {
+      "poetry.zip": 20657
+    },
+    "verified": 1771
+  },
+  "version": "genres-80-v1"
+}

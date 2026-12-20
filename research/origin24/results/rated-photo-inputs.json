@@ -1,0 +1,20 @@
+{
+  "assessments": 15000,
+  "captions": {
+    "identical": 997,
+    "ticket_quotes": 1,
+    "trim": 3
+  },
+  "groups": 998,
+  "images": 5000,
+  "input_spec": "ac30c7815a45f78779e31d6642c17005bd1248d57fab9d2e6fe1e70360f18d3a",
+  "largest_reviewer": 596,
+  "overlap": {
+    "near": 0,
+    "same_processed_pixels": 0,
+    "shared_id": 0
+  },
+  "reviewers": 148,
+  "sha256": "734d8302d26224776902eaa6b15ed5986eb7797020839ddcd1aee9a4366c6e40",
+  "tasks": 1000
+}

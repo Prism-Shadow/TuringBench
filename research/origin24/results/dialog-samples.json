@@ -1,0 +1,29 @@
+{
+  "pc": {
+    "cases": 300,
+    "matched_training": 0,
+    "readers": 4,
+    "responses": {
+      "KV-MemNN": 60,
+      "Language Model": 60,
+      "New Human Generated": 60,
+      "Original Ground Truth": 60,
+      "Seq2Seq": 60
+    },
+    "unique_contexts": 60
+  },
+  "tc": {
+    "cases": 360,
+    "matched_training": 0,
+    "readers": 5,
+    "responses": {
+      "Argmax Decoding": 60,
+      "New Human Generated": 60,
+      "Nucleus Decoding (p = 0.3)": 60,
+      "Nucleus Decoding (p = 0.5)": 60,
+      "Nucleus Decoding (p = 0.7)": 60,
+      "Original Ground Truth": 60
+    },
+    "unique_contexts": 60
+  }
+}

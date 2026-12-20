@@ -1,0 +1,583 @@
+{
+  "calibration_sha256": "2437ee21362775b5b5ff399db5d6665b0bc73f782b624601f62ee249ecc8cc25",
+  "plan_sha256": "75456f5af2796c419f1c541fbf2e86c792b59514be322515f27a172f663801de",
+  "stats": {
+    "en-abstract": {
+      "common": {
+        "glm9": {
+          "documents": 380,
+          "generated": 190,
+          "groups": 175,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.99836,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.92763,
+                0.97098
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.999529,
+              "balanced_accuracy": 0.95,
+              "brier": 0.044233,
+              "ece10": 0.057938,
+              "fpr": 0.1,
+              "high_confidence_fpr": 0.068421,
+              "log_loss": 0.171753,
+              "tpr": 1.0
+            }
+          },
+          "sources": 190
+        },
+        "ministral14": {
+          "documents": 380,
+          "generated": 190,
+          "groups": 175,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.99405,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.93204,
+                0.9709
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.998116,
+              "balanced_accuracy": 0.952632,
+              "brier": 0.039227,
+              "ece10": 0.045961,
+              "fpr": 0.089474,
+              "high_confidence_fpr": 0.052632,
+              "log_loss": 0.152686,
+              "tpr": 0.994737
+            }
+          },
+          "sources": 190
+        },
+        "qwen9": {
+          "documents": 380,
+          "generated": 190,
+          "groups": 175,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.99877,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.93098,
+                0.97083
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.99964,
+              "balanced_accuracy": 0.952632,
+              "brier": 0.035427,
+              "ece10": 0.046206,
+              "fpr": 0.094737,
+              "high_confidence_fpr": 0.042105,
+              "log_loss": 0.131227,
+              "tpr": 1.0
+            }
+          },
+          "sources": 190
+        }
+      },
+      "eligible": {
+        "glm9": {
+          "documents": 380,
+          "generated": 190,
+          "groups": 175,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.99836,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.92763,
+                0.97098
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.999529,
+              "balanced_accuracy": 0.95,
+              "brier": 0.044233,
+              "ece10": 0.057938,
+              "fpr": 0.1,
+              "high_confidence_fpr": 0.068421,
+              "log_loss": 0.171753,
+              "tpr": 1.0
+            }
+          },
+          "sources": 190
+        },
+        "ministral14": {
+          "documents": 382,
+          "generated": 191,
+          "groups": 176,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.99424,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.93081,
+                0.97237
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.998136,
+              "balanced_accuracy": 0.95288,
+              "brier": 0.039022,
+              "ece10": 0.045715,
+              "fpr": 0.089005,
+              "high_confidence_fpr": 0.052356,
+              "log_loss": 0.151892,
+              "tpr": 0.994764
+            }
+          },
+          "sources": 191
+        },
+        "qwen9": {
+          "documents": 382,
+          "generated": 191,
+          "groups": 176,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.9987,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.93207,
+                0.97209
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.999644,
+              "balanced_accuracy": 0.95288,
+              "brier": 0.035241,
+              "ece10": 0.045969,
+              "fpr": 0.094241,
+              "high_confidence_fpr": 0.041885,
+              "log_loss": 0.130546,
+              "tpr": 1.0
+            }
+          },
+          "sources": 191
+        }
+      }
+    },
+    "en-qa": {
+      "common": {
+        "glm9": {
+          "documents": 424,
+          "generated": 212,
+          "groups": 212,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.69363,
+                0.78029
+              ],
+              "balanced_accuracy_95": [
+                0.57311,
+                0.625
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.739743,
+              "balanced_accuracy": 0.599057,
+              "brier": 0.387434,
+              "ece10": 0.391482,
+              "fpr": 0.004717,
+              "high_confidence_fpr": 0.004717,
+              "log_loss": 2.953891,
+              "tpr": 0.20283
+            }
+          },
+          "sources": 212
+        },
+        "ministral14": {
+          "documents": 424,
+          "generated": 212,
+          "groups": 212,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.51615,
+                0.60272
+              ],
+              "balanced_accuracy_95": [
+                0.51179,
+                0.54245
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.560397,
+              "balanced_accuracy": 0.525943,
+              "brier": 0.467803,
+              "ece10": 0.470763,
+              "fpr": 0.004717,
+              "high_confidence_fpr": 0.004717,
+              "log_loss": 4.521147,
+              "tpr": 0.056604
+            }
+          },
+          "sources": 212
+        },
+        "qwen9": {
+          "documents": 424,
+          "generated": 212,
+          "groups": 212,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.71372,
+                0.78206
+              ],
+              "balanced_accuracy_95": [
+                0.49764,
+                0.52123
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.748242,
+              "balanced_accuracy": 0.509434,
+              "brier": 0.475835,
+              "ece10": 0.481445,
+              "fpr": 0.004717,
+              "high_confidence_fpr": 0.004717,
+              "log_loss": 3.866934,
+              "tpr": 0.023585
+            }
+          },
+          "sources": 212
+        }
+      },
+      "eligible": {
+        "glm9": {
+          "documents": 446,
+          "generated": 223,
+          "groups": 223,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.69102,
+                0.77434
+              ],
+              "balanced_accuracy_95": [
+                0.56951,
+                0.62332
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.735979,
+              "balanced_accuracy": 0.596413,
+              "brier": 0.388736,
+              "ece10": 0.393186,
+              "fpr": 0.004484,
+              "high_confidence_fpr": 0.004484,
+              "log_loss": 2.930129,
+              "tpr": 0.197309
+            }
+          },
+          "sources": 223
+        },
+        "ministral14": {
+          "documents": 482,
+          "generated": 241,
+          "groups": 241,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.51176,
+                0.59709
+              ],
+              "balanced_accuracy_95": [
+                0.51245,
+                0.53942
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.553572,
+              "balanced_accuracy": 0.524896,
+              "brier": 0.467814,
+              "ece10": 0.470646,
+              "fpr": 0.004149,
+              "high_confidence_fpr": 0.004149,
+              "log_loss": 4.391385,
+              "tpr": 0.053942
+            }
+          },
+          "sources": 241
+        },
+        "qwen9": {
+          "documents": 478,
+          "generated": 239,
+          "groups": 239,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.71113,
+                0.77142
+              ],
+              "balanced_accuracy_95": [
+                0.50418,
+                0.53138
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.740498,
+              "balanced_accuracy": 0.516736,
+              "brier": 0.468484,
+              "ece10": 0.474805,
+              "fpr": 0.004184,
+              "high_confidence_fpr": 0.004184,
+              "log_loss": 3.730223,
+              "tpr": 0.037657
+            }
+          },
+          "sources": 239
+        }
+      }
+    },
+    "zh-qa": {
+      "common": {
+        "glm9": {
+          "documents": 34,
+          "generated": 17,
+          "groups": 17,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.86159,
+                1.0
+              ],
+              "balanced_accuracy_95": [
+                0.76471,
+                0.97059
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.948097,
+              "balanced_accuracy": 0.882353,
+              "brier": 0.100007,
+              "ece10": 0.111036,
+              "fpr": 0.0,
+              "high_confidence_fpr": 0.0,
+              "log_loss": 0.592239,
+              "tpr": 0.764706
+            }
+          },
+          "sources": 17
+        },
+        "ministral14": {
+          "documents": 34,
+          "generated": 17,
+          "groups": 17,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.59862,
+                0.92305
+              ],
+              "balanced_accuracy_95": [
+                0.61765,
+                0.85294
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.775087,
+              "balanced_accuracy": 0.735294,
+              "brier": 0.255478,
+              "ece10": 0.257803,
+              "fpr": 0.0,
+              "high_confidence_fpr": 0.0,
+              "log_loss": 1.990657,
+              "tpr": 0.470588
+            }
+          },
+          "sources": 17
+        },
+        "qwen9": {
+          "documents": 34,
+          "generated": 17,
+          "groups": 17,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.68512,
+                0.92132
+              ],
+              "balanced_accuracy_95": [
+                0.55882,
+                0.76471
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.802768,
+              "balanced_accuracy": 0.647059,
+              "brier": 0.347368,
+              "ece10": 0.353491,
+              "fpr": 0.0,
+              "high_confidence_fpr": 0.0,
+              "log_loss": 2.199731,
+              "tpr": 0.294118
+            }
+          },
+          "sources": 17
+        }
+      },
+      "eligible": {
+        "glm9": {
+          "documents": 506,
+          "generated": 253,
+          "groups": 253,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.95875,
+                0.98357
+              ],
+              "balanced_accuracy_95": [
+                0.88735,
+                0.93478
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.971559,
+              "balanced_accuracy": 0.911067,
+              "brier": 0.078066,
+              "ece10": 0.076861,
+              "fpr": 0.01581,
+              "high_confidence_fpr": 0.003953,
+              "log_loss": 0.370241,
+              "tpr": 0.837945
+            }
+          },
+          "sources": 253
+        },
+        "ministral14": {
+          "documents": 34,
+          "generated": 17,
+          "groups": 17,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.59862,
+                0.92305
+              ],
+              "balanced_accuracy_95": [
+                0.61765,
+                0.85294
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.775087,
+              "balanced_accuracy": 0.735294,
+              "brier": 0.255478,
+              "ece10": 0.257803,
+              "fpr": 0.0,
+              "high_confidence_fpr": 0.0,
+              "log_loss": 1.990657,
+              "tpr": 0.470588
+            }
+          },
+          "sources": 17
+        },
+        "qwen9": {
+          "documents": 496,
+          "generated": 248,
+          "groups": 248,
+          "intervals": {
+            "auc_difference_95": {},
+            "p_ai": {
+              "auc_95": [
+                0.8446,
+                0.89908
+              ],
+              "balanced_accuracy_95": [
+                0.70055,
+                0.76613
+              ]
+            }
+          },
+          "methods": {
+            "p_ai": {
+              "auc": 0.872813,
+              "balanced_accuracy": 0.733871,
+              "brier": 0.23567,
+              "ece10": 0.242071,
+              "fpr": 0.016129,
+              "high_confidence_fpr": 0.0,
+              "log_loss": 1.316048,
+              "tpr": 0.483871
+            }
+          },
+          "sources": 248
+        }
+      }
+    }
+  },
+  "weights_sha256": "4488f6432e6ff80ad144eced234b2dedf40d8f9619b341b5f79064eaf8c4a03f"
+}

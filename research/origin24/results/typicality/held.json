@@ -1,0 +1,1366 @@
+{
+  "counts": {
+    "domains": {
+      "abstract": {
+        "active": 65,
+        "cal_groups": 202,
+        "cal_pairs": 232,
+        "eligible": true,
+        "human": {
+          "far": 3,
+          "group_rate": 0.017045454545454544,
+          "rate": 0.015706806282722512
+        },
+        "model": {
+          "far": 8,
+          "group_rate": 0.03598484848484848,
+          "rate": 0.041884816753926704
+        },
+        "test": 191,
+        "test_groups": 176,
+        "train_groups": 750,
+        "training": 846
+      },
+      "architecture": {
+        "active": 65,
+        "cal_groups": 121,
+        "cal_pairs": 443,
+        "eligible": true,
+        "human": {
+          "far": 33,
+          "group_rate": 0.07209493307054282,
+          "rate": 0.06903765690376569
+        },
+        "model": {
+          "far": 13,
+          "group_rate": 0.03085735402808573,
+          "rate": 0.027196652719665274
+        },
+        "test": 478,
+        "test_groups": 123,
+        "train_groups": 494,
+        "training": 1863
+      },
+      "banter": {
+        "active": 65,
+        "cal_groups": 305,
+        "cal_pairs": 763,
+        "eligible": true,
+        "human": {
+          "far": 69,
+          "group_rate": 0.04665794656580144,
+          "rate": 0.09843081312410841
+        },
+        "model": {
+          "far": 29,
+          "group_rate": 0.018721378798547236,
+          "rate": 0.04136947218259629
+        },
+        "test": 701,
+        "test_groups": 306,
+        "train_groups": 1169,
+        "training": 2053
+      },
+      "books": {
+        "active": 62,
+        "cal_groups": 130,
+        "cal_pairs": 186,
+        "eligible": true,
+        "human": {
+          "far": 4,
+          "group_rate": 0.023178807947019868,
+          "rate": 0.01951219512195122
+        },
+        "model": {
+          "far": 15,
+          "group_rate": 0.08554083885209712,
+          "rate": 0.07317073170731707
+        },
+        "test": 205,
+        "test_groups": 151,
+        "train_groups": 531,
+        "training": 946
+      },
+      "browser-exploration": {
+        "active": 15,
+        "cal_groups": 1205,
+        "cal_pairs": 1205,
+        "eligible": true,
+        "human": {
+          "far": 55,
+          "group_rate": 0.04482477587612062,
+          "rate": 0.04482477587612062
+        },
+        "model": {
+          "far": 66,
+          "group_rate": 0.05378973105134474,
+          "rate": 0.05378973105134474
+        },
+        "test": 1227,
+        "test_groups": 1227,
+        "train_groups": 4905,
+        "training": 4905
+      },
+      "context-recall": {
+        "active": 63,
+        "cal_groups": 200,
+        "cal_pairs": 421,
+        "eligible": true,
+        "human": {
+          "far": 18,
+          "group_rate": 0.05060882800608828,
+          "rate": 0.04081632653061224
+        },
+        "model": {
+          "far": 10,
+          "group_rate": 0.020928462709284626,
+          "rate": 0.022675736961451247
+        },
+        "test": 441,
+        "test_groups": 219,
+        "train_groups": 747,
+        "training": 1597
+      },
+      "copywriting": {
+        "active": 62,
+        "cal_groups": 515,
+        "cal_pairs": 515,
+        "eligible": true,
+        "human": {
+          "far": 35,
+          "group_rate": 0.06809338521400778,
+          "rate": 0.06809338521400778
+        },
+        "model": {
+          "far": 7,
+          "group_rate": 0.013618677042801557,
+          "rate": 0.013618677042801557
+        },
+        "test": 514,
+        "test_groups": 514,
+        "train_groups": 2163,
+        "training": 2163
+      },
+      "data-viz": {
+        "active": 38,
+        "cal_groups": 24,
+        "cal_pairs": 47,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 1,
+          "group_rate": 0.03571428571428571,
+          "rate": 0.018518518518518517
+        },
+        "test": 54,
+        "test_groups": 28,
+        "train_groups": 73,
+        "training": 128
+      },
+      "desktop-workflow": {
+        "active": 13,
+        "cal_groups": 6,
+        "cal_pairs": 425,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 401,
+        "test_groups": 8,
+        "train_groups": 25,
+        "training": 1765
+      },
+      "disagreement": {
+        "active": 66,
+        "cal_groups": 707,
+        "cal_pairs": 707,
+        "eligible": true,
+        "human": {
+          "far": 39,
+          "group_rate": 0.0546218487394958,
+          "rate": 0.05454545454545454
+        },
+        "model": {
+          "far": 9,
+          "group_rate": 0.012605042016806723,
+          "rate": 0.012587412587412588
+        },
+        "test": 715,
+        "test_groups": 714,
+        "train_groups": 2955,
+        "training": 2955
+      },
+      "empathy": {
+        "active": 64,
+        "cal_groups": 322,
+        "cal_pairs": 576,
+        "eligible": true,
+        "human": {
+          "far": 19,
+          "group_rate": 0.03080734023985558,
+          "rate": 0.02286401925391095
+        },
+        "model": {
+          "far": 15,
+          "group_rate": 0.015523219512753974,
+          "rate": 0.018050541516245487
+        },
+        "test": 831,
+        "test_groups": 326,
+        "train_groups": 1367,
+        "training": 2985
+      },
+      "error-recovery": {
+        "active": 15,
+        "cal_groups": 1312,
+        "cal_pairs": 1312,
+        "eligible": true,
+        "human": {
+          "far": 57,
+          "group_rate": 0.042986425339366516,
+          "rate": 0.042986425339366516
+        },
+        "model": {
+          "far": 75,
+          "group_rate": 0.05656108597285068,
+          "rate": 0.05656108597285068
+        },
+        "test": 1326,
+        "test_groups": 1326,
+        "train_groups": 5243,
+        "training": 5243
+      },
+      "fiction": {
+        "active": 67,
+        "cal_groups": 42,
+        "cal_pairs": 469,
+        "eligible": true,
+        "human": {
+          "far": 27,
+          "group_rate": 0.04916040100250628,
+          "rate": 0.03253012048192771
+        },
+        "model": {
+          "far": 21,
+          "group_rate": 0.024394319131161243,
+          "rate": 0.02530120481927711
+        },
+        "test": 830,
+        "test_groups": 50,
+        "train_groups": 210,
+        "training": 2482
+      },
+      "finished-video": {
+        "active": 30,
+        "cal_groups": 16,
+        "cal_pairs": 37,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 71,
+        "test_groups": 14,
+        "train_groups": 41,
+        "training": 149
+      },
+      "game-cooperation": {
+        "active": 16,
+        "cal_groups": 7,
+        "cal_pairs": 35,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 40,
+        "test_groups": 8,
+        "train_groups": 37,
+        "training": 181
+      },
+      "game-exploration": {
+        "active": 14,
+        "cal_groups": 16,
+        "cal_pairs": 128,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 96,
+        "test_groups": 12,
+        "train_groups": 46,
+        "training": 368
+      },
+      "interaction-pace": {
+        "active": 15,
+        "cal_groups": 1303,
+        "cal_pairs": 1303,
+        "eligible": true,
+        "human": {
+          "far": 93,
+          "group_rate": 0.07029478458049887,
+          "rate": 0.07029478458049887
+        },
+        "model": {
+          "far": 57,
+          "group_rate": 0.04308390022675737,
+          "rate": 0.04308390022675737
+        },
+        "test": 1323,
+        "test_groups": 1323,
+        "train_groups": 5206,
+        "training": 5206
+      },
+      "localization": {
+        "active": 65,
+        "cal_groups": 52,
+        "cal_pairs": 554,
+        "eligible": true,
+        "human": {
+          "far": 36,
+          "group_rate": 0.04308628870184769,
+          "rate": 0.05778491171749599
+        },
+        "model": {
+          "far": 28,
+          "group_rate": 0.03651812616744744,
+          "rate": 0.0449438202247191
+        },
+        "test": 623,
+        "test_groups": 52,
+        "train_groups": 165,
+        "training": 1934
+      },
+      "news": {
+        "active": 61,
+        "cal_groups": 242,
+        "cal_pairs": 242,
+        "eligible": true,
+        "human": {
+          "far": 7,
+          "group_rate": 0.026515151515151516,
+          "rate": 0.026515151515151516
+        },
+        "model": {
+          "far": 14,
+          "group_rate": 0.05303030303030303,
+          "rate": 0.05303030303030303
+        },
+        "test": 264,
+        "test_groups": 264,
+        "train_groups": 938,
+        "training": 938
+      },
+      "open-qa": {
+        "active": 67,
+        "cal_groups": 1154,
+        "cal_pairs": 1154,
+        "eligible": true,
+        "human": {
+          "far": 59,
+          "group_rate": 0.0544280442804428,
+          "rate": 0.0544280442804428
+        },
+        "model": {
+          "far": 16,
+          "group_rate": 0.014760147601476014,
+          "rate": 0.014760147601476014
+        },
+        "test": 1084,
+        "test_groups": 1084,
+        "train_groups": 4401,
+        "training": 4401
+      },
+      "personal-essay": {
+        "active": 67,
+        "cal_groups": 393,
+        "cal_pairs": 403,
+        "eligible": true,
+        "human": {
+          "far": 26,
+          "group_rate": 0.06507731958762887,
+          "rate": 0.06649616368286446
+        },
+        "model": {
+          "far": 13,
+          "group_rate": 0.03157216494845361,
+          "rate": 0.03324808184143223
+        },
+        "test": 391,
+        "test_groups": 388,
+        "train_groups": 1438,
+        "training": 1456
+      },
+      "photo": {
+        "active": 29,
+        "cal_groups": 746,
+        "cal_pairs": 746,
+        "eligible": true,
+        "human": {
+          "far": 26,
+          "group_rate": 0.03508771929824561,
+          "rate": 0.03508771929824561
+        },
+        "model": {
+          "far": 34,
+          "group_rate": 0.04588394062078273,
+          "rate": 0.04588394062078273
+        },
+        "test": 741,
+        "test_groups": 741,
+        "train_groups": 3009,
+        "training": 3009
+      },
+      "photo-32": {
+        "active": 29,
+        "cal_groups": 8886,
+        "cal_pairs": 8886,
+        "eligible": true,
+        "human": {
+          "far": 482,
+          "group_rate": 0.04838385866291909,
+          "rate": 0.04838385866291909
+        },
+        "model": {
+          "far": 489,
+          "group_rate": 0.04908652880947601,
+          "rate": 0.04908652880947601
+        },
+        "test": 9962,
+        "test_groups": 9962,
+        "train_groups": 34024,
+        "training": 34024
+      },
+      "poetry": {
+        "active": 62,
+        "cal_groups": 128,
+        "cal_pairs": 296,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 8,
+          "group_rate": 0.030708661417322834,
+          "rate": 0.030303030303030304
+        },
+        "test": 264,
+        "test_groups": 127,
+        "train_groups": 462,
+        "training": 877
+      },
+      "poster": {
+        "active": 38,
+        "cal_groups": 36,
+        "cal_pairs": 151,
+        "eligible": true,
+        "human": {
+          "far": 4,
+          "group_rate": 0.016964285714285716,
+          "rate": 0.03125
+        },
+        "model": {
+          "far": 6,
+          "group_rate": 0.023035714285714284,
+          "rate": 0.046875
+        },
+        "test": 128,
+        "test_groups": 40,
+        "train_groups": 154,
+        "training": 555
+      },
+      "proactive-speaking": {
+        "active": 15,
+        "cal_groups": 24,
+        "cal_pairs": 299,
+        "eligible": true,
+        "human": {
+          "far": 5,
+          "group_rate": 0.029385964912280703,
+          "rate": 0.025252525252525252
+        },
+        "model": {
+          "far": 5,
+          "group_rate": 0.03289473684210526,
+          "rate": 0.025252525252525252
+        },
+        "test": 198,
+        "test_groups": 19,
+        "train_groups": 94,
+        "training": 1162
+      },
+      "python": {
+        "active": 24,
+        "cal_groups": 133,
+        "cal_pairs": 133,
+        "eligible": true,
+        "human": {
+          "far": 3,
+          "group_rate": 0.02054794520547945,
+          "rate": 0.02054794520547945
+        },
+        "model": {
+          "far": 4,
+          "group_rate": 0.0273972602739726,
+          "rate": 0.0273972602739726
+        },
+        "test": 146,
+        "test_groups": 146,
+        "train_groups": 531,
+        "training": 531
+      },
+      "recipes": {
+        "active": 61,
+        "cal_groups": 56,
+        "cal_pairs": 66,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "test": 72,
+        "test_groups": 63,
+        "train_groups": 225,
+        "training": 296
+      },
+      "reddit": {
+        "active": 62,
+        "cal_groups": 130,
+        "cal_pairs": 226,
+        "eligible": true,
+        "human": {
+          "far": 5,
+          "group_rate": 0.016774891774891772,
+          "rate": 0.01773049645390071
+        },
+        "model": {
+          "far": 10,
+          "group_rate": 0.029112554112554114,
+          "rate": 0.03546099290780142
+        },
+        "test": 282,
+        "test_groups": 154,
+        "train_groups": 546,
+        "training": 874
+      },
+      "restraint": {
+        "active": 17,
+        "cal_groups": 24,
+        "cal_pairs": 1144,
+        "eligible": true,
+        "human": {
+          "far": 56,
+          "group_rate": 0.08878052630353518,
+          "rate": 0.069221260815822
+        },
+        "model": {
+          "far": 112,
+          "group_rate": 0.16509268682580683,
+          "rate": 0.138442521631644
+        },
+        "test": 809,
+        "test_groups": 19,
+        "train_groups": 94,
+        "training": 4247
+      },
+      "reviews": {
+        "active": 63,
+        "cal_groups": 102,
+        "cal_pairs": 102,
+        "eligible": true,
+        "human": {
+          "far": 7,
+          "group_rate": 0.05185185185185185,
+          "rate": 0.05185185185185185
+        },
+        "model": {
+          "far": 9,
+          "group_rate": 0.06666666666666667,
+          "rate": 0.06666666666666667
+        },
+        "test": 135,
+        "test_groups": 135,
+        "train_groups": 442,
+        "training": 442
+      },
+      "slide-aesthetics": {
+        "active": 38,
+        "cal_groups": 26,
+        "cal_pairs": 65,
+        "eligible": true,
+        "human": {
+          "far": 2,
+          "group_rate": 0.02469135802469136,
+          "rate": 0.034482758620689655
+        },
+        "model": {
+          "far": 2,
+          "group_rate": 0.02469135802469136,
+          "rate": 0.034482758620689655
+        },
+        "test": 58,
+        "test_groups": 27,
+        "train_groups": 127,
+        "training": 266
+      },
+      "speech": {
+        "active": 27,
+        "cal_groups": 5,
+        "cal_pairs": 742,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 5370,
+        "test_groups": 48,
+        "train_groups": 20,
+        "training": 2580
+      },
+      "storyboard": {
+        "active": 19,
+        "cal_groups": 20,
+        "cal_pairs": 177,
+        "eligible": true,
+        "human": {
+          "far": 63,
+          "group_rate": 0.21840877959575436,
+          "rate": 0.22580645161290322
+        },
+        "model": {
+          "far": 49,
+          "group_rate": 0.17214912188651685,
+          "rate": 0.17562724014336917
+        },
+        "test": 279,
+        "test_groups": 28,
+        "train_groups": 65,
+        "training": 604
+      },
+      "technical-blog": {
+        "active": 65,
+        "cal_groups": 38,
+        "cal_pairs": 235,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 1,
+          "group_rate": 0.0025974025974025974,
+          "rate": 0.003278688524590164
+        },
+        "test": 305,
+        "test_groups": 35,
+        "train_groups": 143,
+        "training": 1190
+      },
+      "web-ui": {
+        "active": 38,
+        "cal_groups": 37,
+        "cal_pairs": 42,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "test": 32,
+        "test_groups": 27,
+        "train_groups": 104,
+        "training": 130
+      }
+    },
+    "summary": {
+      "cal_pairs": 24467,
+      "domains": 36,
+      "eligible": 31,
+      "eligible_test": 24609,
+      "human": {
+        "far": 1233,
+        "group_macro": 0.042269642469540784,
+        "macro": 0.04337038394273351
+      },
+      "model": {
+        "far": 1126,
+        "group_macro": 0.040403887666203786,
+        "macro": 0.041049935113311065
+      },
+      "test": 30587,
+      "training": 95351
+    }
+  },
+  "main": {
+    "domains": {
+      "abstract": {
+        "active": 65,
+        "cal_groups": 202,
+        "cal_pairs": 232,
+        "eligible": true,
+        "human": {
+          "far": 3,
+          "group_rate": 0.017045454545454544,
+          "rate": 0.015706806282722512
+        },
+        "model": {
+          "far": 8,
+          "group_rate": 0.03598484848484848,
+          "rate": 0.041884816753926704
+        },
+        "test": 191,
+        "test_groups": 176,
+        "train_groups": 750,
+        "training": 846
+      },
+      "architecture": {
+        "active": 65,
+        "cal_groups": 121,
+        "cal_pairs": 443,
+        "eligible": true,
+        "human": {
+          "far": 33,
+          "group_rate": 0.07209493307054282,
+          "rate": 0.06903765690376569
+        },
+        "model": {
+          "far": 13,
+          "group_rate": 0.03085735402808573,
+          "rate": 0.027196652719665274
+        },
+        "test": 478,
+        "test_groups": 123,
+        "train_groups": 494,
+        "training": 1863
+      },
+      "banter": {
+        "active": 65,
+        "cal_groups": 305,
+        "cal_pairs": 763,
+        "eligible": true,
+        "human": {
+          "far": 69,
+          "group_rate": 0.04665794656580144,
+          "rate": 0.09843081312410841
+        },
+        "model": {
+          "far": 29,
+          "group_rate": 0.018721378798547236,
+          "rate": 0.04136947218259629
+        },
+        "test": 701,
+        "test_groups": 306,
+        "train_groups": 1169,
+        "training": 2053
+      },
+      "browser-exploration": {
+        "active": 15,
+        "cal_groups": 1205,
+        "cal_pairs": 1205,
+        "eligible": true,
+        "human": {
+          "far": 55,
+          "group_rate": 0.04482477587612062,
+          "rate": 0.04482477587612062
+        },
+        "model": {
+          "far": 66,
+          "group_rate": 0.05378973105134474,
+          "rate": 0.05378973105134474
+        },
+        "test": 1227,
+        "test_groups": 1227,
+        "train_groups": 4905,
+        "training": 4905
+      },
+      "context-recall": {
+        "active": 63,
+        "cal_groups": 200,
+        "cal_pairs": 421,
+        "eligible": true,
+        "human": {
+          "far": 18,
+          "group_rate": 0.05060882800608828,
+          "rate": 0.04081632653061224
+        },
+        "model": {
+          "far": 10,
+          "group_rate": 0.020928462709284626,
+          "rate": 0.022675736961451247
+        },
+        "test": 441,
+        "test_groups": 219,
+        "train_groups": 747,
+        "training": 1597
+      },
+      "copywriting": {
+        "active": 60,
+        "cal_groups": 515,
+        "cal_pairs": 515,
+        "eligible": true,
+        "human": {
+          "far": 31,
+          "group_rate": 0.059845559845559844,
+          "rate": 0.059845559845559844
+        },
+        "model": {
+          "far": 8,
+          "group_rate": 0.015444015444015444,
+          "rate": 0.015444015444015444
+        },
+        "test": 518,
+        "test_groups": 518,
+        "train_groups": 2186,
+        "training": 2186
+      },
+      "data-viz": {
+        "active": 38,
+        "cal_groups": 24,
+        "cal_pairs": 47,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 1,
+          "group_rate": 0.03571428571428571,
+          "rate": 0.018518518518518517
+        },
+        "test": 54,
+        "test_groups": 28,
+        "train_groups": 73,
+        "training": 128
+      },
+      "desktop-workflow": {
+        "active": 13,
+        "cal_groups": 6,
+        "cal_pairs": 425,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 401,
+        "test_groups": 8,
+        "train_groups": 25,
+        "training": 1765
+      },
+      "disagreement": {
+        "active": 66,
+        "cal_groups": 707,
+        "cal_pairs": 707,
+        "eligible": true,
+        "human": {
+          "far": 39,
+          "group_rate": 0.0546218487394958,
+          "rate": 0.05454545454545454
+        },
+        "model": {
+          "far": 9,
+          "group_rate": 0.012605042016806723,
+          "rate": 0.012587412587412588
+        },
+        "test": 715,
+        "test_groups": 714,
+        "train_groups": 2955,
+        "training": 2955
+      },
+      "empathy": {
+        "active": 64,
+        "cal_groups": 322,
+        "cal_pairs": 576,
+        "eligible": true,
+        "human": {
+          "far": 19,
+          "group_rate": 0.03080734023985558,
+          "rate": 0.02286401925391095
+        },
+        "model": {
+          "far": 15,
+          "group_rate": 0.015523219512753974,
+          "rate": 0.018050541516245487
+        },
+        "test": 831,
+        "test_groups": 326,
+        "train_groups": 1367,
+        "training": 2985
+      },
+      "error-recovery": {
+        "active": 15,
+        "cal_groups": 1312,
+        "cal_pairs": 1312,
+        "eligible": true,
+        "human": {
+          "far": 57,
+          "group_rate": 0.042986425339366516,
+          "rate": 0.042986425339366516
+        },
+        "model": {
+          "far": 75,
+          "group_rate": 0.05656108597285068,
+          "rate": 0.05656108597285068
+        },
+        "test": 1326,
+        "test_groups": 1326,
+        "train_groups": 5243,
+        "training": 5243
+      },
+      "fiction": {
+        "active": 67,
+        "cal_groups": 51,
+        "cal_pairs": 528,
+        "eligible": true,
+        "human": {
+          "far": 25,
+          "group_rate": 0.037678200878540444,
+          "rate": 0.02759381898454746
+        },
+        "model": {
+          "far": 25,
+          "group_rate": 0.030809550758616976,
+          "rate": 0.02759381898454746
+        },
+        "test": 906,
+        "test_groups": 62,
+        "train_groups": 241,
+        "training": 2699
+      },
+      "finished-video": {
+        "active": 30,
+        "cal_groups": 16,
+        "cal_pairs": 37,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 71,
+        "test_groups": 14,
+        "train_groups": 41,
+        "training": 149
+      },
+      "game-cooperation": {
+        "active": 16,
+        "cal_groups": 7,
+        "cal_pairs": 35,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 40,
+        "test_groups": 8,
+        "train_groups": 37,
+        "training": 181
+      },
+      "game-exploration": {
+        "active": 14,
+        "cal_groups": 16,
+        "cal_pairs": 128,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 96,
+        "test_groups": 12,
+        "train_groups": 46,
+        "training": 368
+      },
+      "interaction-pace": {
+        "active": 15,
+        "cal_groups": 1303,
+        "cal_pairs": 1303,
+        "eligible": true,
+        "human": {
+          "far": 93,
+          "group_rate": 0.07029478458049887,
+          "rate": 0.07029478458049887
+        },
+        "model": {
+          "far": 57,
+          "group_rate": 0.04308390022675737,
+          "rate": 0.04308390022675737
+        },
+        "test": 1323,
+        "test_groups": 1323,
+        "train_groups": 5206,
+        "training": 5206
+      },
+      "localization": {
+        "active": 65,
+        "cal_groups": 52,
+        "cal_pairs": 554,
+        "eligible": true,
+        "human": {
+          "far": 36,
+          "group_rate": 0.04308628870184769,
+          "rate": 0.05778491171749599
+        },
+        "model": {
+          "far": 28,
+          "group_rate": 0.03651812616744744,
+          "rate": 0.0449438202247191
+        },
+        "test": 623,
+        "test_groups": 52,
+        "train_groups": 165,
+        "training": 1934
+      },
+      "open-qa": {
+        "active": 67,
+        "cal_groups": 1158,
+        "cal_pairs": 1158,
+        "eligible": true,
+        "human": {
+          "far": 61,
+          "group_rate": 0.05601469237832874,
+          "rate": 0.05601469237832874
+        },
+        "model": {
+          "far": 17,
+          "group_rate": 0.015610651974288337,
+          "rate": 0.015610651974288337
+        },
+        "test": 1089,
+        "test_groups": 1089,
+        "train_groups": 4421,
+        "training": 4421
+      },
+      "personal-essay": {
+        "active": 67,
+        "cal_groups": 409,
+        "cal_pairs": 478,
+        "eligible": true,
+        "human": {
+          "far": 27,
+          "group_rate": 0.06818181818181818,
+          "rate": 0.06279069767441861
+        },
+        "model": {
+          "far": 13,
+          "group_rate": 0.030808080808080805,
+          "rate": 0.030232558139534883
+        },
+        "test": 430,
+        "test_groups": 396,
+        "train_groups": 1501,
+        "training": 1759
+      },
+      "photo": {
+        "active": 29,
+        "cal_groups": 746,
+        "cal_pairs": 746,
+        "eligible": true,
+        "human": {
+          "far": 26,
+          "group_rate": 0.03508771929824561,
+          "rate": 0.03508771929824561
+        },
+        "model": {
+          "far": 34,
+          "group_rate": 0.04588394062078273,
+          "rate": 0.04588394062078273
+        },
+        "test": 741,
+        "test_groups": 741,
+        "train_groups": 3009,
+        "training": 3009
+      },
+      "photo-32": {
+        "active": 29,
+        "cal_groups": 8886,
+        "cal_pairs": 8886,
+        "eligible": true,
+        "human": {
+          "far": 482,
+          "group_rate": 0.04838385866291909,
+          "rate": 0.04838385866291909
+        },
+        "model": {
+          "far": 489,
+          "group_rate": 0.04908652880947601,
+          "rate": 0.04908652880947601
+        },
+        "test": 9962,
+        "test_groups": 9962,
+        "train_groups": 34024,
+        "training": 34024
+      },
+      "poster": {
+        "active": 38,
+        "cal_groups": 36,
+        "cal_pairs": 151,
+        "eligible": true,
+        "human": {
+          "far": 4,
+          "group_rate": 0.016964285714285716,
+          "rate": 0.03125
+        },
+        "model": {
+          "far": 6,
+          "group_rate": 0.023035714285714284,
+          "rate": 0.046875
+        },
+        "test": 128,
+        "test_groups": 40,
+        "train_groups": 154,
+        "training": 555
+      },
+      "proactive-speaking": {
+        "active": 15,
+        "cal_groups": 24,
+        "cal_pairs": 299,
+        "eligible": true,
+        "human": {
+          "far": 5,
+          "group_rate": 0.029385964912280703,
+          "rate": 0.025252525252525252
+        },
+        "model": {
+          "far": 5,
+          "group_rate": 0.03289473684210526,
+          "rate": 0.025252525252525252
+        },
+        "test": 198,
+        "test_groups": 19,
+        "train_groups": 94,
+        "training": 1162
+      },
+      "python": {
+        "active": 24,
+        "cal_groups": 133,
+        "cal_pairs": 133,
+        "eligible": true,
+        "human": {
+          "far": 3,
+          "group_rate": 0.02054794520547945,
+          "rate": 0.02054794520547945
+        },
+        "model": {
+          "far": 4,
+          "group_rate": 0.0273972602739726,
+          "rate": 0.0273972602739726
+        },
+        "test": 146,
+        "test_groups": 146,
+        "train_groups": 531,
+        "training": 531
+      },
+      "restraint": {
+        "active": 17,
+        "cal_groups": 24,
+        "cal_pairs": 1144,
+        "eligible": true,
+        "human": {
+          "far": 56,
+          "group_rate": 0.08878052630353518,
+          "rate": 0.069221260815822
+        },
+        "model": {
+          "far": 112,
+          "group_rate": 0.16509268682580683,
+          "rate": 0.138442521631644
+        },
+        "test": 809,
+        "test_groups": 19,
+        "train_groups": 94,
+        "training": 4247
+      },
+      "slide-aesthetics": {
+        "active": 38,
+        "cal_groups": 26,
+        "cal_pairs": 65,
+        "eligible": true,
+        "human": {
+          "far": 2,
+          "group_rate": 0.02469135802469136,
+          "rate": 0.034482758620689655
+        },
+        "model": {
+          "far": 2,
+          "group_rate": 0.02469135802469136,
+          "rate": 0.034482758620689655
+        },
+        "test": 58,
+        "test_groups": 27,
+        "train_groups": 127,
+        "training": 266
+      },
+      "speech": {
+        "active": 27,
+        "cal_groups": 5,
+        "cal_pairs": 742,
+        "eligible": false,
+        "human": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "model": {
+          "far": 0,
+          "group_rate": null,
+          "rate": null
+        },
+        "test": 5370,
+        "test_groups": 48,
+        "train_groups": 20,
+        "training": 2580
+      },
+      "storyboard": {
+        "active": 19,
+        "cal_groups": 20,
+        "cal_pairs": 177,
+        "eligible": true,
+        "human": {
+          "far": 63,
+          "group_rate": 0.21840877959575436,
+          "rate": 0.22580645161290322
+        },
+        "model": {
+          "far": 49,
+          "group_rate": 0.17214912188651685,
+          "rate": 0.17562724014336917
+        },
+        "test": 279,
+        "test_groups": 28,
+        "train_groups": 65,
+        "training": 604
+      },
+      "technical-blog": {
+        "active": 65,
+        "cal_groups": 45,
+        "cal_pairs": 319,
+        "eligible": true,
+        "human": {
+          "far": 24,
+          "group_rate": 0.032918426957697644,
+          "rate": 0.05825242718446602
+        },
+        "model": {
+          "far": 22,
+          "group_rate": 0.04636633689929622,
+          "rate": 0.05339805825242718
+        },
+        "test": 412,
+        "test_groups": 46,
+        "train_groups": 169,
+        "training": 1444
+      },
+      "web-ui": {
+        "active": 38,
+        "cal_groups": 37,
+        "cal_pairs": 42,
+        "eligible": true,
+        "human": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "model": {
+          "far": 0,
+          "group_rate": 0.0,
+          "rate": 0.0
+        },
+        "test": 32,
+        "test_groups": 27,
+        "train_groups": 104,
+        "training": 130
+      }
+    },
+    "summary": {
+      "cal_pairs": 23571,
+      "domains": 30,
+      "eligible": 25,
+      "eligible_test": 23618,
+      "human": {
+        "far": 1231,
+        "group_macro": 0.04839671046496834,
+        "macro": 0.05087286758759845
+      },
+      "model": {
+        "far": 1097,
+        "group_macro": 0.04158229672545506,
+        "macro": 0.04263954267451043
+      },
+      "test": 29596,
+      "training": 91795
+    }
+  }
+}

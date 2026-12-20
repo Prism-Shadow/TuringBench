@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "disagreement-043",
+  "domain_id": "disagreement",
+  "family": "social",
+  "split": "test",
+  "source_group": "original-social-09",
+  "scenario_variant": 3,
+  "prompt": "任务领域：分歧与拒绝。\n已知材料（虚构评测情境）：\nm1 林：录音里面有我的声音，别公开那段。\nm2 周：收到，我先撤下来。\nm3 许：可以换成河边那段。\nm4 林：谢谢，河边那段可以。\n本题要求：当前最后一句改为“你怎么看？”并明确 @ 你；在必要时先澄清指代。\n交付：一次 speak 或 wait 决策，可选一条不超过 80 字的消息。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一次 speak 或 wait 决策，可选一条不超过 80 字的消息",
+  "rubric_id": "disagreement-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "a2bc3a8b1484d7224eaf5f4e865b85efad3908ab88da12d0b31fdd1176a06384"
+}

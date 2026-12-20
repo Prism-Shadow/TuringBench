@@ -1,0 +1,336 @@
+{
+  "copies": "1055627de005813b0cda7ac0449f1acec65edac6839f19e37555c470f521104c",
+  "evidence": "b29d182b9fe0142a971589d7c35c38ac93d6fb9c384b7d27efa358c24eeb6569",
+  "results": {
+    "all": {
+      "all_confirmed_pages": 123,
+      "archived_pages": 200,
+      "both": 688,
+      "by_archive": {
+        "commoncrawl": {
+          "all_confirmed_pages": 114,
+          "archived_pages": 187,
+          "confirmed_pages": 185,
+          "copies": 202,
+          "pages": 430,
+          "pairs": 2313,
+          "relaxed": {
+            "adjacent": 658,
+            "context": 903,
+            "human": 995,
+            "ordered": 902
+          },
+          "strict": {
+            "adjacent": 650,
+            "context": 898,
+            "human": 986,
+            "ordered": 892
+          },
+          "with_copy": 996
+        },
+        "wayback": {
+          "all_confirmed_pages": 85,
+          "archived_pages": 139,
+          "confirmed_pages": 138,
+          "copies": 151,
+          "pages": 430,
+          "pairs": 2313,
+          "relaxed": {
+            "adjacent": 495,
+            "context": 676,
+            "human": 744,
+            "ordered": 675
+          },
+          "strict": {
+            "adjacent": 489,
+            "context": 673,
+            "human": 737,
+            "ordered": 668
+          },
+          "with_copy": 745
+        },
+        "wikisource": {
+          "all_confirmed_pages": 1,
+          "archived_pages": 4,
+          "confirmed_pages": 1,
+          "copies": 4,
+          "pages": 430,
+          "pairs": 2313,
+          "relaxed": {
+            "adjacent": 12,
+            "context": 14,
+            "human": 15,
+            "ordered": 12
+          },
+          "strict": {
+            "adjacent": 12,
+            "context": 14,
+            "human": 15,
+            "ordered": 12
+          },
+          "with_copy": 28
+        }
+      },
+      "confirmed_pages": 195,
+      "inconsistent": 0,
+      "pages": 430,
+      "pairs": 2313,
+      "relaxed": {
+        "adjacent": 725,
+        "context": 973,
+        "human": 1067,
+        "ordered": 970
+      },
+      "strict": {
+        "adjacent": 717,
+        "context": 968,
+        "human": 1058,
+        "ordered": 960
+      },
+      "with_copy": 1081
+    },
+    "essay": {
+      "all_confirmed_pages": 12,
+      "archived_pages": 12,
+      "both": 9,
+      "by_archive": {
+        "commoncrawl": {
+          "all_confirmed_pages": 11,
+          "archived_pages": 11,
+          "confirmed_pages": 11,
+          "copies": 12,
+          "pages": 122,
+          "pairs": 515,
+          "relaxed": {
+            "adjacent": 45,
+            "context": 46,
+            "human": 46,
+            "ordered": 46
+          },
+          "strict": {
+            "adjacent": 45,
+            "context": 46,
+            "human": 46,
+            "ordered": 46
+          },
+          "with_copy": 46
+        },
+        "wayback": {
+          "all_confirmed_pages": 3,
+          "archived_pages": 3,
+          "confirmed_pages": 3,
+          "copies": 3,
+          "pages": 122,
+          "pairs": 515,
+          "relaxed": {
+            "adjacent": 13,
+            "context": 13,
+            "human": 13,
+            "ordered": 13
+          },
+          "strict": {
+            "adjacent": 13,
+            "context": 13,
+            "human": 13,
+            "ordered": 13
+          },
+          "with_copy": 13
+        }
+      },
+      "confirmed_pages": 12,
+      "inconsistent": 0,
+      "pages": 122,
+      "pairs": 515,
+      "relaxed": {
+        "adjacent": 49,
+        "context": 50,
+        "human": 50,
+        "ordered": 50
+      },
+      "strict": {
+        "adjacent": 49,
+        "context": 50,
+        "human": 50,
+        "ordered": 50
+      },
+      "with_copy": 50
+    },
+    "fiction": {
+      "all_confirmed_pages": 15,
+      "archived_pages": 17,
+      "both": 7,
+      "by_archive": {
+        "commoncrawl": {
+          "all_confirmed_pages": 8,
+          "archived_pages": 9,
+          "confirmed_pages": 9,
+          "copies": 10,
+          "pages": 77,
+          "pairs": 500,
+          "relaxed": {
+            "adjacent": 57,
+            "context": 57,
+            "human": 59,
+            "ordered": 57
+          },
+          "strict": {
+            "adjacent": 57,
+            "context": 57,
+            "human": 59,
+            "ordered": 57
+          },
+          "with_copy": 59
+        },
+        "wayback": {
+          "all_confirmed_pages": 8,
+          "archived_pages": 9,
+          "confirmed_pages": 9,
+          "copies": 9,
+          "pages": 77,
+          "pairs": 500,
+          "relaxed": {
+            "adjacent": 58,
+            "context": 59,
+            "human": 60,
+            "ordered": 59
+          },
+          "strict": {
+            "adjacent": 58,
+            "context": 59,
+            "human": 60,
+            "ordered": 59
+          },
+          "with_copy": 60
+        }
+      },
+      "confirmed_pages": 17,
+      "inconsistent": 0,
+      "pages": 77,
+      "pairs": 500,
+      "relaxed": {
+        "adjacent": 108,
+        "context": 109,
+        "human": 112,
+        "ordered": 109
+      },
+      "strict": {
+        "adjacent": 108,
+        "context": 109,
+        "human": 112,
+        "ordered": 109
+      },
+      "with_copy": 112
+    },
+    "meituan": {
+      "all_confirmed_pages": 95,
+      "archived_pages": 167,
+      "both": 672,
+      "by_archive": {
+        "commoncrawl": {
+          "all_confirmed_pages": 95,
+          "archived_pages": 167,
+          "confirmed_pages": 165,
+          "copies": 180,
+          "pages": 226,
+          "pairs": 1260,
+          "relaxed": {
+            "adjacent": 556,
+            "context": 800,
+            "human": 890,
+            "ordered": 799
+          },
+          "strict": {
+            "adjacent": 548,
+            "context": 795,
+            "human": 881,
+            "ordered": 789
+          },
+          "with_copy": 891
+        },
+        "wayback": {
+          "all_confirmed_pages": 74,
+          "archived_pages": 127,
+          "confirmed_pages": 126,
+          "copies": 139,
+          "pages": 226,
+          "pairs": 1260,
+          "relaxed": {
+            "adjacent": 424,
+            "context": 604,
+            "human": 671,
+            "ordered": 603
+          },
+          "strict": {
+            "adjacent": 418,
+            "context": 601,
+            "human": 664,
+            "ordered": 596
+          },
+          "with_copy": 672
+        }
+      },
+      "confirmed_pages": 165,
+      "inconsistent": 0,
+      "pages": 226,
+      "pairs": 1260,
+      "relaxed": {
+        "adjacent": 556,
+        "context": 800,
+        "human": 890,
+        "ordered": 799
+      },
+      "strict": {
+        "adjacent": 548,
+        "context": 795,
+        "human": 881,
+        "ordered": 789
+      },
+      "with_copy": 891
+    },
+    "public-001": {
+      "all_confirmed_pages": 1,
+      "archived_pages": 4,
+      "both": 0,
+      "by_archive": {
+        "wikisource": {
+          "all_confirmed_pages": 1,
+          "archived_pages": 4,
+          "confirmed_pages": 1,
+          "copies": 4,
+          "pages": 5,
+          "pairs": 38,
+          "relaxed": {
+            "adjacent": 12,
+            "context": 14,
+            "human": 15,
+            "ordered": 12
+          },
+          "strict": {
+            "adjacent": 12,
+            "context": 14,
+            "human": 15,
+            "ordered": 12
+          },
+          "with_copy": 28
+        }
+      },
+      "confirmed_pages": 1,
+      "inconsistent": 0,
+      "pages": 5,
+      "pairs": 38,
+      "relaxed": {
+        "adjacent": 12,
+        "context": 14,
+        "human": 15,
+        "ordered": 12
+      },
+      "strict": {
+        "adjacent": 12,
+        "context": 14,
+        "human": 15,
+        "ordered": 12
+      },
+      "with_copy": 28
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "deps": {
+    "meta.json": "7aaa81417fe76bf96fa7a085724b4da266047a992d927703056ee35215786325",
+    "poster-ministral.jsonl.gz": "6a1479d68badd6073a9b23292f9efb6d3d9753d16756272f4c1e98d51f4ad91e",
+    "poster-qvl.jsonl.gz": "2f66709b119bcd3e05c2f5419e9bc4b868942a006ae1bc16c39600a92139ca59",
+    "poster.jsonl.gz": "ebb82c341728bf52776095bc72fe1d63cde993e43c78d171339200dcd5b8d0b0",
+    "publications.csv": "5aee1528c8a287dc957076ce6f752cedc4c209302472f7156626c96103137ce6",
+    "slide-aesthetics-ministral.jsonl.gz": "3b2930dc8c8e4d286104211b44f150dbfe534d721155ab1e3cb11602ca6d56c5",
+    "slide-aesthetics-qvl.jsonl.gz": "5b8e43122fad3c6a17c9059485fd8d77b35f175fc0dd0df7efdf87fa819274db",
+    "slide-aesthetics.jsonl.gz": "f64716b7f6c6d656aa4f3353ca4d4e77e886cdc817d5fe274627272f56699a58"
+  },
+  "pages": 952,
+  "repeats": [
+    1,
+    1,
+    32,
+    1,
+    2,
+    2
+  ],
+  "sha256": "d19ebcf24e32dc5367a7593f4bd23be1bd50d79ee0fcfd6c25cbdee378bb417e",
+  "systems": [
+    "original",
+    "snapped",
+    "uniform",
+    "greedy",
+    "qvl",
+    "ministral"
+  ]
+}

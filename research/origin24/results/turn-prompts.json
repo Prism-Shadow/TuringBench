@@ -1,0 +1,904 @@
+{
+  "proactive-speaking": {
+    "policies": {
+      "phi": {
+        "neutral": {
+          "agreement": 0.2638230647709321,
+          "brier": 0.2663351916786255,
+          "changed": 0.31911532385466035,
+          "chosen": 408,
+          "correct_speak": 80,
+          "groups": 19,
+          "mean_mass": 0.9981803483017377,
+          "mean_score": 0.3999877976461295,
+          "minus_observed": {
+            "diff": 0.1055295013628347,
+            "interval": [
+              0.05651924011231287,
+              0.14884702769996885
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.30781425364758697,
+            "interval": [
+              0.28075678130690146,
+              0.3381575564793819
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.4805345597798428,
+          "score_mad": 0.3885124298578199,
+          "speak_to_wait": 0,
+          "wait_to_speak": 404,
+          "when_silent": 0.3276723276723277,
+          "when_speaking": 0.3018867924528302,
+          "window_rate": 0.3113496071829405,
+          "windows": 198
+        },
+        "short": {
+          "agreement": 0.28751974723538704,
+          "brier": 0.2600638398218145,
+          "changed": 0.27804107424960506,
+          "chosen": 356,
+          "correct_speak": 66,
+          "groups": 19,
+          "mean_mass": 0.9969291607187994,
+          "mean_score": 0.3657015291943128,
+          "minus_observed": {
+            "diff": 0.06605539522206189,
+            "interval": [
+              0.01704597337384223,
+              0.10866998034293293
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.2683401475068142,
+            "interval": [
+              0.24973682000308214,
+              0.2871569366252248
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.4881024635741617,
+          "score_mad": 0.35422616140600316,
+          "speak_to_wait": 0,
+          "wait_to_speak": 352,
+          "when_silent": 0.2897102897102897,
+          "when_speaking": 0.2490566037735849,
+          "window_rate": 0.27187550104216773,
+          "windows": 198
+        },
+        "speak": {
+          "agreement": 0.9202211690363349,
+          "brier": 0.7214060232622829,
+          "changed": 0.981042654028436,
+          "chosen": 1246,
+          "correct_speak": 260,
+          "groups": 19,
+          "mean_mass": 0.9987336787835703,
+          "mean_score": 0.9465357453317537,
+          "minus_observed": {
+            "diff": 0.7793470418470417,
+            "interval": [
+              0.7373831316094281,
+              0.811716727349588
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.9816317941317941,
+            "interval": [
+              0.9735668410857113,
+              0.9885933716309929
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.45715793640321944,
+          "score_mad": 0.9350603775434438,
+          "speak_to_wait": 0,
+          "wait_to_speak": 1242,
+          "when_silent": 0.985014985014985,
+          "when_speaking": 0.9811320754716981,
+          "window_rate": 0.9851671476671476,
+          "windows": 198
+        },
+        "wait": {
+          "agreement": 0.9660347551342812,
+          "brier": 0.20688731574436622,
+          "changed": 0.0,
+          "chosen": 4,
+          "correct_speak": 0,
+          "groups": 19,
+          "mean_mass": 0.99877863814376,
+          "mean_score": 0.011475367788309637,
+          "minus_observed": {
+            "diff": -0.20228475228475226,
+            "interval": [
+              -0.23972426205549655,
+              -0.1709393912737509
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": {
+            "changed": 0,
+            "score_mad": 0.001214995410742496
+          },
+          "score_auc": 0.5651574840254086,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.003996003996003996,
+          "when_speaking": 0.0,
+          "window_rate": 0.0035353535353535356,
+          "windows": 198
+        }
+      },
+      "q25": {
+        "neutral": {
+          "agreement": 0.7661927330173776,
+          "brier": 0.21340861473334663,
+          "changed": 0.0750394944707741,
+          "chosen": 101,
+          "correct_speak": 24,
+          "groups": 19,
+          "mean_mass": 0.999974087685624,
+          "mean_score": 0.13623569597156399,
+          "minus_observed": {
+            "diff": -0.12026815776815776,
+            "interval": [
+              -0.156361281122738,
+              -0.08848979396882362
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.08041726791726792,
+            "interval": [
+              0.06330903314221628,
+              0.09761029867886625
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.4844495127513995,
+          "score_mad": 0.1229713664849921,
+          "speak_to_wait": 0,
+          "wait_to_speak": 95,
+          "when_silent": 0.07692307692307693,
+          "when_speaking": 0.09056603773584905,
+          "window_rate": 0.08555194805194805,
+          "windows": 198
+        },
+        "short": {
+          "agreement": 0.5774091627172195,
+          "brier": 0.21467511269986786,
+          "changed": 0.04739336492890995,
+          "chosen": 66,
+          "correct_speak": 13,
+          "groups": 19,
+          "mean_mass": 0.9999265256240126,
+          "mean_score": 0.08828404314375987,
+          "minus_observed": {
+            "diff": -0.15237293570626906,
+            "interval": [
+              -0.19202504409459106,
+              -0.12199937579622022
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.04831248997915665,
+            "interval": [
+              0.038367426627086476,
+              0.05918972147345667
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.49570618061184096,
+          "score_mad": 0.0752251475592417,
+          "speak_to_wait": 0,
+          "wait_to_speak": 60,
+          "when_silent": 0.052947052947052944,
+          "when_speaking": 0.04905660377358491,
+          "window_rate": 0.05344717011383678,
+          "windows": 198
+        },
+        "speak": {
+          "agreement": 0.5387045813586098,
+          "brier": 0.39735142080457825,
+          "changed": 0.509478672985782,
+          "chosen": 651,
+          "correct_speak": 130,
+          "groups": 19,
+          "mean_mass": 0.999932418515008,
+          "mean_score": 0.5156337773064771,
+          "minus_observed": {
+            "diff": 0.3048621131954465,
+            "interval": [
+              0.24846121309222355,
+              0.35869964325957054
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.5055475388808721,
+            "interval": [
+              0.4559372243998989,
+              0.5507004099034467
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.472484119653931,
+          "score_mad": 0.5014881585150078,
+          "speak_to_wait": 0,
+          "wait_to_speak": 645,
+          "when_silent": 0.5204795204795205,
+          "when_speaking": 0.49056603773584906,
+          "window_rate": 0.5106822190155523,
+          "windows": 198
+        },
+        "wait": {
+          "agreement": 0.957345971563981,
+          "brier": 0.2080902477803727,
+          "changed": 0.0,
+          "chosen": 6,
+          "correct_speak": 0,
+          "groups": 19,
+          "mean_mass": 0.9999764374881516,
+          "mean_score": 0.014145618791469196,
+          "minus_observed": {
+            "diff": -0.20068542568542566,
+            "interval": [
+              -0.23915278461959502,
+              -0.17059416477945782
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.502143139878989,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.005994005994005994,
+          "when_speaking": 0.0,
+          "window_rate": 0.005134680134680135,
+          "windows": 198
+        }
+      },
+      "q4": {
+        "neutral": {
+          "agreement": 0.4636650868878357,
+          "brier": 0.5132237937195039,
+          "changed": 0.6342812006319115,
+          "chosen": 814,
+          "correct_speak": 183,
+          "groups": 19,
+          "mean_mass": 1.0000001092812005,
+          "mean_score": 0.6385594690442338,
+          "minus_observed": {
+            "diff": 0.4371252204585538,
+            "interval": [
+              0.40275523484872,
+              0.4753403219710824
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.6348043931377264,
+            "interval": [
+              0.5895886837770526,
+              0.688074066472055
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.550406197576009,
+          "score_mad": 0.6294759205529226,
+          "speak_to_wait": 0,
+          "wait_to_speak": 803,
+          "when_silent": 0.6303696303696303,
+          "when_speaking": 0.690566037735849,
+          "window_rate": 0.6429453262786596,
+          "windows": 198
+        },
+        "short": {
+          "agreement": 0.4439178515007899,
+          "brier": 0.47562844469224586,
+          "changed": 0.5600315955766193,
+          "chosen": 720,
+          "correct_speak": 172,
+          "groups": 19,
+          "mean_mass": 1.000000118878357,
+          "mean_score": 0.5749513883017376,
+          "minus_observed": {
+            "diff": 0.3623977873977874,
+            "interval": [
+              0.32635009620203764,
+              0.4013373272552996
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.5600769600769601,
+            "interval": [
+              0.5186070736899677,
+              0.6088739817484965
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.5547641038207076,
+          "score_mad": 0.5658678398104265,
+          "speak_to_wait": 0,
+          "wait_to_speak": 709,
+          "when_silent": 0.5474525474525475,
+          "when_speaking": 0.6490566037735849,
+          "window_rate": 0.5682178932178932,
+          "windows": 198
+        },
+        "speak": {
+          "agreement": 0.7101105845181674,
+          "brier": 0.5726790352163051,
+          "changed": 0.7030015797788309,
+          "chosen": 901,
+          "correct_speak": 206,
+          "groups": 19,
+          "mean_mass": 1.0000001089652448,
+          "mean_score": 0.7127046355687203,
+          "minus_observed": {
+            "diff": 0.517476350809684,
+            "interval": [
+              0.48650460869055395,
+              0.5488147984951556
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.7151555234888569,
+            "interval": [
+              0.6792688191649899,
+              0.7544748050082102
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": null,
+          "score_auc": 0.5353815995325429,
+          "score_mad": 0.7036210870774091,
+          "speak_to_wait": 0,
+          "wait_to_speak": 890,
+          "when_silent": 0.6943056943056943,
+          "when_speaking": 0.7773584905660378,
+          "window_rate": 0.7232964566297899,
+          "windows": 198
+        },
+        "wait": {
+          "agreement": 0.9691943127962085,
+          "brier": 0.20960098268450886,
+          "changed": 0.0,
+          "chosen": 11,
+          "correct_speak": 4,
+          "groups": 19,
+          "mean_mass": 1.0000000612796207,
+          "mean_score": 0.009083548491311216,
+          "minus_observed": {
+            "diff": -0.19767917267917268,
+            "interval": [
+              -0.23778843624894094,
+              -0.16505214195526696
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 265,
+          "observed_window_rate": 0.20582010582010582,
+          "opportunities": 1266,
+          "previous": {
+            "changed": 2,
+            "score_mad": 0.0006303860742496051
+          },
+          "score_auc": 0.5386933820896085,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.006993006993006993,
+          "when_speaking": 0.01509433962264151,
+          "window_rate": 0.008140933140933141,
+          "windows": 198
+        }
+      }
+    },
+    "train_brier": 0.16643629681930147,
+    "train_rate": 0.1788124156545209,
+    "wait_brier": 0.2093206951026856
+  },
+  "restraint": {
+    "policies": {
+      "phi": {
+        "neutral": {
+          "agreement": 0.1933233682112606,
+          "brier": 0.365490085006586,
+          "changed": 0.628467032054476,
+          "chosen": 3790,
+          "correct_speak": 451,
+          "groups": 19,
+          "mean_mass": 0.9986890644178709,
+          "mean_score": 0.5720969104152135,
+          "minus_observed": {
+            "diff": 0.5191211960680441,
+            "interval": [
+              0.4850617174763523,
+              0.5439045684911167
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.6302337787195637,
+            "interval": [
+              0.6106647794550641,
+              0.6480314962071148
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.49136040091068484,
+          "score_mad": 0.5557539798372363,
+          "speak_to_wait": 0,
+          "wait_to_speak": 3784,
+          "when_silent": 0.63,
+          "when_speaking": 0.6255201109570042,
+          "window_rate": 0.6312363882512214,
+          "windows": 809
+        },
+        "short": {
+          "agreement": 0.13353263577478824,
+          "brier": 0.35173109296236355,
+          "changed": 0.5869456900847035,
+          "chosen": 3540,
+          "correct_speak": 420,
+          "groups": 19,
+          "mean_mass": 0.9974957477894038,
+          "mean_score": 0.552818345618668,
+          "minus_observed": {
+            "diff": 0.4782913453803441,
+            "interval": [
+              0.44037698136095643,
+              0.510092651070093
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.5894039280318638,
+            "interval": [
+              0.5606914354341327,
+              0.6135999310058055
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.48959712663229793,
+          "score_mad": 0.5364754150406909,
+          "speak_to_wait": 0,
+          "wait_to_speak": 3534,
+          "when_silent": 0.5886792452830188,
+          "when_speaking": 0.5825242718446602,
+          "window_rate": 0.5904065375635215,
+          "windows": 809
+        },
+        "speak": {
+          "agreement": 0.896528815811327,
+          "brier": 0.7918907838872459,
+          "changed": 0.9782428168078392,
+          "chosen": 5896,
+          "correct_speak": 704,
+          "groups": 19,
+          "mean_mass": 0.9990599899236007,
+          "mean_score": 0.9405483216907491,
+          "minus_observed": {
+            "diff": 0.8674622795141954,
+            "interval": [
+              0.8504106028463305,
+              0.8810253082193581
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.9785748621657152,
+            "interval": [
+              0.9738545139461824,
+              0.9826879703703133
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.49024376521079216,
+          "score_mad": 0.9242053911127719,
+          "speak_to_wait": 0,
+          "wait_to_speak": 5890,
+          "when_silent": 0.979622641509434,
+          "when_speaking": 0.9764216366158114,
+          "window_rate": 0.9795774716973729,
+          "windows": 809
+        },
+        "wait": {
+          "agreement": 0.9711011459890384,
+          "brier": 0.1177636958648335,
+          "changed": 0.0,
+          "chosen": 6,
+          "correct_speak": 0,
+          "groups": 19,
+          "mean_mass": 0.9989181401777114,
+          "mean_score": 0.01634293057797708,
+          "minus_observed": {
+            "diff": -0.11111258265151962,
+            "interval": [
+              -0.12754551997256566,
+              -0.09861570094917001
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": {
+            "changed": 0,
+            "score_mad": 0.0016909210596246472
+          },
+          "score_auc": 0.509151205087274,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.0011320754716981133,
+          "when_speaking": 0.0,
+          "window_rate": 0.0010026095316577393,
+          "windows": 809
+        }
+      },
+      "q25": {
+        "neutral": {
+          "agreement": 0.8852350107955489,
+          "brier": 0.12371720152651108,
+          "changed": 0.018103305098820795,
+          "chosen": 124,
+          "correct_speak": 15,
+          "groups": 19,
+          "mean_mass": 0.9999730874223551,
+          "mean_score": 0.06513811277196478,
+          "minus_observed": {
+            "diff": -0.09264475052484941,
+            "interval": [
+              -0.10812790327593842,
+              -0.07949457160822626
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.01708115054839406,
+            "interval": [
+              0.012939222597425722,
+              0.02152234650168787
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.5075174678774239,
+          "score_mad": 0.055067367993688755,
+          "speak_to_wait": 1,
+          "wait_to_speak": 108,
+          "when_silent": 0.020566037735849058,
+          "when_speaking": 0.020804438280166437,
+          "window_rate": 0.01947044165832794,
+          "windows": 809
+        },
+        "short": {
+          "agreement": 0.7334329845540608,
+          "brier": 0.12423966625274348,
+          "changed": 0.016110280684271717,
+          "chosen": 114,
+          "correct_speak": 11,
+          "groups": 19,
+          "mean_mass": 0.9999299438614848,
+          "mean_score": 0.04510057199966782,
+          "minus_observed": {
+            "diff": -0.09389948397983008,
+            "interval": [
+              -0.10975703298226165,
+              -0.08165462745673217
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.015826417093413387,
+            "interval": [
+              0.012598790641978495,
+              0.0192757172005026
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.518467275534504,
+          "score_mad": 0.03530539438963627,
+          "speak_to_wait": 0,
+          "wait_to_speak": 97,
+          "when_silent": 0.019433962264150943,
+          "when_speaking": 0.015256588072122053,
+          "window_rate": 0.018215708203347263,
+          "windows": 809
+        },
+        "speak": {
+          "agreement": 0.6095333001162597,
+          "brier": 0.38370106540247084,
+          "changed": 0.49128051818634777,
+          "chosen": 2975,
+          "correct_speak": 368,
+          "groups": 19,
+          "mean_mass": 0.9999296838681281,
+          "mean_score": 0.5028410491994685,
+          "minus_observed": {
+            "diff": 0.38897865285380734,
+            "interval": [
+              0.3595658411993439,
+              0.412630268249515
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.49870455392705076,
+            "interval": [
+              0.4756014691444247,
+              0.5205373301762308
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.5101366027268207,
+          "score_mad": 0.49210635124065766,
+          "speak_to_wait": 0,
+          "wait_to_speak": 2958,
+          "when_silent": 0.4918867924528302,
+          "when_speaking": 0.5104022191400832,
+          "window_rate": 0.5010938450369847,
+          "windows": 809
+        },
+        "wait": {
+          "agreement": 0.9689420362066102,
+          "brier": 0.12042607899316717,
+          "changed": 0.0,
+          "chosen": 17,
+          "correct_speak": 1,
+          "groups": 19,
+          "mean_mass": 0.9999766803354926,
+          "mean_score": 0.010735013288490285,
+          "minus_observed": {
+            "diff": -0.10972590107324345,
+            "interval": [
+              -0.12557714993428734,
+              -0.09769985668442709
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.510841860099966,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.0030188679245283017,
+          "when_speaking": 0.0013869625520110957,
+          "window_rate": 0.002389291109933879,
+          "windows": 809
+        }
+      },
+      "q4": {
+        "neutral": {
+          "agreement": 0.5881082876598571,
+          "brier": 0.6591786363675443,
+          "changed": 0.7681448264407905,
+          "chosen": 4659,
+          "correct_speak": 571,
+          "groups": 19,
+          "mean_mass": 1.0000001201777113,
+          "mean_score": 0.7670474661268891,
+          "minus_observed": {
+            "diff": 0.6553838758412306,
+            "interval": [
+              0.6357235211982446,
+              0.6742316036143133
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.7613534247650441,
+            "interval": [
+              0.7419067301780771,
+              0.7820233292819744
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.5213522884882108,
+          "score_mad": 0.7607778412439794,
+          "speak_to_wait": 0,
+          "wait_to_speak": 4625,
+          "when_silent": 0.7713207547169811,
+          "when_speaking": 0.7919556171983356,
+          "window_rate": 0.7674990680244079,
+          "windows": 809
+        },
+        "short": {
+          "agreement": 0.5603720312240492,
+          "brier": 0.6351968032377967,
+          "changed": 0.7362564358080053,
+          "chosen": 4467,
+          "correct_speak": 549,
+          "groups": 19,
+          "mean_mass": 1.0000001422056137,
+          "mean_score": 0.7370803228168078,
+          "minus_observed": {
+            "diff": 0.6224262758255342,
+            "interval": [
+              0.6030216173376644,
+              0.6415580806849349
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.7283958247493476,
+            "interval": [
+              0.7095200790759425,
+              0.7487592009212494
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.5126525004579593,
+          "score_mad": 0.7308106979338981,
+          "speak_to_wait": 0,
+          "wait_to_speak": 4433,
+          "when_silent": 0.7392452830188679,
+          "when_speaking": 0.7614424410540915,
+          "window_rate": 0.7345414680087116,
+          "windows": 809
+        },
+        "speak": {
+          "agreement": 0.7350938382328517,
+          "brier": 0.6124461471564508,
+          "changed": 0.6945690084703537,
+          "chosen": 4216,
+          "correct_speak": 544,
+          "groups": 19,
+          "mean_mass": 1.0000001262232185,
+          "mean_score": 0.7007453789403753,
+          "minus_observed": {
+            "diff": 0.5803397296289756,
+            "interval": [
+              0.5575910220743904,
+              0.6039179506405297
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.6863092785527891,
+            "interval": [
+              0.6599303586654311,
+              0.7148140244905304
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": null,
+          "score_auc": 0.5280110171931018,
+          "score_mad": 0.6944757540574655,
+          "speak_to_wait": 0,
+          "wait_to_speak": 4182,
+          "when_silent": 0.6928301886792453,
+          "when_speaking": 0.7545076282940361,
+          "window_rate": 0.692454921812153,
+          "windows": 809
+        },
+        "wait": {
+          "agreement": 0.9774123899684438,
+          "brier": 0.12338610115590605,
+          "changed": 0.0,
+          "chosen": 34,
+          "correct_speak": 2,
+          "groups": 19,
+          "mean_mass": 1.0000000836239826,
+          "mean_score": 0.006269624882909816,
+          "minus_observed": {
+            "diff": -0.10596954892381345,
+            "interval": [
+              -0.1230582746548445,
+              -0.0930290039733173
+            ]
+          },
+          "minus_wait": {
+            "diff": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "observed": 721,
+          "observed_window_rate": 0.11211519218317735,
+          "opportunities": 6021,
+          "previous": {
+            "changed": 3,
+            "score_mad": 0.0006430755804683608
+          },
+          "score_auc": 0.48963925889095333,
+          "score_mad": 0.0,
+          "speak_to_wait": 0,
+          "wait_to_speak": 0,
+          "when_silent": 0.0060377358490566035,
+          "when_speaking": 0.0027739251040221915,
+          "window_rate": 0.006145643259363902,
+          "windows": 809
+        }
+      }
+    },
+    "train_brier": 0.10540809419368619,
+    "train_rate": 0.1196070456465288,
+    "wait_brier": 0.11974755024082379
+  }
+}

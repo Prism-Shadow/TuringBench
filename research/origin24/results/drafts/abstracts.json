@@ -1,0 +1,17 @@
+{
+  "info": {
+    "deps": {
+      "data": "30f481bb2fcb01e9e9b3077539149434cf0b9ba111e75ce1c496420f9c79f675",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1",
+      "responses": "a325f991a0e7173b813dda4054ac67916bc52adc2c11d6783d38500488d7b507",
+      "selection": "fb9cd93a5ea870aa65ac0bdd534df6019d8bfb37d152d689835bb13ceb1e80f9",
+      "version": "historical-revisions-v1"
+    },
+    "inputs": "74ea652d748328ad18670976b4d9c45c29f22c36d935012032adcf079ca74487",
+    "queries": 45175,
+    "samples": 6742,
+    "tasks": "21d00fe7ea8cdd8fff52de1bb7b25e04ff6792a2cc5f184720a859f6c5d8843d"
+  },
+  "sha256": "b9421e09a34128b43249b94e0db4bec5e40a44791d609e461130febab0d1d979"
+}

@@ -1,0 +1,80 @@
+{
+  "abstract": {
+    "measurement_sha256": "d77d7c14c520e76aff91ac53911e1f101930e4efdc97b9ddf0989bf31a69c711",
+    "novel_phrases": 83,
+    "pairs": 191,
+    "sha256": "6acfe1a834444b79e8e5c2051c0578906768a25c7191e5bf9ebbaae240260f48"
+  },
+  "architecture": {
+    "measurement_sha256": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+    "novel_phrases": 268,
+    "pairs": 478,
+    "sha256": "403b3d544e73ec95036836698153c0170401c8f90f780f365255751de3f34d8b"
+  },
+  "banter": {
+    "measurement_sha256": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+    "novel_phrases": 256,
+    "pairs": 701,
+    "sha256": "f69e317799205478e1a92fc4e9a27fcdb2779c4fc33f5476aa43a4f632617575"
+  },
+  "context-recall": {
+    "measurement_sha256": "ab73b64edb0ee33447284b4f90ee0baabf1210c667d9f723192e9a933b5bc742",
+    "novel_phrases": 207,
+    "pairs": 441,
+    "sha256": "73609d0bd66c5f8104e9c775827cd5af4d07ef8770b38afd05eee8cacb9d552c"
+  },
+  "copywriting": {
+    "measurement_sha256": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+    "novel_phrases": 262,
+    "pairs": 518,
+    "sha256": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603"
+  },
+  "disagreement": {
+    "measurement_sha256": "ae4c87fbf9fb35a5682f0bc8e571183e348cbe39e977a71056602c9f02406452",
+    "novel_phrases": 328,
+    "pairs": 715,
+    "sha256": "408c7dcd74c6965aefe7f3871815a8c080c308b070fdb2faf7e24e8f4c512a0b"
+  },
+  "empathy": {
+    "measurement_sha256": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+    "novel_phrases": 326,
+    "pairs": 831,
+    "sha256": "06b8717465e2f8d77fe880b2fe7221b710574adc6f9273df19084b52c75f4f94"
+  },
+  "fiction": {
+    "measurement_sha256": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+    "novel_phrases": 609,
+    "pairs": 906,
+    "sha256": "1dfbb5e92bd680c2f1586196159e4c3c6d5f1deb67b8c8be12478b3945727629"
+  },
+  "localization": {
+    "measurement_sha256": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+    "novel_phrases": 292,
+    "pairs": 623,
+    "sha256": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12"
+  },
+  "open-qa": {
+    "measurement_sha256": "09fbe323b0f93b71ce29634ba7c401f28ad005d8520debcf0c3919a8548c2724",
+    "novel_phrases": 557,
+    "pairs": 1089,
+    "sha256": "8899af4b01fd615b4238135d378b187e9aedbedf6c066e661232d823d0680961"
+  },
+  "personal-essay": {
+    "measurement_sha256": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+    "novel_phrases": 194,
+    "pairs": 430,
+    "sha256": "6694ba2686041279f45289bb8e4a2a229fd8432c6240a02fa1c07474bb9b3ee7"
+  },
+  "python": {
+    "measurement_sha256": "02325085e018ab1d48527ff148f666f2616e8e8a0f43e822afb4622fd34ad994",
+    "novel_phrases": 0,
+    "pairs": 305,
+    "sha256": "e0313ed1c28bace0bef0de7336343c0f563915b7bb10bbe391ccddbd464adffc"
+  },
+  "technical-blog": {
+    "measurement_sha256": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65",
+    "novel_phrases": 178,
+    "pairs": 643,
+    "sha256": "d02e3b57153cc07179088802ba71f1b31d23129602214f969e62429ec16644ae"
+  }
+}

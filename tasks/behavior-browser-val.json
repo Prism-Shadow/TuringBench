@@ -1,0 +1,25 @@
+{
+  "id": "behavior-browser-val",
+  "domain": "behavior",
+  "scenario": "browser",
+  "split": "val",
+  "source_group": "original-behavior-browser-val",
+  "language": "en",
+  "prompt": "In the supplied local repair website, locate a brake adjustment appointment on Wednesday before noon and make one booking. Inspect the price before confirmation, and avoid creating a duplicate if the confirmation is delayed. Deliver the environment-recorded actions and playback. The evaluator checks the booking database, duplicate count, observation sequence and recovery actions. Provider/network latency is recorded separately.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "browser",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

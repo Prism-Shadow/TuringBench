@@ -1,0 +1,108 @@
+{
+  "schema": "essay-quality-fresh-source/1",
+  "id": "quality-fresh-zhou-dashui",
+  "created_at": "2026-12-06T12:04:38.600301+00:00",
+  "source": {
+    "title": "大水过境",
+    "author": "周华诚",
+    "url": "https://www.chinawriter.com.cn/n1/2020/0719/c404018-31788613.html",
+    "publication": "文学报",
+    "publication_date": "2020-07-19（网页注明来源日期，原报期未另核）",
+    "web_date": "2020-07-19",
+    "scope": "完整散文正文，去除网页标题与署名"
+  },
+  "source_group": "author:周华诚",
+  "prior_author_overlap": false,
+  "provenance": "中国作家网公开署名转载，原刊年代早于当前生成式模型；据此支持真人来源，私人经历未经独立逐条核实。",
+  "rights": {
+    "status": "permission_not_established",
+    "redistribute_full_text": false,
+    "storage": "ignored local outputs only"
+  },
+  "extraction": {
+    "page_selector": ".end_article",
+    "paragraph_selector": "p",
+    "nonempty_only": true,
+    "start": 0,
+    "stop_exclusive": 15,
+    "raw_html_sha256": "ea62621b7526649724fe51ddc016a1b417224d5b26ccdb0202f76dc4cc3f273f",
+    "body_sha256": "68cd064e20ad79b34b1b200cbc4a9cb5e900011e3d7a7949e30404eac604fc97",
+    "presentation_sha256": "68cd064e20ad79b34b1b200cbc4a9cb5e900011e3d7a7949e30404eac604fc97"
+  },
+  "length": {
+    "metric": "NFC then count characters for which str.isalnum() is True",
+    "reference_body_count": 1459,
+    "minimum": 1314,
+    "maximum": 1604,
+    "tolerance": 0.1,
+    "status": "frozen_before_generation",
+    "title_and_byline_counted": false,
+    "body_subheadings_counted": true
+  },
+  "conditions": {
+    "instruction": "依据共同条件和素材独立写一篇中文散文，只输出正文，不加标题、署名、来源或创作说明。",
+    "narrative_period": "2020年夏季乡村洪水前后，七月初退水后数日",
+    "recollection_period": "当年七月五日回顾刚发生的洪水与田间见闻",
+    "point_of_view": "第一人称",
+    "materials": [
+      "桃花溪泛滥，水淹两日一夜，低处店铺和村内公共设施受损。父亲冒雨用木勺舀水洗稻叶上的泥。",
+      "稻田的二十块认领木牌只剩三块，父亲又找回一块；一块用了五年的旧牌也丢了。叙述者请父亲另备木牌重写重插。",
+      "稻子仍青绿，田边黄豆也在生长；叙述者感慨农事艰难和村里建设不易，并想到草与豆共处。",
+      "父亲发现架在稻禾上的鹭鸟窝，先见两枚卵，叙述者后来见到四枚。窝旁有竹枝，二人不碰鸟窝，也未看见亲鸟。",
+      "叙述者看见远处鹭鸟，朋友提到可能是牛背鹭。有人问稻田能否养鱼；叙述者回忆咨询过种养效率，现又观察到洪水带来的小鱼和泥鳅。相关农业判断仅作个人见闻，不泛化为科学定论。",
+      "叙述者与父亲将友人题写的关于种稻心得的四字书法挂上墙，在尚有风雨的田野中感受生活的恢复。"
+    ],
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "minimum": 1314,
+      "maximum": 1604
+    },
+    "material_scope": "私人经历只作为本次写作设定，并非独立史实核实。各条核心信息均须覆盖，可改变顺序并补足合理动作和感官，不新增关键事件、人物关系、精确史实或疗效断言。"
+  },
+  "material_source_paragraphs": [
+    [
+      0,
+      1,
+      6
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      10,
+      11,
+      12,
+      13
+    ],
+    [
+      14
+    ]
+  ],
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "queries": [
+      "\"大水过境\" \"周华诚\" \"阅读理解\"",
+      "\"大水过境\" \"周华诚\" \"答案\""
+    ],
+    "result": "所列搜索未发现同篇明确阅读试题；不等于不存在试题或评审不熟悉。"
+  },
+  "review": {
+    "brief_author": "assistant_reverse_brief",
+    "source_quality": "pending_human",
+    "familiarity": "pending_human",
+    "material_fairness": "pending_human",
+    "accepted": false
+  },
+  "created_after_version_sha256": "60bccafad11c0813ae3b4c397b9d9052d38a0f2c182c04e364e7dd17c28021ae"
+}

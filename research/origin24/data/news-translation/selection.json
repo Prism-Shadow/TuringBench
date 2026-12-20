@@ -1,0 +1,69 @@
+{
+  "cases": 1002,
+  "earlier": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+  "groups": 68,
+  "overlap": {
+    "any": 0,
+    "source": 0,
+    "translator-A": 0,
+    "translator-B": 0
+  },
+  "ratings": {
+    "BAD": 11373,
+    "TGT": 77827,
+    "checks_matched": 11362,
+    "checks_unmatched": 11,
+    "higher": 10390,
+    "ineligible_variance": 0,
+    "judges": 459,
+    "lower": 794,
+    "scored_outputs": 28708,
+    "targets_collapsed": 70234,
+    "tied": 178,
+    "valid_collapsed": 67190,
+    "valid_judges": 434,
+    "verified_outputs": 28465,
+    "whole": 6495
+  },
+  "reference": [
+    "translator-A",
+    "translator-B"
+  ],
+  "sha256": "6c3c4d88e396926bde6d5e38ebe7428154c2c6de6a96336fcb170793d4cc2072",
+  "source": {
+    "news": "3a8d1efb8e0a7a2847ec236eac5677d8b48523611e702699eee694d1e5cce8ba",
+    "ratings": "25b820d2aef1ac711658da9ac15774a264fcc154b24dd901a7cdc7a3c7893b1e"
+  },
+  "systems": [
+    "BUPT_rush",
+    "Borderline",
+    "Facebook-AI",
+    "HappyNewYear",
+    "HuaweiTSC",
+    "ICL",
+    "Lan-Bridge-MT",
+    "Machine_Translation",
+    "MiSS",
+    "NJUSC_TSC",
+    "NiuTrans",
+    "Online-A",
+    "Online-B",
+    "Online-G",
+    "Online-W",
+    "Online-Y",
+    "P3AI",
+    "SMU",
+    "UF",
+    "WeChat-AI",
+    "ZengHuiMT",
+    "bjtu_nmt",
+    "capitalmarvel",
+    "ephemeraler",
+    "happypoet",
+    "movelikeajaguar",
+    "nuclear_trans",
+    "windfall",
+    "yyds"
+  ],
+  "version": 2
+}

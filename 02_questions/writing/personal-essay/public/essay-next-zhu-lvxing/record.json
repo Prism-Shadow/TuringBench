@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-lvxing",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-lvxing/record.json",
+  "source": {
+    "title": "旅行杂记",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E6%97%85%E8%A1%8C%E9%9B%9C%E8%A8%98",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E6%97%85%E8%A1%8C%E9%9B%9C%E8%A8%98&oldid=2571722",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1924年7月14日，溫州。原載1924年《時事新報》副刊《文學週報》第130期",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "03ef3a16a81e9731b69bf4b1d570a648f1966eb8d572adfc2780a65e1c77a937",
+    "snapshot_bytes": 71899,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.560835+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 12,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "1aaee2b6a17462f03eb013484b05fb9a120cff37f70bc5256f6e3f3b59b56d5e"
+  },
+  "cache_filename": "zhu-lvxing.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 3955,
+      "minimum": 3560,
+      "maximum": 4350,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-lvxing/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"旅行杂记\" 朱自清 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "d5abe42dac37ee0f40931aae009052ede4cf1ca4fd6f2eba177c6bf6308594ed",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1924年7月2日至7月3日前后，地点为南京",
+    "recollection_period": "1924年7月14日前后，写作于温州，距所述事件约十余日",
+    "point_of_view": "第一人称限知视角，叙述者为赴会旁听者",
+    "materials": [
+      "叙述者从浙江赶到上海，于7月2日随中华教育改进社赴会人员同车前往南京。",
+      "在上海车站，两位招待员负责代购半票，反复奔走于茶点室与售票处之间，分发车票时众人争抢，未得票者抱怨，最终许多人自行购票上车。",
+      "7月2日晚，叙述者在大会注册组花约一小时买到旁听标识；7月3日早晨冒大雨乘黄包车前往中正街公共讲演厅参加开幕典礼。",
+      "会场内外有军警站岗，楼上设女宾席，楼下两旁为军警位置；督军、省长到场前，一位女教员上台带领听众反复练唱《尽力中华》歌。",
+      "齐燮元、韩国钧及高督办代表端坐台上，齐燮元以拆字法将“中华教育改进社”分四段演说，语速极慢，鞠躬动作迟缓；韩国钧结尾称统一要靠文化不能靠武力，赢得掌声。",
+      "郭秉文演说中称青年思想应稳健、正确，旁听者指出此语与齐燮元、韩国钧此前所言相近。",
+      "国语教学组分组会议讨论采用“他、她、牠”三字议案，围绕“她”字展开辩论，有人以女学生改“他”为“男”字旁为例，有人以“好”字反驳，又有人以二等车三等车比喻男女用字，引发哄堂大笑。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "e51d5f8162c2a401fef2fe8b90ea756d1f2527261d98212da4be6f5387dfab3e",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "43dc0097df805565a44dd4e67dac6626a4ecd37e1e6d6ca0e2e42a92cf1fd045",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "0fc92233257f579d04b7b054ad1db6178d877ef4205b9da1799120979563a1df",
+  "generator_input_sha256": "e26a0907b24d67bd868ef21d7ad3bff28bb98fabbe2c388b127ae7641d97ff80",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-xiao-shimian",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "hold",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-xiao-shimian/record.json",
+  "source": {
+    "title": "失眠之夜",
+    "author": "萧红",
+    "url": "https://zh.wikisource.org/wiki/%E5%A4%B1%E7%9C%A0%E4%B9%8B%E5%A4%9C",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%A4%B1%E7%9C%A0%E4%B9%8B%E5%A4%9C&oldid=2085156",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "268f308d74ccf8c586251be479f2c6613ff8e51095d30fd987e87f4dbb7a2481",
+    "snapshot_bytes": 55577,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.747667+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:萧红"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 26,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "4ee0fb715c93e841e83c1936e6fd83c9825789c348adcd85fef3e1c8414053a8"
+  },
+  "cache_filename": "xiao-shimian.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1473,
+      "minimum": 1326,
+      "maximum": 1620,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-xiao-shimian/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "matched_exam",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"失眠之夜\" 萧红 阅读 试题",
+    "evidence_url": "https://www.jyeoo.com/shiti/888210ae-815f-4158-ac59-23953e8fd256",
+    "result": "检索到明确匹配的阅读试题，转为风险储备。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "702eb148744dddce9f9e59b5c1ff14037921c4dfdd816d67b8d15497cc62e43f",
+  "generation_ready": false,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "train",
+  "pending_checks": [
+    "已检索到试题使用；从新主测剔除，仅保留采集审计与替换线索。",
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "20世纪前半叶，具体年份不详",
+    "recollection_period": "20世纪前半叶，与叙事时间相近或同时",
+    "point_of_view": "第一人称，限知视角",
+    "materials": [
+      "叙述者因思乡而失眠，伴有烦躁、恶心、心跳、胆小、想哭等身体与情绪反应。",
+      "叙述者从朋友处听来许多心愿，都围绕打回满洲后吃高粱米粥、咸盐豆、地豆、珍珠米等家乡食物。",
+      "叙述者自述平时不爱吃高粱米，觉得硬且发涩，但听众人一说也觉得非吃不可。",
+      "叙述者想起自家门前的蒿草、后园茄子紫色小花、黄瓜爬架，以及清早朝阳与露珠。",
+      "三郎描述自己家乡门前有两棵柳树，树荫交织成门形，再前面是菜园，远处有金字塔形山峰向东西伸展，后园有黄瓜、茄子，牵牛花爬遍石头桥缝。",
+      "三郎买来《东北富源图》挂在床头，指着地图上的大凌河、小凌河，讲起小时候在凌河沿捉小鱼、在石头上用火烤着吃，并提到沈家台离家二里路。",
+      "三郎设想回家时买两匹黑驴，带叙述者去姑姑家、姐姐家、舅舅家，又讲起姐姐出嫁后每次回来都哭，以及赶集时驴身上挂烧酒瓶、羊肉炖片粉等情景。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "822f19cacbf3183f32c7e280efd2b3b8a3530d088c3ea9d1b8176ceb96680299",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "3b28eb3a48d5f2ecdf7e19524c8f63951619acb44e5d26033c0c4f98f7d528da",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "991cb6a5ac0655bd9e32676b168384a1a6a1e85b5be6aff91bbab8960144c3dd",
+  "generator_input_sha256": "34e36221c38844475f2b806bfb82b546b0b0354183d95d25713ca09c54e46ba6",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

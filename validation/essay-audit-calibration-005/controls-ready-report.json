@@ -1,0 +1,44 @@
+{
+  "schema": "essay-audit-report/1",
+  "plan_sha256": "dc74735a7040fbe055c112d774bba13097fc0aaaabd51440364816b4ac9cb1ca",
+  "purpose": "development",
+  "planned_calls": 40,
+  "attempted_calls": 0,
+  "valid_calls": 0,
+  "by_configuration": {
+    "packy-astra/adapted/quality": {
+      "planned": 32,
+      "attempted": 0,
+      "valid": 0,
+      "statuses": {
+        "not_run": 32
+      },
+      "source_groups": 8,
+      "engineering_expected": 32,
+      "engineering_matched": 0,
+      "cases": 32
+    },
+    "packy-astra/adapted/fidelity": {
+      "planned": 8,
+      "attempted": 0,
+      "valid": 0,
+      "statuses": {
+        "not_run": 8
+      },
+      "source_groups": 2,
+      "engineering_expected": 8,
+      "engineering_matched": 0,
+      "cases": 8
+    }
+  },
+  "readability_order_check": {
+    "planned_pairs": 0,
+    "both_valid": 0,
+    "exactly_consistent": 0
+  },
+  "response_models": [],
+  "usage": [],
+  "human_calibrated": false,
+  "automatic_release_enabled": false,
+  "note": "Engineering controls and model opinions only; no human accuracy, source certification or RSI claim."
+}

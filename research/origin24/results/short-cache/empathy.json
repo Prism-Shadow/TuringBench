@@ -1,0 +1,17 @@
+{
+  "info": {
+    "deps": {
+      "features": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "primary": "bb348f7f90a115631e1ea2107ea7c6c0898b2c7cf6c09b3eaad26842f37cb46c",
+      "reader": "direct-fragments-v1",
+      "routes": "6d19df41ed10e61074fa5729850a28a2606c031daa7aac0d570240b9f744ece3",
+      "version": "length-robust-1"
+    },
+    "inputs": "59b72d51487e2ecd4c3a9b211ca98097558894ef295c3232624a5470c149ab4c",
+    "queries": 7264,
+    "samples": 2814,
+    "tasks": "b1e37d92445bde986437b7d72d2c100156baef5b66c44e47c602477732bc4eb6"
+  },
+  "sha256": "f5e8c0b7507b44a57f013d8e32d1238986120f8f60092520723044b1f1bdd9b1"
+}

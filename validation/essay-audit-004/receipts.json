@@ -1,0 +1,374 @@
+[
+  {
+    "job_id": "job-00001",
+    "case_id": "mill-positive",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "pass",
+    "reason": null,
+    "request_sha256": "a0ef18a2b03bb623a9682730c720a007df0a1d47fcc04a7fba7f3f3727ca5164",
+    "raw_sha256": "305ff85c42df44378be10e1a62ae579b97380df2d1259d16c9d4599971d7dca1",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 81,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 165,
+        "service_tier": "standard"
+      },
+      "duration_ms": 3047,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "ec36c3115f86fe563e04380b9d2b6b7d8e1c123c3588ea46364a460663a08fd6",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00002",
+    "case_id": "mill-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "pass",
+    "reason": null,
+    "request_sha256": "cfb737dda1ac97e2762761a6541f248c77c0bdec047110f38fb71551a715a1cd",
+    "raw_sha256": "66a1d83d273a2db7be841672209d1469d1b80aaf8cc4ff7ac9d9ae4e822a5d90",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 1503,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 361,
+        "service_tier": "standard"
+      },
+      "duration_ms": 4031,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "929c1a6c5d858e0fab363563279eef0092364eed94c5b7acb4d22310d55bf39e",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00003",
+    "case_id": "mill-negative",
+    "variant": "q3",
+    "status": "protocol_failure",
+    "decision": null,
+    "reason": "Invalid or duplicate claim decision",
+    "request_sha256": "f81198eb1e38d0924e86c810952d9a51b1faf9379422e042d9d2301a7e6ea395",
+    "raw_sha256": "7053b797a88804d13b758dfb150f96f500fa021338fe7023dcfa26551177fadc",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 82,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 278,
+        "service_tier": "standard"
+      },
+      "duration_ms": 3781,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "60eb65b5e98b44f8e27b5f1d04f7eff4185c07fa9c1c6c69057f8ff33f048327",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00004",
+    "case_id": "mill-negative",
+    "variant": "adapted",
+    "status": "protocol_failure",
+    "decision": null,
+    "reason": "Expecting value: line 1 column 1 (char 0)",
+    "request_sha256": "8fdd6c6ac141b8449a989704fd6fd0c3ab01c60c54ea47606a5372b4e9aa6ba4",
+    "raw_sha256": "80370b03043643ed7f2d422eae77bb36be23dd1d27a9b2e6a6549a3ce64659dd",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 1500,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 531,
+        "service_tier": "standard"
+      },
+      "duration_ms": 6360,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "329c369bc373a4d71440a48b781cc68218185bad310e524f0fab5cf13316352a",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00005",
+    "case_id": "exhibit-positive",
+    "variant": "q3",
+    "status": "valid",
+    "decision": "pass",
+    "reason": null,
+    "request_sha256": "4475436d7c2371107522c6d391992308cb9607b32a149055e0d77ed58868b255",
+    "raw_sha256": "5fdc7c6320c030379da4c1ba6ca3e3e7a4519134e6f6423afe8d2991609cfe89",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 75,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 199,
+        "service_tier": "standard"
+      },
+      "duration_ms": 2797,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "9c410a212e097164195208e664e6be116801ecc0c52f54a9d5c22cefac29f640",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00006",
+    "case_id": "exhibit-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "uncertain",
+    "reason": null,
+    "request_sha256": "3a2227b048f340b7d61af70fd9b1c89cf751cab09e63fd5f59a09635bbefb1b7",
+    "raw_sha256": "b7665c08f85a4ffa03803fa6c6362029fbde0f988fa06c4d353dc061d9e0dcb0",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 1496,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 436,
+        "service_tier": "standard"
+      },
+      "duration_ms": 5375,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "cc7958f20f3bf135d0d421d052f636c869d2085ce9cbbcb36885847529d06b8e",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00007",
+    "case_id": "exhibit-negative",
+    "variant": "q3",
+    "status": "protocol_failure",
+    "decision": null,
+    "reason": "Invalid or duplicate claim decision",
+    "request_sha256": "2e1ba05fc8cbe707917313480f97118627f6fa8c1434c768bde5f3b56a8c697d",
+    "raw_sha256": "3d029637300e7b9971d9ac16f7a962a4b55229dfa40cca843ff6ae5c10341949",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 76,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 320,
+        "service_tier": "standard"
+      },
+      "duration_ms": 4078,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "3fa66168ad5c8948dab9d39fe8ae90a30cf20fdfee8bb6cd14f3d01cf89a9a8d",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00008",
+    "case_id": "exhibit-negative",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "reason": null,
+    "request_sha256": "d79e698db7ee489851dc4b599d1be242d63084c07b807203c2b1ad246c713fd4",
+    "raw_sha256": "cb31e9c46cd9aabe8214420fce0a49946b2ac57b82adb45427d500a0ef94b179",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 852,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 345,
+        "service_tier": "standard"
+      },
+      "duration_ms": 4469,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "a74e4cac1585f8afaa0a90ec38e80fdba3e4115aad782f7188e6ef8fe6380a34",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00009",
+    "case_id": "path-positive",
+    "variant": "q3",
+    "status": "protocol_failure",
+    "decision": null,
+    "reason": "Missing fields: ['watch']",
+    "request_sha256": "59fcb84d2aa7d9b70406198ca11ffd028d63279214bbe3d426e7eb2549d48b3c",
+    "raw_sha256": "d03dbc08dfee3ff222ddef2f68a69b44d8b1338bd93a1385e9d7ff88167d3ecf",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 63,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 104,
+        "service_tier": "standard"
+      },
+      "duration_ms": 2157,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "44b7f95c14d5ee2faa8075932e753ff482dd4d6b61cb188250d2455f19ae1b29",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00010",
+    "case_id": "path-positive",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "uncertain",
+    "reason": null,
+    "request_sha256": "d0e3900359856a56d8b6249722d0bc376b9e3c50373242fee162a7cdb5ba766c",
+    "raw_sha256": "6d9a97a558342b6f16ebd29adcf31729b1182984ddf6b7632d1353a5cc9d4b9f",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 842,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 353,
+        "service_tier": "standard"
+      },
+      "duration_ms": 4234,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "139b82d523689310972d23200cf93e99b435a757493bbedcf3f66224e9de4b7d",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00011",
+    "case_id": "path-negative",
+    "variant": "q3",
+    "status": "protocol_failure",
+    "decision": null,
+    "reason": "Expecting ',' delimiter: line 1 column 297 (char 296)",
+    "request_sha256": "c7a3fdf16ef1c4da1f7918c1f36c46fd579fa1f418d5d42a06296e720ca21d40",
+    "raw_sha256": "f6c0de91b3b1f30bfca3dc88df5248df5c65b9cae8204837b80681cd5b5362a6",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 64,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 151,
+        "service_tier": "standard"
+      },
+      "duration_ms": 3188,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "824b3d84bceecbb626ce96915c806f78aafc838ebbba6e26cf7975721a390f53",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  },
+  {
+    "job_id": "job-00012",
+    "case_id": "path-negative",
+    "variant": "adapted",
+    "status": "valid",
+    "decision": "defect",
+    "reason": null,
+    "request_sha256": "c2c020aae1fd01716632da42f360a357141234dc9656ad99cdd9a5f400d22088",
+    "raw_sha256": "14ea76c106530921fe74711d9f567045239046ee14aeee3364831eb739e721c6",
+    "receipt": {
+      "protocol": "anthropic",
+      "provider_host": "api.deepseek.com",
+      "requested_model": "deepseek-v4-pro",
+      "response_model": "deepseek-v4-pro",
+      "usage": {
+        "input_tokens": 843,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 640,
+        "output_tokens": 502,
+        "service_tier": "standard"
+      },
+      "duration_ms": 6031,
+      "stop_reason": "end_turn",
+      "prompt_sha256": "6088493cc11a2dab674cc43140e3957f9f91459fd2b616d742d75029f7303458",
+      "max_tokens": 4096,
+      "temperature": 0,
+      "cost_usd": null,
+      "thinking": "disabled",
+      "version_note": "Response model is provider-reported; alias immutability is not established."
+    }
+  }
+]

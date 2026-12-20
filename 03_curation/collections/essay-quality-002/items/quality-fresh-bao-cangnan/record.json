@@ -1,0 +1,114 @@
+{
+  "schema": "essay-quality-fresh-source/1",
+  "id": "quality-fresh-bao-cangnan",
+  "created_at": "2026-12-06T12:04:38.577620+00:00",
+  "source": {
+    "title": "行走苍南",
+    "author": "鲍尔吉·原野",
+    "url": "https://www.chinawriter.com.cn/n1/2020/0822/c404018-31832844.html",
+    "publication": "人民日报",
+    "publication_date": "2020-08-22",
+    "web_date": "2020-08-22",
+    "scope": "完整散文正文，去除网页标题与署名"
+  },
+  "source_group": "author:鲍尔吉·原野",
+  "prior_author_overlap": false,
+  "provenance": "中国作家网公开署名转载，原刊年代早于当前生成式模型；据此支持真人来源，私人经历未经独立逐条核实。",
+  "rights": {
+    "status": "permission_not_established",
+    "redistribute_full_text": false,
+    "storage": "ignored local outputs only"
+  },
+  "extraction": {
+    "page_selector": ".end_article",
+    "paragraph_selector": "p",
+    "nonempty_only": true,
+    "start": 0,
+    "stop_exclusive": 22,
+    "raw_html_sha256": "61c40c74aa123925673d8bdc6aa4f488f5a849397eb014442dcfc423e161b971",
+    "body_sha256": "ff463ba30033309e8ee0d5a88aed4d6fae0a25268fb90a6150227de5ebbe8945",
+    "presentation_sha256": "ff463ba30033309e8ee0d5a88aed4d6fae0a25268fb90a6150227de5ebbe8945"
+  },
+  "length": {
+    "metric": "NFC then count characters for which str.isalnum() is True",
+    "reference_body_count": 1843,
+    "minimum": 1659,
+    "maximum": 2027,
+    "tolerance": 0.1,
+    "status": "frozen_before_generation",
+    "title_and_byline_counted": false,
+    "body_subheadings_counted": true
+  },
+  "conditions": {
+    "instruction": "依据共同条件和素材独立写一篇中文散文，只输出正文，不加标题、署名、来源或创作说明。",
+    "narrative_period": "2020年或以前的一次当代苍南旅行；材料不支持更精确的旅行年份",
+    "recollection_period": "返家整理照片时回顾此前数日的旅行",
+    "point_of_view": "第一人称",
+    "materials": [
+      "叙述者游览苍南数日，返家整理照片。走过蒲壮所城的城墙，观察山景、石缝植物与城内生活。",
+      "探访已经停止开采的明矾矿，只走了很小一部分地下矿洞；旧工业村落仍吸引游客。",
+      "在文化活动场所听儿童用金乡方言念儿歌，经翻译才明白内容；老师解释方言与古代湖州驻军的联系，当地鼓励孩子使用乡音。",
+      "造访灵溪镇爱书人众筹的半书房及霞关山村的另一家半书房，看到阅读者，也看到村巷中的日常生活。",
+      "山村书店主人陈闻原是语文教师，2017年辞职办店；父亲陈建义是爱读书的中医，她希望圆父亲当图书馆馆长的心愿。家族出资装修，来读书的比买书的多。",
+      "天黑后叙述者在渔寮海边游泳，回想少年时参加过游泳队；旅行也接触到当地塑编、箱包等产业，留下愿意慢慢重访的感受。"
+    ],
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "minimum": 1659,
+      "maximum": 2027
+    },
+    "material_scope": "私人经历只作为本次写作设定，并非独立史实核实。各条核心信息均须覆盖，可改变顺序并补足合理动作和感官，不新增关键事件、人物关系、精确史实或疗效断言。"
+  },
+  "material_source_paragraphs": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      15,
+      16,
+      17
+    ],
+    [
+      18,
+      19,
+      20,
+      21
+    ]
+  ],
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "queries": [
+      "\"行走苍南\" \"鲍尔吉\" \"试题\"",
+      "\"行走苍南\" \"阅读\" \"答案\""
+    ],
+    "result": "所列搜索未发现同篇明确阅读试题；不等于不存在试题或评审不熟悉。"
+  },
+  "review": {
+    "brief_author": "assistant_reverse_brief",
+    "source_quality": "pending_human",
+    "familiarity": "pending_human",
+    "material_fairness": "pending_human",
+    "accepted": false
+  },
+  "created_after_version_sha256": "60bccafad11c0813ae3b4c397b9d9052d38a0f2c182c04e364e7dd17c28021ae"
+}

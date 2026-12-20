@@ -1,0 +1,37 @@
+{
+  "archive": "92ee002f6f83ce124f48ecce59eb3a131e2595c48e71a7c79d23924b3e0a1ee4",
+  "inputs": "6c2ac9ba59583abb980ce3bfbf4c14ebf982f5ab87ce1bc3515494c8b90efbf2",
+  "source": "334273bb0ad9fce7786c2535c76049926dfb6c0b05263f648c8397e47b4e943c",
+  "stats": {
+    "categories": {
+      "上衣": 400,
+      "裙": 400,
+      "裤": 400
+    },
+    "changed": 193,
+    "counts": {
+      "beyond_limit": 63365,
+      "category": 48171,
+      "keys": 118763,
+      "length": 49,
+      "nonunique_or_format": 31,
+      "prior": 3598,
+      "same_table_or_text": 8,
+      "scope": 583,
+      "short_table": 1758
+    },
+    "identical": 833,
+    "prior": {
+      "aligned": 3929,
+      "aligned_only": 545,
+      "common": 3384,
+      "early": 3573,
+      "early_only": 189,
+      "products": 514,
+      "same": 205,
+      "type_conflict": 33
+    },
+    "study": 1200
+  },
+  "version": "catalogue-2019-v1"
+}

@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 302,
+    "dev": 216,
+    "test": 256
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "9dbda679703420a7033c3bafd693cc95c91c3c248317fce536e3f2461d1b71d5",
+    "domain": "poster",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "602d8dc6e22a601382052b30f37b0c240401861ec7088321e630e5d8c87141a3",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "8e08f46352df27043c1844beb75b46800d593c37baabe9dd7f0dc7dd02102b2b",
+  "totals": {
+    "free": 24,
+    "items": 774,
+    "prompts": 1286,
+    "tokens": 69734
+  }
+}

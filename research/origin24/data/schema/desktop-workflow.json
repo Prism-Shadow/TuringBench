@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "dominant_loop": "最常见两应用切换占比",
+    "lag2": "隔一步回到相同行为的比例",
+    "new_late": "后半程首次出现的应用占比"
+  },
+  "columns": [
+    "action_entropy",
+    "breadth",
+    "div_shift",
+    "dominant_loop",
+    "gap_return",
+    "gap_spread",
+    "lag2",
+    "main_share",
+    "n_events",
+    "new_late",
+    "pair_back",
+    "recur",
+    "revisit_late",
+    "same_run",
+    "switch",
+    "trans_var"
+  ],
+  "counts": {
+    "cal": 425,
+    "dev": 376,
+    "test": 401,
+    "train": 1765
+  },
+  "description": {
+    "action_entropy": "动作分布熵（比特）",
+    "breadth": "不同状态数",
+    "div_shift": "后半段与前半段的应用种数差",
+    "dominant_loop": "最常见两应用切换占比",
+    "gap_return": "应用重访的平均间隔",
+    "gap_spread": "重访间隔标准差",
+    "lag2": "隔一步回到相同行为的比例",
+    "main_share": "最常见状态占比",
+    "n_events": "记录步数",
+    "new_late": "后半程首次出现的应用占比",
+    "pair_back": "三步内回切原应用的比例",
+    "recur": "已见状态再次出现比例",
+    "revisit_late": "后半段旧应用占比",
+    "same_run": "最长相同行为占比",
+    "switch": "相邻行为变化率",
+    "trans_var": "不同有向切换占比"
+  },
+  "domain": "desktop-workflow",
+  "family": "behavior",
+  "groups": {
+    "cal": 6,
+    "dev": 5,
+    "test": 8,
+    "train": 25
+  },
+  "label": "桌面工作流",
+  "revision": 1,
+  "scale": "n_events",
+  "sha256": "db7759afbdf830f9dfeccfc8f68d922bb4f0de9c5b77d7575bac4d6bbdc91d52"
+}

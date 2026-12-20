@@ -1,0 +1,8 @@
+{
+  "domain_id": "error-recovery",
+  "questions": 50,
+  "status_counts": {
+    "needs_environment": 50
+  },
+  "accepted_ids": []
+}

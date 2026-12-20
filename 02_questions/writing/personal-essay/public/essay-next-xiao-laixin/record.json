@@ -1,0 +1,102 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-xiao-laixin",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-xiao-laixin/record.json",
+  "source": {
+    "title": "来信",
+    "author": "萧红",
+    "url": "https://zh.wikisource.org/wiki/%E6%9D%A5%E4%BF%A1",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E6%9D%A5%E4%BF%A1&oldid=2085153",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "未见确切写作日期；原作者作品归于二十世纪前半叶",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "1797e4456ee2ffe9b134bf1006a4212a3490be720a47cd3c30736373797cb140",
+    "snapshot_bytes": 51678,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.780575+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:萧红"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 13,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "66fb28e7996176de846738362542773403f1bc711e48328f24c77b85a7b0772c"
+  },
+  "cache_filename": "xiao-laixin.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 621,
+      "minimum": 559,
+      "maximum": 683,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-xiao-laixin/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"来信\" 萧红 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "66fb28e7996176de846738362542773403f1bc711e48328f24c77b85a7b0772c",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "train",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "20世纪30年代（约1930年代，具体年份不详）",
+    "recollection_period": "20世纪30年代，与叙事同期",
+    "point_of_view": "第一人称叙述者转引一封私人来信，来信者为第一人称",
+    "materials": [
+      "叙述者身处上海租界，称无法看到真实斗争，只能从报纸或朋友信件中了解情况，因此决定抄录一封来信。",
+      "来信者描述某地被大军包围，交通一度断绝，人们无法逃离；平津恢复通车后，许多人涌向车站搬家，行李堆积到屋梁。",
+      "来信者称汉奸活动频繁，和平解决的侧面折冲在天津进行，但当局发表谈话和布告，将事件说成局部问题，拒绝慰劳、禁止募捐、不许有爱国组织与行动。",
+      "来信者听说汉奸向二十九军宣传三项内容：不受共产党挑拨、不为东北人利用、不做十九路军第二，并认为第三项最能打动当局。",
+      "来信者自述生活沉闷，白天睡午觉，夜间听炮声，思量战争爆发后应采取什么行动。",
+      "来信者提到吟借给其两部书，因担心书的安全，当天寄出给收信方，并说与土地相比书虽微小，但能保卫的总不要失去。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "3992dbdf7dd3c1a3df07b6e92aa3fb01e2f9b2db28334e4f7528db4cd9934a26",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "1e2f255db19e27724b6e30e0525afef6fc0c4219e3b0063dccd21262697b38c8",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "cf8004c42d792f1c154ee02d8a51bbcbd12b028b5b5c854761235701011d7ae1",
+  "generator_input_sha256": "c666a426124c0bf8ef370223d9c1aebfebe147da0a444a6da2b72c2db6c202e1",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

@@ -1,0 +1,87 @@
+{
+  "accepted_pairs": 1793,
+  "candidates": 1280,
+  "filters": {
+    "en-abstract/glm9": {
+      "eligible": 190,
+      "short": 1
+    },
+    "en-abstract/ministral14": {
+      "eligible": 191
+    },
+    "en-abstract/qwen9": {
+      "eligible": 191
+    },
+    "en-qa/glm9": {
+      "eligible": 223,
+      "short": 440
+    },
+    "en-qa/ministral14": {
+      "eligible": 241,
+      "generation_clipped": 9,
+      "short": 413
+    },
+    "en-qa/qwen9": {
+      "eligible": 239,
+      "short": 424
+    },
+    "zh-qa/glm9": {
+      "eligible": 253,
+      "generation_clipped": 2,
+      "short": 171
+    },
+    "zh-qa/ministral14": {
+      "eligible": 17,
+      "generation_clipped": 379,
+      "short": 30
+    },
+    "zh-qa/qwen9": {
+      "eligible": 248,
+      "short": 178
+    }
+  },
+  "historical_years": {
+    "en-abstract": {
+      "2008": 2,
+      "2009": 1,
+      "2010": 3,
+      "2011": 3,
+      "2012": 2,
+      "2013": 11,
+      "2014": 18,
+      "2015": 27,
+      "2016": 18,
+      "2017": 19,
+      "2018": 25,
+      "2019": 29,
+      "2020": 11,
+      "2021": 22
+    },
+    "en-qa": {
+      "2019": 663
+    },
+    "zh-qa": {
+      "2018": 133,
+      "2019": 293
+    }
+  },
+  "input_hashes": {
+    "abstracts.jsonl.gz": "d8d73d4e0cb61440f0d9a23212a20e6bed20f862112d93a490e597184c00e133",
+    "documents.jsonl.gz": "e2f5887faa0691be46ea3f5908211c73d0df4dd5ed298fe01fe3127d5146f21d",
+    "merged.jsonl.gz": "f3fbdb9029447c5071708e4a9727f965474f5d0a6e51d7d27100fff9889056e4",
+    "qa.jsonl.gz": "60a6a601b52de8e232cb04d3d05c687fe8960661dfe5a83203e2da1c5d11c774"
+  },
+  "membership_sha256": "6dc3a749eb3c1eea62db511cdc53e082977906e02e059ca35cdf16845f0976d3",
+  "models": {
+    "glm9": "GLM-4-9B",
+    "ministral14": "Ministral-3-14B",
+    "qwen9": "Qwen3.5-9B"
+  },
+  "schema": 1,
+  "tasks": {
+    "en-abstract": "英文论文摘要",
+    "en-qa": "英文问答",
+    "zh-qa": "中文问答"
+  },
+  "unique_scoring_inputs": 3182
+}

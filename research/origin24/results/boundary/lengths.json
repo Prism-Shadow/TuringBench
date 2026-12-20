@@ -1,0 +1,2429 @@
+{
+  "baseline": "8c7d923b41211e9e2179387135314c7ef892fcc08c319a80d107bdb056e22c1f",
+  "current": [
+    4,
+    8,
+    12,
+    20,
+    32,
+    48
+  ],
+  "prior": [
+    1,
+    16,
+    48,
+    96
+  ],
+  "results": {
+    "New York Times": {
+      "control": 9408,
+      "eligible": 1805,
+      "first": 1574,
+      "groups": 993,
+      "intersections": 2934,
+      "measures": {
+        "common_sense": {
+          "control_events": 86,
+          "difference": 0.014785719641176621,
+          "first": 0.0241423125794155,
+          "first_events": 38,
+          "interval": [
+            0.002155443228986099,
+            0.027415996053367142
+          ],
+          "matched_human": 0.00935659293823888,
+          "opening_variance": 1.743796320311812e-05,
+          "overlap_variance": 1.8012759970591628e-05,
+          "reader_variance": 2.408893834505766e-05,
+          "se": 0.0064441369901776435,
+          "subtracted_se": 0.00484913823040591
+        },
+        "contradicts_knowledge": {
+          "control_events": 70,
+          "difference": 0.013067557273711373,
+          "first": 0.019695044472681066,
+          "first_events": 31,
+          "interval": [
+            0.0024105622079084402,
+            0.02372455233951431
+          ],
+          "matched_human": 0.006627487198969692,
+          "opening_variance": 1.2531376598751906e-05,
+          "overlap_variance": 1.3109816607994205e-05,
+          "reader_variance": 1.7033314611975822e-05,
+          "se": 0.005437342292952296,
+          "subtracted_se": 0.004056460846937084
+        },
+        "contradicts_sentence": {
+          "control_events": 75,
+          "difference": 0.013489354170809147,
+          "first": 0.02477763659466328,
+          "first_events": 39,
+          "interval": [
+            0.0011312432299123171,
+            0.025847465111705978
+          ],
+          "matched_human": 0.011288282423854133,
+          "opening_variance": 1.9899640994869478e-05,
+          "overlap_variance": 1.9415001628721924e-05,
+          "reader_variance": 1.9856845578613565e-05,
+          "se": 0.006305274504213361,
+          "subtracted_se": 0.004510153538934248
+        },
+        "coreference": {
+          "control_events": 36,
+          "difference": 0.005840498657193957,
+          "first": 0.010165184243964422,
+          "first_events": 16,
+          "interval": [
+            -0.0011943482298093144,
+            0.012875345544197229
+          ],
+          "matched_human": 0.0043246855867704655,
+          "opening_variance": 7.829401642030289e-06,
+          "overlap_variance": 7.112687047525427e-06,
+          "reader_variance": 5.053482968623248e-06,
+          "se": 0.0035892735491535803,
+          "subtracted_se": 0.002402123552844048
+        },
+        "generic": {
+          "control_events": 130,
+          "difference": 0.0038752737370932114,
+          "first": 0.023506988564167726,
+          "first_events": 37,
+          "interval": [
+            -0.009376291245527803,
+            0.017126838719714224
+          ],
+          "matched_human": 0.019631714827074515,
+          "opening_variance": 1.9584704131177973e-05,
+          "overlap_variance": 2.1253337260824436e-05,
+          "reader_variance": 2.612813119654712e-05,
+          "se": 0.0067611267794447615,
+          "subtracted_se": 0.004945654462950345
+        },
+        "grammar": {
+          "control_events": 124,
+          "difference": 0.01066310334879138,
+          "first": 0.023506988564167726,
+          "first_events": 37,
+          "interval": [
+            -0.0016219282268238652,
+            0.022948134924406623
+          ],
+          "matched_human": 0.012843885215376346,
+          "opening_variance": 1.8294935426636214e-05,
+          "overlap_variance": 1.6610527944301207e-05,
+          "reader_variance": 2.099274351471792e-05,
+          "se": 0.006267988428623184,
+          "subtracted_se": 0.004762053233328343
+        },
+        "irrelevant": {
+          "control_events": 214,
+          "difference": 0.05001238259877559,
+          "first": 0.07750952986022872,
+          "first_events": 122,
+          "interval": [
+            0.008027031775739546,
+            0.09199773342181164
+          ],
+          "matched_human": 0.027497147261453123,
+          "opening_variance": 5.303760759063854e-05,
+          "overlap_variance": 5.167411726298654e-05,
+          "reader_variance": 0.0004058426683704855,
+          "se": 0.02142149098361559,
+          "subtracted_se": 0.02017934980860725
+        },
+        "literal3": {
+          "control_events": 1284,
+          "difference": -0.05375236584908974,
+          "first": 0.08195679796696315,
+          "first_events": 129,
+          "interval": [
+            -0.08417804648030498,
+            -0.023326685217874493
+          ],
+          "matched_human": 0.13570916381605289,
+          "opening_variance": 0.0001839433552746535,
+          "overlap_variance": 7.179447179959016e-05,
+          "reader_variance": 5.703854381165125e-05,
+          "se": 0.015523591694137822,
+          "subtracted_se": 0.013007206744213556
+        },
+        "literal4": {
+          "control_events": 407,
+          "difference": -0.0024157656532823174,
+          "first": 0.03939008894536213,
+          "first_events": 62,
+          "interval": [
+            -0.02388902283015276,
+            0.019057491523588124
+          ],
+          "matched_human": 0.04180585459864445,
+          "opening_variance": 9.129017724442038e-05,
+          "overlap_variance": 3.287008295830534e-05,
+          "reader_variance": 2.874254868252329e-05,
+          "se": 0.010955944775643206,
+          "subtracted_se": 0.009336093560405139
+        },
+        "literal5": {
+          "control_events": 146,
+          "difference": 0.018868039028476377,
+          "first": 0.03176620076238882,
+          "first_events": 50,
+          "interval": [
+            0.0007210895535850817,
+            0.03701498850336767
+          ],
+          "matched_human": 0.012898161733912445,
+          "opening_variance": 6.479463795174578e-05,
+          "overlap_variance": 2.184023779228994e-05,
+          "reader_variance": 2.0931069550372694e-05,
+          "se": 0.009258817824221324,
+          "subtracted_se": 0.007992838651557314
+        },
+        "literal6": {
+          "control_events": 75,
+          "difference": 0.020415918477366478,
+          "first": 0.027318932655654382,
+          "first_events": 43,
+          "interval": [
+            0.0033493325290938937,
+            0.037482504425639065
+          ],
+          "matched_human": 0.006903014178287903,
+          "opening_variance": 5.739962433808141e-05,
+          "overlap_variance": 1.8125999329299433e-05,
+          "reader_variance": 1.8422705023019295e-05,
+          "se": 0.008707601814569881,
+          "subtracted_se": 0.0075958100313133995
+        },
+        "repetition": {
+          "control_events": 52,
+          "difference": 0.014165503889290925,
+          "first": 0.019695044472681066,
+          "first_events": 31,
+          "interval": [
+            0.001958353273283737,
+            0.02637265450529811
+          ],
+          "matched_human": 0.005529540583390141,
+          "opening_variance": 2.323471634287392e-05,
+          "overlap_variance": 1.3203135856911836e-05,
+          "reader_variance": 1.555641304764206e-05,
+          "se": 0.006228252514992948,
+          "subtracted_se": 0.0050584576239802725
+        },
+        "stop": {
+          "control_events": 835,
+          "difference": 0.11808714159317042,
+          "first": 0.22363405336721728,
+          "first_events": 352,
+          "interval": [
+            0.06698975151480052,
+            0.16918453167154032
+          ],
+          "matched_human": 0.10554691177404686,
+          "opening_variance": 0.00015309478496820182,
+          "overlap_variance": 0.00013398371253173672,
+          "reader_variance": 0.0005265801496571071,
+          "se": 0.026070576031712627,
+          "subtracted_se": 0.02336003471944278
+        }
+      },
+      "readers": 153,
+      "strata": 105
+    },
+    "Presidential Speeches": {
+      "control": 13718,
+      "eligible": 3072,
+      "first": 2961,
+      "groups": 295,
+      "intersections": 4580,
+      "measures": {
+        "common_sense": {
+          "control_events": 167,
+          "difference": 0.0547941791312052,
+          "first": 0.06754474839581223,
+          "first_events": 200,
+          "interval": [
+            0.012824784562602755,
+            0.09676357369980765
+          ],
+          "matched_human": 0.012750569264607037,
+          "opening_variance": 3.2432562850066675e-05,
+          "overlap_variance": 2.304980654290853e-05,
+          "reader_variance": 0.00042609899057076606,
+          "se": 0.021413349887881454,
+          "subtracted_se": 0.020868199416287075
+        },
+        "contradicts_knowledge": {
+          "control_events": 154,
+          "difference": 0.024948924116487074,
+          "first": 0.03681188787571766,
+          "first_events": 109,
+          "interval": [
+            0.01152033983532063,
+            0.03837750839765352
+          ],
+          "matched_human": 0.011862963759230587,
+          "opening_variance": 1.6732404902664533e-05,
+          "overlap_variance": 1.3348038902046145e-05,
+          "reader_variance": 3.0209885569111706e-05,
+          "se": 0.006851444407698003,
+          "subtracted_se": 0.005796054828047272
+        },
+        "contradicts_sentence": {
+          "control_events": 104,
+          "difference": 0.022965986048668487,
+          "first": 0.03343465045592705,
+          "first_events": 99,
+          "interval": [
+            0.010498456716756198,
+            0.035433515380580774
+          ],
+          "matched_human": 0.010468664407258563,
+          "opening_variance": 1.661284241983616e-05,
+          "overlap_variance": 1.286899550394611e-05,
+          "reader_variance": 2.3850766562442748e-05,
+          "se": 0.006361101239744492,
+          "subtracted_se": 0.005253057536171939
+        },
+        "coreference": {
+          "control_events": 42,
+          "difference": 0.011053015887703951,
+          "first": 0.014184397163120567,
+          "first_events": 42,
+          "interval": [
+            0.002620247998782346,
+            0.019485783776625555
+          ],
+          "matched_human": 0.0031313812754166148,
+          "opening_variance": 8.496556881971758e-06,
+          "overlap_variance": 5.094062758752228e-06,
+          "reader_variance": 1.0015049668473581e-05,
+          "se": 0.00430251165604991,
+          "subtracted_se": 0.0036629965590610526
+        },
+        "generic": {
+          "control_events": 168,
+          "difference": 0.015647133654772043,
+          "first": 0.032083755488010804,
+          "first_events": 95,
+          "interval": [
+            0.00011952681156577813,
+            0.031174740497978307
+          ],
+          "matched_human": 0.01643662183323876,
+          "opening_variance": 1.3474182602720135e-05,
+          "overlap_variance": 1.3700121292511897e-05,
+          "reader_variance": 4.92901435377381e-05,
+          "se": 0.007922393965239184,
+          "subtracted_se": 0.007004584559268761
+        },
+        "grammar": {
+          "control_events": 112,
+          "difference": 0.013332251952420927,
+          "first": 0.02093887200270179,
+          "first_events": 62,
+          "interval": [
+            -0.0018320672143550404,
+            0.028496571119196894
+          ],
+          "matched_human": 0.007606620050280864,
+          "opening_variance": 8.938820719301302e-06,
+          "overlap_variance": 7.794207114303666e-06,
+          "reader_variance": 5.092296266180949e-05,
+          "se": 0.007737039703989556,
+          "subtracted_se": 0.007215786600697607
+        },
+        "irrelevant": {
+          "control_events": 263,
+          "difference": 0.06154646482661692,
+          "first": 0.08645727794663965,
+          "first_events": 256,
+          "interval": [
+            0.024010363599395033,
+            0.0990825660538388
+          ],
+          "matched_human": 0.024910813120022732,
+          "opening_variance": 3.7005433712478647e-05,
+          "overlap_variance": 3.16983854324669e-05,
+          "reader_variance": 0.00032977160623654254,
+          "se": 0.01915142396661463,
+          "subtracted_se": 0.018305153769268213
+        },
+        "literal3": {
+          "control_events": 1845,
+          "difference": -0.12370071094132701,
+          "first": 0.024991556906450524,
+          "first_events": 74,
+          "interval": [
+            -0.1641634151060106,
+            -0.08323800677664342
+          ],
+          "matched_human": 0.14869226784777753,
+          "opening_variance": 0.0004027544699715685,
+          "overlap_variance": 3.215468713426526e-05,
+          "reader_variance": 2.3445706768284648e-05,
+          "se": 0.020644616168382816,
+          "subtracted_se": 0.01985057907481764
+        },
+        "literal4": {
+          "control_events": 701,
+          "difference": -0.04012196102379694,
+          "first": 0.017223910840932118,
+          "first_events": 51,
+          "interval": [
+            -0.06979125822334778,
+            -0.010452663824246103
+          ],
+          "matched_human": 0.05734587186472906,
+          "opening_variance": 0.00021661575942929007,
+          "overlap_variance": 1.7152065297226096e-05,
+          "reader_variance": 1.2533435551854452e-05,
+          "se": 0.01513767468870779,
+          "subtracted_se": 0.014560121211168484
+        },
+        "literal5": {
+          "control_events": 243,
+          "difference": -0.013192544407379611,
+          "first": 0.00911854103343465,
+          "first_events": 27,
+          "interval": [
+            -0.0327404899419082,
+            0.006355401127148981
+          ],
+          "matched_human": 0.02231108544081426,
+          "opening_variance": 9.43474581136431e-05,
+          "overlap_variance": 7.3354293197181216e-06,
+          "reader_variance": 5.125734872934253e-06,
+          "se": 0.009973624866946688,
+          "subtracted_se": 0.009598841787781443
+        },
+        "literal6": {
+          "control_events": 117,
+          "difference": -0.004652085483249208,
+          "first": 0.00303951367781155,
+          "first_events": 9,
+          "interval": [
+            -0.013711511980847609,
+            0.004407341014349192
+          ],
+          "matched_human": 0.007691599161060759,
+          "opening_variance": 1.94074463181472e-05,
+          "overlap_variance": 2.037847717894324e-06,
+          "reader_variance": 1.9576684198413187e-06,
+          "se": 0.004622241311094491,
+          "subtracted_se": 0.004396278769606654
+        },
+        "repetition": {
+          "control_events": 80,
+          "difference": 0.005335725422191092,
+          "first": 0.014184397163120567,
+          "first_events": 42,
+          "interval": [
+            -0.004830028618064058,
+            0.015501479462446243
+          ],
+          "matched_human": 0.008848671740929475,
+          "opening_variance": 7.70994065828838e-06,
+          "overlap_variance": 6.421930959704062e-06,
+          "reader_variance": 1.9191963027429296e-05,
+          "se": 0.00518670451112435,
+          "subtracted_se": 0.004525480386214663
+        },
+        "stop": {
+          "control_events": 1107,
+          "difference": 0.19078034922971443,
+          "first": 0.28841607565011823,
+          "first_events": 854,
+          "interval": [
+            0.11506279968117351,
+            0.26649789877825536
+          ],
+          "matched_human": 0.09763572642040381,
+          "opening_variance": 0.0001666077494721133,
+          "overlap_variance": 8.441435716918292e-05,
+          "reader_variance": 0.0013258323825816284,
+          "se": 0.03863211270502484,
+          "subtracted_se": 0.03752366952850639
+        }
+      },
+      "readers": 140,
+      "strata": 121
+    },
+    "Recipes": {
+      "control": 24972,
+      "eligible": 5222,
+      "first": 5061,
+      "groups": 3399,
+      "intersections": 7535,
+      "measures": {
+        "common_sense": {
+          "control_events": 338,
+          "difference": 0.06017440249402352,
+          "first": 0.07508397549891326,
+          "first_events": 380,
+          "interval": [
+            0.03434091567823074,
+            0.08600788930981629
+          ],
+          "matched_human": 0.014909573004889735,
+          "opening_variance": 1.4984608610404331e-05,
+          "overlap_variance": 1.4582736779061676e-05,
+          "reader_variance": 0.0001587434130116394,
+          "se": 0.013180592612703107,
+          "subtracted_se": 0.012615279816277641
+        },
+        "contradicts_knowledge": {
+          "control_events": 131,
+          "difference": 0.011692761658011135,
+          "first": 0.017190278601066984,
+          "first_events": 87,
+          "interval": [
+            0.004249129397589472,
+            0.019136393918432797
+          ],
+          "matched_human": 0.0054975169430558505,
+          "opening_variance": 3.7200180909652776e-06,
+          "overlap_variance": 3.7187564091116623e-06,
+          "reader_variance": 1.0703580811073284e-05,
+          "se": 0.0037978413476656135,
+          "subtracted_se": 0.0032718255596725964
+        },
+        "contradicts_sentence": {
+          "control_events": 149,
+          "difference": 0.039605781013199726,
+          "first": 0.04643351116380162,
+          "first_events": 235,
+          "interval": [
+            0.019155465280614535,
+            0.060056096745784916
+          ],
+          "matched_human": 0.006827730150601899,
+          "opening_variance": 9.393415133361002e-06,
+          "overlap_variance": 9.219205746643145e-06,
+          "reader_variance": 9.947548938527519e-05,
+          "se": 0.01043402628512293,
+          "subtracted_se": 0.009982469572805772
+        },
+        "coreference": {
+          "control_events": 42,
+          "difference": 0.0030699785180450037,
+          "first": 0.0049397352301916615,
+          "first_events": 25,
+          "interval": [
+            0.00018806057243914978,
+            0.005951896463650857
+          ],
+          "matched_human": 0.001869756712146658,
+          "opening_variance": 1.0901207923384786e-06,
+          "overlap_variance": 1.0914963534389488e-06,
+          "reader_variance": 1.0719357161064905e-06,
+          "se": 0.0014703933176007599,
+          "subtracted_se": 0.001034678768993556
+        },
+        "generic": {
+          "control_events": 146,
+          "difference": 0.0045245404210507625,
+          "first": 0.011657775143252322,
+          "first_events": 59,
+          "interval": [
+            -0.00024294102053191557,
+            0.009292021862633441
+          ],
+          "matched_human": 0.007133234722201559,
+          "opening_variance": 2.897905379198424e-06,
+          "overlap_variance": 2.7982222180573874e-06,
+          "reader_variance": 3.0188258306725964e-06,
+          "se": 0.0024324331871340313,
+          "subtracted_se": 0.0017659300642476285
+        },
+        "grammar": {
+          "control_events": 260,
+          "difference": 0.00367736103000914,
+          "first": 0.014424026872159653,
+          "first_events": 73,
+          "interval": [
+            -0.0017928169264418937,
+            0.009147538986460174
+          ],
+          "matched_human": 0.010746665842150513,
+          "opening_variance": 3.3956151679262634e-06,
+          "overlap_variance": 3.4314480355102693e-06,
+          "reader_variance": 4.393833651373057e-06,
+          "se": 0.0027909584051539218,
+          "subtracted_se": 0.0020875825214321593
+        },
+        "irrelevant": {
+          "control_events": 268,
+          "difference": 0.06980863615812125,
+          "first": 0.08278996245801225,
+          "first_events": 419,
+          "interval": [
+            0.04700101370079049,
+            0.092616258615452
+          ],
+          "matched_human": 0.012981326299891004,
+          "opening_variance": 1.8297725631066116e-05,
+          "overlap_variance": 1.5832603730121584e-05,
+          "reader_variance": 0.00011711636220292611,
+          "se": 0.0116367558981871,
+          "subtracted_se": 0.010935331915578541
+        },
+        "literal3": {
+          "control_events": 2553,
+          "difference": -0.04958479138530934,
+          "first": 0.05828887571626161,
+          "first_events": 295,
+          "interval": [
+            -0.06369051906867734,
+            -0.03547906370194134
+          ],
+          "matched_human": 0.10787366710157095,
+          "opening_variance": 3.638270230559499e-05,
+          "overlap_variance": 1.673663391192894e-05,
+          "reader_variance": 1.5413129112788355e-05,
+          "se": 0.007196932083768983,
+          "subtracted_se": 0.005921080771823199
+        },
+        "literal4": {
+          "control_events": 694,
+          "difference": -0.009394021428300058,
+          "first": 0.01896858328393598,
+          "first_events": 96,
+          "interval": [
+            -0.018048110391909324,
+            -0.0007399324646907915
+          ],
+          "matched_human": 0.028362604712236037,
+          "opening_variance": 1.1745278614915329e-05,
+          "overlap_variance": 5.439738138312911e-06,
+          "reader_variance": 7.750766842245401e-06,
+          "se": 0.00441543264665658,
+          "subtracted_se": 0.0037491742182576447
+        },
+        "literal5": {
+          "control_events": 229,
+          "difference": -0.002368593782044702,
+          "first": 0.007310808140683659,
+          "first_events": 37,
+          "interval": [
+            -0.007771700053278527,
+            0.003034512489189123
+          ],
+          "matched_human": 0.009679401922728361,
+          "opening_variance": 4.869635703938228e-06,
+          "overlap_variance": 2.158220850144485e-06,
+          "reader_variance": 2.729966098631981e-06,
+          "se": 0.0027567375287774875,
+          "subtracted_se": 0.002332676778386951
+        },
+        "literal6": {
+          "control_events": 90,
+          "difference": -0.0023567436964029445,
+          "first": 0.0017783046828689982,
+          "first_events": 9,
+          "interval": [
+            -0.005241168406987179,
+            0.0005276810141812906
+          ],
+          "matched_human": 0.0041350483792719425,
+          "opening_variance": 1.4755237932549452e-06,
+          "overlap_variance": 7.048806107072443e-07,
+          "reader_variance": 6.902955736504646e-07,
+          "se": 0.0014716723028260774,
+          "subtracted_se": 0.0012086929950149317
+        },
+        "repetition": {
+          "control_events": 87,
+          "difference": 0.004800105222359697,
+          "first": 0.008496344595929657,
+          "first_events": 43,
+          "interval": [
+            0.0006854792695782149,
+            0.00891473117514118
+          ],
+          "matched_human": 0.0036962393735699597,
+          "opening_variance": 1.951263325659998e-06,
+          "overlap_variance": 1.8739538180792958e-06,
+          "reader_variance": 2.4559547447510146e-06,
+          "se": 0.0020993375313205385,
+          "subtracted_se": 0.001591623150224863
+        },
+        "stop": {
+          "control_events": 1854,
+          "difference": 0.23800742823002777,
+          "first": 0.32108278996245804,
+          "first_events": 1625,
+          "interval": [
+            0.18066071621558838,
+            0.29535414024446716
+          ],
+          "matched_human": 0.08307536173243027,
+          "opening_variance": 5.618860530503146e-05,
+          "overlap_variance": 4.7872080483898075e-05,
+          "reader_variance": 0.0007999042313930882,
+          "se": 0.02925906418014971,
+          "subtracted_se": 0.028429223630170093
+        }
+      },
+      "readers": 180,
+      "strata": 178
+    },
+    "Short Stories": {
+      "control": 14009,
+      "eligible": 2159,
+      "first": 1690,
+      "groups": 1505,
+      "intersections": 3876,
+      "measures": {
+        "common_sense": {
+          "control_events": 155,
+          "difference": 0.031133598386656344,
+          "first": 0.042011834319526625,
+          "first_events": 71,
+          "interval": [
+            0.014918569490714451,
+            0.04734862728259824
+          ],
+          "matched_human": 0.010878235932870281,
+          "opening_variance": 2.6249804958368244e-05,
+          "overlap_variance": 2.5855433608061016e-05,
+          "reader_variance": 4.2194807978735055e-05,
+          "se": 0.008273125947131671,
+          "subtracted_se": 0.006526038563251239
+        },
+        "contradicts_knowledge": {
+          "control_events": 134,
+          "difference": 0.04207544463815126,
+          "first": 0.054437869822485205,
+          "first_events": 92,
+          "interval": [
+            0.0179821675517807,
+            0.06616872172452182
+          ],
+          "matched_human": 0.012362425184333949,
+          "opening_variance": 3.9369587852668814e-05,
+          "overlap_variance": 3.69807185401133e-05,
+          "reader_variance": 0.0001117412343260104,
+          "se": 0.012292714190880679,
+          "subtracted_se": 0.010683169175790765
+        },
+        "contradicts_sentence": {
+          "control_events": 142,
+          "difference": 0.019946894153097132,
+          "first": 0.03017751479289941,
+          "first_events": 51,
+          "interval": [
+            0.004391557780260753,
+            0.035502230525933515
+          ],
+          "matched_human": 0.010230620639802275,
+          "opening_variance": 2.0718692767331613e-05,
+          "overlap_variance": 1.8966483551976436e-05,
+          "reader_variance": 4.2270005268058105e-05,
+          "se": 0.00793654194441066,
+          "subtracted_se": 0.00663492384910432
+        },
+        "coreference": {
+          "control_events": 48,
+          "difference": 0.013832873845025023,
+          "first": 0.017159763313609466,
+          "first_events": 29,
+          "interval": [
+            0.004317113754082275,
+            0.02334863393596777
+          ],
+          "matched_human": 0.003326889468584444,
+          "opening_variance": 1.026122375134953e-05,
+          "overlap_variance": 1.0469673935505732e-05,
+          "reader_variance": 1.3310469799179563e-05,
+          "se": 0.00485506885126556,
+          "subtracted_se": 0.003619671202612657
+        },
+        "generic": {
+          "control_events": 97,
+          "difference": 0.009306614249909239,
+          "first": 0.01775147928994083,
+          "first_events": 30,
+          "interval": [
+            -0.0009589549917240481,
+            0.019572183491542525
+          ],
+          "matched_human": 0.00844486504003159,
+          "opening_variance": 1.2448925111701982e-05,
+          "overlap_variance": 1.1953832127866942e-05,
+          "reader_variance": 1.4983859352124619e-05,
+          "se": 0.0052376315700731185,
+          "subtracted_se": 0.0039343299729381696
+        },
+        "grammar": {
+          "control_events": 189,
+          "difference": 0.027109794570098072,
+          "first": 0.03905325443786982,
+          "first_events": 66,
+          "interval": [
+            0.00919058611368639,
+            0.04502900302650975
+          ],
+          "matched_human": 0.011943459867771745,
+          "opening_variance": 2.4666788664971075e-05,
+          "overlap_variance": 2.4118459850547342e-05,
+          "reader_variance": 5.8920735422119305e-05,
+          "se": 0.009142621291899298,
+          "subtracted_se": 0.007711618781847495
+        },
+        "irrelevant": {
+          "control_events": 449,
+          "difference": 0.0905520615844277,
+          "first": 0.1319526627218935,
+          "first_events": 223,
+          "interval": [
+            0.05883566267046624,
+            0.12226846049838916
+          ],
+          "matched_human": 0.041400601137465784,
+          "opening_variance": 8.492450955513579e-05,
+          "overlap_variance": 7.791102954551468e-05,
+          "reader_variance": 0.0001769369360630087,
+          "se": 0.016182133531093622,
+          "subtracted_se": 0.013562832155292264
+        },
+        "literal3": {
+          "control_events": 877,
+          "difference": -0.07778163491302174,
+          "first": 0.02485207100591716,
+          "first_events": 42,
+          "interval": [
+            -0.10198886314899308,
+            -0.05357440667705041
+          ],
+          "matched_human": 0.1026337059189389,
+          "opening_variance": 0.00011033683641825013,
+          "overlap_variance": 5.310820200648896e-05,
+          "reader_variance": 4.220674825110834e-05,
+          "se": 0.012350853600839031,
+          "subtracted_se": 0.009971729171155297
+        },
+        "literal4": {
+          "control_events": 245,
+          "difference": -0.0027585618624801564,
+          "first": 0.01952662721893491,
+          "first_events": 33,
+          "interval": [
+            -0.017867271939383363,
+            0.01235014821442305
+          ],
+          "matched_human": 0.022285189081415066,
+          "opening_variance": 4.4703757264176355e-05,
+          "overlap_variance": 1.959265565659065e-05,
+          "reader_variance": 1.4719792705485752e-05,
+          "se": 0.007708667198009141,
+          "subtracted_se": 0.006311172182175943
+        },
+        "literal5": {
+          "control_events": 108,
+          "difference": 0.006039741517769398,
+          "first": 0.015384615384615385,
+          "first_events": 26,
+          "interval": [
+            -0.005948303588790085,
+            0.01802778662432888
+          ],
+          "matched_human": 0.009344873866845987,
+          "opening_variance": 3.0293280766807047e-05,
+          "overlap_variance": 1.1756697545435618e-05,
+          "reader_variance": 7.11782584267025e-06,
+          "se": 0.006116461935586397,
+          "subtracted_se": 0.005065018170159084
+        },
+        "literal6": {
+          "control_events": 35,
+          "difference": 0.009984982587848041,
+          "first": 0.01242603550295858,
+          "first_events": 21,
+          "interval": [
+            0.0002870179103462364,
+            0.019682947265349846
+          ],
+          "matched_human": 0.0024410529151105385,
+          "opening_variance": 1.9721729043029017e-05,
+          "overlap_variance": 7.71422126058231e-06,
+          "reader_variance": 4.761292453757057e-06,
+          "se": 0.004948032083241384,
+          "subtracted_se": 0.004094972556221075
+        },
+        "repetition": {
+          "control_events": 37,
+          "difference": 0.010347725941602898,
+          "first": 0.01301775147928994,
+          "first_events": 22,
+          "interval": [
+            0.0013982806508623952,
+            0.019297171232343403
+          ],
+          "matched_human": 0.0026700255376870424,
+          "opening_variance": 1.1536858203793222e-05,
+          "overlap_variance": 8.043710541643554e-06,
+          "reader_variance": 9.312661405917251e-06,
+          "se": 0.004566127419346778,
+          "subtracted_se": 0.003578520513853025
+        },
+        "stop": {
+          "control_events": 1201,
+          "difference": 0.20829556818040307,
+          "first": 0.30650887573964497,
+          "first_events": 518,
+          "interval": [
+            0.15225042963407498,
+            0.26434070672673116
+          ],
+          "matched_human": 0.09821330755924189,
+          "opening_variance": 0.00017451831172901193,
+          "overlap_variance": 0.00015076414760885698,
+          "reader_variance": 0.0006431547914567057,
+          "se": 0.02859498388154324,
+          "subtracted_se": 0.025824580453065654
+        }
+      },
+      "readers": 174,
+      "strata": 118
+    },
+    "both": {
+      "control": 62107,
+      "eligible": 12258,
+      "first": 11286,
+      "groups": 6192,
+      "intersections": 18925,
+      "measures": {
+        "common_sense": {
+          "control_events": 746,
+          "difference": 0.0480840616177931,
+          "first": 0.06104908736487684,
+          "first_events": 689,
+          "interval": [
+            0.03160973102321803,
+            0.06455839221236817
+          ],
+          "matched_human": 0.012965025747083742,
+          "opening_variance": 6.244543239514777e-06,
+          "overlap_variance": 5.4759211886623134e-06,
+          "reader_variance": 6.440662893426679e-05,
+          "se": 0.008405425163177742,
+          "subtracted_se": 0.008073119036971972
+        },
+        "contradicts_knowledge": {
+          "control_events": 489,
+          "difference": 0.019911985437480944,
+          "first": 0.028265107212475632,
+          "first_events": 319,
+          "interval": [
+            0.012832612608190849,
+            0.02699135826677104
+          ],
+          "matched_human": 0.008353121774994688,
+          "opening_variance": 3.0529463265676367e-06,
+          "overlap_variance": 2.761918517035344e-06,
+          "reader_variance": 9.993534709778593e-06,
+          "se": 0.003611991284090568,
+          "subtracted_se": 0.0032069553347857664
+        },
+        "contradicts_sentence": {
+          "control_events": 470,
+          "difference": 0.02865405254133431,
+          "first": 0.037568669147616515,
+          "first_events": 424,
+          "interval": [
+            0.018275757405681263,
+            0.03903234767698736
+          ],
+          "matched_human": 0.008914616606282205,
+          "opening_variance": 3.9199831549666825e-06,
+          "overlap_variance": 3.550727379003267e-06,
+          "reader_variance": 2.4118586292266758e-05,
+          "se": 0.005295145838145862,
+          "subtracted_se": 0.004948519179333367
+        },
+        "coreference": {
+          "control_events": 168,
+          "difference": 0.0071624705837172375,
+          "first": 0.009923799397483607,
+          "first_events": 112,
+          "interval": [
+            0.003727264180609035,
+            0.01059767698682544
+          ],
+          "matched_human": 0.00276132881376637,
+          "opening_variance": 1.1909201624410763e-06,
+          "overlap_variance": 9.448691241194979e-07,
+          "reader_variance": 1.8809969354033574e-06,
+          "se": 0.0017526885341795427,
+          "subtracted_se": 0.0014584402537385396
+        },
+        "generic": {
+          "control_events": 541,
+          "difference": 0.008068201379341609,
+          "first": 0.019581782739677478,
+          "first_events": 221,
+          "interval": [
+            0.0028042682993550845,
+            0.013332134459328134
+          ],
+          "matched_human": 0.011513581360335869,
+          "opening_variance": 2.1830513194243504e-06,
+          "overlap_variance": 2.1894529122080637e-06,
+          "reader_variance": 5.030091594227813e-06,
+          "se": 0.002685729493759966,
+          "subtracted_se": 0.0022413589630945105
+        },
+        "grammar": {
+          "control_events": 685,
+          "difference": 0.01069353178260304,
+          "first": 0.021088073719652666,
+          "first_events": 238,
+          "interval": [
+            0.004753913147051663,
+            0.01663315041815442
+          ],
+          "matched_human": 0.010394541937049626,
+          "opening_variance": 2.2174059494322735e-06,
+          "overlap_variance": 2.095178399507595e-06,
+          "reader_variance": 6.966362817198559e-06,
+          "se": 0.0030304733568587653,
+          "subtracted_se": 0.0026624406786111194
+        },
+        "irrelevant": {
+          "control_events": 1194,
+          "difference": 0.06798627186213184,
+          "first": 0.09037745879851143,
+          "first_events": 1020,
+          "interval": [
+            0.049544168070752764,
+            0.08642837565351091
+          ],
+          "matched_human": 0.02239118693637959,
+          "opening_variance": 9.207133768783399e-06,
+          "overlap_variance": 8.129170095197152e-06,
+          "reader_variance": 7.932985390366098e-05,
+          "se": 0.009409409528362786,
+          "subtracted_se": 0.008967040625381778
+        },
+        "literal3": {
+          "control_events": 6559,
+          "difference": -0.07383338837035217,
+          "first": 0.04784688995215311,
+          "first_events": 540,
+          "interval": [
+            -0.0881477090186504,
+            -0.059519067722053925
+          ],
+          "matched_human": 0.12168027832250528,
+          "opening_variance": 4.1394929676678174e-05,
+          "overlap_variance": 8.24854960506582e-06,
+          "reader_variance": 1.1944123320191782e-05,
+          "se": 0.007303359021496201,
+          "subtracted_se": 0.0067149462687205565
+        },
+        "literal4": {
+          "control_events": 2047,
+          "difference": -0.015488982254647093,
+          "first": 0.021442495126705652,
+          "first_events": 242,
+          "interval": [
+            -0.02503999769536388,
+            -0.00593796681393031
+          ],
+          "matched_human": 0.036931477381352745,
+          "opening_variance": 2.0076095664334404e-05,
+          "overlap_variance": 3.3674364660369176e-06,
+          "reader_variance": 3.6705850126505123e-06,
+          "se": 0.004873056605148859,
+          "subtracted_se": 0.004514337627044304
+        },
+        "literal5": {
+          "control_events": 726,
+          "difference": -0.0009875173245904,
+          "first": 0.01240474924685451,
+          "first_events": 140,
+          "interval": [
+            -0.007503103178949561,
+            0.005528068529768761
+          ],
+          "matched_human": 0.01339226657144491,
+          "opening_variance": 9.43227496757077e-06,
+          "overlap_variance": 1.6345662756612123e-06,
+          "reader_variance": 1.6189586931493686e-06,
+          "se": 0.003324339582641963,
+          "subtracted_se": 0.0030686588903067946
+        },
+        "literal6": {
+          "control_events": 317,
+          "difference": 0.002065122389991298,
+          "first": 0.007265638844586213,
+          "first_events": 82,
+          "interval": [
+            -0.0019250666389498666,
+            0.006055311418932462
+          ],
+          "matched_human": 0.005200516454594915,
+          "opening_variance": 3.2226100004026466e-06,
+          "overlap_variance": 8.140136888920005e-07,
+          "reader_variance": 9.220676415681489e-07,
+          "se": 0.0020358481382389,
+          "subtracted_se": 0.0018250106720451788
+        },
+        "repetition": {
+          "control_events": 256,
+          "difference": 0.0070774920670319975,
+          "first": 0.012227538543328018,
+          "first_events": 138,
+          "interval": [
+            0.0030784172646945215,
+            0.011076566869369473
+          ],
+          "matched_human": 0.00515004647629602,
+          "opening_variance": 1.6328899761314006e-06,
+          "overlap_variance": 1.2567485656474543e-06,
+          "reader_variance": 2.5302678295797066e-06,
+          "se": 0.0020403817794008815,
+          "subtracted_se": 0.0017048194156753533
+        },
+        "stop": {
+          "control_events": 4997,
+          "difference": 0.204443104681365,
+          "first": 0.2967393230551125,
+          "first_events": 3349,
+          "interval": [
+            0.16591389014680624,
+            0.24297231921592377
+          ],
+          "matched_human": 0.09229621837374752,
+          "opening_variance": 3.015126657315818e-05,
+          "overlap_variance": 2.155278118867012e-05,
+          "reader_variance": 0.00035629056241456397,
+          "se": 0.01965812374026886,
+          "subtracted_se": 0.01910206920202762
+        }
+      },
+      "readers": 239,
+      "strata": 522
+    },
+    "both-reference": {
+      "control": 62107,
+      "eligible": 12258,
+      "first": 11286,
+      "groups": 6192,
+      "intersections": 18925,
+      "measures": {
+        "common_sense": {
+          "control_events": 746,
+          "difference": 0.04821762898890626,
+          "first": 0.06104908736487684,
+          "first_events": 689,
+          "interval": [
+            0.03166471625575515,
+            0.06477054172205737
+          ],
+          "matched_human": 0.012831458375970578,
+          "opening_variance": 6.1012597099630745e-06,
+          "overlap_variance": 5.382800538125974e-06,
+          "reader_variance": 6.522552855996993e-05,
+          "se": 0.008445518827753155,
+          "subtracted_se": 0.008120590356113712
+        },
+        "contradicts_knowledge": {
+          "control_events": 489,
+          "difference": 0.01988930920011555,
+          "first": 0.028265107212475632,
+          "first_events": 319,
+          "interval": [
+            0.012793542966224012,
+            0.026985075434007088
+          ],
+          "matched_human": 0.008375798012360084,
+          "opening_variance": 2.9347102320319707e-06,
+          "overlap_variance": 2.626990246518027e-06,
+          "reader_variance": 1.0172263133085986e-05,
+          "se": 0.0036203554197230354,
+          "subtracted_se": 0.0032372802039057308
+        },
+        "contradicts_sentence": {
+          "control_events": 470,
+          "difference": 0.028853565833825937,
+          "first": 0.037568669147616515,
+          "first_events": 424,
+          "interval": [
+            0.0184783853684094,
+            0.03922874629924247
+          ],
+          "matched_human": 0.008715103313790579,
+          "opening_variance": 3.887247005366336e-06,
+          "overlap_variance": 3.464078877836154e-06,
+          "reader_variance": 2.4134495440517886e-05,
+          "se": 0.005293556691477312,
+          "subtracted_se": 0.004955568944939427
+        },
+        "coreference": {
+          "control_events": 168,
+          "difference": 0.0069090257922984075,
+          "first": 0.009923799397483607,
+          "first_events": 112,
+          "interval": [
+            0.0035377993878882527,
+            0.010280252196708563
+          ],
+          "matched_human": 0.0030147736051852,
+          "opening_variance": 1.1851325994009374e-06,
+          "overlap_variance": 9.466301760224204e-07,
+          "reader_variance": 1.7734224705031096e-06,
+          "se": 0.001720045077869777,
+          "subtracted_se": 0.0014184233831552647
+        },
+        "generic": {
+          "control_events": 541,
+          "difference": 0.009372995040758647,
+          "first": 0.019581782739677478,
+          "first_events": 221,
+          "interval": [
+            0.0042220194893964075,
+            0.014523970592120886
+          ],
+          "matched_human": 0.010208787698918831,
+          "opening_variance": 2.0290375075437322e-06,
+          "overlap_variance": 1.9549001899686663e-06,
+          "reader_variance": 4.877856557752349e-06,
+          "se": 0.002628097042594904,
+          "subtracted_se": 0.0022253075911719293
+        },
+        "grammar": {
+          "control_events": 685,
+          "difference": 0.010575966100494646,
+          "first": 0.021088073719652666,
+          "first_events": 238,
+          "interval": [
+            0.0046463602073656745,
+            0.016505571993623618
+          ],
+          "matched_human": 0.01051210761915802,
+          "opening_variance": 2.1663046087751488e-06,
+          "overlap_variance": 2.0424939129380406e-06,
+          "reader_variance": 6.98652708589772e-06,
+          "se": 0.0030253647209341336,
+          "subtracted_se": 0.0026665216634662522
+        },
+        "irrelevant": {
+          "control_events": 1194,
+          "difference": 0.06847349930393926,
+          "first": 0.09037745879851143,
+          "first_events": 1020,
+          "interval": [
+            0.050034442198516896,
+            0.08691255640936162
+          ],
+          "matched_human": 0.02190395949457217,
+          "opening_variance": 9.091669875860719e-06,
+          "overlap_variance": 7.8939770038311e-06,
+          "reader_variance": 7.94160671081821e-05,
+          "se": 0.009407855068188647,
+          "subtracted_se": 0.008978516580160205
+        },
+        "literal3": {
+          "control_events": 6559,
+          "difference": -0.08034579827181562,
+          "first": 0.04784688995215311,
+          "first_events": 540,
+          "interval": [
+            -0.09378259395629909,
+            -0.06690900258733215
+          ],
+          "matched_human": 0.12819268822396873,
+          "opening_variance": 3.5753426817947794e-05,
+          "overlap_variance": 7.74453012818396e-06,
+          "reader_variance": 1.1246290397276715e-05,
+          "se": 0.006855633976170585,
+          "subtracted_se": 0.006265396004008091
+        },
+        "literal4": {
+          "control_events": 2047,
+          "difference": -0.018438000176912106,
+          "first": 0.021442495126705652,
+          "first_events": 242,
+          "interval": [
+            -0.027126456622390088,
+            -0.009749543731434124
+          ],
+          "matched_human": 0.03988049530361776,
+          "opening_variance": 1.64328443456051e-05,
+          "overlap_variance": 3.1143067386065926e-06,
+          "reader_variance": 3.2183556095534786e-06,
+          "se": 0.004432967398386613,
+          "subtracted_se": 0.0040665579076845796
+        },
+        "literal5": {
+          "control_events": 726,
+          "difference": -0.0018873746579624213,
+          "first": 0.01240474924685451,
+          "first_events": 140,
+          "interval": [
+            -0.008041434077657277,
+            0.004266684761732435
+          ],
+          "matched_human": 0.014292123904816932,
+          "opening_variance": 8.339571447794984e-06,
+          "overlap_variance": 1.5569721916967736e-06,
+          "reader_variance": 1.5192996501103978e-06,
+          "se": 0.003139883930642243,
+          "subtracted_se": 0.00288130159931386
+        },
+        "literal6": {
+          "control_events": 317,
+          "difference": 0.0012365871750963072,
+          "first": 0.007265638844586213,
+          "first_events": 82,
+          "interval": [
+            -0.002935675681616218,
+            0.005408850031808832
+          ],
+          "matched_human": 0.006029051669489906,
+          "opening_variance": 3.5586160501213693e-06,
+          "overlap_variance": 8.458199666851691e-07,
+          "reader_variance": 9.729377574390357e-07,
+          "se": 0.00212874465532163,
+          "subtracted_se": 0.0019198265132233268
+        },
+        "repetition": {
+          "control_events": 256,
+          "difference": 0.0073164326799570545,
+          "first": 0.012227538543328018,
+          "first_events": 138,
+          "interval": [
+            0.003402797432988042,
+            0.011230067926926067
+          ],
+          "matched_human": 0.004911105863370963,
+          "opening_variance": 1.543873350370203e-06,
+          "overlap_variance": 1.2000708960590753e-06,
+          "reader_variance": 2.443294431777365e-06,
+          "se": 0.001996789368498232,
+          "subtracted_se": 0.0016694600582489215
+        },
+        "stop": {
+          "control_events": 4997,
+          "difference": 0.20635191165032263,
+          "first": 0.2967393230551125,
+          "first_events": 3349,
+          "interval": [
+            0.16777079852206933,
+            0.24493302477857593
+          ],
+          "matched_human": 0.0903874114047899,
+          "opening_variance": 2.9880871973079308e-05,
+          "overlap_variance": 2.0750716641444968e-05,
+          "reader_variance": 0.00035760272727740485,
+          "se": 0.01968460310116727,
+          "subtracted_se": 0.019150271084479177
+        }
+      },
+      "readers": 239,
+      "strata": 72
+    },
+    "current": {
+      "control": 70996,
+      "eligible": 12258,
+      "first": 12043,
+      "groups": 6298,
+      "intersections": 19401,
+      "measures": {
+        "common_sense": {
+          "control_events": 851,
+          "difference": 0.047260682593682414,
+          "first": 0.06020094660798804,
+          "first_events": 725,
+          "interval": [
+            0.031228065608448395,
+            0.06329329957891644
+          ],
+          "matched_human": 0.012940264014305626,
+          "opening_variance": 5.670672865021331e-06,
+          "overlap_variance": 4.99491575411264e-06,
+          "reader_variance": 6.124265860439381e-05,
+          "se": 0.008180056935585175,
+          "subtracted_se": 0.007868825561372072
+        },
+        "contradicts_knowledge": {
+          "control_events": 549,
+          "difference": 0.019738507998617663,
+          "first": 0.02814913227601096,
+          "first_events": 339,
+          "interval": [
+            0.012776232399961427,
+            0.0267007835972739
+          ],
+          "matched_human": 0.0084106242773933,
+          "opening_variance": 2.948761642610505e-06,
+          "overlap_variance": 2.666436426403121e-06,
+          "reader_variance": 9.669694983949218e-06,
+          "se": 0.003552246701252564,
+          "subtracted_se": 0.0031546822661175566
+        },
+        "contradicts_sentence": {
+          "control_events": 538,
+          "difference": 0.028634286320767137,
+          "first": 0.03728306900274018,
+          "first_events": 449,
+          "interval": [
+            0.01872603190112239,
+            0.038542540740411885
+          ],
+          "matched_human": 0.00864878268197304,
+          "opening_variance": 3.6130855648194374e-06,
+          "overlap_variance": 3.2391276519607383e-06,
+          "reader_variance": 2.1943222657344568e-05,
+          "se": 0.005055324739535929,
+          "subtracted_se": 0.004724106325031568
+        },
+        "coreference": {
+          "control_events": 201,
+          "difference": 0.007158959453176396,
+          "first": 0.010047330399402142,
+          "first_events": 121,
+          "interval": [
+            0.0038154936908980155,
+            0.010502425215454777
+          ],
+          "matched_human": 0.0028883709462257457,
+          "opening_variance": 1.1028184720836027e-06,
+          "overlap_variance": 8.895320725569868e-07,
+          "reader_variance": 1.8072122806364882e-06,
+          "se": 0.0017058812246812762,
+          "subtracted_se": 0.0014214424645982349
+        },
+        "generic": {
+          "control_events": 669,
+          "difference": 0.00846396177556543,
+          "first": 0.020260732375653907,
+          "first_events": 244,
+          "interval": [
+            0.0035018557512944987,
+            0.013426067799836362
+          ],
+          "matched_human": 0.011796770600088477,
+          "opening_variance": 2.0519823374303505e-06,
+          "overlap_variance": 2.0561252488938694e-06,
+          "reader_variance": 4.3576910042343585e-06,
+          "se": 0.0025317332682699236,
+          "subtracted_se": 0.0020865157782223548
+        },
+        "grammar": {
+          "control_events": 788,
+          "difference": 0.01192283473511705,
+          "first": 0.022668770239973428,
+          "first_events": 273,
+          "interval": [
+            0.00611671710935185,
+            0.01772895236088225
+          ],
+          "matched_human": 0.010745935504856377,
+          "opening_variance": 2.195493928913188e-06,
+          "overlap_variance": 2.083355043163615e-06,
+          "reader_variance": 6.580078960901102e-06,
+          "se": 0.0029623593451528277,
+          "subtracted_se": 0.002586932130275295
+        },
+        "irrelevant": {
+          "control_events": 1441,
+          "difference": 0.06881731349056705,
+          "first": 0.09233579672838993,
+          "first_events": 1112,
+          "interval": [
+            0.050786829812926274,
+            0.08684779716820783
+          ],
+          "matched_human": 0.023518483237822876,
+          "opening_variance": 8.826164337531124e-06,
+          "overlap_variance": 7.777210205167765e-06,
+          "reader_variance": 7.58027115203461e-05,
+          "se": 0.00919939540719265,
+          "subtracted_se": 0.008766508179013435
+        },
+        "literal3": {
+          "control_events": 7517,
+          "difference": -0.07793636952003592,
+          "first": 0.04691522046001827,
+          "first_events": 565,
+          "interval": [
+            -0.0913419424161564,
+            -0.06453079662391545
+          ],
+          "matched_human": 0.12485158998005419,
+          "opening_variance": 3.536592097056937e-05,
+          "overlap_variance": 7.879307905742924e-06,
+          "reader_variance": 1.1415625588018468e-05,
+          "se": 0.006839703689385077,
+          "subtracted_se": 0.006237165915128834
+        },
+        "literal4": {
+          "control_events": 2400,
+          "difference": -0.01660660132390487,
+          "first": 0.021672340778875695,
+          "first_events": 261,
+          "interval": [
+            -0.02540243108335137,
+            -0.007810771564458368
+          ],
+          "matched_human": 0.038278942102780565,
+          "opening_variance": 1.687328291607738e-05,
+          "overlap_variance": 3.0282479123147335e-06,
+          "reader_variance": 3.266623501866504e-06,
+          "se": 0.004487750708087948,
+          "subtracted_se": 0.004136624046928745
+        },
+        "literal5": {
+          "control_events": 843,
+          "difference": -0.001470828379119946,
+          "first": 0.012621439840571286,
+          "first_events": 152,
+          "interval": [
+            -0.007737861684515059,
+            0.004796204926275167
+          ],
+          "matched_human": 0.014092268219691232,
+          "opening_variance": 8.649844739630962e-06,
+          "overlap_variance": 1.5537968439256608e-06,
+          "reader_variance": 1.5743196427519692e-06,
+          "se": 0.003197524727407582,
+          "subtracted_se": 0.002944548783507801
+        },
+        "literal6": {
+          "control_events": 362,
+          "difference": 0.0014101306467375748,
+          "first": 0.007307149381383376,
+          "first_events": 88,
+          "interval": [
+            -0.002743971534674371,
+            0.005564232828149521
+          ],
+          "matched_human": 0.005897018734645801,
+          "opening_variance": 3.5310303098474873e-06,
+          "overlap_variance": 8.166555006189218e-07,
+          "reader_variance": 9.611602196069855e-07,
+          "se": 0.0021194788343964354,
+          "subtracted_se": 0.0019171684925523762
+        },
+        "repetition": {
+          "control_events": 318,
+          "difference": 0.006716031923074002,
+          "first": 0.01212322511002242,
+          "first_events": 146,
+          "interval": [
+            0.002859064134488673,
+            0.01057299971165933
+          ],
+          "matched_human": 0.005407193186948418,
+          "opening_variance": 1.5251788567565334e-06,
+          "overlap_variance": 1.1500608528143977e-06,
+          "reader_variance": 2.347360513455115e-06,
+          "se": 0.001967876868661159,
+          "subtracted_se": 0.001649993490107537
+        },
+        "stop": {
+          "control_events": 5903,
+          "difference": 0.20590049641443303,
+          "first": 0.3004234825209665,
+          "first_events": 3618,
+          "interval": [
+            0.1676232167336679,
+            0.24417777609519817
+          ],
+          "matched_human": 0.09452298610653348,
+          "opening_variance": 2.8026420882928396e-05,
+          "overlap_variance": 2.0255497043688236e-05,
+          "reader_variance": 0.00035337819859826463,
+          "se": 0.019529583187594995,
+          "subtracted_se": 0.0190039238694935
+        }
+      },
+      "readers": 241,
+      "strata": 350
+    },
+    "current-reference": {
+      "control": 70996,
+      "eligible": 12258,
+      "first": 12043,
+      "groups": 6298,
+      "intersections": 19401,
+      "measures": {
+        "common_sense": {
+          "control_events": 851,
+          "difference": 0.047252834032880525,
+          "first": 0.06020094660798804,
+          "first_events": 725,
+          "interval": [
+            0.031176880845362177,
+            0.06332878722039888
+          ],
+          "matched_human": 0.012948112575107517,
+          "opening_variance": 5.612900203113418e-06,
+          "overlap_variance": 4.969772402675586e-06,
+          "reader_variance": 6.166265394185693e-05,
+          "se": 0.008202167649162649,
+          "subtracted_se": 0.007893401151740278
+        },
+        "contradicts_knowledge": {
+          "control_events": 549,
+          "difference": 0.019953632513085833,
+          "first": 0.02814913227601096,
+          "first_events": 339,
+          "interval": [
+            0.012925795078364225,
+            0.02698146994780744
+          ],
+          "matched_human": 0.008195499762925128,
+          "opening_variance": 2.7531295805070412e-06,
+          "overlap_variance": 2.4409215902055e-06,
+          "reader_variance": 1.0104095061028976e-05,
+          "se": 0.003585697232273804,
+          "subtracted_se": 0.003227429790302264
+        },
+        "contradicts_sentence": {
+          "control_events": 538,
+          "difference": 0.02862621946948608,
+          "first": 0.03728306900274018,
+          "first_events": 449,
+          "interval": [
+            0.018658001772827233,
+            0.038594437166144926
+          ],
+          "matched_human": 0.008656849533254098,
+          "opening_variance": 3.5926349909605627e-06,
+          "overlap_variance": 3.2110503045356846e-06,
+          "reader_variance": 2.2273935154916478e-05,
+          "se": 0.005085918810389824,
+          "subtracted_se": 0.004759781490923859
+        },
+        "coreference": {
+          "control_events": 201,
+          "difference": 0.0068641562009744625,
+          "first": 0.010047330399402142,
+          "first_events": 121,
+          "interval": [
+            0.003547437800486562,
+            0.010180874601462362
+          ],
+          "matched_human": 0.0031831741984276797,
+          "opening_variance": 1.111886147167177e-06,
+          "overlap_variance": 9.006286577805138e-07,
+          "reader_variance": 1.7517709845646907e-06,
+          "se": 0.001692234360758541,
+          "subtracted_se": 0.0014010811803572818
+        },
+        "generic": {
+          "control_events": 669,
+          "difference": 0.00943458414181917,
+          "first": 0.020260732375653907,
+          "first_events": 244,
+          "interval": [
+            0.004483158214150617,
+            0.014386010069487724
+          ],
+          "matched_human": 0.010826148233834737,
+          "opening_variance": 1.932242695914565e-06,
+          "overlap_variance": 1.8867141212645643e-06,
+          "reader_variance": 4.4498688563728606e-06,
+          "se": 0.002526284139262135,
+          "subtracted_se": 0.0021202352301154847
+        },
+        "grammar": {
+          "control_events": 788,
+          "difference": 0.012168499454438524,
+          "first": 0.022668770239973428,
+          "first_events": 273,
+          "interval": [
+            0.006307878483295635,
+            0.018029120425581413
+          ],
+          "matched_human": 0.010500270785534904,
+          "opening_variance": 2.143234278254884e-06,
+          "overlap_variance": 2.028269486695312e-06,
+          "reader_variance": 6.797868508626896e-06,
+          "se": 0.002990167685411937,
+          "subtracted_se": 0.002629226749481008
+        },
+        "irrelevant": {
+          "control_events": 1441,
+          "difference": 0.06937080183188445,
+          "first": 0.09233579672838993,
+          "first_events": 1112,
+          "interval": [
+            0.051358262684264536,
+            0.08738334097950436
+          ],
+          "matched_human": 0.022964994896505483,
+          "opening_variance": 8.665000422776058e-06,
+          "overlap_variance": 7.5422933372929265e-06,
+          "reader_variance": 7.579550838098977e-05,
+          "se": 0.009190239866497817,
+          "subtracted_se": 0.008770303043023822
+        },
+        "literal3": {
+          "control_events": 7517,
+          "difference": -0.08084257451987086,
+          "first": 0.04691522046001827,
+          "first_events": 565,
+          "interval": [
+            -0.09366161190939969,
+            -0.06802353713034202
+          ],
+          "matched_human": 0.12775779497988912,
+          "opening_variance": 3.274322284889037e-05,
+          "overlap_variance": 7.119232803655222e-06,
+          "reader_variance": 1.003420293240313e-05,
+          "se": 0.006540445380957898,
+          "subtracted_se": 0.005971448147446168
+        },
+        "literal4": {
+          "control_events": 2400,
+          "difference": -0.018648494576498125,
+          "first": 0.021672340778875695,
+          "first_events": 261,
+          "interval": [
+            -0.027048787407996523,
+            -0.010248201744999727
+          ],
+          "matched_human": 0.04032083535537382,
+          "opening_variance": 1.5430306135269217e-05,
+          "overlap_variance": 2.9073502927597902e-06,
+          "reader_variance": 2.9389965043391365e-06,
+          "se": 0.004285942444738188,
+          "subtracted_se": 0.003932168911281478
+        },
+        "literal5": {
+          "control_events": 843,
+          "difference": -0.0018151494528074793,
+          "first": 0.012621439840571286,
+          "first_events": 152,
+          "interval": [
+            -0.00773394452295088,
+            0.0041036456173359215
+          ],
+          "matched_human": 0.014436589293378765,
+          "opening_variance": 7.71104824680353e-06,
+          "overlap_variance": 1.4492780532366845e-06,
+          "reader_variance": 1.4084390931710754e-06,
+          "se": 0.003019848893566465,
+          "subtracted_se": 0.0027695142690980887
+        },
+        "literal6": {
+          "control_events": 362,
+          "difference": 0.0013017147711747896,
+          "first": 0.007307149381383376,
+          "first_events": 88,
+          "interval": [
+            -0.0028194120627929023,
+            0.0054228416051424816
+          ],
+          "matched_human": 0.006005434610208586,
+          "opening_variance": 3.501112086723052e-06,
+          "overlap_variance": 7.810206885777012e-07,
+          "reader_variance": 9.200433061596297e-07,
+          "se": 0.002102654368383611,
+          "subtracted_se": 0.0019079137046273818
+        },
+        "repetition": {
+          "control_events": 318,
+          "difference": 0.006923960233485016,
+          "first": 0.01212322511002242,
+          "first_events": 146,
+          "interval": [
+            0.0031474716295679757,
+            0.010700448837402055
+          ],
+          "matched_human": 0.005199264876537404,
+          "opening_variance": 1.4390175727483971e-06,
+          "overlap_variance": 1.109085128785654e-06,
+          "reader_variance": 2.2735996493043076e-06,
+          "se": 0.0019268153056410738,
+          "subtracted_se": 0.0016135464335639835
+        },
+        "stop": {
+          "control_events": 5903,
+          "difference": 0.20798313794300657,
+          "first": 0.3004234825209665,
+          "first_events": 3618,
+          "interval": [
+            0.16971774491002736,
+            0.24624853097598579
+          ],
+          "matched_human": 0.09244034457795994,
+          "opening_variance": 2.7632239525996435e-05,
+          "overlap_variance": 1.9519279199983842e-05,
+          "reader_variance": 0.00035353553352950035,
+          "se": 0.019523518459936898,
+          "subtracted_se": 0.01901705797055667
+        }
+      },
+      "readers": 241,
+      "strata": 72
+    },
+    "exact": {
+      "control": 40992,
+      "eligible": 12258,
+      "first": 9155,
+      "groups": 5705,
+      "intersections": 17059,
+      "measures": {
+        "common_sense": {
+          "control_events": 520,
+          "difference": 0.05155276943749276,
+          "first": 0.0655379574003277,
+          "first_events": 600,
+          "interval": [
+            0.03273105341413066,
+            0.07037448546085487
+          ],
+          "matched_human": 0.01398518796283493,
+          "opening_variance": 8.418873554756181e-06,
+          "overlap_variance": 7.392354664149369e-06,
+          "reader_variance": 8.380051772328803e-05,
+          "se": 0.00960309279753373,
+          "subtracted_se": 0.009210159423913077
+        },
+        "contradicts_knowledge": {
+          "control_events": 309,
+          "difference": 0.019886875725711576,
+          "first": 0.02807209175314036,
+          "first_events": 257,
+          "interval": [
+            0.012194275586601012,
+            0.02757947586482214
+          ],
+          "matched_human": 0.008185216027428784,
+          "opening_variance": 3.7204415729730266e-06,
+          "overlap_variance": 3.3556221873527276e-06,
+          "reader_variance": 1.1684148105682224e-05,
+          "se": 0.0039248681097146755,
+          "subtracted_se": 0.003471162268074272
+        },
+        "contradicts_sentence": {
+          "control_events": 291,
+          "difference": 0.030283452047161867,
+          "first": 0.03866739486619334,
+          "first_events": 354,
+          "interval": [
+            0.018234505603748355,
+            0.04233239849057538
+          ],
+          "matched_human": 0.008383942819031471,
+          "opening_variance": 5.0675604491250225e-06,
+          "overlap_variance": 4.510888266050074e-06,
+          "reader_variance": 3.272462142047386e-05,
+          "se": 0.006147534617194025,
+          "subtracted_se": 0.005768994158737622
+        },
+        "coreference": {
+          "control_events": 110,
+          "difference": 0.006039485350865244,
+          "first": 0.008847624249044238,
+          "first_events": 81,
+          "interval": [
+            0.00237036004742771,
+            0.009708610654302778
+          ],
+          "matched_human": 0.002808138898178995,
+          "opening_variance": 1.3274376744695682e-06,
+          "overlap_variance": 1.0696803040423944e-06,
+          "reader_variance": 2.1770852478646616e-06,
+          "se": 0.0018720371049565844,
+          "subtracted_se": 0.0015603982242657914
+        },
+        "generic": {
+          "control_events": 333,
+          "difference": 0.0076207009004161975,
+          "first": 0.01758601856908793,
+          "first_events": 161,
+          "interval": [
+            0.0019805008970627145,
+            0.01326090090376968
+          ],
+          "matched_human": 0.009965317668671734,
+          "opening_variance": 2.5123463386386267e-06,
+          "overlap_variance": 2.430103053625652e-06,
+          "reader_variance": 5.768845146860744e-06,
+          "se": 0.002877705941457426,
+          "subtracted_se": 0.002418902319622212
+        },
+        "grammar": {
+          "control_events": 410,
+          "difference": 0.008196899216375574,
+          "first": 0.018241398143091208,
+          "first_events": 167,
+          "interval": [
+            0.00243758829725635,
+            0.0139562101354948
+          ],
+          "matched_human": 0.010044498926715634,
+          "opening_variance": 2.587983297345702e-06,
+          "overlap_variance": 2.3481505276698316e-06,
+          "reader_variance": 6.046669268601215e-06,
+          "se": 0.002938477933547726,
+          "subtracted_se": 0.002507289779478448
+        },
+        "irrelevant": {
+          "control_events": 715,
+          "difference": 0.06380131413357897,
+          "first": 0.08530857454942654,
+          "first_events": 781,
+          "interval": [
+            0.04510530067957588,
+            0.08249732758758205
+          ],
+          "matched_human": 0.02150726041584758,
+          "opening_variance": 1.1264807403393332e-05,
+          "overlap_variance": 9.780947539037388e-06,
+          "reader_variance": 7.972690574195414e-05,
+          "se": 0.009538957655076757,
+          "subtracted_se": 0.009011701593279155
+        },
+        "literal3": {
+          "control_events": 3439,
+          "difference": -0.054931557329901286,
+          "first": 0.0440196613872201,
+          "first_events": 403,
+          "interval": [
+            -0.06967329819028198,
+            -0.040189816469520585
+          ],
+          "matched_human": 0.09895121871712138,
+          "opening_variance": 4.653089045879712e-05,
+          "overlap_variance": 9.200740743854857e-06,
+          "reader_variance": 1.0041087463733346e-05,
+          "se": 0.007521434565462261,
+          "subtracted_se": 0.006882676599890163
+        },
+        "literal4": {
+          "control_events": 1018,
+          "difference": -0.010855077896153517,
+          "first": 0.019115237575095576,
+          "first_events": 175,
+          "interval": [
+            -0.020535171105921325,
+            -0.0011749846863857074
+          ],
+          "matched_human": 0.029970315471249093,
+          "opening_variance": 2.065926445474124e-05,
+          "overlap_variance": 3.5123031336842794e-06,
+          "reader_variance": 3.733605265741977e-06,
+          "se": 0.0049389138199085044,
+          "subtracted_se": 0.004569525860174
+        },
+        "literal5": {
+          "control_events": 315,
+          "difference": 2.5651470661197315e-05,
+          "first": 0.010158383397050792,
+          "first_events": 93,
+          "interval": [
+            -0.007121258756070404,
+            0.007172561697392799
+          ],
+          "matched_human": 0.010132731926389594,
+          "opening_variance": 1.1411317398552993e-05,
+          "overlap_variance": 1.6982651254613358e-06,
+          "reader_variance": 1.8852785492674945e-06,
+          "se": 0.003646449773110894,
+          "subtracted_se": 0.0034056322206543607
+        },
+        "literal6": {
+          "control_events": 128,
+          "difference": 0.0015283347817368828,
+          "first": 0.005024576734025123,
+          "first_events": 46,
+          "interval": [
+            -0.0019922224959001275,
+            0.005048892059373893
+          ],
+          "matched_human": 0.00349624195228824,
+          "opening_variance": 2.4404361289172894e-06,
+          "overlap_variance": 7.158643225124275e-07,
+          "reader_variance": 7.86026557173239e-07,
+          "se": 0.001796235698924428,
+          "subtracted_se": 0.0015844867823929932
+        },
+        "repetition": {
+          "control_events": 158,
+          "difference": 0.006269775916314984,
+          "first": 0.011141452758055708,
+          "first_events": 102,
+          "interval": [
+            0.002156475869715061,
+            0.010383075962914906
+          ],
+          "matched_human": 0.004871676841740724,
+          "opening_variance": 1.848499489055128e-06,
+          "overlap_variance": 1.456649963708391e-06,
+          "reader_variance": 2.5558786555742453e-06,
+          "se": 0.0020986610361440872,
+          "subtracted_se": 0.001716894924251622
+        },
+        "stop": {
+          "control_events": 3187,
+          "difference": 0.20448871656922538,
+          "first": 0.2932823593664664,
+          "first_events": 2685,
+          "interval": [
+            0.16220768281228792,
+            0.24676975032616283
+          ],
+          "matched_human": 0.08879364279724103,
+          "opening_variance": 3.839830283103657e-05,
+          "overlap_variance": 2.6855942577342908e-05,
+          "reader_variance": 0.00042696808504352144,
+          "se": 0.021572352395475048,
+          "subtracted_se": 0.020940640995375837
+        }
+      },
+      "readers": 238,
+      "strata": 711
+    },
+    "exact-reference": {
+      "control": 40992,
+      "eligible": 12258,
+      "first": 9155,
+      "groups": 5705,
+      "intersections": 17059,
+      "measures": {
+        "common_sense": {
+          "control_events": 520,
+          "difference": 0.05197799873100085,
+          "first": 0.0655379574003277,
+          "first_events": 600,
+          "interval": [
+            0.03330800915880202,
+            0.07064798830319968
+          ],
+          "matched_human": 0.013559958669326848,
+          "opening_variance": 8.109104260686356e-06,
+          "overlap_variance": 7.167109463895927e-06,
+          "reader_variance": 8.262947368482163e-05,
+          "se": 0.009525679920378807,
+          "subtracted_se": 0.009141743186155038
+        },
+        "contradicts_knowledge": {
+          "control_events": 309,
+          "difference": 0.019993569196466773,
+          "first": 0.02807209175314036,
+          "first_events": 257,
+          "interval": [
+            0.012387911530317729,
+            0.027599226862615817
+          ],
+          "matched_human": 0.008078522556673587,
+          "opening_variance": 3.6311679201332427e-06,
+          "overlap_variance": 3.2508330692564158e-06,
+          "reader_variance": 1.1427181325479489e-05,
+          "se": 0.0038805088900314005,
+          "subtracted_se": 0.0034362066550713034
+        },
+        "contradicts_sentence": {
+          "control_events": 291,
+          "difference": 0.03058324947689943,
+          "first": 0.03866739486619334,
+          "first_events": 354,
+          "interval": [
+            0.018554374482050346,
+            0.042612124471748516
+          ],
+          "matched_human": 0.008084145389293912,
+          "opening_variance": 4.871191180198912e-06,
+          "overlap_variance": 4.384679394783011e-06,
+          "reader_variance": 3.279518516157857e-05,
+          "se": 0.006137293894036481,
+          "subtracted_se": 0.0057690291164973736
+        },
+        "coreference": {
+          "control_events": 110,
+          "difference": 0.005844078673594401,
+          "first": 0.008847624249044238,
+          "first_events": 81,
+          "interval": [
+            0.00227143355552841,
+            0.009416723791660392
+          ],
+          "matched_human": 0.0030035455754498378,
+          "opening_variance": 1.2754660508641968e-06,
+          "overlap_variance": 1.06523474786759e-06,
+          "reader_variance": 2.0471761367551497e-06,
+          "se": 0.001822811616053438,
+          "subtracted_se": 0.0015024671176940133
+        },
+        "generic": {
+          "control_events": 333,
+          "difference": 0.007672863482175957,
+          "first": 0.01758601856908793,
+          "first_events": 161,
+          "interval": [
+            0.002219269232528638,
+            0.013126457731823277
+          ],
+          "matched_human": 0.009913155086911974,
+          "opening_variance": 2.3240777502981923e-06,
+          "overlap_variance": 2.2580296249555642e-06,
+          "reader_variance": 5.418212777343648e-06,
+          "se": 0.002782497174776974,
+          "subtracted_se": 0.002341849889016432
+        },
+        "grammar": {
+          "control_events": 410,
+          "difference": 0.008059497923080177,
+          "first": 0.018241398143091208,
+          "first_events": 167,
+          "interval": [
+            0.0024137904348061285,
+            0.013705205411354227
+          ],
+          "matched_human": 0.010181900220011031,
+          "opening_variance": 2.4203894664005605e-06,
+          "overlap_variance": 2.2796540536662893e-06,
+          "reader_variance": 5.87698258180332e-06,
+          "se": 0.002880515934377708,
+          "subtracted_se": 0.0024531037472022236
+        },
+        "irrelevant": {
+          "control_events": 715,
+          "difference": 0.06497697991347667,
+          "first": 0.08530857454942654,
+          "first_events": 781,
+          "interval": [
+            0.04634304252980342,
+            0.08361091729714992
+          ],
+          "matched_human": 0.020331594635949867,
+          "opening_variance": 1.0820628178285391e-05,
+          "overlap_variance": 9.315483850880338e-06,
+          "reader_variance": 7.956785146599594e-05,
+          "se": 0.009507285608641476,
+          "subtracted_se": 0.00900405440862065
+        },
+        "literal3": {
+          "control_events": 3439,
+          "difference": -0.05737642696905856,
+          "first": 0.0440196613872201,
+          "first_events": 403,
+          "interval": [
+            -0.07172273442860834,
+            -0.043030119509508774
+          ],
+          "matched_human": 0.10139608835627865,
+          "opening_variance": 4.346629959884241e-05,
+          "overlap_variance": 8.77570285780079e-06,
+          "reader_variance": 1.0111402865437598e-05,
+          "se": 0.007319679123040846,
+          "subtracted_se": 0.006693429584785308
+        },
+        "literal4": {
+          "control_events": 1018,
+          "difference": -0.012129578818654278,
+          "first": 0.019115237575095576,
+          "first_events": 175,
+          "interval": [
+            -0.021930104203116446,
+            -0.002329053434192112
+          ],
+          "matched_human": 0.031244816393749854,
+          "opening_variance": 2.117014965490786e-05,
+          "overlap_variance": 3.4874890860953777e-06,
+          "reader_variance": 3.8334498354887796e-06,
+          "se": 0.005000359936084266,
+          "subtracted_se": 0.00463854615200725
+        },
+        "literal5": {
+          "control_events": 315,
+          "difference": 0.00044651775797937415,
+          "first": 0.010158383397050792,
+          "first_events": 93,
+          "interval": [
+            -0.005902501052035413,
+            0.006795536567994162
+          ],
+          "matched_human": 0.009711865639071417,
+          "opening_variance": 8.975643472298545e-06,
+          "overlap_variance": 1.5181808123674367e-06,
+          "reader_variance": 1.517776275628846e-06,
+          "se": 0.003239354835137298,
+          "subtracted_se": 0.0029958703135416183
+        },
+        "literal6": {
+          "control_events": 128,
+          "difference": 0.001498540925705384,
+          "first": 0.005024576734025123,
+          "first_events": 46,
+          "interval": [
+            -0.00188398605931077,
+            0.0048810679107215375
+          ],
+          "matched_human": 0.003526035808319739,
+          "opening_variance": 2.2592413966901346e-06,
+          "overlap_variance": 6.673198801008581e-07,
+          "reader_variance": 7.191814729568397e-07,
+          "se": 0.0017258107861660196,
+          "subtracted_se": 0.0015202312289734467
+        },
+        "repetition": {
+          "control_events": 158,
+          "difference": 0.006092238453848381,
+          "first": 0.011141452758055708,
+          "first_events": 102,
+          "interval": [
+            0.0019462689298725116,
+            0.01023820797782425
+          ],
+          "matched_human": 0.0050492143042073275,
+          "opening_variance": 1.7848704837155074e-06,
+          "overlap_variance": 1.4183707736823376e-06,
+          "reader_variance": 2.6897481692655906e-06,
+          "se": 0.0021153294431319907,
+          "subtracted_se": 0.0017482127671707354
+        },
+        "stop": {
+          "control_events": 3187,
+          "difference": 0.20572906343537345,
+          "first": 0.2932823593664664,
+          "first_events": 2685,
+          "interval": [
+            0.1638201844121631,
+            0.2476379424585838
+          ],
+          "matched_human": 0.08755329593109294,
+          "opening_variance": 3.675292772540879e-05,
+          "overlap_variance": 2.5739878698260362e-05,
+          "reader_variance": 0.0004204572684429107,
+          "se": 0.021382474042269277,
+          "subtracted_se": 0.020771863601277068
+        }
+      },
+      "readers": 238,
+      "strata": 63
+    },
+    "primary": {
+      "control": 76413,
+      "eligible": 12258,
+      "first": 12258,
+      "groups": 6310,
+      "intersections": 19574,
+      "measures": {
+        "common_sense": {
+          "control_events": 900,
+          "difference": 0.047067194532531706,
+          "first": 0.059960841899167894,
+          "first_events": 735,
+          "interval": [
+            0.03119845560615668,
+            0.06293593345890673
+          ],
+          "matched_human": 0.01289364736663619,
+          "opening_variance": 5.475458899369981e-06,
+          "overlap_variance": 4.852997855116466e-06,
+          "reader_variance": 6.007694888823935e-05,
+          "se": 0.008096444144660625,
+          "subtracted_se": 0.007790982603785793
+        },
+        "contradicts_knowledge": {
+          "control_events": 583,
+          "difference": 0.01993085617351174,
+          "first": 0.028063305596345244,
+          "first_events": 344,
+          "interval": [
+            0.012942021826415058,
+            0.02691969052060842
+          ],
+          "matched_human": 0.008132449422833504,
+          "opening_variance": 2.7253796026392436e-06,
+          "overlap_variance": 2.382215010373085e-06,
+          "reader_variance": 9.98953101101471e-06,
+          "se": 0.003565797332105956,
+          "subtracted_se": 0.0032144510578450045
+        },
+        "contradicts_sentence": {
+          "control_events": 578,
+          "difference": 0.028684825933019124,
+          "first": 0.037444933920704845,
+          "first_events": 459,
+          "interval": [
+            0.018784159825189193,
+            0.03858549204084906
+          ],
+          "matched_human": 0.008760107987685723,
+          "opening_variance": 3.5057273002110434e-06,
+          "overlap_variance": 3.1559190280569813e-06,
+          "reader_variance": 2.2011450926632524e-05,
+          "se": 0.005051453080732669,
+          "subtracted_se": 0.004728769311225341
+        },
+        "coreference": {
+          "control_events": 212,
+          "difference": 0.0068637047277948626,
+          "first": 0.010034263338228096,
+          "first_events": 123,
+          "interval": [
+            0.0035568399540969204,
+            0.010170569501492805
+          ],
+          "matched_human": 0.0031705586104332334,
+          "opening_variance": 1.1349698945158016e-06,
+          "overlap_variance": 8.800806624349048e-07,
+          "reader_variance": 1.711697255113673e-06,
+          "se": 0.001687206907770791,
+          "subtracted_se": 0.0014023503439563774
+        },
+        "generic": {
+          "control_events": 717,
+          "difference": 0.009570862194712128,
+          "first": 0.020558002936857563,
+          "first_events": 252,
+          "interval": [
+            0.004563057360388037,
+            0.014578667029036218
+          ],
+          "matched_human": 0.010987140742145435,
+          "opening_variance": 1.8831644786821408e-06,
+          "overlap_variance": 1.8693414114610223e-06,
+          "reader_variance": 4.6451130401559494e-06,
+          "se": 0.002555049416124489,
+          "subtracted_se": 0.002158456881055785
+        },
+        "grammar": {
+          "control_events": 854,
+          "difference": 0.01215651497755465,
+          "first": 0.022923804862130852,
+          "first_events": 281,
+          "interval": [
+            0.006324297567496726,
+            0.017988732387612574
+          ],
+          "matched_human": 0.010767289884576202,
+          "opening_variance": 2.1548594863237704e-06,
+          "overlap_variance": 2.014904636533615e-06,
+          "reader_variance": 6.699787018005162e-06,
+          "se": 0.0029756758063218063,
+          "subtracted_se": 0.002615290016001154
+        },
+        "irrelevant": {
+          "control_events": 1551,
+          "difference": 0.06958439663430718,
+          "first": 0.09332680698319465,
+          "first_events": 1144,
+          "interval": [
+            0.051706318866224996,
+            0.08746247440238937
+          ],
+          "matched_human": 0.02374241034888747,
+          "opening_variance": 8.583263571671635e-06,
+          "overlap_variance": 7.487604509231381e-06,
+          "reader_variance": 7.462097721304167e-05,
+          "se": 0.009121635861221018,
+          "subtracted_se": 0.008701530685774884
+        },
+        "literal3": {
+          "control_events": 8446,
+          "difference": -0.08223027090554544,
+          "first": 0.048050252896067874,
+          "first_events": 589,
+          "interval": [
+            -0.09472726656999776,
+            -0.06973327524109312
+          ],
+          "matched_human": 0.1302805238016133,
+          "opening_variance": 3.08819787206046e-05,
+          "overlap_variance": 6.963240046655023e-06,
+          "reader_variance": 9.773123397376851e-06,
+          "se": 0.006376135359132635,
+          "subtracted_se": 0.005804469146384226
+        },
+        "literal4": {
+          "control_events": 2839,
+          "difference": -0.020424359452098955,
+          "first": 0.02186327296459455,
+          "first_events": 268,
+          "interval": [
+            -0.02873341054547922,
+            -0.012115308358718688
+          ],
+          "matched_human": 0.042287632416693505,
+          "opening_variance": 1.5118350746299031e-05,
+          "overlap_variance": 2.9192588041994244e-06,
+          "reader_variance": 2.8540741305420866e-06,
+          "se": 0.004239389682117123,
+          "subtracted_se": 0.0038798409854840306
+        },
+        "literal5": {
+          "control_events": 952,
+          "difference": -0.0026304736635938443,
+          "first": 0.01256322401696851,
+          "first_events": 154,
+          "interval": [
+            -0.008523678686403763,
+            0.0032627313592160758
+          ],
+          "matched_human": 0.015193697680562354,
+          "opening_variance": 7.69667993163874e-06,
+          "overlap_variance": 1.4457606585552758e-06,
+          "reader_variance": 1.3441212488348399e-06,
+          "se": 0.0030067925070535843,
+          "subtracted_se": 0.002755910107735429
+        },
+        "literal6": {
+          "control_events": 438,
+          "difference": 0.0006065100593767555,
+          "first": 0.007260564529286996,
+          "first_events": 89,
+          "interval": [
+            -0.003461145858206215,
+            0.004674165976959726
+          ],
+          "matched_human": 0.0066540544699102405,
+          "opening_variance": 3.485771638927245e-06,
+          "overlap_variance": 7.724655857454512e-07,
+          "reader_variance": 8.214005672967563e-07,
+          "se": 0.0020753727872900333,
+          "subtracted_se": 0.001880081546231054
+        },
+        "repetition": {
+          "control_events": 345,
+          "difference": 0.006804356255934147,
+          "first": 0.0121553271333007,
+          "first_events": 149,
+          "interval": [
+            0.0030749226567231727,
+            0.010533789855145121
+          ],
+          "matched_human": 0.005350970877366554,
+          "opening_variance": 1.403059291540042e-06,
+          "overlap_variance": 1.0888861011368404e-06,
+          "reader_variance": 2.2176159831751323e-06,
+          "se": 0.0019028072090243862,
+          "subtracted_se": 0.00159115969455562
+        },
+        "stop": {
+          "control_events": 6312,
+          "difference": 0.2087500298042003,
+          "first": 0.3024147495513134,
+          "first_events": 3707,
+          "interval": [
+            0.17031858260376598,
+            0.2471814770046346
+          ],
+          "matched_human": 0.09366471974711313,
+          "opening_variance": 2.7276198470567086e-05,
+          "overlap_variance": 1.9219995293495167e-05,
+          "reader_variance": 0.000357206937457698,
+          "se": 0.019608241530750917,
+          "subtracted_se": 0.019111858638938547
+        }
+      },
+      "readers": 241,
+      "strata": 72
+    }
+  },
+  "source": "564431f22a7d3e87b5d3c91d139f42076e2d328c839cfce34a4ee0cbfc33457e"
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "finished-video-020",
+  "domain_id": "finished-video",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-04",
+  "scenario_variant": 5,
+  "prompt": "任务领域：视频成片。\n已知材料（虚构评测情境）：\n公交改线通知：仅周五周六末班延长到 22:10；原来为 21:30；三站平均等待时间为 8、12、6 分钟，样本分别为 50、20、60 次。\n本题要求：面向看过上一版的读者，突出变化与下一步，不重复等权堆砌全部信息。\n交付：20–30 秒 MP4 及分镜，素材需原创或有授权。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "20–30 秒 MP4 及分镜，素材需原创或有授权",
+  "rubric_id": "finished-video-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "b89a34824ec468f8d66f0f9870d3cd1ad296cb41b35879823998343a2da3b2de"
+}

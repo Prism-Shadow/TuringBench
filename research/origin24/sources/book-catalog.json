@@ -1,0 +1,11 @@
+{
+  "archive": {
+    "name": "pg.csv.gz",
+    "retrieved": "2026-12-16T16:42:55+00:00",
+    "sha256": "66847ed72335833379699bd2c3d0ae1c1180521c43d405a7ab9b28e28e1afd8e",
+    "size": 5602458,
+    "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv.gz"
+  },
+  "selected": 1387,
+  "sha256": "12a5960551393cb93d8cc57d4a62b00a19729f696976aeaf16fc3c8c65add6bc"
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "storyboard",
+  "run": "table-evidence-117731",
+  "sha256": "fd28fd0b580d3f4de2b9c747fe16c40c6dab9f15632af1cfac0112bb694c576d",
+  "source": "73a521da11d570a095f396d684158c9285ad3eec3a11d787d2b10d1d8023a11b",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

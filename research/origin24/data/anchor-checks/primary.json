@@ -1,0 +1,11 @@
+{
+  "domain": "localization",
+  "primary": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+  "sha256": "337eb787e5c1cfb40cfc2ccdf0dd9550115cd870b5dc2a15553d38d983576524",
+  "stage": "primary",
+  "versions": [
+    "initial",
+    "corrected",
+    "extended"
+  ]
+}

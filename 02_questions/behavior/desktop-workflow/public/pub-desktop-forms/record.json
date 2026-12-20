@@ -1,0 +1,90 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-desktop-forms",
+  "collection": "public-001",
+  "family": "behavior",
+  "domain": "desktop-workflow",
+  "domain_name": "桌面工作流",
+  "title": "在表单中插入两个控件",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://huggingface.co/datasets/ServiceNow/VideoCUA",
+    "fetched_at": "2026-12-06T03:02:56.457540+00:00",
+    "sha256": "840bea415524fe55d5809e9762efc12fe5c0c8e70be75f796357641f3b8d18da",
+    "bytes": 1947588,
+    "github_blob_sha": null,
+    "cache_file": "videocua-OnlyOffice-Forms.zip",
+    "title": "VideoCUA task 41765",
+    "author": "数据集招募的人类桌面操作者；ServiceNow VideoCUA 团队",
+    "publication_date": "2026（数据卡/论文）",
+    "license": "数据卡 MIT；软件画面中的第三方标志与内容须另核对。",
+    "license_url": "https://huggingface.co/datasets/ServiceNow/VideoCUA",
+    "source_group": "dataset:videocua",
+    "human_evidence": "原始 ZIP 内有操作日志和连续视频；已抽看前后画面验证动作与目标一致。仅使用原始动作，不使用后生成的 CoT。",
+    "event_type": "elicited_desktop_demonstration",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "可同时核对动作日志和视频前后状态，能发现只记了鼠标移动却没完成任务的坏样本。",
+    "limitations": [
+      "本次只抽看关键时刻画面，尚未逐帧审核。",
+      "环境、初始文档和坐标分辨率尚未打包，不能直接运行。",
+      "短任务不能代表完整跨文件工作流或人群操作节奏分布；须继续采集长任务。",
+      "操作者身份未提供跨任务关联，划分前需保守按整批数据分组。"
+    ],
+    "inspection": "action_log_and_key_video_frames_reviewed"
+  },
+  "reference": {
+    "locator": "41765/action_log.json 与 41765/video/video.mp4",
+    "files": [
+      {
+        "path": "02_questions/behavior/desktop-workflow/public/pub-desktop-forms/reference.txt",
+        "sha256": "7ca9a7089ff0e3672a6f4b2aeed2542ed736c605076b79dd76b51efd2b804312",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/behavior/desktop-workflow/public/pub-desktop-forms/prompt.md",
+    "materials": [],
+    "prompt_origin": "observed_instruction_translated_and_scoped",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "实际完成目标并有最终画面",
+      "动作时间戳与录像一致",
+      "不以故意拖延、随机抖动代替有效操作"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/behavior/desktop-workflow/public/pub-desktop-forms/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

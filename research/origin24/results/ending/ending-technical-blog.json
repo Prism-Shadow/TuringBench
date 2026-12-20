@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "panels": {
+        "technical-blog": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65"
+      },
+      "reader": "direct-fragments-v1",
+      "replay": null,
+      "version": "ending-1"
+    },
+    "inputs": "c7b869fd5f5929a48342cb3e9941585b46183afb308bf76b68a33a03dec49596",
+    "queries": 6760,
+    "samples": 412,
+    "tasks": "0695284c691e4e07e477d372caa402ea113df76a86be9e3f416e9e2d73efbc24"
+  },
+  "sha256": "902f430c5364fd05a149aff0d7cc87ad7fa44f9e3d4881281f5a0018397bb77d"
+}

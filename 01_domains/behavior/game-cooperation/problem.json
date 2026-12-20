@@ -1,0 +1,9 @@
+{
+  "id": "game-cooperation",
+  "family": "behavior",
+  "name": "游戏协作",
+  "gap_hypothesis": "检验协作行为能否响应队友意图、分工和局面变化。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

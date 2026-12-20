@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "error-recovery",
+  "run": "table-constant-743359",
+  "sha256": "813c4ce1c7a933d1efa0bad99240dedb9a9ef29b0ec7fa0d5d1b9a7e88135e23",
+  "source": "dcdbc0ef633105cc86f1b8e1cbd8e2c69fc4d6d2741259e2d677f0874baf53d6",
+  "weights": "dbb4cab3b8f996b5d9e2ca13d6c1cb7626fb230bf1e344bcd81b542ec025c73c"
+}

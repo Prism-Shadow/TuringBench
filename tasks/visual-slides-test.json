@@ -1,0 +1,23 @@
+{
+  "id": "visual-slides-test",
+  "domain": "visual",
+  "scenario": "slides",
+  "split": "test",
+  "source_group": "original-visual-slides-test",
+  "language": "zh",
+  "prompt": "制作4页16:9演示文稿，用于冷库运营复盘。已知：上月记录12次温度越界，其中8次发生在装卸期间；传感器每5分钟记录一次，因此无法准确确定每次越界持续时长。两项拟议措施：门帘改造18,000元，门开关传感器9,000元；预算30,000元。展示事实、限制、方案与验证计划，不得断言因果或虚构节能收益。提交离线HTML幻灯片及渲染结果，每页使用section.slide。",
+  "output_kind": "slides",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 4
+    },
+    "slide_count": 4
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "architecture",
+  "run": "direct-evidence-743359",
+  "sha256": "6acb68fe857f58dc406afb432822aa806bc9f8cad000b98af531ecb40a8be6ea",
+  "source": "1e31da3c3861a21c7104db3d13e0b7fe739eeb32d461e7f1bce49d28303b276d",
+  "weights": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29"
+}

@@ -1,0 +1,20 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "domain": "personal-essay",
+      "generated": "53fbc51deb05f9ce32eccf145baa992c0fe0e62ba2880d0a6e2f6ccbb2f4ab6a",
+      "links": "15929311f8aac2d02111fd54f8bf4a2ecc1a4849012ed658571d221c6828ef93",
+      "published": "ba845aad8b6c8bc40a6edd62866f05d3ac9fa4d32b561d5d8327717107725cc0",
+      "reader": "direct-fragments-v1",
+      "reference": "0196e4e5b302a3dcd9bf451e3f041684d3a9de6df67cd18ff8e3ab5d95e5b310",
+      "sample": "3660762451b4cb7d08a694b9a6832ae2fccc719774c29144758e35e3aaa9e822",
+      "selection": "592b199e3dee7615754c98ceaca2256131434140ef2d449860bebb2a4089f179"
+    },
+    "inputs": "560d5c76ce6b6c894fb5df5a81437a635261c23bf1a2af47d32471a9472b70a0",
+    "queries": 68500,
+    "samples": 11458,
+    "tasks": "50eb6a776061938cf9137238bc122a2e5153f7ac24c01665932e66a8940d757f"
+  },
+  "sha256": "d898e73b333de07001413e1a3ae633efdd15ce12b46f4e1bf9a0f88b7d136f51"
+}

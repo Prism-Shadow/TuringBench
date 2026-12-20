@@ -1,0 +1,742 @@
+{
+  "schema": "essay-curation-audit/1",
+  "verified": true,
+  "source_candidates": 20,
+  "extraction_model_calls": 20,
+  "agent_corrections": 20,
+  "independent_human_reviews": 0,
+  "formal_accepted": 0,
+  "items": [
+    {
+      "source_id": "essay-next-chuxia-tianye",
+      "reference_sha256": "f83f601083a5214b333da38104bc6fba88ba89069cdaf7e72ee8904d61b326e7",
+      "raw_attempt_sha256": "bccac6a84989b71f9e0e7dc80962153707eeacc3bcd81a171ac6b03a6f93a75b",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "2c7737ac-1918-463e-9811-e29293f1b2af",
+        "usage": {
+          "input_tokens": 2773,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 725,
+          "service_tier": "standard"
+        },
+        "duration_ms": 9531,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "15c8ae075917d1231cd05d17606c07ad7f0e481759bd2b51d448b7d98141775a",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "ada9f6e4f81d5f8d21c4099d5314ef317c797fb70854e2d9cf7912878f603a62",
+      "corrected_quote_count": 6,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "纠正叙述时点与回忆年代倒置；删去不需要的动物学断言，补足劳动和农业变化。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-gongchen-qiaobian",
+      "reference_sha256": "a95e528570c8f4028ce7590b3b8a0a80f48c2d1b6d818d6ff6cf282cbe1c1c5c",
+      "raw_attempt_sha256": "049ddb04e746f1f84f8444624e691f55187d1914a08af160d75798f457dd93a2",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "2db18044-c0f0-43ee-9fff-c10d1f37f21a",
+        "usage": {
+          "input_tokens": 1334,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 403,
+          "service_tier": "standard"
+        },
+        "duration_ms": 5391,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "cda9160b7b70563007fae2784b74d1880c1e9146365f25f561f09e1fb521bd02",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "72ddfb71274f55d1aef8a3581712501c7ff85d4e55724a2dd7dd4909ec39e127",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "移除未经独立查证的古人住房动机，不把诗文背诵作为共同条件。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-boru-chanyi",
+      "reference_sha256": "f7a4307b2c3150dd254ae800bfb6144a9005f428706ff0834270a9e07ba88a8c",
+      "raw_attempt_sha256": "1595eb30f645c9298e354200444ad5a27fdf0e5c5bc5e62035f0eb10dd83f7d5",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "ed5a19dd-6086-4754-8db7-3f2efdb2309b",
+        "usage": {
+          "input_tokens": 3836,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 565,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7546,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "30f8d81beaf815dd23e2a8dc5157a85ea37ace5b804c9f0ec199e98780f2152f",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 14,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "abc764706a2e1966c326043c997c2d9d13446b4cbdc709bba4f8feb640f8127b",
+      "corrected_quote_count": 5,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "删去未核实典故和凭空推定的1990年代起点；重新建立素材与证据的一一对应。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-niaoqi-hewan",
+      "reference_sha256": "b7205641d6fc44f6a8922c198356db2dada959e90d40e9c9df21f65cf6356fab",
+      "raw_attempt_sha256": "f119606ae7e71f5d98a99f5e48e65bbe3cd8adfe08db360ea63bbb95dd3053bb",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "8b768f75-1e9e-4407-ab6e-16789110e341",
+        "usage": {
+          "input_tokens": 4312,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 595,
+          "service_tier": "standard"
+        },
+        "duration_ms": 8360,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "cb602c084d8123dfe73119aab0cc0255734337bd003aab6b6e54c88296518a85",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 4,
+      "agent_review_sha256": "0a8fcfbbdc3d7d84de805c33845d8f02167cf89fa51a8ce57c3a4b4a6c6e44d1",
+      "corrected_quote_count": 6,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "删除孵卵天数、食性及育雏等未独立核实断言；私人观察保留为素材。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-hangchuan",
+      "reference_sha256": "3e70aa6fda43366055103b36743a85342bdcf8bef881862cf06d99096b022e25",
+      "raw_attempt_sha256": "e21f8bcca6d7cc7b4dd92bcb1106337e531e3b5f318c3f4793f8b87bc54bb99d",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "48d0b56f-a090-4517-b3d8-ceb280bab73c",
+        "usage": {
+          "input_tokens": 1359,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 431,
+          "service_tier": "standard"
+        },
+        "duration_ms": 6313,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "13df04e7d4964611188579182f1211b9907d6a4cc210d84d121c81a20d83408b",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 6,
+      "original_unmatched_quotes": 1,
+      "agent_review_sha256": "4d7875a0c0c53693d0b4bd1d451e7b5168519fe5fdd27a3becf9a5a5f4afeb2c",
+      "corrected_quote_count": 6,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-lvxing",
+      "reference_sha256": "d5abe42dac37ee0f40931aae009052ede4cf1ca4fd6f2eba177c6bf6308594ed",
+      "raw_attempt_sha256": "c1b44322dcb0eb466dd64f741891b60a76c944007f7c1e17a0e6b14d7ac96ff9",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "9f74986e-96f6-4e91-afd7-f9ab7147b7c2",
+        "usage": {
+          "input_tokens": 3494,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 559,
+          "service_tier": "standard"
+        },
+        "duration_ms": 8875,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "2f57e68e90498e54bbf252ad3f04988f99b61b9b77f21dc1c87dcec6db6814dd",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "43dc0097df805565a44dd4e67dac6626a4ecd37e1e6d6ca0e2e42a92cf1fd045",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-nanjing",
+      "reference_sha256": "37ccb6d8d690769ad77185f76a66068b420fae8eb49a2b989a7008a387bfa18f",
+      "raw_attempt_sha256": "696c0ac5050371c97889b1f64f8d5ad28becd79fd408cc3772a9a788df87afcb",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "dfafba81-f744-4135-a41a-b295d2feca60",
+        "usage": {
+          "input_tokens": 2658,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 520,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7437,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "2eb292ab9049212b80d59b7488199ce11d0fe721d9263ea7da587c91372aaaec",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 2,
+      "agent_review_sha256": "1af752d6297b11fa092eaa8051e9d15d2bf27527e480192ed30487041a59c6c3",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-chide",
+      "reference_sha256": "30d05637afa1b6f21dbda4c6c6501d26de6d93710d8d532f378a5813cee71298",
+      "raw_attempt_sha256": "4caac04c5079b5551123e0a5506b2066c65d622d177c3609336528bda9928b18",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "d76c2105-a649-40c0-ab61-7b9e780e835b",
+        "usage": {
+          "input_tokens": 2351,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 700,
+          "service_tier": "standard"
+        },
+        "duration_ms": 9188,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "f3ce8da5a3881685ff23f878925aa3f56231243619b6b665065cbae781e0a02d",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "ee7ffee7333e8608efd7ddee2b197aac220227b822724c90c13ff7b645f7fdba",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-gongyuan",
+      "reference_sha256": "0c35efdabe7914dca2aabbb9c470e45d656987281b08c7d388283d6c8e02b200",
+      "raw_attempt_sha256": "603431d117cd26ba9be5a92b589a352ac62d4877f81ce391ea25cdd89532432e",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "0846bf99-45f0-4ace-87b1-773bcc7c7cf3",
+        "usage": {
+          "input_tokens": 3081,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 506,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7359,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "4bbf40e0e200f9b00f2296518cdda624e3f11e855cebcb643882edc0278c9e4c",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "60b478d6c971f97bc306e25cfd1f3cf399d1988fc51ef43c042e43d5d47cbfd2",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "删除不准确的雪莱配偶身份归类；不强行按刊发年推定旅行年。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-zhu-tanzhe",
+      "reference_sha256": "fa24bed70f6bbf757c542c1e85eaf66a9c13d4b25a46a7a6731631242cd6ffce",
+      "raw_attempt_sha256": "2daa849827ca0e43e148a6f80afec20152eb792ac29025c62b7e4c2c9bb2120c",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "1bc4ba04-6113-4faf-91e6-36acec900725",
+        "usage": {
+          "input_tokens": 2176,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 475,
+          "service_tier": "standard"
+        },
+        "duration_ms": 6891,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "bda874a226785d8d0165c93a0fa93eaf92a16dbd8b80210c11c94a5364bedba0",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 1,
+      "agent_review_sha256": "ff3f4dc63f7ce7393e09f0c9dd768b81c39685cbaf2f3bc10676ae17b59a7151",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-wushan",
+      "reference_sha256": "5c0e70125ca414bf47771e69fd5dd8dc600367371cd6f618737a3d7ffd2355b2",
+      "raw_attempt_sha256": "1faeeb691f590717a25528e6a33c24d822ae47f91c5d454c5f8ce3951cf0b2e7",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "f93477c9-9c4c-475c-98cb-e9a660e79427",
+        "usage": {
+          "input_tokens": 1399,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 451,
+          "service_tier": "standard"
+        },
+        "duration_ms": 6360,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "ac0b48fe8a77d2fa1dd93e81c9258ad5e37faaae24906b29b485c8fb1faeb467",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "c224b6aead8da70dc5e01a4b290cf898360b2b327a40194d58fe7c0d4efa2aa2",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "去除唯一景点的绝对判断、未查证年代与原作核心比喻。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-liukaiqu",
+      "reference_sha256": "4170fe99aec857b8876cafd58a3e479bc889f20f1eb414e910e3ea41e8421037",
+      "raw_attempt_sha256": "5f338a078140b0a92270130f76f330180cc16abdc1313d23cfa700379388adb1",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "09c67a51-bb1d-4652-88d6-f7d3ba18fbbc",
+        "usage": {
+          "input_tokens": 1350,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 464,
+          "service_tier": "standard"
+        },
+        "duration_ms": 6703,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "bc26d0c97aa9938ef378710d6a50ee431e3527f182c39e6257ace03316b9d66e",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 2,
+      "agent_review_sha256": "5786d99fa2107422e90efcd2c0b3dfc705e52f5ede98d7d9d4c89ee81f2a89eb",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-zengmengpu",
+      "reference_sha256": "2d9deda614cfbd6ca1ac955770129c5b3dd482d37cb85c2b9c1e74f0ced7e668",
+      "raw_attempt_sha256": "36e455c07789c9ff97e3099ae0c0305403398a5a9bfa1433d13cc20175c017e2",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "7385cd11-22be-4a79-bc6a-68975345ba09",
+        "usage": {
+          "input_tokens": 1742,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 603,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7953,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "0ba4809f942f146f28146f98b379e2305259dab2cf728e6cf8c2df93ac94df1a",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "6cd49dc5986a374efb510ba79554f9ea9b7f80234f7c49639750670eba073af9",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "明确原文七八年与起止年不一致，不能直接作史实评分金标准。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-hongxuefan",
+      "reference_sha256": "3e380887b503cdba9b9045d62dac6787f47567352aa23feff4c2115d383cce91",
+      "raw_attempt_sha256": "35af84370f8352fd5499d35d5013a9ad6ce92afeffefaef76bfe066dfa4bad09",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "24ef5c9b-7823-4826-94a6-c01ce24fd047",
+        "usage": {
+          "input_tokens": 1923,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 471,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7937,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "76b77701ca85785abf5656d4ad25b73f5d9d82441de9ea667f0f4e4fa39dd729",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "55188672df8f1d574c42e08de1c6cb40a9f70d1a0b8be237632a80f58539a1ec",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-wangyuqi",
+      "reference_sha256": "760a577bafab2c34a9dc2114611910e6ad68038eb8473c026cf53d9e62a122c4",
+      "raw_attempt_sha256": "adf85c1c5a7809780b992b2ddd7a70e8c10b9e466a585fa55c1cc20973179566",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "8c31a339-58e5-40cd-83a9-50b699550b94",
+        "usage": {
+          "input_tokens": 944,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 458,
+          "service_tier": "standard"
+        },
+        "duration_ms": 8109,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "c888c6427ad104e2941c66ed3f713e855771303594cc726cc99a570d78d48e0f",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "95e90e872a5234d534eeb4d0d269610dbd518c7d54380b1296c8572c14272d2e",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "把短信明确为简短信件，删除照搬的游览排比。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-yu-xuye",
+      "reference_sha256": "2ac586f6850846d11b13544502cb310af80d79c577cd27da3bf0b1ecb051fb6a",
+      "raw_attempt_sha256": "53852c4e68f33eb7a95cffb133b047fbd57fbad54dea6ca2546e62b3e5f45228",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "2b5f616b-8fc6-45c3-9b45-2d716235ab5c",
+        "usage": {
+          "input_tokens": 2283,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 609,
+          "service_tier": "standard"
+        },
+        "duration_ms": 10172,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "461b0c72cf12a4b5fa8d5849831558ddc39e0c08e516cb6a8fad5ae0b91cef50",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 4,
+      "agent_review_sha256": "55949b32ca8ec4582754e2206e731f4cd8d8770e02c8088412978de230ea0718",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-xiao-shimian",
+      "reference_sha256": "702eb148744dddce9f9e59b5c1ff14037921c4dfdd816d67b8d15497cc62e43f",
+      "raw_attempt_sha256": "006fe185f7e6fc0af7251764d9761fcf24b9d493a240b04a759786b32e1b3dd9",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "cdff6b5e-e523-47bd-ba59-225c2788ceb0",
+        "usage": {
+          "input_tokens": 1415,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 487,
+          "service_tier": "standard"
+        },
+        "duration_ms": 6797,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "ba4a399d94deaa62c5507ef7455e376731373828a6400111f2fb0449e2a856ee",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 1,
+      "agent_review_sha256": "3b28eb3a48d5f2ecdf7e19524c8f63951619acb44e5d26033c0c4f98f7d528da",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-xiao-chudong",
+      "reference_sha256": "fabfd1e7b0103df363b20b647144b0644916f4842579c7436f7a9258153b6e3c",
+      "raw_attempt_sha256": "f2bdb76fbb1c7ba1259651c514bc6f5a71c929c397485a2e97ff0b31196ce534",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "90812d6c-6216-4235-8020-0bd918506510",
+        "usage": {
+          "input_tokens": 1191,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 654,
+          "service_tier": "standard"
+        },
+        "duration_ms": 10234,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "2bb044d8b55da9abd8bb7ddff5cd9dc39f267d3a9353a0be2a9f011f3304b79b",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 9,
+      "original_unmatched_quotes": 1,
+      "agent_review_sha256": "3ee0f4685e18ca2dc55bd6da5c8d11eb04f810381af63c324e4ba9fc65f9b042",
+      "corrected_quote_count": 9,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "删除原作意象及结尾表达提示，保留动作和情境。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-xiao-laixin",
+      "reference_sha256": "66fb28e7996176de846738362542773403f1bc711e48328f24c77b85a7b0772c",
+      "raw_attempt_sha256": "bb5848f9b595c2e1fe83ea9927aa0b6d6a185f7ae620d6fbfe5fb37f9cbff05a",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "040fa64a-e27a-4d53-99da-6a78f895a239",
+        "usage": {
+          "input_tokens": 728,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 405,
+          "service_tier": "standard"
+        },
+        "duration_ms": 7625,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "fa026c1551ca5d99403f3838a1eb1092d793fcac86effffeee21095908e6d937",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 6,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "1e2f255db19e27724b6e30e0525afef6fc0c4219e3b0063dccd21262697b38c8",
+      "corrected_quote_count": 6,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    },
+    {
+      "source_id": "essay-next-xiao-xiaye-real",
+      "reference_sha256": "ea4852e15da2747c1b583747beef709093cfef0da49e45e6062aece7cc0c172c",
+      "raw_attempt_sha256": "f53278a3239519c437f67f9bf5185376c9ba1eab353697379d534b6d63a203ba",
+      "receipt": {
+        "protocol": "anthropic",
+        "provider_host": "api.deepseek.com",
+        "requested_model": "deepseek-v4-pro",
+        "response_model": "deepseek-v4-pro",
+        "request_id": "a880cdfc-bc50-4346-ba10-44ce8478c47e",
+        "usage": {
+          "input_tokens": 1488,
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "output_tokens": 623,
+          "service_tier": "standard"
+        },
+        "duration_ms": 9250,
+        "stop_reason": "end_turn",
+        "prompt_sha256": "1e6580db6af1ec6b973a5c86dd8e4c274ad62fdd32ce69986dd0dd22b256e312",
+        "max_tokens": 2400,
+        "temperature": 0,
+        "cost_usd": null,
+        "thinking": "disabled",
+        "version_note": "Response model is provider-reported; alias immutability is not established."
+      },
+      "original_quote_count": 7,
+      "original_unmatched_quotes": 0,
+      "agent_review_sha256": "4b1801b58e5ad184bebe473e8ded1196fc23aa66ede7552b6137cd0299a05732",
+      "corrected_quote_count": 7,
+      "corrected_quotes_matched": true,
+      "agent_changes": [
+        "去除原作结尾鞋声的表达，以事实性关系变化替代。",
+        "证据仅验证原文位置；语义充分性和公平性仍待独立人工审核。"
+      ],
+      "independent_human_review": false
+    }
+  ],
+  "qualification": "Exact quote location verifies provenance, not semantic sufficiency, fairness or authorship. Corrections are agent work, not human approval."
+}

@@ -1,0 +1,100 @@
+{
+  "history": "d8d2f86ae63c74c14c69391583ecfea559262c0acf2bfd945b445781a2905c19",
+  "level_chars": 3501,
+  "panels": {
+    "all": {
+      "groups": 926,
+      "n": 2307,
+      "sources": {
+        "historical": {
+          "all_equal": 2307,
+          "any_different": 2025,
+          "any_equal": 2307,
+          "body_passed": 1881,
+          "both_listed": 477,
+          "changed": 2,
+          "clipped": 0,
+          "echo": 0,
+          "loose": 2307,
+          "loose_passed": 1883,
+          "multiple": 175,
+          "n": 2307,
+          "one_listed": 1165,
+          "passed": 1883,
+          "repeated": 0,
+          "same": 4,
+          "shared": 2028,
+          "strict": 2307,
+          "unchecked": 198,
+          "unique": 1725
+        }
+      }
+    },
+    "free": {
+      "groups": 383,
+      "n": 573,
+      "sources": {
+        "historical": {
+          "all_equal": 573,
+          "any_different": 420,
+          "any_equal": 573,
+          "body_passed": 420,
+          "both_listed": 0,
+          "changed": 0,
+          "clipped": 0,
+          "echo": 0,
+          "loose": 573,
+          "loose_passed": 420,
+          "multiple": 38,
+          "n": 573,
+          "one_listed": 0,
+          "passed": 420,
+          "repeated": 0,
+          "same": 0,
+          "shared": 420,
+          "strict": 573,
+          "unchecked": 125,
+          "unique": 383
+        }
+      }
+    },
+    "named": {
+      "groups": 782,
+      "n": 1734,
+      "sources": {
+        "historical": {
+          "all_equal": 1734,
+          "any_different": 1605,
+          "any_equal": 1734,
+          "body_passed": 1461,
+          "both_listed": 477,
+          "changed": 2,
+          "clipped": 0,
+          "echo": 0,
+          "loose": 1734,
+          "loose_passed": 1463,
+          "multiple": 137,
+          "n": 1734,
+          "one_listed": 1165,
+          "passed": 1463,
+          "repeated": 0,
+          "same": 4,
+          "shared": 1608,
+          "strict": 1734,
+          "unchecked": 73,
+          "unique": 1342
+        }
+      }
+    }
+  },
+  "reuse": {
+    "any": 24,
+    "distinct": 20744,
+    "multiple_groups": 18,
+    "rate": 0.0017338534893801473,
+    "shared": 36,
+    "starts": 20763
+  },
+  "table": "cce5af1349e602cdf690a3655ae48bb4e23c18755364a2b667e4392206b9278b",
+  "unambiguous": 3312
+}

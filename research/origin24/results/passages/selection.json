@@ -1,0 +1,110 @@
+[
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "abstract",
+    "filtered": 47,
+    "train_pairs": 799,
+    "train_windows": 1597
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "architecture",
+    "filtered": 36,
+    "train_brief": 1,
+    "train_pairs": 1826,
+    "train_windows": 3548
+  },
+  {
+    "dev_brief": 62,
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "banter",
+    "filtered": 6,
+    "train_brief": 283,
+    "train_pairs": 1764,
+    "train_windows": 2038
+  },
+  {
+    "dev_brief": 2,
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "context-recall",
+    "train_brief": 51,
+    "train_pairs": 1546,
+    "train_windows": 1981
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "copywriting",
+    "filtered": 1,
+    "train_pairs": 2185,
+    "train_windows": 4349
+  },
+  {
+    "dev_brief": 30,
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "disagreement",
+    "filtered": 2,
+    "train_brief": 212,
+    "train_pairs": 2741,
+    "train_windows": 3205
+  },
+  {
+    "dev_brief": 65,
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "empathy",
+    "filtered": 1,
+    "train_brief": 266,
+    "train_pairs": 2718,
+    "train_windows": 3215
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "fiction",
+    "filtered": 11,
+    "train_brief": 3,
+    "train_pairs": 2685,
+    "train_windows": 5250
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "localization",
+    "filtered": 9,
+    "train_pairs": 1925,
+    "train_windows": 3622
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "open-qa",
+    "filtered": 9,
+    "train_brief": 2,
+    "train_pairs": 3000,
+    "train_windows": 5809
+  },
+  {
+    "dev_pairs": 128,
+    "dev_windows": 128,
+    "domain": "personal-essay",
+    "filtered": 6,
+    "train_brief": 1,
+    "train_pairs": 1752,
+    "train_windows": 3414
+  },
+  {
+    "dev_pairs": 109,
+    "dev_windows": 109,
+    "domain": "technical-blog",
+    "filtered": 19,
+    "train_brief": 1,
+    "train_pairs": 1424,
+    "train_windows": 2793
+  }
+]

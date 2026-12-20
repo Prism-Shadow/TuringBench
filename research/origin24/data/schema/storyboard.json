@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "center_jump": "边缘重心平均位移",
+    "return_rate": "隔一格更相似的转场比例",
+    "side_flip": "重心在中心线两侧交替的比例",
+    "sketch_cut": "相邻构图缩略图的平均像素差"
+  },
+  "columns": [
+    "center_jump",
+    "center_jump_max",
+    "contrast_cut",
+    "detail_cut",
+    "early_late",
+    "edge_vs_mid",
+    "flash",
+    "light_cut",
+    "light_cut_sd",
+    "palette_cut",
+    "palette_cut_max",
+    "peak_at",
+    "return_rate",
+    "side_flip",
+    "sketch_cut",
+    "sketch_max",
+    "sketch_sd",
+    "texture_flip",
+    "tone_flip"
+  ],
+  "counts": {
+    "cal": 177,
+    "dev": 109,
+    "external": 12,
+    "test": 279,
+    "train": 604
+  },
+  "description": {
+    "center_jump": "边缘重心平均位移",
+    "center_jump_max": "边缘重心最大位移",
+    "contrast_cut": "相邻画面对比度差",
+    "detail_cut": "相邻镜头的细节密度差",
+    "early_late": "前后半段的亮度差",
+    "edge_vs_mid": "首尾转场与其余转场的构图变化差",
+    "flash": "相邻平均亮度差超过 24% 的比例",
+    "light_cut": "相邻镜头平均亮度差",
+    "light_cut_sd": "转场亮度差的标准差",
+    "palette_cut": "相邻镜头的颜色分布距离",
+    "palette_cut_max": "最大的颜色分布距离",
+    "peak_at": "最大构图变化的相对位置",
+    "return_rate": "隔一格更相似的转场比例",
+    "side_flip": "重心在中心线两侧交替的比例",
+    "sketch_cut": "相邻构图缩略图的平均像素差",
+    "sketch_max": "最大的构图像素差",
+    "sketch_sd": "构图像素差的标准差",
+    "texture_flip": "细节密度变化反向的比例",
+    "tone_flip": "亮度变化反向的比例"
+  },
+  "domain": "storyboard",
+  "family": "visual",
+  "groups": {
+    "cal": 20,
+    "dev": 13,
+    "external": 1,
+    "test": 28,
+    "train": 65
+  },
+  "label": "视频分镜",
+  "revision": 1,
+  "scale": null,
+  "sha256": "75fe09863bcd993ef1bcbc41654f7e370ee443d4e6dc8207675471fa2b9ce3d6"
+}

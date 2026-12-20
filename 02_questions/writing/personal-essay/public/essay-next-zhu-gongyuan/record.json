@@ -1,0 +1,103 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-zhu-gongyuan",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-zhu-gongyuan/record.json",
+  "source": {
+    "title": "公园",
+    "author": "朱自清",
+    "url": "https://zh.wikisource.org/wiki/%E5%80%AB%E6%95%A6%E9%9B%9C%E8%A8%98/%E5%85%AC%E5%9C%92",
+    "version_url": "https://zh.wikisource.org/w/index.php?title=%E5%80%AB%E6%95%A6%E9%9B%9C%E8%A8%98/%E5%85%AC%E5%9C%92&oldid=2576064",
+    "publisher": "维基文库转录；纸本版本待复核",
+    "publication_date_on_page": "1935年12月12日作。原載1936年2月1日《文學》第6卷第2期",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "56121eab1f8d70d37f5bcbb94851a2eff1c639166d492dc5b3401d85864728d1",
+    "snapshot_bytes": 63723,
+    "retrieval_file_timestamp": "2026-12-06T17:33:50.610062+08:00",
+    "human_evidence": "作者页和作品页有相互对应署名；原作者生卒年代早于生成式模型。转录与原始出版版本尚需独立核对。",
+    "redistribution": "本轮仅公开链接、哈希与自行整理的任务。站点版权说明及原作适用法域需后续逐项确认。",
+    "license_evidence_url": "https://zh.wikisource.org/wiki/Wikisource:版权信息",
+    "public_reference_files": [],
+    "source_group": "author:朱自清"
+  },
+  "reference_scope": {
+    "scope": "full_body_of_named_work_on_page",
+    "page_selector": "#mw-content-text .mw-parser-output",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 17,
+    "excluded": "网页题名署名、正文前副题、篇末写作/出版日期；正文内部作者注保留",
+    "print_edition_completeness_verified": false,
+    "body_sha256": "fe8c8d15bb3a4f9d486f00ca8fc44f5461cffebfeb6cbfaec29f9ce4ce5f35a8"
+  },
+  "cache_filename": "zhu-gongyuan.html",
+  "common_conditions": {
+    "source_reference_access_for_generator": false,
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 3556,
+      "minimum": 3201,
+      "maximum": 3911,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-zhu-gongyuan/prompt.md"
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名散文作者的具名作品；选取日常见闻、人物记忆与游历题材。质量仍待独立读者评定。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "status": "limited_search_no_confirmed_match",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test",
+    "query": "\"公园\" 朱自清 阅读 试题",
+    "result": "本轮检索未发现与本篇明确匹配的教材/试题正文；结果含原作、合集、研究、同名或同作者其他篇目的误匹配。不证明读者或模型未见过。"
+  },
+  "era_cohort": "historical",
+  "presentation_sha256": "0c35efdabe7914dca2aabbb9c470e45d656987281b08c7d388283d6c8e02b200",
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "test",
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "brief": {
+    "narrative_period": "1930年代前期的伦敦游历",
+    "recollection_period": "写作时为1935年前后，回忆此前游历；不能把写作日期等同游览日期",
+    "point_of_view": "第一人称旅行见闻者视角",
+    "materials": [
+      "叙述者在伦敦海德公园见到星期日下午各党派人士自带桌椅进行露天演说，其中一次耶稣教讲者无人驻足仍继续宣讲。",
+      "叙述者目睹一次共产党示威，演说者分处多处，其中一名约四十岁女性用伦敦土话高声演说至嗓音沙哑，天黑后队伍整队出北门，两旁有骑警跟随。",
+      "在海德公园北门沙地，有人演说中日冲突并赞美甘地，将其与贾波林并提，引发听众发笑及辩论，一位老太太嘀咕着离开。",
+      "公园可见纪念文学人物的雕像和水面；叙述者还留意不同公园的布局。",
+      "叙述者参观摄政公园及邻近动物园，见到松鼠从动物园放出后繁殖，老人带食物喂养麻雀、鸽子与松鼠，动物从人手中取食。",
+      "叙述者描述动物园内黑猩猩茶会与白熊洗澡的情景，黑猩猩用前足取食茶点，白熊在烈日下躺卧并下水游泳。",
+      "叙述者前往邱园，见到水仙花盛开、温室中高大的凤尾树与棕榈树，并寻找一座传说中的孔子庙未果，只见到日本牌坊。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "d81a1701dd6a7e3095e104b47a3e04d3ace8083b22e63d84714c97a9fe253b54",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "60b478d6c971f97bc306e25cfd1f3cf399d1988fc51ef43c042e43d5d47cbfd2",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "29b6c6fb5d1f20a38157a404443b95a07dea6589ad098e16675674fe1e71d38e",
+  "generator_input_sha256": "3567ccd2742a5162a1b60de9e635762da1a30484e08e37e08084523e60965339",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending."
+}

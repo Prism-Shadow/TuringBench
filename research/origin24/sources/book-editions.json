@@ -1,0 +1,14 @@
+{
+  "feed": {
+    "asof": "2026-11-15-catalog",
+    "collection": "eBook RDF",
+    "name": "book-rights.tar.bz2",
+    "retrieved": "2026-12-16T20:13:25+00:00",
+    "sha256": "d7c7f28d5fdd8033f1f1c1e0da4b22a2eeac21eadf7a3f28080a8ee40b9c1050",
+    "size": 126928584,
+    "url": "https://www.gutenberg.org/cache/epub/feeds/rdf-files.tar.bz2"
+  },
+  "selected": 1387,
+  "sha256": "4ec37d50af07906dfe51ac2b76740bea94d10840943bf5d465dcabb0436b797b",
+  "wanted": 1387
+}

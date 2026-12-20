@@ -1,0 +1,29 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "panels": {
+        "abstract": "d77d7c14c520e76aff91ac53911e1f101930e4efdc97b9ddf0989bf31a69c711",
+        "architecture": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+        "banter": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+        "context-recall": "ab73b64edb0ee33447284b4f90ee0baabf1210c667d9f723192e9a933b5bc742",
+        "copywriting": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+        "disagreement": "ae4c87fbf9fb35a5682f0bc8e571183e348cbe39e977a71056602c9f02406452",
+        "empathy": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+        "fiction": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+        "localization": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+        "open-qa": "09fbe323b0f93b71ce29634ba7c401f28ad005d8520debcf0c3919a8548c2724",
+        "personal-essay": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+        "technical-blog": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65"
+      },
+      "reader": "direct-fragments-v1",
+      "replay": "1f8dea4ffea8db3c820ce595e9a60f46a84bac4099e85c34fbadca6266a4c563",
+      "version": "ending-1"
+    },
+    "inputs": "19c97eebf2b293d4384eccdfaeae26d10c2eedc9898f57c25f20d1ce70c49852",
+    "queries": 33317,
+    "samples": 1331,
+    "tasks": "3e893fe157672af769eccd460cdb35ef6ed83aacceef10f7afa58009a7d88779"
+  },
+  "sha256": "74806ab55c158dac26147ae7e288869cf7482c56806f51fb49de32958ec7cf07"
+}

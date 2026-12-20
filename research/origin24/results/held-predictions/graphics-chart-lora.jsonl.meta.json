@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "data-viz",
+    "records": "855762f248b6fc7621320baf",
+    "study": "a6921842a90b990bd2814f0e2bde5e7412edb5a52403cce5a938c0961e40f52a"
+  },
+  "sha256": "fa28ab81a101c282fcb5dbf62b324facc40d8a20eb3a572f7819f64e80281ce7"
+}

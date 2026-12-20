@@ -1,0 +1,10 @@
+{
+  "info": {
+    "features": "d77d7c14c520e76aff91ac53911e1f101930e4efdc97b9ddf0989bf31a69c711",
+    "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "queries": 5698,
+    "request_set": "4dc239ce5932c5bc0e8c880ef99e22d6f19c12dad6d9d713f6366760021d7778",
+    "version": "direct-fragments-v1"
+  },
+  "sha256": "a2fa31061c7b6732d89bf1d4fb99861208292b6020a0985465f9f0d696290d00"
+}

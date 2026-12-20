@@ -1,0 +1,23 @@
+{
+  "id": "writing-technical-blog-test",
+  "domain": "writing",
+  "scenario": "technical-blog",
+  "split": "test",
+  "source_group": "original-writing-technical-blog-test",
+  "language": "zh",
+  "prompt": "写一篇1200–1800字的技术博客。已知：支付查询接口超时阈值为800 ms，客户端固定间隔100 ms重试三次；上游维护期间请求量从每秒200增至760；关闭自动重试后降至210，失败率仍高。说明放大机制、证据的边界，以及带抖动退避和重试预算的实验方案。不得把请求量回落说成支付成功率已经恢复，不得捏造财务损失。",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 500,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

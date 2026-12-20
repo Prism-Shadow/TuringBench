@@ -1,0 +1,491 @@
+{
+  "available": [
+    1554,
+    1462,
+    1473,
+    1422,
+    1565,
+    1567,
+    1564,
+    1562,
+    1552,
+    1530,
+    1517,
+    1416,
+    1555,
+    1549,
+    1539,
+    1488,
+    1572,
+    964,
+    1422,
+    915,
+    1571,
+    1555,
+    1545,
+    1513,
+    1571,
+    1577,
+    1544,
+    1534,
+    1533,
+    1540,
+    1488,
+    1459,
+    1576,
+    1575
+  ],
+  "columns": [
+    "abbr",
+    "advice",
+    "affect",
+    "apology",
+    "brackets",
+    "chars",
+    "clause_cv",
+    "clause_mean",
+    "collective",
+    "colon",
+    "comma",
+    "conclusion",
+    "condition",
+    "contraction",
+    "coord",
+    "dash",
+    "demonstrative",
+    "digits",
+    "dots",
+    "emphasis",
+    "ending",
+    "exclaim",
+    "filler",
+    "first",
+    "generic",
+    "han",
+    "head_echo",
+    "hedge",
+    "humor",
+    "latin",
+    "local_unique",
+    "long_words",
+    "markup",
+    "max_freq",
+    "modal_zh",
+    "number_phrases",
+    "opposition",
+    "punct",
+    "punct_run",
+    "query",
+    "quote",
+    "reason",
+    "refusal",
+    "rhetoric",
+    "second",
+    "self_mark",
+    "sense",
+    "sent_cv",
+    "sent_mean",
+    "sent_range",
+    "sentence_reuse",
+    "sentences",
+    "singletons",
+    "specific",
+    "structure",
+    "tech_terms",
+    "third",
+    "time_words",
+    "title_tokens",
+    "typo_space",
+    "unique",
+    "units",
+    "upper",
+    "word_len",
+    "word_repeat2",
+    "word_repeat3",
+    "word_repeat4"
+  ],
+  "complete": {
+    "cal": 30,
+    "dev": 24,
+    "test": 32,
+    "train": 124
+  },
+  "configurations": [
+    [
+      "gpt2",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt2",
+      "greedy",
+      "yes"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt2",
+      "sampling",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "llama-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mistral-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt",
+      "sampling",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "greedy",
+      "yes"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "mpt-chat",
+      "sampling",
+      "yes"
+    ],
+    [
+      "chatgpt",
+      "greedy",
+      "no"
+    ],
+    [
+      "chatgpt",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere",
+      "sampling",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "greedy",
+      "no"
+    ],
+    [
+      "cohere-chat",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt3",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt3",
+      "sampling",
+      "no"
+    ],
+    [
+      "gpt4",
+      "greedy",
+      "no"
+    ],
+    [
+      "gpt4",
+      "sampling",
+      "no"
+    ]
+  ],
+  "counts": {
+    "cal": 242,
+    "dev": 165,
+    "test": 264,
+    "train": 938
+  },
+  "cross_archive": {},
+  "data": "c8170ffd9f3a060d5bc578b5240546678d4404a8558c2edd8d6da11841f7ac0d",
+  "domain": "news",
+  "exclusions": [
+    {
+      "filter": 55
+    },
+    {
+      "filter": 119,
+      "short": 28
+    },
+    {
+      "filter": 102,
+      "short": 34
+    },
+    {
+      "filter": 114,
+      "short": 73
+    },
+    {
+      "filter": 44
+    },
+    {
+      "filter": 42
+    },
+    {
+      "filter": 45
+    },
+    {
+      "filter": 47
+    },
+    {
+      "filter": 54,
+      "language": 1,
+      "multiple_questions": 2
+    },
+    {
+      "filter": 79
+    },
+    {
+      "filter": 92
+    },
+    {
+      "filter": 147,
+      "short": 45,
+      "unstable_window": 1
+    },
+    {
+      "filter": 50,
+      "short": 4
+    },
+    {
+      "filter": 60
+    },
+    {
+      "filter": 43,
+      "short": 27
+    },
+    {
+      "filter": 56,
+      "short": 65
+    },
+    {
+      "filter": 37
+    },
+    {
+      "filter": 115,
+      "short": 530
+    },
+    {
+      "filter": 162,
+      "short": 25
+    },
+    {
+      "filter": 205,
+      "language": 13,
+      "short": 474,
+      "unstable_window": 2
+    },
+    {
+      "filter": 33,
+      "short": 5
+    },
+    {
+      "filter": 39,
+      "short": 15
+    },
+    {
+      "filter": 39,
+      "short": 25
+    },
+    {
+      "filter": 36,
+      "short": 60
+    },
+    {
+      "filter": 38
+    },
+    {
+      "filter": 31,
+      "short": 1
+    },
+    {
+      "filter": 61,
+      "short": 4
+    },
+    {
+      "filter": 70,
+      "language": 1,
+      "short": 4
+    },
+    {
+      "filter": 56,
+      "short": 20
+    },
+    {
+      "filter": 47,
+      "short": 22
+    },
+    {
+      "filter": 48,
+      "short": 73
+    },
+    {
+      "filter": 54,
+      "short": 95,
+      "unstable_window": 1
+    },
+    {
+      "filter": 33
+    },
+    {
+      "filter": 34
+    }
+  ],
+  "groups": {
+    "cal": 242,
+    "dev": 165,
+    "test": 264,
+    "train": 938
+  },
+  "human": {
+    "filter": 102,
+    "kept": 1609,
+    "same_text": 25,
+    "same_title": 43,
+    "similar": 1
+  },
+  "paired": {
+    "cal": 242,
+    "dev": 165,
+    "test": 264,
+    "train": 938
+  },
+  "primary": {
+    "0": 79,
+    "1": 71,
+    "10": 62,
+    "11": 70,
+    "12": 74,
+    "13": 62,
+    "14": 76,
+    "15": 63,
+    "16": 57,
+    "17": 34,
+    "18": 63,
+    "19": 46,
+    "2": 78,
+    "20": 56,
+    "21": 66,
+    "22": 74,
+    "23": 73,
+    "3": 55,
+    "4": 71,
+    "5": 68,
+    "6": 70,
+    "7": 74,
+    "8": 86,
+    "9": 81
+  },
+  "raidsource": "52f04ceebc126064e68fbd22d8b736964065745464f4bfd52e488150b49f84e4",
+  "repeats": {
+    "available": 50769,
+    "excess_in_same_question": 7
+  },
+  "source": {
+    "candidates": 1780,
+    "databases": {
+      "bbc.zip": 1779,
+      "bbc2019.csv": 1780
+    },
+    "domain": "news",
+    "examined": {
+      "bbc.zip": 2225,
+      "bbc2019.csv": 2225,
+      "late_bbc_article_links": 1
+    },
+    "verified": 1780
+  },
+  "version": "genres-80-v1"
+}

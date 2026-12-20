@@ -1,0 +1,22 @@
+{
+  "bach": {
+    "meter": 42,
+    "rest": 27,
+    "retained": 301,
+    "total": 370
+  },
+  "coco": {
+    "retained": 24000,
+    "total": 24000
+  },
+  "extension": {
+    "rest": 16,
+    "retained": 684,
+    "total": 700
+  },
+  "ks": {
+    "rest": 11,
+    "retained": 489,
+    "total": 500
+  }
+}

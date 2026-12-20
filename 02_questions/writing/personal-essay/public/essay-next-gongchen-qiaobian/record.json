@@ -1,0 +1,102 @@
+{
+  "schema_version": "essay-source-candidate/3",
+  "id": "essay-next-gongchen-qiaobian",
+  "collection": "essay-next-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "status": "candidate",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "generation_ready": true,
+  "blind_test_ready": false,
+  "source": {
+    "title": "拱宸桥边",
+    "author": "陆春祥",
+    "url": "https://www.chinawriter.com.cn/n1/2020/1104/c404018-31917760.html",
+    "publisher": "人民日报；中国作家网转载",
+    "publication_date_on_page": "2020-11-04",
+    "first_publication_independently_confirmed": false,
+    "snapshot_sha256": "2ca1c3d47d0c12fa20833d1e68a1d1ca2bf41d5461321b1c6a771259012fded6",
+    "snapshot_bytes": 25927,
+    "retrieval_file_timestamp": "2026-12-06T17:12:55.957774+08:00",
+    "source_group": "author:陆春祥",
+    "human_evidence": "刊载页有作者与报刊署名、刊期/日期，支持真人作品来源；尚未完成独立身份与创作方式审核。",
+    "public_reference_files": [],
+    "redistribution": "未确认整篇原文再分发许可；公开记录只含链接、元数据与自写任务草稿。"
+  },
+  "reference_scope": {
+    "scope": "article_body_full_on_linked_page",
+    "page_selector": ".end_article",
+    "paragraph_filter": "nonempty p text via get_text(strip=True)",
+    "paragraph_start_zero_based": 0,
+    "paragraph_stop_exclusive": 8,
+    "excluded": "主标题、作者介绍、编辑引语与图片说明；正文中的小标题保留",
+    "body_sha256": "a95e528570c8f4028ce7590b3b8a0a80f48c2d1b6d818d6ff6cf282cbe1c1c5c",
+    "print_edition_completeness_verified": false
+  },
+  "common_conditions": {
+    "period": "约2020年的杭州运河沿岸生活，叙述者在当地已居住多年；涉及古人时另列为历史回顾。",
+    "period_evidence_and_uncertainty": "刊载时间为2020年，正文使用当下叙述并回顾居住年数；未据此认定每次散步的具体日期。",
+    "length": {
+      "metric": "NFC then count characters for which str.isalnum() is True",
+      "reference_body_count": 1422,
+      "minimum": 1280,
+      "maximum": 1564,
+      "tolerance": 0.1,
+      "status": "frozen_before_generation",
+      "title_and_byline_counted": false,
+      "body_subheadings_counted": true
+    },
+    "materials_status": "source_grounded_ai_precheck_independent_review_pending",
+    "prompt_path": "02_questions/writing/personal-essay/public/essay-next-gongchen-qiaobian/prompt.md",
+    "source_reference_access_for_generator": false
+  },
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "具名报纸散文；日常活动、公共空间与地方记忆相联系，需人工核验作品质量。",
+    "human_quality_validated": false
+  },
+  "familiarity_screening": {
+    "date": "2026-12-06",
+    "query": "\"拱宸桥边\" 阅读 试题",
+    "result": "本次返回结果未见与该篇明确匹配的教材/试题；存在转载或同题材误匹配。检索覆盖有限。",
+    "empirically_low_recognition_verified": false,
+    "model_contamination": "public_exposure_unknown_not_hidden_test"
+  },
+  "pending_checks": [
+    "独立读者全文质量审核及是否认出原作；认出后不能计入来源识别成绩。",
+    "对照纸本或另一版本核验转录完整性；独立核实署名和出版信息。",
+    "公开转载与盲测展示的使用条件尚未逐项确认；缓存正文不提交仓库。",
+    "材料由AI从正文反推，并非作者原始命题；公平性与私人回忆真实性需独立复核。"
+  ],
+  "record_path": "02_questions/writing/personal-essay/public/essay-next-gongchen-qiaobian/record.json",
+  "selection_inspection": "Full selected page body passed to source-curation model; material evidence quotes matched; independent human review pending.",
+  "cache_filename": "gongchen-qiaobian.html",
+  "era_cohort": "contemporary",
+  "presentation_sha256": "a95e528570c8f4028ce7590b3b8a0a80f48c2d1b6d818d6ff6cf282cbe1c1c5c",
+  "split": "train",
+  "brief": {
+    "narrative_period": "约2010年代至2020年（作者自述已在运河边居住十七年，写作时间背景为2020年前后）",
+    "recollection_period": "约2003年至2020年",
+    "point_of_view": "第一人称",
+    "materials": [
+      "叙述者住在杭州运河边十七年，从阳台可望见由大河造船厂改造的运河七区建筑。",
+      "双休日叙述者沿运河向南走，常去桥西历史保护街区，过拱宸桥后可见白墙黑瓦石板路。",
+      "桥西直街有利用废弃厂房改建的刀剪剑、伞、扇等博物馆，手工艺活态馆可让参观者体验油纸伞和刀剑制作。",
+      "散步时也经过高家花园一带，看海棠的开落和季节变化。",
+      "叙述者有时在登云桥下亲水平台吹萨克斯，游人驻足听或鼓掌，游船乘客也拍照。",
+      "叙述者站在拱宸桥上观察青条石上的孔穴和刻字，对桥的过去感到好奇。",
+      "叙述者对运河沿线旧迹有兴趣，会翻看古人的游记并试着寻找旧居位置；不确定的掌故不要求写成已证实史实。"
+    ]
+  },
+  "brief_provenance": {
+    "kind": "model_assisted_source_grounded_agent_corrected",
+    "model": "deepseek-v4-pro",
+    "receipt_sha256": "35f1e7b312996a48f7f8b93a38a3a47defa10562bc682233c237228c4f219d43",
+    "evidence_check": "each short quote found verbatim in normalized full body; semantic sufficiency still needs independent review",
+    "agent_review_sha256": "72ddfb71274f55d1aef8a3581712501c7ff85d4e55724a2dd7dd4909ec39e127",
+    "independent_human_review": false
+  },
+  "prompt_sha256": "bdbeb08a68ab351b874ad1b6354d918b41b50ce1048ffead24c3be2919eda34e",
+  "generator_input_sha256": "06f270cfeedc56dcbe342b13164ad5d33dc47de3e540775754ba19d6c611ef1c"
+}

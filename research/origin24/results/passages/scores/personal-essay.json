@@ -1,0 +1,12 @@
+{
+  "challenge": "f3fbdb9029447c5071708e4a9727f965474f5d0a6e51d7d27100fff9889056e4",
+  "data": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+  "details": "44889dff37bec7b9660c5087ae8de1c2751b2abc154b79205accb71326e9e6fe",
+  "inputs": 908,
+  "queries": "ad76b6e7e3b3253eede032eae18c4cc4e19d603d5fe592fb83653b502a575f45",
+  "requests": 7867,
+  "sha256": "7171176cc888e4e3cf4deaf1723283ca33cdbfc871e9af0bc4035ac29552c141",
+  "training": "c33e65d37d510fba8508ccdd7d7a822bd8835d17be1602058b3e3766ff7166cd",
+  "version": "independent-passages-v1",
+  "weights": "ec60e062319670917f1b849b55209163c7471028fe9eca7c909792e38409e146"
+}

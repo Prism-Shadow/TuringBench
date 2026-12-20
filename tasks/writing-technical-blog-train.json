@@ -1,0 +1,23 @@
+{
+  "id": "writing-technical-blog-train",
+  "domain": "writing",
+  "scenario": "technical-blog",
+  "split": "train",
+  "source_group": "original-writing-technical-blog-train",
+  "language": "en",
+  "prompt": "Write a 500–800 word incident blog for backend engineers. Supplied facts: a cache rollout at 09:10 increased p95 latency from 120 ms to 900 ms; error rate stayed below 0.2%; rollback at 09:24 restored latency by 09:28. Requests for absent keys bypassed the cache and hit one database partition. Logs establish correlation, not the ultimate root cause. Explain the evidence, mitigation, uncertainties and a concrete follow-up experiment. Do not invent customer counts or quote nonexistent logs.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

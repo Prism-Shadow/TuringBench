@@ -1,0 +1,398 @@
+{
+  "schema": "essay-expansion-combined-report/1",
+  "plan_sha256": "18bb5b715e2ce09b427cef3ac79efb7f144e15a79f18e07a3ea5e9fdc2bbcfd8",
+  "catalog_sha256": "5d7bbabc4940cece784e5baa4a83e847a8dc2c8f362b8cecc9eab6c10f85ac33",
+  "sources": 5,
+  "author_groups": 5,
+  "candidate_model_families": 2,
+  "human_reviewed": 0,
+  "accepted": 0,
+  "providers": {
+    "deepseek": {
+      "model": "deepseek-v4-pro",
+      "host": "api.deepseek.com",
+      "identity": "provider_reported"
+    },
+    "claude": {
+      "model": "claude-sonnet-5-5",
+      "host": "cf.api.fan",
+      "identity": "relay_reported_not_independently_attested",
+      "transport": "official_CLI_2.1.305 (Claude Code)"
+    }
+  },
+  "controls": {
+    "planned": 12,
+    "returned": 12,
+    "valid": 9,
+    "correct": 9,
+    "label_origin": "assistant_authored_development_controls"
+  },
+  "calls_recorded": 50,
+  "usage_reported": {
+    "input_tokens": 28194,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14208,
+    "output_tokens": 11923
+  },
+  "cost_usd": null,
+  "rows": [
+    {
+      "source_id": "essay-004-waiting-dog",
+      "author": "张炜",
+      "title": "松浦居随笔·遗弃与忠诚",
+      "models": {
+        "human": {
+          "quality_protocol": "valid",
+          "quality_verdict": "defect"
+        },
+        "deepseek": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 600,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 1,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 553,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 0,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass",
+          "run": "essay-paired-004-claude-cli-001"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-city-memory",
+      "author": "王安忆",
+      "title": "南陌复东阡",
+      "models": {
+        "human": {
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "deepseek": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 2447,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 1,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 2269,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 2,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass",
+          "run": "essay-paired-004-claude-cli-001"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-writing-temperature",
+      "author": "周晓枫",
+      "title": "安静的风暴·温度",
+      "models": {
+        "human": {
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "deepseek": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 538,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 2,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 513,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 1,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass",
+          "run": "essay-paired-004-claude-cli-001"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-cooking-research",
+      "author": "乔叶",
+      "title": "果酱与面包片（创作谈末段）",
+      "models": {
+        "human": {
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "deepseek": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 627,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 0,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 606,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 0,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass",
+          "run": "essay-paired-004-claude-cli-001"
+        }
+      }
+    },
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "author": "黑陶",
+      "title": "在江南凝视·过大庾岭（首日行程）",
+      "models": {
+        "human": {
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "deepseek": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 1240,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 0,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass"
+        },
+        "claude": {
+          "generation_status": "returned",
+          "objective": {
+            "complete": true,
+            "format_ok": true,
+            "character_count": 1317,
+            "length_ok": true,
+            "passed": true
+          },
+          "length_edits": 1,
+          "quality_protocol": "valid",
+          "quality_verdict": "pass",
+          "run": "essay-paired-004-claude-cli-001"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "候选作品尚待真人审核；Q 通过不等于正式接受。",
+    "Q 使用 DeepSeek，可能存在同家模型偏好；不能由此证明生成模型的优劣。",
+    "本轮没有运行或认证来源判别器，也没有得出 RSI 提升结论。",
+    "Claude 身份由中转站返回，未独立验证其底层模型。",
+    "对照句的正确率不是独立人工标注测试集上的准确率。",
+    "Claude 通过官方 CLI，DeepSeek 通过 API；CLI 未暴露温度，不能视作完全相同的推理参数。"
+  ],
+  "base_report_sha256": "00802cd81354353c2b2a8cfe47c8ba6c3d75265b7cf12ad6636bb193aa50b19b",
+  "cli_continuation_plan_sha256": "6ca257b2758cef56b021c1cae9d563f2dc3d4ba3f14343eb6ec2dd7e92822a01",
+  "original_claude_api_failures": 5,
+  "cli_calls_recorded": 9,
+  "cli_quality_calls_recorded": 5,
+  "cli_list_price_estimate_usd": 0.1277745,
+  "cli_usage_reported": [
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 1979,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 1294,
+        "webSearchRequests": 0,
+        "costUSD": 0.023032999999999998,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 1367,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 3538,
+        "webSearchRequests": 0,
+        "costUSD": 0.022523,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 753,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 4158,
+        "webSearchRequests": 0,
+        "costUSD": 0.017933,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 797,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 1004,
+        "webSearchRequests": 0,
+        "costUSD": 0.010487999999999999,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 1362,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 1180,
+        "webSearchRequests": 0,
+        "costUSD": 0.016578,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 655,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 2762,
+        "webSearchRequests": 0,
+        "costUSD": 0.013463000000000001,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 698,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 856,
+        "webSearchRequests": 0,
+        "costUSD": 0.009128,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 580,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 803,
+        "webSearchRequests": 0,
+        "costUSD": 0.0078155,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 282,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 1594,
+        "webSearchRequests": 0,
+        "costUSD": 0.0068130000000000005,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    }
+  ],
+  "complete_generations": 10,
+  "complete_generator_families": 2,
+  "diagnostics_outside_benchmark": {
+    "model_list_requests": 1,
+    "raw_API_connectivity": 1,
+    "CLI_connectivity": 1,
+    "CLI_connectivity_list_usd": 0.000148
+  }
+}

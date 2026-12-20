@@ -1,0 +1,89 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-poster-94502738",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "poster",
+  "domain_name": "海报与信息设计",
+  "title": "公共动物园的游览邀请",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://www.loc.gov/item/94502738/",
+    "fetched_at": "2026-12-06T03:06:03.900004+00:00",
+    "sha256": "bd108ea157ccb75c6162bd5677ef96985595320c5746b7b4d9558c83d45d1fd9",
+    "bytes": 13101,
+    "github_blob_sha": null,
+    "cache_file": "poster-94502738.jpg",
+    "title": "Visit the zoo",
+    "author": "WPA Federal Art Project（本次未核实个人设计师）",
+    "publication_date": "1936—1943（收藏集时间范围）",
+    "license": "美国国会图书馆 Free to Use and Reuse: WPA Posters 专页提供的公共领域预览；具体条目署名待补。",
+    "license_url": "https://www.loc.gov/free-to-use/wpa-posters/",
+    "source_group": "collection:loc-wpa",
+    "human_evidence": "LOC 官方专题页列出作品并提供该预览文件；具体作者和创作年尚未逐条核实。",
+    "event_type": "public_service_poster",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "视觉信息集中、图文关系可观察，来自机构明确列出的历史海报。",
+    "limitations": [
+      "当前只有低分辨率官方预览，不能进行印刷细节评价。",
+      "条目页访问失败，个人作者、确切年份与高清文件仍待核实；暂缓正式比较。",
+      "纸张做旧、扫描噪声、手工字形会暴露年代，正式盲测须制定双方一致的呈现规范。"
+    ],
+    "inspection": "official_preview_visually_reviewed"
+  },
+  "reference": {
+    "locator": "LOC 专题页预览与 item 94502738",
+    "files": [
+      {
+        "path": "02_questions/visual/poster/public/pub-poster-94502738/preview.jpg",
+        "sha256": "bd108ea157ccb75c6162bd5677ef96985595320c5746b7b4d9558c83d45d1fd9",
+        "kind": "jpg"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/poster/public/pub-poster-94502738/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "游览邀请明确",
+      "动物形态与主题协调",
+      "没有凭空添加服务信息"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/poster/public/pub-poster-94502738/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "美国国会图书馆 Free to Use 专题精选的历史 WPA 海报；个人作者和高清版本仍待补齐。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "09fbe323b0f93b71ce29634ba7c401f28ad005d8520debcf0c3919a8548c2724",
+      "domain": "open-qa",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "8899af4b01fd615b4238135d378b187e9aedbedf6c066e661232d823d0680961"
+    },
+    "inputs": "e0b06d6ca87e43aac41a9d8c32db9e581ece30e3928b4337046bfe4c0d7528b9",
+    "queries": 37585,
+    "samples": 9242,
+    "tasks": "862b9862611c0480115503a3994620db9d8130780dfea0ebd579b7cdea202f5b"
+  },
+  "sha256": "4bd4bcdd8f63b450c8f05d7af0cfb0de616f53981a7bb212eafbbba39a416b3a"
+}

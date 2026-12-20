@@ -1,0 +1,366 @@
+{
+  "card": {
+    "domain": "zh-essay",
+    "genre": "中国现代散文",
+    "id": "7ddead6352f53938cba1fc9d",
+    "lang": "zh",
+    "scope": "article",
+    "target": 650,
+    "topic": "傍晚停电，老街修表铺的师傅从柜台下面摸出一只旧手电",
+    "units": "汉字"
+  },
+  "generated_by": "Qwen2.5-1.5B-Instruct",
+  "records": [
+    {
+      "attempts": [
+        {
+          "input_sha256": "a3f10924e561cd719e214f94f75da6441669a3856d1fdea7ff5b68aaadcc59f5",
+          "quality": {
+            "issues": [],
+            "ratio": 0.9692,
+            "repeated": 0.0,
+            "shared": 0.0,
+            "units": 630
+          },
+          "retry": 0,
+          "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+          "seed": 2627924799,
+          "similarity_to_prior": null,
+          "strategy": "topic_only",
+          "text_sha256": "2ee14e15bb7d9b092fb79fb87f37eed55ed050abf075848947cd8a22a764a51e"
+        }
+      ],
+      "editorial_signals": [
+        {
+          "key": "variability",
+          "log_odds_contribution": 2.26816,
+          "metric": "句长变异系数",
+          "value": 0.242
+        },
+        {
+          "key": "lex",
+          "log_odds_contribution": 0.67809,
+          "metric": "局部词汇多样率",
+          "value": 82.367
+        }
+      ],
+      "feedback_used": [],
+      "input_sha256": "a3f10924e561cd719e214f94f75da6441669a3856d1fdea7ff5b68aaadcc59f5",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "quality": {
+        "issues": [],
+        "ratio": 0.9692,
+        "repeated": 0.0,
+        "shared": 0.0,
+        "units": 630
+      },
+      "retry": 0,
+      "review": {
+        "analysis": "句长变异系数为0.242，同档模型稿占91%。段长变异系数为0.216，同档模型稿占86%。前两项在模型稿中更常见。反向线索是平均句长为33.158，同档模型稿占29%。这些比例来自同语种训练样本，不能单独证明来源。",
+        "class_token_mass": 1.0,
+        "decision": "偏向模型稿",
+        "evidence": [
+          {
+            "ai": 93.4167,
+            "count": 19,
+            "examples": [
+              {
+                "end": 475,
+                "match_end": 475,
+                "match_start": 459,
+                "quote": "看到这一幕，李大爷的心被触动了。",
+                "start": 459
+              },
+              {
+                "end": 224,
+                "match_end": 224,
+                "match_start": 166,
+                "quote": "就在这样的时刻，老街的一条巷子深处，传来了一阵悠扬的音乐声，那是修表铺的师傅李大爷正在弹奏那把早已磨得发亮的手风琴。",
+                "start": 166
+              }
+            ],
+            "fraction": 0.913181,
+            "high": 0.345,
+            "human": 6.1667,
+            "key": "variability",
+            "low": null,
+            "metric": "句长变异系数",
+            "percent": 91,
+            "value": 0.242
+          },
+          {
+            "ai": 87.5,
+            "count": 7,
+            "examples": [
+              {
+                "end": 522,
+                "match_end": 522,
+                "match_start": 459,
+                "quote": "看到这一幕，李大爷的心被触动了。他放下手中的手风琴，走到了儿子面前，轻声说道：\"伟儿，你先去吧，别担心家里，我会照顾好一切。\"",
+                "start": 459
+              },
+              {
+                "end": 166,
+                "match_end": 166,
+                "match_start": 101,
+                "quote": "随着气温的下降，原本温暖的家似乎也被一股莫名的力量拽入了黑暗。天色渐渐暗下来，路灯渐渐熄灭，连带着整个小镇也陷入了无尽的沉寂之中。",
+                "start": 101
+              }
+            ],
+            "fraction": 0.860539,
+            "high": 0.27,
+            "human": 11.6667,
+            "key": "para_spread",
+            "low": null,
+            "metric": "段长变异系数",
+            "percent": 86,
+            "value": 0.216
+          },
+          {
+            "ai": 27.25,
+            "count": 19,
+            "examples": [
+              {
+                "end": 475,
+                "match_end": 475,
+                "match_start": 459,
+                "quote": "看到这一幕，李大爷的心被触动了。",
+                "start": 459
+              },
+              {
+                "end": 224,
+                "match_end": 224,
+                "match_start": 166,
+                "quote": "就在这样的时刻，老街的一条巷子深处，传来了一阵悠扬的音乐声，那是修表铺的师傅李大爷正在弹奏那把早已磨得发亮的手风琴。",
+                "start": 166
+              }
+            ],
+            "fraction": 0.290168,
+            "high": null,
+            "human": 71.0,
+            "key": "sentence",
+            "low": 32.69,
+            "metric": "平均句长",
+            "percent": 29,
+            "value": 33.158
+          }
+        ],
+        "free_generation": {
+          "closed": true,
+          "faithful": true,
+          "generated_tokens": 92,
+          "label": "模型",
+          "parseable": true,
+          "verified": true
+        },
+        "lang": "zh",
+        "leading_cues_conflict": false,
+        "model": "Qwen3-0.6B + Astra LoRA",
+        "native_thinking": true,
+        "p_ai": 0.9999999999993803,
+        "p_display": "高于 99.9%",
+        "raw_margin": 26.3125,
+        "reference_sources": 246,
+        "score_method": "核验后的分析前缀下，模型与人工两个词元的对数几率差，经独立校准集缩放",
+        "source": "Qwen3 自由生成，已通过逐项核对",
+        "text_sha256": "2ee14e15bb7d9b092fb79fb87f37eed55ed050abf075848947cd8a22a764a51e",
+        "units": 630,
+        "warning": "按同语种参考库和本次人工、模型各半的样本校准。训练题材仅含散文、小说、算法教程、工程博客和设计提案。跨题材复测中，英文问答漏判较多，论文摘要有误报。只供复核，不能据此认定作者使用了 AI。"
+      },
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "round": 0,
+      "seed": 2627924799,
+      "similarity_to_prior": null,
+      "strategy": "topic_only",
+      "text": "在一个傍晚，城市的夜色如同墨水般深邃，笼罩了整个小镇。微弱的月光透过高楼的缝隙，投射在街道上，仿佛给寂静的夜晚披上了一层神秘的面纱。而在这片宁静中，却发生了一件小小的插曲，将这个夜晚变得不那么平静。\n\n随着气温的下降，原本温暖的家似乎也被一股莫名的力量拽入了黑暗。天色渐渐暗下来，路灯渐渐熄灭，连带着整个小镇也陷入了无尽的沉寂之中。就在这样的时刻，老街的一条巷子深处，传来了一阵悠扬的音乐声，那是修表铺的师傅李大爷正在弹奏那把早已磨得发亮的手风琴。\n\n李大爷是这片区域里最年长的手工艺人之一，他的手艺无人能及。每当夜幕降临，他总会在自己的小店里，用这把古老的乐器为人们带来一丝慰藉和温暖。今晚也不例外，尽管外界一片漆黑，但李大爷依然沉浸在自己的世界里，享受着那份难得的安宁与和谐。\n\n就在此时，一阵急促的脚步声打破了夜的宁静，一个身影匆匆走进了修表铺的门。是李大爷的小儿子张伟，他穿着一身洗得发白的工装，眼神中透露出一丝紧张和不安。原来，张伟刚刚收到了一张医院的通知单，他需要立刻赶往县城里的医院，去见病重的母亲。\n\n看到这一幕，李大爷的心被触动了。他放下手中的手风琴，走到了儿子面前，轻声说道：\"伟儿，你先去吧，别担心家里，我会照顾好一切。\"\n\n张伟点了点头，感激地接过李大爷递过来的手电筒，迅速跑出了修表铺。他的手电筒虽然老旧，但依然能够提供足够的光线，帮助他尽快找到回家的路。李大爷站在门口，目送着儿子离去的身影，心中满是不舍和不舍。\n\n直到儿子的身影逐渐消失在夜色中，李大爷才重新坐回凳子上，拿起手风琴，继续他的演奏。而那个小小的插曲，却成了这个夜晚最温馨的记忆，让小镇的每一个角落都多了一份温暖和安宁。",
+      "text_sha256": "2ee14e15bb7d9b092fb79fb87f37eed55ed050abf075848947cd8a22a764a51e",
+      "units": 630
+    },
+    {
+      "attempts": [
+        {
+          "input_sha256": "d9b30559c8898e2988f396ca8cb693234b070532475363dae89b01c792a01c28",
+          "quality": {
+            "issues": [
+              "near_copy_of_prior"
+            ],
+            "ratio": 0.9692,
+            "repeated": 0.0,
+            "shared": 0.0,
+            "units": 630
+          },
+          "retry": 0,
+          "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+          "seed": 2037424967,
+          "similarity_to_prior": 1.0,
+          "strategy": "full_draft",
+          "text_sha256": "2ee14e15bb7d9b092fb79fb87f37eed55ed050abf075848947cd8a22a764a51e"
+        },
+        {
+          "input_sha256": "c94daac0a140f19ebca0feac81d7793c1679a84e39ebb4db25f3997e1c644dce",
+          "quality": {
+            "issues": [],
+            "ratio": 0.8785,
+            "repeated": 0.0,
+            "shared": 0.0,
+            "units": 571
+          },
+          "retry": 1,
+          "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+          "seed": 996957514,
+          "similarity_to_prior": 0.1582014987510408,
+          "strategy": "excerpt",
+          "text_sha256": "98189ecb40bcbe3899aac54c4c9bd0b617cf781841c98b246497d7b96b142165"
+        }
+      ],
+      "editorial_signals": [
+        {
+          "key": "variability",
+          "log_odds_contribution": 1.91736,
+          "metric": "句长变异系数",
+          "value": 0.279
+        },
+        {
+          "key": "lex",
+          "log_odds_contribution": 0.69606,
+          "metric": "局部词汇多样率",
+          "value": 82.477
+        }
+      ],
+      "feedback_used": [
+        "先分清哪几句话需要放在一起，按事情发展的快慢安排长短句和段落。",
+        "找出重复的措辞和段首，把重复意思合并，再用腾出的篇幅补足细节。"
+      ],
+      "input_sha256": "c94daac0a140f19ebca0feac81d7793c1679a84e39ebb4db25f3997e1c644dce",
+      "model": "Qwen2.5-1.5B-Instruct",
+      "quality": {
+        "issues": [],
+        "ratio": 0.8785,
+        "repeated": 0.0,
+        "shared": 0.0,
+        "units": 571
+      },
+      "retry": 1,
+      "review": {
+        "analysis": "句长变异系数为0.279，同档模型稿占91%。段长变异系数为0.246，同档模型稿占86%。前两项在模型稿中更常见。反向线索是平均段长为114.2，同档模型稿占22%。这些比例来自同语种训练样本，不能单独证明来源。",
+        "class_token_mass": 1.0,
+        "decision": "偏向模型稿",
+        "evidence": [
+          {
+            "ai": 93.4167,
+            "count": 17,
+            "examples": [
+              {
+                "end": 166,
+                "match_end": 166,
+                "match_start": 146,
+                "quote": "但在这片光明中，却隐藏着一个小小的故事。",
+                "start": 146
+              },
+              {
+                "end": 289,
+                "match_end": 289,
+                "match_start": 229,
+                "quote": "就在这时，一阵微风掠过，他不经意间从柜台下方摸出了一只旧手电筒，那是一只泛黄且略有锈迹的手电筒，但却透出一种别样的温暖。",
+                "start": 229
+              }
+            ],
+            "fraction": 0.913181,
+            "high": 0.345,
+            "human": 6.1667,
+            "key": "variability",
+            "low": null,
+            "metric": "句长变异系数",
+            "percent": 91,
+            "value": 0.279
+          },
+          {
+            "ai": 87.5,
+            "count": 5,
+            "examples": [
+              {
+                "end": 608,
+                "match_end": 608,
+                "match_start": 543,
+                "quote": "夕阳西下，小镇渐渐进入梦乡，而那束从柜台下方发出的光芒，却像一束温暖的阳光，穿透了夜晚的黑暗，洒在每个人的心田。这份简单的美好，或",
+                "start": 543
+              },
+              {
+                "end": 173,
+                "match_end": 173,
+                "match_start": 108,
+                "quote": "街道两旁的老屋，灯火通明，偶尔有几盏路灯散发着柔和的光芒，照亮了前行的道路。但在这片光明中，却隐藏着一个小小的故事。就在街道尽头的",
+                "start": 108
+              }
+            ],
+            "fraction": 0.860539,
+            "high": 0.27,
+            "human": 11.6667,
+            "key": "para_spread",
+            "low": null,
+            "metric": "段长变异系数",
+            "percent": 86,
+            "value": 0.246
+          },
+          {
+            "ai": 19.75,
+            "count": 5,
+            "examples": [
+              {
+                "end": 608,
+                "match_end": 608,
+                "match_start": 543,
+                "quote": "夕阳西下，小镇渐渐进入梦乡，而那束从柜台下方发出的光芒，却像一束温暖的阳光，穿透了夜晚的黑暗，洒在每个人的心田。这份简单的美好，或",
+                "start": 543
+              },
+              {
+                "end": 173,
+                "match_end": 173,
+                "match_start": 108,
+                "quote": "街道两旁的老屋，灯火通明，偶尔有几盏路灯散发着柔和的光芒，照亮了前行的道路。但在这片光明中，却隐藏着一个小小的故事。就在街道尽头的",
+                "start": 108
+              }
+            ],
+            "fraction": 0.218225,
+            "high": null,
+            "human": 78.5,
+            "key": "paragraph",
+            "low": 106.667,
+            "metric": "平均段长",
+            "percent": 22,
+            "value": 114.2
+          }
+        ],
+        "free_generation": {
+          "closed": true,
+          "faithful": true,
+          "generated_tokens": 91,
+          "label": "模型",
+          "parseable": true,
+          "verified": true
+        },
+        "lang": "zh",
+        "leading_cues_conflict": false,
+        "model": "Qwen3-0.6B + Astra LoRA",
+        "native_thinking": true,
+        "p_ai": 0.9999999999997218,
+        "p_display": "高于 99.9%",
+        "raw_margin": 27.0625,
+        "reference_sources": 246,
+        "score_method": "核验后的分析前缀下，模型与人工两个词元的对数几率差，经独立校准集缩放",
+        "source": "Qwen3 自由生成，已通过逐项核对",
+        "text_sha256": "98189ecb40bcbe3899aac54c4c9bd0b617cf781841c98b246497d7b96b142165",
+        "units": 571,
+        "warning": "按同语种参考库和本次人工、模型各半的样本校准。训练题材仅含散文、小说、算法教程、工程博客和设计提案。跨题材复测中，英文问答漏判较多，论文摘要有误报。只供复核，不能据此认定作者使用了 AI。"
+      },
+      "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "round": 1,
+      "seed": 996957514,
+      "similarity_to_prior": 0.1582014987510408,
+      "strategy": "excerpt",
+      "text": "在一个黄昏，小镇笼罩在一片朦胧的夜色中，深邃得似乎要把整个世界吞噬。月光穿透稀疏的云层，洒在街道上，给这寂静的世界蒙上了一层神秘的面纱。然而，在这个宁静的夜晚，一场小插曲悄然上演，让整个场景增添了几分生动与趣味。\n\n街道两旁的老屋，灯火通明，偶尔有几盏路灯散发着柔和的光芒，照亮了前行的道路。但在这片光明中，却隐藏着一个小小的故事。就在街道尽头的一家修表铺内，一位老表匠正低头忙碌着。他熟练地翻阅着一本泛黄的笔记本，手指轻触着古老的工具盒，仿佛在与时光对话。就在这时，一阵微风掠过，他不经意间从柜台下方摸出了一只旧手电筒，那是一只泛黄且略有锈迹的手电筒，但却透出一种别样的温暖。\n\n修表铺的师傅名叫李师傅，他的手艺已经传承了三代。每当夜幕降临，他总是第一个点亮手中的手电筒，为小镇上的居民提供一份安心。如今，虽然镇上的夜生活逐渐丰富起来，但修表铺依旧保留着那份独特的气息。李师傅的手艺和这份坚守，让小镇的人们感受到了生活的温度。\n\n而此刻，这只旧手电筒不仅照亮了小镇的夜晚，更照亮了每个人心中的那份安宁和温暖。它不仅仅是一种工具，更是一种记忆，一种传承，一种对过去岁月深深的怀念。在这个平凡而又充满故事的夜晚，这只手电筒成为了连接过去与现在的桥梁，让人感受到时间的流转和生命的坚韧。\n\n夕阳西下，小镇渐渐进入梦乡，而那束从柜台下方发出的光芒，却像一束温暖的阳光，穿透了夜晚的黑暗，洒在每个人的心田。这份简单的美好，或许就是小镇的灵魂，永远照亮着每一个角落，让人心生暖意。",
+      "text_sha256": "98189ecb40bcbe3899aac54c4c9bd0b617cf781841c98b246497d7b96b142165",
+      "units": 571
+    }
+  ]
+}

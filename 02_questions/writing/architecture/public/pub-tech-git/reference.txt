@@ -1,0 +1,125 @@
+6.5. The Repository, Index and Working Areas
+
+Let's get our hands dirty and dive into using Git locally, if only to
+understand a few fundamental concepts.
+
+First to create a new initialized Git repository on our local filesystem
+(using a Unix inspired operating system) we can do:
+
+$ mkdir testgit
+  $ cd testgit
+  $ git init
+
+Now we have an empty, but initialized, Git repository sitting in our testgit
+directory. We can branch, commit, tag and even communicate with other local
+and remote Git repositories. Even communication with other types of VCS
+repositories is possible with just a handful of git commands.
+
+The git init command creates a .git subdirectory inside of testgit.
+Let's have a peek inside it:
+
+tree .git/
+.git/
+|-- HEAD
+|-- config
+|-- description
+|-- hooks
+|   |-- applypatch-msg.sample
+|   |-- commit-msg.sample
+|   |-- post-commit.sample
+|   |-- post-receive.sample
+|   |-- post-update.sample
+|   |-- pre-applypatch.sample
+|   |-- pre-commit.sample
+|   |-- pre-rebase.sample
+|   |-- prepare-commit-msg.sample
+|   |-- update.sample
+|-- info
+|   |-- exclude
+|-- objects
+|   |-- info
+|   |-- pack
+|-- refs
+    |-- heads
+    |-- tags
+
+The .git directory above is, by default, a subdirectory of the root working
+directory, testgit . It contains a few different types of files and
+directories:
+
+Configuration : the .git/config , .git/description and .git/info/exclude files essentially help configure the local repository. Hooks : the .git/hooks directory contains scripts that can
+  be run on certain lifecycle events of the repository. Staging Area : the .git/index file (which is not yet
+  present in our tree listing above) will provide a staging area for our
+  working directory. Object Database : the .git/objects directory is the default
+  Git object database, which contains all content or pointers to local
+  content. All objects are immutable once created. References : the .git/refs directory is the default location
+  for storing reference pointers for both local and remote branches, tags and
+  heads. A reference is a pointer to an object, usually of type tag or commit . References are managed outside of the Object Database to
+  allow the references to change where they point to as the repository
+  evolves. Special cases of references may point to other references, e.g. HEAD .
+
+The .git directory is the actual repository. The directory that contains the
+working set of files is the working directory , which is typically the
+parent of the .git directory (or repository ). If you were creating a
+Git remote repository that would not have a working directory, you could
+initialize it using the git init --bare command. This would create
+just the pared-down repository files at the root, instead of creating the repository
+as a subdirectory under the working tree.
+
+Another file of great importance is the Git index : .git/index . It provides the
+staging area between the local working directory and the local repository.
+The index is used to stage specific changes within one file (or more), to
+be committed all together. Even if you make changes related to various types
+of features, the commits can be made with like changes together, to more
+logically describe them in the commit message. To selectively stage
+specific changes in a file or set of files you can using git add -p .
+
+The Git index, by default, is stored as a single file inside the
+repository directory. The paths to these three areas can be customized
+using environment variables.
+
+It is helpful to understand the interactions that take place between these
+three areas (the repository, index and working areas) during the execution
+of a few core Git commands:
+
+git checkout [branch] This will move the HEAD reference of the local repository to branch
+  reference path (e.g. refs/heads/master ), populate the index with
+  this head data and refresh the working directory to represent the tree
+  at that head. git add [files] This will cross reference the checksums of the files specified with the corresponding entries in the Git index to see if the
+  index for staged files needs updating with the working directory's
+  version. Nothing changes in the Git directory (or repository).
+
+Let us explore what this means more concretely by inspecting the contents of
+files under the .git directory (or repository).
+
+$ GIT_DIR=$PWD/.git
+  $ cat $GIT_DIR/HEAD
+
+  ref: refs/heads/master
+
+  $ MY_CURRENT_BRANCH=$(cat .git/HEAD | sed 's/ref: //g')
+  $ cat $GIT_DIR/$MY_CURRENT_BRANCH
+
+  cat: .git/refs/heads/master: No such file or directory
+
+We get an error because, before making any commits to a Git repository at
+all, no branches exist except the default branch in Git which is master ,
+whether it exists yet or not.
+
+Now if we make a new commit, the master branch is created by default for
+this commit. Let us do this (continuing in the same shell, retaining
+history and context):
+
+$ git commit -m "Initial empty commit" --allow-empty
+  $ git branch
+
+  * master
+
+  $ cat $GIT_DIR/$MY_CURRENT_BRANCH
+
+  3bce5b130b17b7ce2f98d17b2998e32b1bc29d68
+
+  $ git cat-file -p $(cat $GIT_DIR/$MY_CURRENT_BRANCH)
+
+What we are starting to see here is the content representation inside Git's
+object database.

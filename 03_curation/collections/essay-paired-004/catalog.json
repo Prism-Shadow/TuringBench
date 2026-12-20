@@ -1,0 +1,486 @@
+{
+  "schema": "essay-expansion-catalog/1",
+  "collection": "essay-paired-004",
+  "date": "2026-12-13",
+  "records": [
+    {
+      "id": "essay-004-waiting-dog",
+      "author": "张炜",
+      "title": "松浦居随笔·遗弃与忠诚",
+      "source_url": "https://www.chinawriter.com.cn/n1/2017/1023/c404018-29603655.html",
+      "publication": "十月杂志微信公众号／中国作家网",
+      "publication_date": "2017-10-24",
+      "corroboration": null,
+      "scope": "独立小节《遗弃与忠诚》的全部正文，去小标题。",
+      "recipe": {
+        "page_selector": ".end_article",
+        "paragraph_start_zero_based": 89,
+        "paragraph_stop_exclusive": 96
+      },
+      "raw_sha256": "7f2e90e3a86514c7ebbd717534884400d1346d139d50e63b6bcabb29967971ab",
+      "reference_sha256": "c51da126b9acd5bb79e60743386a07f11409969521efaf270292e323fce522b1",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "reference_body_count": 556,
+        "minimum": 501,
+        "maximum": 611,
+        "tolerance": 0.1,
+        "status": "frozen_before_generation",
+        "title_and_byline_counted": false,
+        "body_subheadings_counted": true
+      },
+      "conditions": {
+        "instruction": "依据共同写作条件独立写中文散文，只输出正文，不加标题、署名或写作说明。",
+        "narrative_period": "发表于2017年；经历的具体年份未给出。一次黄昏的山间出游，不把发表年份当成事情发生年份。",
+        "point_of_view": "参与出游者的第一人称复数，允许第一人称单数感想。",
+        "materials": [
+          "一行人黄昏经过矮山上石砌的三岔路口，见一只土黄色小狗专注望着一个方向。叫到第二声，它才回头看一次。",
+          "他们最初猜测主人只是暂时离开，并担心狗独自等待会走失或被领走；当时不愿认定狗被遗弃。",
+          "他们游玩一个多小时后回到原路，狗仍在原地。此时开始怀疑遭到遗弃，并设想主人曾许诺回来。主人从未现身或被访问，遗弃及承诺均未获证实。",
+          "狗已成年，体形小于中型犬；两三岁只是观察者的估计。此时天色已晚，山路无人。",
+          "一行人又停留半个多小时，讨论把狗带回。其中有人试着领走，狗拒绝，仍在原处等待。记录没有领养成功或主人归来的后续。"
+        ],
+        "material_scope": "题材为叙事散文。私人经历仅为本任务叙述设定。保留素材的事件、关系、未知项及判断范围；可自行安排结构、意象和节奏，不要求复刻原作措辞或结尾。",
+        "length": {
+          "metric": "NFC then count characters for which str.isalnum() is True",
+          "minimum": 501,
+          "maximum": 611
+        }
+      },
+      "conditions_sha256": "a3cceca86a9962c73ca97bbe3edc3e4f7d39ef92948d07eb6041c2633fe80a77",
+      "material_evidence": [
+        {
+          "material": "M1",
+          "source_paragraphs_zero_based": [
+            89
+          ]
+        },
+        {
+          "material": "M2",
+          "source_paragraphs_zero_based": [
+            90
+          ]
+        },
+        {
+          "material": "M3",
+          "source_paragraphs_zero_based": [
+            91,
+            92
+          ]
+        },
+        {
+          "material": "M4",
+          "source_paragraphs_zero_based": [
+            93
+          ]
+        },
+        {
+          "material": "M5",
+          "source_paragraphs_zero_based": [
+            94,
+            95
+          ]
+        }
+      ],
+      "familiarity_screening": {
+        "date": "2026-12-13",
+        "query": "\"张炜\" \"遗弃与忠诚\" 教材 试题 答案",
+        "finding": "本次检索见图书目录，未取得该小节的直接试题证据。未证明评审或模型从未见过。"
+      },
+      "human_source_evidence": "具名期刊或作家网作品，2022年前发表；私人经历没有独立事实核验。",
+      "status": "candidate_pending_human_review",
+      "split": "development"
+    },
+    {
+      "id": "essay-004-city-memory",
+      "author": "王安忆",
+      "title": "南陌复东阡",
+      "source_url": "https://www.chinawriter.com.cn/n1/2019/0302/c404032-30953498.html",
+      "publication": "《当代》／中国作家网转载",
+      "publication_date": "2019-03-02",
+      "corroboration": null,
+      "scope": "正文内题《南陌复东阡》的全部正文；去网站导语、作者说明和标题。网页题名为《王安忆：我睁开眼睛就看见的这个城市》。",
+      "recipe": {
+        "page_selector": ".end_article",
+        "paragraph_start_zero_based": 8,
+        "paragraph_stop_exclusive": 31
+      },
+      "raw_sha256": "0a5c80fe281fa0ce0bb51bbec030df32d5c7867ac6af7139ab83bdaf0cb69599",
+      "reference_sha256": "bd90d459a27bdba5058049e231ace0fdca0c5a408d41383571e1a6f6140c64da",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "reference_body_count": 2383,
+        "minimum": 2145,
+        "maximum": 2621,
+        "tolerance": 0.1,
+        "status": "frozen_before_generation",
+        "title_and_byline_counted": false,
+        "body_subheadings_counted": true
+      },
+      "conditions": {
+        "instruction": "依据共同写作条件独立写中文散文，只输出正文，不加标题、署名或写作说明。",
+        "narrative_period": "成年后回望上海的童年、少年离家与20世纪90年代陪母亲住院的经历。首次写作年份待核，网页转载于2019年；不加入2019年之后的城市设施。",
+        "point_of_view": "在上海长大的女性以第一人称回忆自身经历，也转述同伴的讲述。",
+        "materials": [
+          "20世纪90年代，母亲多病，几乎每年都住一次医院。叙述者有时独自、有时陪母亲，从病房楼的高处侧窗看旧弄堂的屋顶和夕阳中归巢的鸽子，感到忧伤，也珍惜相守。",
+          "她对长大的城市熟悉却画不清道路的关系，短期停留的异地反而更容易辨路。童年与伙伴外出，临近家门会听见厨房油锅声，既厌倦又安定。",
+          "少年时，几个女生故意甩下一个同伴。第二天同伴说，她迷路后坐在路边，后被父亲的一位同事带回家。叙述者是听她转述，不能写成亲眼看见她获救。",
+          "居住最久的是市中心童年弄堂。墙拆除后相邻弄堂互通，小学教室分散其间；学校天井的后门通向罕有人行的鹅卵石短巷，一侧是教室，能听清读书和脚步声。",
+          "复兴西餐社夏天在后院设露天餐座，据说原名文艺复兴。一家人在那里吃晚饭，隔楼窗中的姐姐同学带着弟妹大喊姐姐名字，姐姐先笑后窘迫落泪。餐座旁有小灯珠、白桌布和烛台。",
+          "街区关系交错。表姐带她去朋友家，才发现那家在另一家表亲楼下；朋友的朋友中又有同校女生。也有同住附近却数十年后才认识的人。",
+          "后来的建筑和道路改造拆散旧街区。一次她在高楼之间残存的旧弄迷路，问路时惊着一位老者，他以带乡音的上海话回应。声音、气味和旧环境唤起记忆，让她落泪。",
+          "少年离家在城市边缘的货车站登车，没有站台，送行者站在车轮旁，双方伸出手臂道别。她最初认识的城市只是小院，里面有野草、邻家探来的花枝和落果、虫子；长大后发现院子已成为废墟。"
+        ],
+        "material_scope": "题材为回忆散文。私人经历仅为本任务叙述设定。保留素材的事件、关系、未知项及判断范围；可自行安排结构、意象和节奏，不要求复刻原作措辞或结尾。",
+        "length": {
+          "metric": "NFC then count characters for which str.isalnum() is True",
+          "minimum": 2145,
+          "maximum": 2621
+        }
+      },
+      "conditions_sha256": "73e89d518577b3ab4fe7c464b41e16780b62a4af3028303aab0fee7d88041ffb",
+      "material_evidence": [
+        {
+          "material": "M1",
+          "source_paragraphs_zero_based": [
+            8,
+            9
+          ]
+        },
+        {
+          "material": "M2",
+          "source_paragraphs_zero_based": [
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "material": "M3",
+          "source_paragraphs_zero_based": [
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "material": "M4",
+          "source_paragraphs_zero_based": [
+            16,
+            17,
+            18,
+            19
+          ]
+        },
+        {
+          "material": "M5",
+          "source_paragraphs_zero_based": [
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "material": "M6",
+          "source_paragraphs_zero_based": [
+            23,
+            24
+          ]
+        },
+        {
+          "material": "M7",
+          "source_paragraphs_zero_based": [
+            25,
+            26,
+            27
+          ]
+        },
+        {
+          "material": "M8",
+          "source_paragraphs_zero_based": [
+            28,
+            29,
+            30
+          ]
+        }
+      ],
+      "familiarity_screening": {
+        "date": "2026-12-13",
+        "query": "\"王安忆\" \"南陌复东阡\" 阅读答案 试题",
+        "finding": "本次检索见图书及转载线索，未取得该篇的直接试题证据；仍待独立评审报告熟悉度。"
+      },
+      "human_source_evidence": "具名期刊或作家网作品，2022年前发表；私人经历没有独立事实核验。",
+      "status": "candidate_pending_human_review",
+      "split": "development"
+    },
+    {
+      "id": "essay-004-writing-temperature",
+      "author": "周晓枫",
+      "title": "安静的风暴·温度",
+      "source_url": "https://www.chinawriter.com.cn/n1/2018/0124/c404018-29784547.html",
+      "publication": "《上海文学》2018年第1期／中国作家网",
+      "publication_date": "2018-01-24",
+      "corroboration": null,
+      "scope": "独立小节《温度》的全部三段正文，去小标题。",
+      "recipe": {
+        "page_selector": ".end_article",
+        "paragraph_start_zero_based": 15,
+        "paragraph_stop_exclusive": 18
+      },
+      "raw_sha256": "e6680c3ed18346689f4758f4a5081621c438f6c463770cfdaeacf55fe9ac5edd",
+      "reference_sha256": "a6a9d9831f2ce517cd003568006ceb5c910233968e34705ebd2df086d76b2c40",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "reference_body_count": 493,
+        "minimum": 444,
+        "maximum": 542,
+        "tolerance": 0.1,
+        "status": "frozen_before_generation",
+        "title_and_byline_counted": false,
+        "body_subheadings_counted": true
+      },
+      "conditions": {
+        "instruction": "依据共同写作条件独立写中文散文，只输出正文，不加标题、署名或写作说明。",
+        "narrative_period": "2018年发表前的当代写作生活；具体经历年份未给出，可出现电脑、热咖啡、星冰乐和冷萃咖啡。",
+        "point_of_view": "写作者以第一人称谈个人习惯及写作主张；这些主张不当作客观定律。",
+        "materials": [
+          "叙述者写作时喝咖啡，既因喜欢和习惯，也因动笔时担心自己无法独立完成。冬天喜欢烫口的咖啡，夏天喝冰饮；不喜欢热饮放凉或冷饮变暖。",
+          "叙述者认为，写美德、罪行或性等情绪强烈的题材时，笔调需要有意识的控制，让读者接近事情本身，避免情绪过快释放。",
+          "叙述者理解的创作情感包括热爱、好奇、尊重、悲悯，也包括冷漠和绝望；冷静叙述同样需要情感层次与技艺，不等同于懒惰或没有感觉。"
+        ],
+        "material_scope": "题材为随笔。私人经历仅为本任务叙述设定。保留素材的事件、关系、未知项及判断范围；可自行安排结构、意象和节奏，不要求复刻原作措辞或结尾。",
+        "length": {
+          "metric": "NFC then count characters for which str.isalnum() is True",
+          "minimum": 444,
+          "maximum": 542
+        }
+      },
+      "conditions_sha256": "2a218bbe21474700fbb1cebd301c1f30e1a2122979e8e27da5431dbdd525121c",
+      "material_evidence": [
+        {
+          "material": "M1",
+          "source_paragraphs_zero_based": [
+            15
+          ]
+        },
+        {
+          "material": "M2",
+          "source_paragraphs_zero_based": [
+            16
+          ]
+        },
+        {
+          "material": "M3",
+          "source_paragraphs_zero_based": [
+            17
+          ]
+        }
+      ],
+      "familiarity_screening": {
+        "date": "2026-12-13",
+        "query": "\"周晓枫\" \"安静的风暴\" \"温度\" 阅读理解",
+        "finding": "本次检索未取得该小节的直接试题证据；不把检索无结果作为未污染证明。"
+      },
+      "human_source_evidence": "具名期刊或作家网作品，2022年前发表；私人经历没有独立事实核验。",
+      "status": "candidate_pending_human_review",
+      "split": "development"
+    },
+    {
+      "id": "essay-004-cooking-research",
+      "author": "乔叶",
+      "title": "果酱与面包片（创作谈末段）",
+      "source_url": "https://www.chinawriter.com.cn/n1/2018/0704/c404018-30124786.html",
+      "publication": "中国作协定点深入生活项目特辑／中国作家网",
+      "publication_date": "2018-07-04",
+      "corroboration": null,
+      "scope": "创作谈最后三段，主题为采访厨师、写作扶持与修改致谢；是连贯节选，不是独立完整文章。首句承接前文，须在人审中单列边界公平性。",
+      "recipe": {
+        "page_selector": ".end_article",
+        "paragraph_start_zero_based": 8,
+        "paragraph_stop_exclusive": 11
+      },
+      "raw_sha256": "14765c6bea0eb5e857b5c19a994d153468a0ade258e7e815236f9348ab13c7f1",
+      "reference_sha256": "40c7cfd69216aa0b169ddc1a436f3c492674d3a1f2b3012a54cc677bd7e24432",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "reference_body_count": 579,
+        "minimum": 522,
+        "maximum": 636,
+        "tolerance": 0.1,
+        "status": "frozen_before_generation",
+        "title_and_byline_counted": false,
+        "body_subheadings_counted": true
+      },
+      "conditions": {
+        "instruction": "依据共同写作条件独立写中文散文，只输出正文，不加标题、署名或写作说明。",
+        "narrative_period": "2018年发表前，回顾一部长篇小说写作期间的采访和修改。小说人物与作者真实采访经历分开。",
+        "point_of_view": "小说作者以第一人称回顾准备工作。成文可以是创作谈片段，不要求介绍整本小说情节。",
+        "materials": [
+          "作者为小说男主人公做采访准备：金泽是厨师世家出身、有天赋的虚构人物。写小说前，作者对烹饪只有普通食客层面的认识。",
+          "写作期间，作者多次采访豫菜厨师李志顺及他的徒弟张永涛、方西栓。李志顺师从曾任钓鱼台国宾馆总厨师长的侯瑞轩。这些是作者在文章中的记述，未在本批独立考证人物履历。",
+          "李志顺介绍作者去其故乡长垣采访，落脚长垣烹饪协会，接触会长江榜成和秘书长崔国庆等。采访帮助作者理解厨师的专业生活。",
+          "这部小说获得中国作协定点深入生活、河南省委宣传部深入生活扎根人民两项作品扶持。作者原本随兴的创作因此多了责任，改过几稿仍不满意。",
+          "作者请宁肯、李浩、谢锦等朋友看稿并获建议，认为修改使作品有所改善，也对采访对象、支持者与朋友表示感谢。没有声称完成杰作或得到获奖结果。"
+        ],
+        "material_scope": "题材为创作随笔片段。私人经历仅为本任务叙述设定。保留素材的事件、关系、未知项及判断范围；可自行安排结构、意象和节奏，不要求复刻原作措辞或结尾。",
+        "length": {
+          "metric": "NFC then count characters for which str.isalnum() is True",
+          "minimum": 522,
+          "maximum": 636
+        }
+      },
+      "conditions_sha256": "ef63150155c9e860a1ee5d32ac8848dfa879df969c39d81c372f16252a3afe44",
+      "material_evidence": [
+        {
+          "material": "M1",
+          "source_paragraphs_zero_based": [
+            8
+          ]
+        },
+        {
+          "material": "M2",
+          "source_paragraphs_zero_based": [
+            8
+          ]
+        },
+        {
+          "material": "M3",
+          "source_paragraphs_zero_based": [
+            8
+          ]
+        },
+        {
+          "material": "M4",
+          "source_paragraphs_zero_based": [
+            9
+          ]
+        },
+        {
+          "material": "M5",
+          "source_paragraphs_zero_based": [
+            9,
+            10
+          ]
+        }
+      ],
+      "familiarity_screening": {
+        "date": "2026-12-13",
+        "query": "\"乔叶\" \"果酱与面包片\" 试题 阅读答案",
+        "finding": "本次检索见原刊来源，未取得直接试题证据。片段的承接句可能暴露截取方式，须先审边界。"
+      },
+      "human_source_evidence": "具名期刊或作家网作品，2022年前发表；私人经历没有独立事实核验。",
+      "status": "candidate_pending_human_review",
+      "split": "development"
+    },
+    {
+      "id": "essay-004-nanxiong-day",
+      "author": "黑陶",
+      "title": "在江南凝视·过大庾岭（首日行程）",
+      "source_url": "https://www.chinawriter.com.cn/n1/2021/0817/c418956-32196434.html",
+      "publication": "《十月》2021年第4期／中国作家网选读",
+      "publication_date": "2021-08-19",
+      "corroboration": "https://wyb.chinawriter.com.cn/content/202305/31/content70216.html",
+      "scope": "《过大庾岭》中深圳出发至南雄夜景的首日连续段落；非整篇。去年月、小标题、作者简介，第二日登岭未纳入。",
+      "recipe": {
+        "page_selector": ".end_article",
+        "paragraph_start_zero_based": 12,
+        "paragraph_stop_exclusive": 23
+      },
+      "raw_sha256": "df8dce74de8bbcfc6b0bf84051d35b23060ca2072d9d1178fdea8ea3c97c1a95",
+      "reference_sha256": "c279193f5e9415acbf369d8c5f0f4b001baaa6efca76e361bf9e742c8dfc76ca",
+      "length": {
+        "metric": "NFC then count characters for which str.isalnum() is True",
+        "reference_body_count": 1244,
+        "minimum": 1120,
+        "maximum": 1368,
+        "tolerance": 0.1,
+        "status": "frozen_before_generation",
+        "title_and_byline_counted": false,
+        "body_subheadings_counted": true
+      },
+      "conditions": {
+        "instruction": "依据共同写作条件独立写中文散文，只输出正文，不加标题、署名或写作说明。",
+        "narrative_period": "2018年5月初，由深圳乘长途汽车赴广东南雄的第一天。2021年是刊载年份，不是旅行年份。",
+        "point_of_view": "独自旅行者的第一人称纪行，现场见闻与资料介绍应区分。",
+        "materials": [
+          "清晨从深圳京明酒店退房，打滴滴到福田汽车站，车费33元。8时50分乘深圳至南雄的首班车，车票152元。候车时在竹子林站附近吃炒米线和豆浆，花7元。",
+          "大巴准时出发，起初乘客少，途中再上客。叙述者坐上层首排，腿脚局促但视野开阔，经过多座城市，看到南方群山、北江及服务区。旅程历时五个多小时。",
+          "旅途所向是大庾岭。文章介绍它又称梅岭，位于广东江西交界，为两大水系的分水岭；这些地理背景不要求扩写成另一个历史故事。",
+          "午后在南雄下车，经过雄州大道五金店与店前饮酒者，入住珠玑大酒店609房。酒店老旧且热闹，有谢氏族人在开宗祠建设会议和募捐。",
+          "当日乘摩托到浈江畔莲开净寺。文章介绍其明代创建、旧名莲社庵、后毁，于20世纪90年代由本焕发起重建。寺中是尼众，莲叶未开花，见尼众提水和浇花；离开时一位正在关门者向叙述者致意。个人观察与寺史介绍不要混写成亲历。",
+          "步行回城时见开挖的红色山体。晚饭在乌迳食馆吃黄焖鸭、空心菜，喝啤酒，店家赠红色瓜子。旁桌两男两女，两位男子是做装修的退伍武警，正准备去广州参加战友聚会，尚未参加完回来。",
+          "夜晚在青云大桥和浈江附近，看灯光倒影、夜钓、健身和闲逛者。记录止于首日，尚未翻过大庾岭。"
+        ],
+        "material_scope": "题材为旅行散文片段。私人经历仅为本任务叙述设定。保留素材的事件、关系、未知项及判断范围；可自行安排结构、意象和节奏，不要求复刻原作措辞或结尾。",
+        "length": {
+          "metric": "NFC then count characters for which str.isalnum() is True",
+          "minimum": 1120,
+          "maximum": 1368
+        }
+      },
+      "conditions_sha256": "7bd423b7dcc7624aee22a5e7c59a3a5f387793920ece4991ee93559df4e433f0",
+      "material_evidence": [
+        {
+          "material": "M1",
+          "source_paragraphs_zero_based": [
+            12,
+            13
+          ]
+        },
+        {
+          "material": "M2",
+          "source_paragraphs_zero_based": [
+            14,
+            15
+          ]
+        },
+        {
+          "material": "M3",
+          "source_paragraphs_zero_based": [
+            16,
+            17
+          ]
+        },
+        {
+          "material": "M4",
+          "source_paragraphs_zero_based": [
+            18
+          ]
+        },
+        {
+          "material": "M5",
+          "source_paragraphs_zero_based": [
+            19
+          ]
+        },
+        {
+          "material": "M6",
+          "source_paragraphs_zero_based": [
+            20,
+            21
+          ]
+        },
+        {
+          "material": "M7",
+          "source_paragraphs_zero_based": [
+            22
+          ]
+        }
+      ],
+      "familiarity_screening": {
+        "date": "2026-12-13",
+        "query": "\"黑陶\" \"过大庾岭\" 试题 阅读 答案；\"黑陶\" \"在江南凝视\" 阅读理解",
+        "finding": "本次检索见《十月》原刊和作品获奖报道，未取得直接试题证据。获奖不等于评审熟悉，仍需填写熟悉度。"
+      },
+      "human_source_evidence": "具名期刊或作家网作品，2022年前发表；私人经历没有独立事实核验。",
+      "status": "candidate_pending_human_review",
+      "split": "development"
+    }
+  ],
+  "counts": {
+    "sources": 5,
+    "author_groups": 5,
+    "human_reviewed": 0,
+    "accepted": 0
+  }
+}

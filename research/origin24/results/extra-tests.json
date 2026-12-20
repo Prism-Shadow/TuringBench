@@ -1,0 +1,937 @@
+{
+  "partitions": {
+    "external": {
+      "eligibility": {
+        "eligible": 152,
+        "few": 1,
+        "format": 5,
+        "special": 1
+      },
+      "populations": {
+        "all": {
+          "ai": {
+            "base": {
+              "assertion": 15,
+              "exception": 6,
+              "pass": 137,
+              "syntax": 1
+            },
+            "bounds": [
+              0.022727272727272728,
+              0.045454545454545456
+            ],
+            "calls": {
+              "different": 34,
+              "match": 12190,
+              "unresolved": 283
+            },
+            "clean": 126,
+            "conflict": 3,
+            "different": 3,
+            "eligible": 152,
+            "exception": 0,
+            "interval": [
+              0.007758984185518895,
+              0.06468913957678919
+            ],
+            "retested": 132,
+            "tasks": 159,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 283
+            }
+          },
+          "glm9": {
+            "base": {
+              "assertion": 28,
+              "exception": 6,
+              "pass": 125
+            },
+            "bounds": [
+              0.01639344262295082,
+              0.04918032786885246
+            ],
+            "calls": {
+              "different": 52,
+              "match": 11116,
+              "unresolved": 384
+            },
+            "clean": 116,
+            "conflict": 2,
+            "different": 2,
+            "eligible": 152,
+            "exception": 0,
+            "interval": [
+              0.0045072466135954664,
+              0.05780495871348255
+            ],
+            "retested": 122,
+            "tasks": 159,
+            "unknown": 4,
+            "unresolved": {
+              "fuel": 384
+            }
+          },
+          "human": {
+            "base": {
+              "pass": 159
+            },
+            "bounds": [
+              0.06578947368421052,
+              0.14473684210526316
+            ],
+            "calls": {
+              "different": 115,
+              "match": 13259,
+              "unresolved": 1053
+            },
+            "clean": 130,
+            "conflict": 10,
+            "different": 10,
+            "eligible": 152,
+            "exception": 0,
+            "interval": [
+              0.03612480732136652,
+              0.11686053432719501
+            ],
+            "retested": 152,
+            "tasks": 159,
+            "unknown": 12,
+            "unresolved": {
+              "fuel": 1053
+            }
+          },
+          "ministral14": {
+            "base": {
+              "assertion": 27,
+              "blocked_import": 1,
+              "exception": 7,
+              "fuel": 1,
+              "pass": 123
+            },
+            "bounds": [
+              0.03361344537815126,
+              0.058823529411764705
+            ],
+            "calls": {
+              "different": 108,
+              "match": 10893,
+              "unresolved": 288
+            },
+            "clean": 112,
+            "conflict": 4,
+            "different": 4,
+            "eligible": 152,
+            "exception": 0,
+            "interval": [
+              0.013147752896700837,
+              0.08324852027015031
+            ],
+            "retested": 119,
+            "tasks": 159,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 288
+            }
+          },
+          "qwen9": {
+            "base": {
+              "assertion": 28,
+              "exception": 8,
+              "pass": 121,
+              "syntax": 2
+            },
+            "bounds": [
+              0.02564102564102564,
+              0.05128205128205128
+            ],
+            "calls": {
+              "different": 64,
+              "match": 10721,
+              "unresolved": 288
+            },
+            "clean": 111,
+            "conflict": 3,
+            "different": 3,
+            "eligible": 152,
+            "exception": 0,
+            "interval": [
+              0.008758055703820166,
+              0.07268302351467049
+            ],
+            "retested": 117,
+            "tasks": 159,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 288
+            }
+          }
+        },
+        "reference_agrees": {
+          "ai": {
+            "base": {
+              "assertion": 11,
+              "exception": 4,
+              "pass": 115
+            },
+            "bounds": [
+              0.008695652173913044,
+              0.008695652173913044
+            ],
+            "calls": {
+              "different": 20,
+              "match": 10954
+            },
+            "clean": 114,
+            "conflict": 1,
+            "different": 1,
+            "eligible": 130,
+            "exception": 0,
+            "interval": [
+              0.0015366489058808016,
+              0.047616726344313784
+            ],
+            "retested": 115,
+            "tasks": 130,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "glm9": {
+            "base": {
+              "assertion": 23,
+              "exception": 4,
+              "pass": 103
+            },
+            "bounds": [
+              0.0,
+              0.019417475728155338
+            ],
+            "calls": {
+              "match": 9630,
+              "unresolved": 192
+            },
+            "clean": 101,
+            "conflict": 0,
+            "different": 0,
+            "eligible": 130,
+            "exception": 0,
+            "interval": [
+              0.0,
+              0.03595475822864816
+            ],
+            "retested": 103,
+            "tasks": 130,
+            "unknown": 2,
+            "unresolved": {
+              "fuel": 192
+            }
+          },
+          "human": {
+            "base": {
+              "pass": 130
+            },
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "calls": {
+              "match": 12414
+            },
+            "clean": 130,
+            "conflict": 0,
+            "different": 0,
+            "eligible": 130,
+            "exception": 0,
+            "interval": [
+              0.0,
+              0.028701561194431423
+            ],
+            "retested": 130,
+            "tasks": 130,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "ministral14": {
+            "base": {
+              "assertion": 18,
+              "exception": 7,
+              "fuel": 1,
+              "pass": 104
+            },
+            "bounds": [
+              0.028846153846153848,
+              0.04807692307692308
+            ],
+            "calls": {
+              "different": 65,
+              "match": 9691,
+              "unresolved": 192
+            },
+            "clean": 99,
+            "conflict": 3,
+            "different": 3,
+            "eligible": 130,
+            "exception": 0,
+            "interval": [
+              0.00985818290277701,
+              0.08140040102511037
+            ],
+            "retested": 104,
+            "tasks": 130,
+            "unknown": 2,
+            "unresolved": {
+              "fuel": 192
+            }
+          },
+          "qwen9": {
+            "base": {
+              "assertion": 21,
+              "exception": 6,
+              "pass": 101,
+              "syntax": 2
+            },
+            "bounds": [
+              0.0297029702970297,
+              0.039603960396039604
+            ],
+            "calls": {
+              "different": 64,
+              "match": 9471,
+              "unresolved": 96
+            },
+            "clean": 97,
+            "conflict": 3,
+            "different": 3,
+            "eligible": 130,
+            "exception": 0,
+            "interval": [
+              0.010152480650585537,
+              0.08371743427997215
+            ],
+            "retested": 101,
+            "tasks": 130,
+            "unknown": 1,
+            "unresolved": {
+              "fuel": 96
+            }
+          }
+        },
+        "shared_pass": {
+          "ai": {
+            "base": {
+              "pass": 95
+            },
+            "bounds": [
+              0.021052631578947368,
+              0.031578947368421054
+            ],
+            "calls": {
+              "different": 29,
+              "match": 8866,
+              "unresolved": 96
+            },
+            "clean": 92,
+            "conflict": 2,
+            "different": 2,
+            "eligible": 95,
+            "exception": 0,
+            "interval": [
+              0.005792506864405531,
+              0.07354119494708962
+            ],
+            "retested": 95,
+            "tasks": 95,
+            "unknown": 1,
+            "unresolved": {
+              "fuel": 96
+            }
+          },
+          "glm9": {
+            "base": {
+              "pass": 95
+            },
+            "bounds": [
+              0.021052631578947368,
+              0.05263157894736842
+            ],
+            "calls": {
+              "different": 52,
+              "match": 8651,
+              "unresolved": 288
+            },
+            "clean": 90,
+            "conflict": 2,
+            "different": 2,
+            "eligible": 95,
+            "exception": 0,
+            "interval": [
+              0.005792506864405531,
+              0.07354119494708962
+            ],
+            "retested": 95,
+            "tasks": 95,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 288
+            }
+          },
+          "human": {
+            "base": {
+              "pass": 95
+            },
+            "bounds": [
+              0.06315789473684211,
+              0.1368421052631579
+            ],
+            "calls": {
+              "different": 95,
+              "match": 8318,
+              "unresolved": 578
+            },
+            "clean": 82,
+            "conflict": 6,
+            "different": 6,
+            "eligible": 95,
+            "exception": 0,
+            "interval": [
+              0.029264888354847047,
+              0.1310065100006925
+            ],
+            "retested": 95,
+            "tasks": 95,
+            "unknown": 7,
+            "unresolved": {
+              "fuel": 578
+            }
+          },
+          "ministral14": {
+            "base": {
+              "pass": 95
+            },
+            "bounds": [
+              0.021052631578947368,
+              0.05263157894736842
+            ],
+            "calls": {
+              "different": 45,
+              "match": 8658,
+              "unresolved": 288
+            },
+            "clean": 90,
+            "conflict": 2,
+            "different": 2,
+            "eligible": 95,
+            "exception": 0,
+            "interval": [
+              0.005792506864405531,
+              0.07354119494708962
+            ],
+            "retested": 95,
+            "tasks": 95,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 288
+            }
+          },
+          "qwen9": {
+            "base": {
+              "pass": 95
+            },
+            "bounds": [
+              0.010526315789473684,
+              0.031578947368421054
+            ],
+            "calls": {
+              "different": 17,
+              "match": 8782,
+              "unresolved": 192
+            },
+            "clean": 92,
+            "conflict": 1,
+            "different": 1,
+            "eligible": 95,
+            "exception": 0,
+            "interval": [
+              0.0018605762623479026,
+              0.05723870141313615
+            ],
+            "retested": 95,
+            "tasks": 95,
+            "unknown": 2,
+            "unresolved": {
+              "fuel": 192
+            }
+          }
+        }
+      },
+      "tests": 14427
+    },
+    "test": {
+      "eligibility": {
+        "eligible": 53,
+        "format": 4,
+        "interface": 2,
+        "special": 2,
+        "unavailable": 85
+      },
+      "populations": {
+        "all": {
+          "ai": {
+            "base": {
+              "assertion": 36,
+              "exception": 4,
+              "fuel": 1,
+              "pass": 104,
+              "syntax": 1
+            },
+            "bounds": [
+              0.1590909090909091,
+              0.18181818181818182
+            ],
+            "calls": {
+              "different": 190,
+              "exception": 304,
+              "match": 3625,
+              "unresolved": 96
+            },
+            "clean": 36,
+            "conflict": 7,
+            "different": 3,
+            "eligible": 53,
+            "exception": 4,
+            "interval": [
+              0.07926677012201248,
+              0.2936620506224061
+            ],
+            "retested": 44,
+            "tasks": 146,
+            "unknown": 1,
+            "unresolved": {
+              "fuel": 96
+            }
+          },
+          "glm9": {
+            "base": {
+              "assertion": 42,
+              "exception": 6,
+              "fuel": 2,
+              "missing_function": 1,
+              "pass": 95
+            },
+            "bounds": [
+              0.15789473684210525,
+              0.18421052631578946
+            ],
+            "calls": {
+              "different": 131,
+              "exception": 271,
+              "match": 3141,
+              "unresolved": 96
+            },
+            "clean": 31,
+            "conflict": 6,
+            "different": 3,
+            "eligible": 53,
+            "exception": 3,
+            "interval": [
+              0.07443863415158927,
+              0.3041681177922313
+            ],
+            "retested": 38,
+            "tasks": 146,
+            "unknown": 1,
+            "unresolved": {
+              "fuel": 96
+            }
+          },
+          "human": {
+            "base": {
+              "pass": 146
+            },
+            "bounds": [
+              0.24528301886792453,
+              0.3018867924528302
+            ],
+            "calls": {
+              "different": 344,
+              "exception": 517,
+              "match": 3929,
+              "unresolved": 279
+            },
+            "clean": 37,
+            "conflict": 13,
+            "different": 7,
+            "eligible": 53,
+            "exception": 6,
+            "interval": [
+              0.14932902108056814,
+              0.3756655768735192
+            ],
+            "retested": 53,
+            "tasks": 146,
+            "unknown": 3,
+            "unresolved": {
+              "fuel": 279
+            }
+          },
+          "ministral14": {
+            "base": {
+              "assertion": 45,
+              "exception": 3,
+              "missing_function": 6,
+              "pass": 92
+            },
+            "bounds": [
+              0.17142857142857143,
+              0.17142857142857143
+            ],
+            "calls": {
+              "different": 117,
+              "exception": 271,
+              "match": 2972
+            },
+            "clean": 29,
+            "conflict": 6,
+            "different": 3,
+            "eligible": 53,
+            "exception": 3,
+            "interval": [
+              0.08102640053701589,
+              0.3268228229904496
+            ],
+            "retested": 35,
+            "tasks": 146,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "qwen9": {
+            "base": {
+              "assertion": 45,
+              "exception": 9,
+              "missing_function": 3,
+              "pass": 88,
+              "syntax": 1
+            },
+            "bounds": [
+              0.1111111111111111,
+              0.1388888888888889
+            ],
+            "calls": {
+              "different": 108,
+              "exception": 131,
+              "match": 3112,
+              "unresolved": 96
+            },
+            "clean": 31,
+            "conflict": 4,
+            "different": 3,
+            "eligible": 53,
+            "exception": 2,
+            "interval": [
+              0.04406640300315648,
+              0.25314808590364857
+            ],
+            "retested": 36,
+            "tasks": 146,
+            "unknown": 1,
+            "unresolved": {
+              "trap": 96
+            }
+          }
+        },
+        "reference_agrees": {
+          "ai": {
+            "base": {
+              "assertion": 6,
+              "pass": 31
+            },
+            "bounds": [
+              0.0967741935483871,
+              0.0967741935483871
+            ],
+            "calls": {
+              "different": 85,
+              "exception": 112,
+              "match": 2779
+            },
+            "clean": 28,
+            "conflict": 3,
+            "different": 1,
+            "eligible": 37,
+            "exception": 2,
+            "interval": [
+              0.03346464416319737,
+              0.24899938443392836
+            ],
+            "retested": 31,
+            "tasks": 37,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "glm9": {
+            "base": {
+              "assertion": 6,
+              "exception": 2,
+              "fuel": 1,
+              "missing_function": 1,
+              "pass": 27
+            },
+            "bounds": [
+              0.07407407407407407,
+              0.07407407407407407
+            ],
+            "calls": {
+              "different": 26,
+              "exception": 79,
+              "match": 2487
+            },
+            "clean": 25,
+            "conflict": 2,
+            "different": 1,
+            "eligible": 37,
+            "exception": 1,
+            "interval": [
+              0.02055465406098862,
+              0.2336959268302314
+            ],
+            "retested": 27,
+            "tasks": 37,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "human": {
+            "base": {
+              "pass": 37
+            },
+            "bounds": [
+              0.0,
+              0.0
+            ],
+            "calls": {
+              "match": 3542
+            },
+            "clean": 37,
+            "conflict": 0,
+            "different": 0,
+            "eligible": 37,
+            "exception": 0,
+            "interval": [
+              0.0,
+              0.0940578258372025
+            ],
+            "retested": 37,
+            "tasks": 37,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "ministral14": {
+            "base": {
+              "assertion": 9,
+              "missing_function": 2,
+              "pass": 26
+            },
+            "bounds": [
+              0.07692307692307693,
+              0.07692307692307693
+            ],
+            "calls": {
+              "different": 12,
+              "exception": 79,
+              "match": 2405
+            },
+            "clean": 24,
+            "conflict": 2,
+            "different": 1,
+            "eligible": 37,
+            "exception": 1,
+            "interval": [
+              0.021355088472276205,
+              0.24141553771629057
+            ],
+            "retested": 26,
+            "tasks": 37,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "qwen9": {
+            "base": {
+              "assertion": 9,
+              "missing_function": 1,
+              "pass": 26,
+              "syntax": 1
+            },
+            "bounds": [
+              0.07692307692307693,
+              0.07692307692307693
+            ],
+            "calls": {
+              "different": 3,
+              "exception": 131,
+              "match": 2362
+            },
+            "clean": 24,
+            "conflict": 2,
+            "different": 1,
+            "eligible": 37,
+            "exception": 2,
+            "interval": [
+              0.021355088472276205,
+              0.24141553771629057
+            ],
+            "retested": 26,
+            "tasks": 37,
+            "unknown": 0,
+            "unresolved": {}
+          }
+        },
+        "shared_pass": {
+          "ai": {
+            "base": {
+              "pass": 24
+            },
+            "bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "calls": {
+              "different": 190,
+              "exception": 79,
+              "match": 2035
+            },
+            "clean": 20,
+            "conflict": 4,
+            "different": 3,
+            "eligible": 24,
+            "exception": 1,
+            "interval": [
+              0.0667867632863295,
+              0.35853070649699065
+            ],
+            "retested": 24,
+            "tasks": 24,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "glm9": {
+            "base": {
+              "pass": 24
+            },
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "calls": {
+              "different": 105,
+              "exception": 79,
+              "match": 2120
+            },
+            "clean": 21,
+            "conflict": 3,
+            "different": 2,
+            "eligible": 24,
+            "exception": 1,
+            "interval": [
+              0.04344334080123444,
+              0.31003881270500067
+            ],
+            "retested": 24,
+            "tasks": 24,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "human": {
+            "base": {
+              "pass": 24
+            },
+            "bounds": [
+              0.25,
+              0.2916666666666667
+            ],
+            "calls": {
+              "different": 294,
+              "match": 1914,
+              "unresolved": 96
+            },
+            "clean": 17,
+            "conflict": 6,
+            "different": 6,
+            "eligible": 24,
+            "exception": 0,
+            "interval": [
+              0.11999366228595006,
+              0.44899444005154
+            ],
+            "retested": 24,
+            "tasks": 24,
+            "unknown": 1,
+            "unresolved": {
+              "fuel": 96
+            }
+          },
+          "ministral14": {
+            "base": {
+              "pass": 24
+            },
+            "bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ],
+            "calls": {
+              "different": 117,
+              "exception": 79,
+              "match": 2108
+            },
+            "clean": 20,
+            "conflict": 4,
+            "different": 3,
+            "eligible": 24,
+            "exception": 1,
+            "interval": [
+              0.0667867632863295,
+              0.35853070649699065
+            ],
+            "retested": 24,
+            "tasks": 24,
+            "unknown": 0,
+            "unresolved": {}
+          },
+          "qwen9": {
+            "base": {
+              "pass": 24
+            },
+            "bounds": [
+              0.125,
+              0.125
+            ],
+            "calls": {
+              "different": 108,
+              "exception": 76,
+              "match": 2120
+            },
+            "clean": 21,
+            "conflict": 3,
+            "different": 3,
+            "eligible": 24,
+            "exception": 1,
+            "interval": [
+              0.04344334080123444,
+              0.31003881270500067
+            ],
+            "retested": 24,
+            "tasks": 24,
+            "unknown": 0,
+            "unresolved": {}
+          }
+        }
+      },
+      "tests": 5069
+    }
+  },
+  "sources": {
+    "HumanEvalPlus-OriginFmt.jsonl.gz": "daa7661c8189924068069b0872a440b491edb60f8bdf431d5957adc88d18bae5",
+    "HumanEvalPlus.jsonl.gz": "272720b90ac375502c8ed23cd791c2a93dfb22a911641a494da74a426c09f101",
+    "MbppPlus-OriginFmt.jsonl.gz": "7a5aec547b134fa297ee6c45f829298aa3f58de02547b8d8a5c3d85d9cb10efc",
+    "MbppPlus.jsonl.gz": "af43697e8791c4c149bdfd6b489d8b5412507551ac20e28a439f650b8225db63"
+  },
+  "table": "48b8143bc200116008384ffddd35bf87debf852cc827ac16ad9b797302cd6522"
+}

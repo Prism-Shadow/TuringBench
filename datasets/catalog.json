@@ -1,0 +1,823 @@
+{
+  "version": "1.0.0",
+  "repository": "https://github.com/Prism-Shadow/TuringBench",
+  "revision": "3df7c7325f07d3a603ed90517508ae756a92dc4c",
+  "tracks": {
+    "features": {
+      "browser-exploration": {
+        "label": "浏览器探索",
+        "family": "behavior",
+        "data": "research/origin24/data/browser-exploration.jsonl.gz",
+        "schema": "research/origin24/data/schema/browser-exploration.json",
+        "pairs": {
+          "cal": 1205,
+          "dev": 863,
+          "train": 4905,
+          "test": 1227
+        },
+        "groups": {
+          "cal": 1205,
+          "dev": 863,
+          "test": 1227,
+          "train": 4905
+        }
+      },
+      "desktop-workflow": {
+        "label": "桌面工作流",
+        "family": "behavior",
+        "data": "research/origin24/data/desktop-workflow.jsonl.gz",
+        "schema": "research/origin24/data/schema/desktop-workflow.json",
+        "pairs": {
+          "dev": 376,
+          "train": 1765,
+          "cal": 425,
+          "test": 401
+        },
+        "groups": {
+          "cal": 6,
+          "dev": 5,
+          "test": 8,
+          "train": 25
+        }
+      },
+      "error-recovery": {
+        "label": "操作纠错",
+        "family": "behavior",
+        "data": "research/origin24/data/error-recovery.jsonl.gz",
+        "schema": "research/origin24/data/schema/error-recovery.json",
+        "pairs": {
+          "train": 5243,
+          "cal": 1312,
+          "dev": 890,
+          "test": 1326
+        },
+        "groups": {
+          "cal": 1312,
+          "dev": 890,
+          "test": 1326,
+          "train": 5243
+        }
+      },
+      "game-cooperation": {
+        "label": "游戏协作",
+        "family": "behavior",
+        "data": "research/origin24/data/game-cooperation.jsonl.gz",
+        "schema": "research/origin24/data/schema/game-cooperation.json",
+        "pairs": {
+          "train": 181,
+          "cal": 35,
+          "test": 40,
+          "dev": 30
+        },
+        "groups": {
+          "cal": 7,
+          "dev": 6,
+          "test": 8,
+          "train": 37
+        }
+      },
+      "game-exploration": {
+        "label": "游戏探索",
+        "family": "behavior",
+        "data": "research/origin24/data/game-exploration.jsonl.gz",
+        "schema": "research/origin24/data/schema/game-exploration.json",
+        "pairs": {
+          "train": 368,
+          "cal": 128,
+          "test": 96,
+          "dev": 48
+        },
+        "groups": {
+          "cal": 16,
+          "dev": 6,
+          "test": 12,
+          "train": 46
+        }
+      },
+      "interaction-pace": {
+        "label": "交互节奏",
+        "family": "behavior",
+        "data": "research/origin24/data/interaction-pace.jsonl.gz",
+        "schema": "research/origin24/data/schema/interaction-pace.json",
+        "pairs": {
+          "dev": 883,
+          "train": 5206,
+          "test": 1323,
+          "cal": 1303
+        },
+        "groups": {
+          "cal": 1303,
+          "dev": 883,
+          "test": 1323,
+          "train": 5206
+        }
+      },
+      "banter": {
+        "label": "接梗与幽默",
+        "family": "social",
+        "data": "research/origin24/data/banter.jsonl.gz",
+        "schema": "research/origin24/data/schema/banter.json",
+        "pairs": {
+          "test": 701,
+          "train": 2053,
+          "dev": 387,
+          "cal": 763
+        },
+        "groups": {
+          "cal": 305,
+          "dev": 198,
+          "test": 306,
+          "train": 1169
+        }
+      },
+      "context-recall": {
+        "label": "上下文承接",
+        "family": "social",
+        "data": "research/origin24/data/context-recall.jsonl.gz",
+        "schema": "research/origin24/data/schema/context-recall.json",
+        "pairs": {
+          "train": 1597,
+          "dev": 266,
+          "cal": 421,
+          "test": 441
+        },
+        "groups": {
+          "cal": 200,
+          "dev": 128,
+          "test": 219,
+          "train": 747
+        }
+      },
+      "disagreement": {
+        "label": "分歧与拒绝",
+        "family": "social",
+        "data": "research/origin24/data/disagreement.jsonl.gz",
+        "schema": "research/origin24/data/schema/disagreement.json",
+        "pairs": {
+          "train": 2955,
+          "cal": 707,
+          "test": 715,
+          "dev": 477
+        },
+        "groups": {
+          "cal": 707,
+          "dev": 477,
+          "test": 714,
+          "train": 2955
+        }
+      },
+      "empathy": {
+        "label": "情绪回应",
+        "family": "social",
+        "data": "research/origin24/data/empathy.jsonl.gz",
+        "schema": "research/origin24/data/schema/empathy.json",
+        "pairs": {
+          "test": 831,
+          "train": 2985,
+          "cal": 576,
+          "dev": 506
+        },
+        "groups": {
+          "cal": 322,
+          "dev": 194,
+          "test": 326,
+          "train": 1367
+        }
+      },
+      "proactive-speaking": {
+        "label": "主动说话",
+        "family": "social",
+        "data": "research/origin24/data/proactive-speaking.jsonl.gz",
+        "schema": "research/origin24/data/schema/proactive-speaking.json",
+        "pairs": {
+          "train": 1162,
+          "cal": 299,
+          "dev": 201,
+          "test": 198
+        },
+        "groups": {
+          "cal": 24,
+          "dev": 16,
+          "test": 19,
+          "train": 94
+        }
+      },
+      "restraint": {
+        "label": "知道何时沉默",
+        "family": "social",
+        "data": "research/origin24/data/restraint.jsonl.gz",
+        "schema": "research/origin24/data/schema/restraint.json",
+        "pairs": {
+          "train": 4247,
+          "test": 809,
+          "dev": 772,
+          "cal": 1144
+        },
+        "groups": {
+          "cal": 24,
+          "dev": 16,
+          "test": 19,
+          "train": 94
+        }
+      },
+      "data-viz": {
+        "label": "数据图表",
+        "family": "visual",
+        "data": "research/origin24/data/data-viz.jsonl.gz",
+        "schema": "research/origin24/data/schema/data-viz.json",
+        "pairs": {
+          "train": 128,
+          "external": 52,
+          "test": 54,
+          "dev": 25,
+          "cal": 47
+        },
+        "groups": {
+          "cal": 24,
+          "dev": 9,
+          "external": 43,
+          "test": 28,
+          "train": 73
+        }
+      },
+      "finished-video": {
+        "label": "视频成片",
+        "family": "visual",
+        "data": "research/origin24/data/finished-video.jsonl.gz",
+        "schema": "research/origin24/data/schema/finished-video.json",
+        "pairs": {
+          "external": 659,
+          "train": 149,
+          "cal": 37,
+          "test": 71,
+          "dev": 43
+        },
+        "groups": {
+          "cal": 16,
+          "dev": 12,
+          "external": 120,
+          "test": 14,
+          "train": 41
+        }
+      },
+      "poster": {
+        "label": "海报与信息设计",
+        "family": "visual",
+        "data": "research/origin24/data/poster.jsonl.gz",
+        "schema": "research/origin24/data/schema/poster.json",
+        "pairs": {
+          "train": 555,
+          "dev": 108,
+          "cal": 151,
+          "test": 128
+        },
+        "groups": {
+          "cal": 36,
+          "dev": 26,
+          "test": 40,
+          "train": 154
+        }
+      },
+      "slide-aesthetics": {
+        "label": "PPT 审美",
+        "family": "visual",
+        "data": "research/origin24/data/slide-aesthetics.jsonl.gz",
+        "schema": "research/origin24/data/schema/slide-aesthetics.json",
+        "pairs": {
+          "train": 266,
+          "test": 58,
+          "cal": 65,
+          "dev": 37
+        },
+        "groups": {
+          "cal": 26,
+          "dev": 18,
+          "test": 27,
+          "train": 127
+        }
+      },
+      "storyboard": {
+        "label": "视频分镜",
+        "family": "visual",
+        "data": "research/origin24/data/storyboard.jsonl.gz",
+        "schema": "research/origin24/data/schema/storyboard.json",
+        "pairs": {
+          "test": 279,
+          "cal": 177,
+          "train": 604,
+          "dev": 109,
+          "external": 12
+        },
+        "groups": {
+          "cal": 20,
+          "dev": 13,
+          "external": 1,
+          "test": 28,
+          "train": 65
+        }
+      },
+      "web-ui": {
+        "label": "网页界面",
+        "family": "visual",
+        "data": "research/origin24/data/web-ui.jsonl.gz",
+        "schema": "research/origin24/data/schema/web-ui.json",
+        "pairs": {
+          "train": 130,
+          "cal": 42,
+          "test": 32,
+          "dev": 14
+        },
+        "groups": {
+          "cal": 37,
+          "dev": 14,
+          "test": 27,
+          "train": 104
+        }
+      },
+      "architecture": {
+        "label": "算法与架构文档",
+        "family": "writing",
+        "data": "research/origin24/data/architecture.jsonl.gz",
+        "schema": "research/origin24/data/schema/architecture.json",
+        "pairs": {
+          "train": 1863,
+          "test": 478,
+          "dev": 283,
+          "cal": 443
+        },
+        "groups": {
+          "cal": 121,
+          "dev": 72,
+          "test": 123,
+          "train": 494
+        }
+      },
+      "copywriting": {
+        "label": "品牌与产品文案",
+        "family": "writing",
+        "data": "research/origin24/data/copywriting.jsonl.gz",
+        "schema": "research/origin24/data/schema/copywriting.json",
+        "pairs": {
+          "test": 518,
+          "train": 2186,
+          "cal": 515,
+          "dev": 379
+        },
+        "groups": {
+          "cal": 515,
+          "dev": 379,
+          "test": 518,
+          "train": 2186
+        }
+      },
+      "fiction": {
+        "label": "小说叙事",
+        "family": "writing",
+        "data": "research/origin24/data/fiction.jsonl.gz",
+        "schema": "research/origin24/data/schema/fiction.json",
+        "pairs": {
+          "train": 2699,
+          "dev": 533,
+          "cal": 528,
+          "test": 906
+        },
+        "groups": {
+          "cal": 51,
+          "dev": 37,
+          "test": 62,
+          "train": 241
+        }
+      },
+      "localization": {
+        "label": "翻译与本地化",
+        "family": "writing",
+        "data": "research/origin24/data/localization.jsonl.gz",
+        "schema": "research/origin24/data/schema/localization.json",
+        "pairs": {
+          "train": 1934,
+          "cal": 554,
+          "test": 623,
+          "dev": 438
+        },
+        "groups": {
+          "cal": 52,
+          "dev": 36,
+          "test": 52,
+          "train": 165
+        }
+      },
+      "personal-essay": {
+        "label": "生活随笔",
+        "family": "writing",
+        "data": "research/origin24/data/personal-essay.jsonl.gz",
+        "schema": "research/origin24/data/schema/personal-essay.json",
+        "pairs": {
+          "cal": 478,
+          "train": 1759,
+          "test": 430,
+          "dev": 375
+        },
+        "groups": {
+          "cal": 409,
+          "dev": 294,
+          "test": 396,
+          "train": 1501
+        }
+      },
+      "technical-blog": {
+        "label": "科技博客",
+        "family": "writing",
+        "data": "research/origin24/data/technical-blog.jsonl.gz",
+        "schema": "research/origin24/data/schema/technical-blog.json",
+        "pairs": {
+          "train": 1444,
+          "cal": 319,
+          "dev": 109,
+          "external": 231,
+          "test": 412
+        },
+        "groups": {
+          "cal": 45,
+          "dev": 22,
+          "external": 1,
+          "test": 46,
+          "train": 169
+        }
+      },
+      "abstract": {
+        "label": "学术摘要",
+        "family": "extension",
+        "data": "research/origin24/data/abstract.jsonl.gz",
+        "schema": "research/origin24/data/schema/abstract.json",
+        "pairs": {
+          "test": 191,
+          "train": 846,
+          "dev": 135,
+          "cal": 232
+        },
+        "groups": {
+          "cal": 202,
+          "dev": 127,
+          "test": 176,
+          "train": 750
+        }
+      },
+      "open-qa": {
+        "label": "开放问答",
+        "family": "extension",
+        "data": "research/origin24/data/open-qa.jsonl.gz",
+        "schema": "research/origin24/data/schema/open-qa.json",
+        "pairs": {
+          "cal": 1158,
+          "train": 4421,
+          "dev": 761,
+          "test": 1089
+        },
+        "groups": {
+          "cal": 1158,
+          "dev": 761,
+          "test": 1089,
+          "train": 4421
+        }
+      },
+      "photo": {
+        "label": "照片",
+        "family": "extension",
+        "data": "research/origin24/data/photo.jsonl.gz",
+        "schema": "research/origin24/data/schema/photo.json",
+        "pairs": {
+          "train": 3009,
+          "cal": 746,
+          "test": 741,
+          "dev": 504
+        },
+        "groups": {
+          "cal": 746,
+          "dev": 504,
+          "test": 741,
+          "train": 3009
+        }
+      },
+      "photo-32": {
+        "label": "微型图像",
+        "family": "extension",
+        "data": "research/origin24/data/photo-32.jsonl.gz",
+        "schema": "research/origin24/data/schema/photo-32.json",
+        "pairs": {
+          "train": 34024,
+          "dev": 5781,
+          "cal": 8886,
+          "test": 9962
+        },
+        "groups": {
+          "cal": 8886,
+          "dev": 5781,
+          "test": 9962,
+          "train": 34024
+        }
+      },
+      "python": {
+        "label": "Python 编程",
+        "family": "extension",
+        "data": "research/origin24/data/python.jsonl.gz",
+        "schema": "research/origin24/data/schema/python.json",
+        "pairs": {
+          "dev": 102,
+          "train": 531,
+          "test": 146,
+          "external": 159,
+          "cal": 133
+        },
+        "groups": {
+          "cal": 133,
+          "dev": 102,
+          "external": 159,
+          "test": 146,
+          "train": 531
+        }
+      },
+      "speech": {
+        "label": "语音",
+        "family": "extension",
+        "data": "research/origin24/data/speech.jsonl.gz",
+        "schema": "research/origin24/data/schema/speech.json",
+        "pairs": {
+          "train": 2580,
+          "test": 5370,
+          "cal": 742,
+          "dev": 742
+        },
+        "groups": {
+          "cal": 5,
+          "dev": 5,
+          "test": 48,
+          "train": 20
+        }
+      }
+    },
+    "genres": {
+      "books": {
+        "label": "书籍梗概",
+        "family": "genres",
+        "data": "research/origin24/data/genres/books.jsonl.gz",
+        "schema": "research/origin24/data/genres/books.json",
+        "pairs": {
+          "train": 946,
+          "test": 205,
+          "dev": 139,
+          "cal": 186
+        },
+        "groups": {
+          "cal": 130,
+          "dev": 102,
+          "test": 151,
+          "train": 531
+        }
+      },
+      "news": {
+        "label": "英语新闻",
+        "family": "genres",
+        "data": "research/origin24/data/genres/news.jsonl.gz",
+        "schema": "research/origin24/data/genres/news.json",
+        "pairs": {
+          "train": 938,
+          "cal": 242,
+          "dev": 165,
+          "test": 264
+        },
+        "groups": {
+          "cal": 242,
+          "dev": 165,
+          "test": 264,
+          "train": 938
+        }
+      },
+      "poetry": {
+        "label": "英语诗歌",
+        "family": "genres",
+        "data": "research/origin24/data/genres/poetry.jsonl.gz",
+        "schema": "research/origin24/data/genres/poetry.json",
+        "pairs": {
+          "train": 877,
+          "cal": 296,
+          "test": 264,
+          "dev": 133
+        },
+        "groups": {
+          "cal": 128,
+          "dev": 72,
+          "test": 127,
+          "train": 462
+        }
+      },
+      "recipes": {
+        "label": "食谱做法",
+        "family": "genres",
+        "data": "research/origin24/data/genres/recipes.jsonl.gz",
+        "schema": "research/origin24/data/genres/recipes.json",
+        "pairs": {
+          "train": 296,
+          "dev": 45,
+          "test": 72,
+          "cal": 66
+        },
+        "groups": {
+          "cal": 56,
+          "dev": 36,
+          "test": 63,
+          "train": 225
+        }
+      },
+      "reddit": {
+        "label": "英语论坛帖",
+        "family": "genres",
+        "data": "research/origin24/data/genres/reddit.jsonl.gz",
+        "schema": "research/origin24/data/genres/reddit.json",
+        "pairs": {
+          "train": 874,
+          "test": 282,
+          "dev": 140,
+          "cal": 226
+        },
+        "groups": {
+          "cal": 130,
+          "dev": 98,
+          "test": 154,
+          "train": 546
+        }
+      },
+      "reviews": {
+        "label": "电影评论",
+        "family": "genres",
+        "data": "research/origin24/data/genres/reviews.jsonl.gz",
+        "schema": "research/origin24/data/genres/reviews.json",
+        "pairs": {
+          "train": 442,
+          "test": 135,
+          "dev": 82,
+          "cal": 102
+        },
+        "groups": {
+          "cal": 102,
+          "dev": 82,
+          "test": 135,
+          "train": 442
+        }
+      }
+    },
+    "text": {
+      "fiction": {
+        "label": "小说叙事",
+        "family": "writing",
+        "data": "research/origin24/data/readable/fiction.jsonl.gz",
+        "subset_of": "features/fiction",
+        "pairs": {
+          "dev": 334,
+          "cal": 245,
+          "test": 237,
+          "train": 960
+        }
+      },
+      "technical-blog": {
+        "label": "科技博客",
+        "family": "writing",
+        "data": "research/origin24/data/readable/technical.jsonl.gz",
+        "subset_of": "features/technical-blog",
+        "pairs": {
+          "train": 651,
+          "test": 151,
+          "cal": 82,
+          "dev": 34
+        }
+      },
+      "architecture": {
+        "label": "算法与架构文档",
+        "family": "writing",
+        "data": "research/origin24/data/readable/technical.jsonl.gz",
+        "subset_of": "features/architecture",
+        "pairs": {
+          "train": 901,
+          "dev": 165,
+          "cal": 200,
+          "test": 219
+        }
+      }
+    },
+    "charts": {
+      "data-viz": {
+        "label": "数据图表",
+        "family": "visual",
+        "data": "research/origin24/data/readable/charts.jsonl",
+        "subset_of": "features/data-viz",
+        "pairs": {
+          "external": 21
+        }
+      }
+    }
+  },
+  "files": {
+    "research/origin24/data/browser-exploration.jsonl.gz": "746e0d1a1075f262fb512a6a599f078f30c0d576f6b21084e1aef3bc1cf71bc4",
+    "research/origin24/data/schema/browser-exploration.json": "7306d01736a835b37c9c2ce07c1606998e0a12683667554e96deed0fe5127e1c",
+    "research/origin24/data/desktop-workflow.jsonl.gz": "db7759afbdf830f9dfeccfc8f68d922bb4f0de9c5b77d7575bac4d6bbdc91d52",
+    "research/origin24/data/schema/desktop-workflow.json": "751159eccea09923b58a8fc335b8462a8d27e5c273ca1b50481aa257efeb0bc4",
+    "research/origin24/data/error-recovery.jsonl.gz": "719b5603bad6e74bd13c4706be0232eb7a31d75f38123aa5c823e2f497e71298",
+    "research/origin24/data/schema/error-recovery.json": "31d7e2f4ab97c64e8bec1e5bb5f1becbd69de3f582d9aca3e2a1cf1c39d0ba00",
+    "research/origin24/data/game-cooperation.jsonl.gz": "59525680e93cb0a67f7cf6746ee45f3973c302dbfd0cb07133934065d6a3b54e",
+    "research/origin24/data/schema/game-cooperation.json": "364d6495c5865276ed5c203109d9181bc885f14ba86f72149d650dcaf8d0ca35",
+    "research/origin24/data/game-exploration.jsonl.gz": "6b397819460e9b0f19dae433e4035c72cc5643fb8b4ddc9b63634a76d1c638f7",
+    "research/origin24/data/schema/game-exploration.json": "8ea7b7273707e816d050aca0cf00e6e652ac10f6816158fe3d00862fdf2c8a39",
+    "research/origin24/data/interaction-pace.jsonl.gz": "fa5fc2b38e7be7c90539b613798a0648737e1e117fe450c97ba7d0fe4312f0e3",
+    "research/origin24/data/schema/interaction-pace.json": "b4b8a651f49041d6e75320b5db6fe6665a9bc7cff616dfd1e3c758fc2d230bb9",
+    "research/origin24/data/banter.jsonl.gz": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+    "research/origin24/data/schema/banter.json": "6930fa20cffe0deea0dcd9e7a27388f2d9631d85ba2e52650071643ebb661d70",
+    "research/origin24/data/context-recall.jsonl.gz": "ab73b64edb0ee33447284b4f90ee0baabf1210c667d9f723192e9a933b5bc742",
+    "research/origin24/data/schema/context-recall.json": "e91cf43d304c5b3c8cf5b55aa379e8072e426dbbfdba78082af8d09343abdf5e",
+    "research/origin24/data/disagreement.jsonl.gz": "ae4c87fbf9fb35a5682f0bc8e571183e348cbe39e977a71056602c9f02406452",
+    "research/origin24/data/schema/disagreement.json": "1112d9d04f7c607b818d0a98384e1dc8197d8eae64690469e69a2ef98c696255",
+    "research/origin24/data/empathy.jsonl.gz": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+    "research/origin24/data/schema/empathy.json": "9bee9146c5f2f12d1a81049702c327c510cc31f09ec400eda091e36ca854f9d6",
+    "research/origin24/data/proactive-speaking.jsonl.gz": "25bfd25e6cefb7662e46e39655e6078aac35adde37c14a8cc9ff341e625c5e37",
+    "research/origin24/data/schema/proactive-speaking.json": "7e3d3604cc55885d9e7e3a8777e7cc8a760488dc7c626dbdcccf9ac31a92722d",
+    "research/origin24/data/restraint.jsonl.gz": "667322f4fa68b234eac7a0c07ca5f497a12bda6e9a50ea136296c966f8d5357c",
+    "research/origin24/data/schema/restraint.json": "af3f495c5b56e9000d3676f049d8ec5e27995edac3a69234120e8588cee2fe68",
+    "research/origin24/data/data-viz.jsonl.gz": "0da37031e76dab4f1058e3af02ef6960d0eaaa43ae9026cbe8a860df0561081b",
+    "research/origin24/data/schema/data-viz.json": "0b3929a567fae2de9af52d390cc7f4c48d22159c3d56ab1cd3ca33c50026b322",
+    "research/origin24/data/finished-video.jsonl.gz": "21e76e23560bb9798f0f1609b25cbf0530f688849065461ebb6cfa530bda1a61",
+    "research/origin24/data/schema/finished-video.json": "daa629e5d47d6d5ae1750af55e2481d05afd50697b802e47dc3b86a72060bb59",
+    "research/origin24/data/poster.jsonl.gz": "a6cddcfd15ce37d3d705a2e2a0331758d48107082f142ba7490b024671945489",
+    "research/origin24/data/schema/poster.json": "ce9096bb58d6aaf2fd7edfdd3f6e34c8cfdd41d1aac309d371d5d7d81e91b9f5",
+    "research/origin24/data/slide-aesthetics.jsonl.gz": "a83a119102bf704fdfeb5a901b7524adb20d4bd43c7cdc712c34176d27c4fe49",
+    "research/origin24/data/schema/slide-aesthetics.json": "edbff48bb95cc72c00077df088e86b23e8e3b22cb08de346fd048f5c51ce501b",
+    "research/origin24/data/storyboard.jsonl.gz": "75fe09863bcd993ef1bcbc41654f7e370ee443d4e6dc8207675471fa2b9ce3d6",
+    "research/origin24/data/schema/storyboard.json": "2153d9b9e4770f3d658b22c8a31c88edd764f585a1f10f287637eb3c049f5cf1",
+    "research/origin24/data/web-ui.jsonl.gz": "72bc1c8694641152bfd7ca7b9a95a6b97e300cdb821176c1f93b6fb6b9716947",
+    "research/origin24/data/schema/web-ui.json": "673dafa0a94ef164794a885f6305b9bb794a573c7144ae7a8fc7b790c8276259",
+    "research/origin24/data/architecture.jsonl.gz": "50d37816008ca4925c45bb60a7dd18f3e11b8a2cbebaf55621f4427d26c299c8",
+    "research/origin24/data/schema/architecture.json": "478bcb44c126decddf3ddda540661b0f1a82b879098fc5f503899f55a080fb30",
+    "research/origin24/data/copywriting.jsonl.gz": "edc7c679a919705f1b544e0fd6e703e19e24e2525b5862f2c27e25f1c4a6d701",
+    "research/origin24/data/schema/copywriting.json": "5a4bbfae3017e187bab7e282d91cf69126183ee82869d7544169cb71798c021b",
+    "research/origin24/data/fiction.jsonl.gz": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+    "research/origin24/data/schema/fiction.json": "a479da05f01476b2cdf24b4f72734c3e5765ab67a561a75ae3264c11bedc38b3",
+    "research/origin24/data/localization.jsonl.gz": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+    "research/origin24/data/schema/localization.json": "6944105a674dc422b1f5545b68315e75f072c2539a892c156635e784774067a6",
+    "research/origin24/data/personal-essay.jsonl.gz": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+    "research/origin24/data/schema/personal-essay.json": "4cf5f18219b0e28c92f87f5a5b95a2d3b9acadcf1d230fc69261bed0a387dd23",
+    "research/origin24/data/technical-blog.jsonl.gz": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65",
+    "research/origin24/data/schema/technical-blog.json": "c78009f33cb158ebbaf930b213dfc339ac06894eaf4c6d2c20f017f0bb6a128d",
+    "research/origin24/data/abstract.jsonl.gz": "d77d7c14c520e76aff91ac53911e1f101930e4efdc97b9ddf0989bf31a69c711",
+    "research/origin24/data/schema/abstract.json": "0316f05b604f0f6ae624026c8ed3c0593c8c818756fc2a11773d54bc61ee4e80",
+    "research/origin24/data/open-qa.jsonl.gz": "09fbe323b0f93b71ce29634ba7c401f28ad005d8520debcf0c3919a8548c2724",
+    "research/origin24/data/schema/open-qa.json": "7e67547343040ce8f6facbf70b7298ca36de59c6e571a1e5239f004e3ba8855d",
+    "research/origin24/data/photo.jsonl.gz": "858bbdd3db6d05f711e70ddcbd27d9534517c90f73cf0ae8f91b7b626fe38676",
+    "research/origin24/data/schema/photo.json": "ac30c7815a45f78779e31d6642c17005bd1248d57fab9d2e6fe1e70360f18d3a",
+    "research/origin24/data/photo-32.jsonl.gz": "8b8429b5b15592f3571e4176d909a73923842dd784bc9ebdcb6007e38804dd06",
+    "research/origin24/data/schema/photo-32.json": "719a0b8d03b7c90f5a552060fdb270c8ff7e7215bf6c15c57c98327399c4fd6b",
+    "research/origin24/data/python.jsonl.gz": "02325085e018ab1d48527ff148f666f2616e8e8a0f43e822afb4622fd34ad994",
+    "research/origin24/data/schema/python.json": "b673dd5184df96381ba4ee3ca8e5a90adbbeae97a250f71e0beeba94af21eed0",
+    "research/origin24/data/speech.jsonl.gz": "7bde4943dffb50dce5f5fc7abf3593178f55f8e3043691e32dfc3ff52a9153c5",
+    "research/origin24/data/schema/speech.json": "a0b82951fa0ee1b794771fda1aab82d8cf6a05e19a6e0173352c04d7c3ca8f8c",
+    "research/origin24/data/genres/books.jsonl.gz": "bbd89245763edc4efe6c190cd2fe21da020d64f25a5b350ecc1d4a4d5c48dc0b",
+    "research/origin24/data/genres/books.json": "6b489ae9fbc44e9eacd6a6634daa8c379bec0146f43c7c01e86f6e4a753db7a8",
+    "research/origin24/data/genres/news.jsonl.gz": "c8170ffd9f3a060d5bc578b5240546678d4404a8558c2edd8d6da11841f7ac0d",
+    "research/origin24/data/genres/news.json": "eb015be7f98a49453011fe81ab054c44e50ee8e8d54341650b4eea334e355f51",
+    "research/origin24/data/genres/poetry.jsonl.gz": "52ce8246223e0ad31c915e4c0c52bc1684d6cb4872238cbff4f010c69cd711a5",
+    "research/origin24/data/genres/poetry.json": "29ee0b3223352bfeab1ef8aa25d3f6b34a250b5387b756b4f386da1d43d7e216",
+    "research/origin24/data/genres/recipes.jsonl.gz": "c1d4117205625a054c5b938b9b420f87e6138c02b921ccace6a1b906e4d5b0be",
+    "research/origin24/data/genres/recipes.json": "cb5ef3570959c4dc7086d9c01636d2dd90fdbf8f1e5a11760ec116e32b8082d7",
+    "research/origin24/data/genres/reddit.jsonl.gz": "afe64ab4d5efceb6de42231ea00078cc1bf09c3c72c03c9204549cb77fba4a65",
+    "research/origin24/data/genres/reddit.json": "2c870241aae851432972c872943f3be78a5ee38f63c89f9043b212bc4eb5e9cd",
+    "research/origin24/data/genres/reviews.jsonl.gz": "19545d93fc0711d9bca26e67743ef3ffd535af0c73755e2e4b971219cce4a36d",
+    "research/origin24/data/genres/reviews.json": "ec14a180fa2284c093801aac8893cf63b49857fc89dd7eb86fd11fe4957e959e",
+    "research/origin24/data/readable/fiction.jsonl.gz": "e4da8836dea3be66a29e14581ae63cd72d5b54b3240efe7db44d733e59bc2a74",
+    "research/origin24/data/readable/technical.jsonl.gz": "d83d454641bb0c1cd9ad2dd840e3bae504c4f6c8236c4cce49799ad5b88af3f7",
+    "research/origin24/data/readable/charts.jsonl": "098eb690057268db6d2935c6eb6748fba02e14427f3bfa85920f208d176dc220",
+    "research/origin24/sources/book-rights.jsonl.gz": "4ec37d50af07906dfe51ac2b76740bea94d10840943bf5d465dcabb0436b797b",
+    "research/origin24/data/readable/README.md": "e2aa2a76626f622939328fa75507bf45b2b2084f6e383bd457a487cfc026373b",
+    "research/origin24/data/readable/notices/go.txt": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067",
+    "research/origin24/data/readable/notices/rustblog.txt": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+    "research/origin24/data/readable/notices/swift.txt": "186c5f0192a754714a7e542233ddaaad28745626e0ad32e358d3f5af00afb84a",
+    "research/origin24/data/readable/notices/vl.txt": "f618900fd0d64046963b29f40590cdd1e341a2f41449f99110d82fd81fea808c",
+    "research/origin24/sft/counts.jsonl.gz": "72a39c0fa357f663c4daf66605a7e5a3ea053c75e6eaf3f098cb3df957129920",
+    "research/origin24/sft/passages.jsonl.gz": "10412793c6c1305abfb7a1ee6a8d90a5ce37438b28d9852ceb69a82322c7dbcd",
+    "research/origin24/sft/readable.jsonl.gz": "b7767bc89a5d61c2585170593bb11eccf35cd1ad5a99f95a29813c228dd178ca",
+    "research/origin24/sft/table.jsonl.gz": "7ee2877ab61032db5b7e0367df9debbbee35680f96fd4864f25676813d1a3f34"
+  },
+  "sft": {
+    "counts": {
+      "file": "research/origin24/sft/counts.jsonl.gz",
+      "rows": 51516
+    },
+    "passages": {
+      "file": "research/origin24/sft/passages.jsonl.gz",
+      "rows": 9728
+    },
+    "readable": {
+      "file": "research/origin24/sft/readable.jsonl.gz",
+      "rows": 4548
+    },
+    "table": {
+      "file": "research/origin24/sft/table.jsonl.gz",
+      "rows": 96202
+    }
+  }
+}

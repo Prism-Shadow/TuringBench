@@ -1,0 +1,17 @@
+{
+  "info": {
+    "deps": {
+      "data": "00051ca074750105773e957db6b7d8477633a531d5a41464094c93aefe28fe2a",
+      "experiment": "news-translation-1",
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "reader": "direct-fragments-v1",
+      "shard": 1,
+      "shards": 6
+    },
+    "inputs": "0149b740f9b915ec3e731d30b4b06309f0f44d79de159fc8fb418154da06901a",
+    "queries": 15861,
+    "samples": 4588,
+    "tasks": "2c4e08da670a486e5b2ba50da3bfc3c0c694db27912d375d2a80b8de738f784c"
+  },
+  "sha256": "fccab4c3296e6d1b2a2f7cca1206eab5d627d6c649cac8ba97cbbfff6c9a6fb9"
+}

@@ -1,0 +1,17 @@
+{
+  "books": 229,
+  "clipped": 11,
+  "groups": 139,
+  "langs": {
+    "en": 1503,
+    "zh": 273
+  },
+  "pairs": 1776,
+  "partitions": {
+    "cal": 245,
+    "dev": 334,
+    "test": 237,
+    "train": 960
+  },
+  "sha256": "e4da8836dea3be66a29e14581ae63cd72d5b54b3240efe7db44d733e59bc2a74"
+}

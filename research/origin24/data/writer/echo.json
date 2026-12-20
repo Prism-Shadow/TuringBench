@@ -1,0 +1,1015 @@
+{
+  "archive": "40b4c2e0b76ba40c821a021b41b640816c0644634e2bcf3f6a7a33302bcf4b9d",
+  "libraries": {
+    "fiction/check/10/glm9/compact": {
+      "distinct": 320,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/glm9/loose": {
+      "distinct": 2336,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/glm9/unprompted": {
+      "distinct": 320,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/human/compact": {
+      "distinct": 546,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/human/loose": {
+      "distinct": 2333,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/human/unprompted": {
+      "distinct": 546,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/ministral14/compact": {
+      "distinct": 344,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/ministral14/loose": {
+      "distinct": 2336,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/ministral14/unprompted": {
+      "distinct": 344,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/qwen9/compact": {
+      "distinct": 352,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/qwen9/loose": {
+      "distinct": 2336,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/10/qwen9/unprompted": {
+      "distinct": 352,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/glm9/compact": {
+      "distinct": 1032,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/glm9/loose": {
+      "distinct": 2480,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/glm9/unprompted": {
+      "distinct": 1032,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/human/compact": {
+      "distinct": 1228,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/human/loose": {
+      "distinct": 2467,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/human/unprompted": {
+      "distinct": 1225,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/ministral14/compact": {
+      "distinct": 1065,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/ministral14/loose": {
+      "distinct": 2480,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/ministral14/unprompted": {
+      "distinct": 1063,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/qwen9/compact": {
+      "distinct": 1103,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/qwen9/loose": {
+      "distinct": 2480,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/6/qwen9/unprompted": {
+      "distinct": 1103,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/glm9/compact": {
+      "distinct": 598,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/glm9/loose": {
+      "distinct": 2408,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/glm9/unprompted": {
+      "distinct": 598,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/human/compact": {
+      "distinct": 833,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/human/loose": {
+      "distinct": 2401,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/human/unprompted": {
+      "distinct": 833,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/ministral14/compact": {
+      "distinct": 637,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/ministral14/loose": {
+      "distinct": 2408,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/ministral14/unprompted": {
+      "distinct": 637,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/qwen9/compact": {
+      "distinct": 654,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/qwen9/loose": {
+      "distinct": 2408,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/check/8/qwen9/unprompted": {
+      "distinct": 654,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/glm9/compact": {
+      "distinct": 288,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/glm9/loose": {
+      "distinct": 2283,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/glm9/unprompted": {
+      "distinct": 288,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/human/compact": {
+      "distinct": 559,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/human/loose": {
+      "distinct": 2281,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/human/unprompted": {
+      "distinct": 559,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/ministral14/compact": {
+      "distinct": 393,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/ministral14/loose": {
+      "distinct": 2283,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/ministral14/unprompted": {
+      "distinct": 393,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/qwen9/compact": {
+      "distinct": 393,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/qwen9/loose": {
+      "distinct": 2283,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/10/qwen9/unprompted": {
+      "distinct": 393,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/glm9/compact": {
+      "distinct": 971,
+      "documents": 36,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 37
+    },
+    "fiction/main/6/glm9/loose": {
+      "distinct": 2426,
+      "documents": 36,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 37
+    },
+    "fiction/main/6/glm9/unprompted": {
+      "distinct": 971,
+      "documents": 36,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 37
+    },
+    "fiction/main/6/human/compact": {
+      "distinct": 1241,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/human/loose": {
+      "distinct": 2421,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/human/unprompted": {
+      "distinct": 1238,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/ministral14/compact": {
+      "distinct": 1102,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/ministral14/loose": {
+      "distinct": 2427,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/ministral14/unprompted": {
+      "distinct": 1101,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/qwen9/compact": {
+      "distinct": 1107,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/qwen9/loose": {
+      "distinct": 2427,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/6/qwen9/unprompted": {
+      "distinct": 1104,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/glm9/compact": {
+      "distinct": 550,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/glm9/loose": {
+      "distinct": 2355,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/glm9/unprompted": {
+      "distinct": 550,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/human/compact": {
+      "distinct": 842,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/human/loose": {
+      "distinct": 2351,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/human/unprompted": {
+      "distinct": 842,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/ministral14/compact": {
+      "distinct": 685,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/ministral14/loose": {
+      "distinct": 2355,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/ministral14/unprompted": {
+      "distinct": 685,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/qwen9/compact": {
+      "distinct": 686,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/qwen9/loose": {
+      "distinct": 2355,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "fiction/main/8/qwen9/unprompted": {
+      "distinct": 685,
+      "documents": 36,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 37
+    },
+    "personal-essay/check/10/glm9/compact": {
+      "distinct": 1826,
+      "documents": 213,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/10/glm9/loose": {
+      "distinct": 15536,
+      "documents": 213,
+      "frequent": 4,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/10/glm9/unprompted": {
+      "distinct": 1810,
+      "documents": 213,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/10/human/compact": {
+      "distinct": 3001,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/human/loose": {
+      "distinct": 15539,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/human/unprompted": {
+      "distinct": 2999,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/ministral14/compact": {
+      "distinct": 2191,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/ministral14/loose": {
+      "distinct": 15540,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/ministral14/unprompted": {
+      "distinct": 2191,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/qwen9/compact": {
+      "distinct": 2379,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/qwen9/loose": {
+      "distinct": 15540,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/10/qwen9/unprompted": {
+      "distinct": 2353,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/6/glm9/compact": {
+      "distinct": 6374,
+      "documents": 213,
+      "frequent": 64,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/6/glm9/loose": {
+      "distinct": 16284,
+      "documents": 213,
+      "frequent": 91,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/6/glm9/unprompted": {
+      "distinct": 6310,
+      "documents": 213,
+      "frequent": 60,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/6/human/compact": {
+      "distinct": 7443,
+      "documents": 213,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/human/loose": {
+      "distinct": 16379,
+      "documents": 213,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/human/unprompted": {
+      "distinct": 7431,
+      "documents": 213,
+      "frequent": 1,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/ministral14/compact": {
+      "distinct": 6868,
+      "documents": 213,
+      "frequent": 5,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/ministral14/loose": {
+      "distinct": 16380,
+      "documents": 213,
+      "frequent": 9,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/ministral14/unprompted": {
+      "distinct": 6863,
+      "documents": 213,
+      "frequent": 5,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/6/qwen9/compact": {
+      "distinct": 7367,
+      "documents": 213,
+      "frequent": 22,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/6/qwen9/loose": {
+      "distinct": 16357,
+      "documents": 213,
+      "frequent": 28,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/6/qwen9/unprompted": {
+      "distinct": 7303,
+      "documents": 213,
+      "frequent": 22,
+      "peak": 6,
+      "queries": 213
+    },
+    "personal-essay/check/8/glm9/compact": {
+      "distinct": 3591,
+      "documents": 213,
+      "frequent": 12,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/8/glm9/loose": {
+      "distinct": 15945,
+      "documents": 213,
+      "frequent": 20,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/check/8/glm9/unprompted": {
+      "distinct": 3556,
+      "documents": 213,
+      "frequent": 12,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/8/human/compact": {
+      "distinct": 4784,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/8/human/loose": {
+      "distinct": 15963,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/8/human/unprompted": {
+      "distinct": 4779,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/8/ministral14/compact": {
+      "distinct": 4105,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/8/ministral14/loose": {
+      "distinct": 15963,
+      "documents": 213,
+      "frequent": 2,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/8/ministral14/unprompted": {
+      "distinct": 4105,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/check/8/qwen9/compact": {
+      "distinct": 4449,
+      "documents": 213,
+      "frequent": 3,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/8/qwen9/loose": {
+      "distinct": 15959,
+      "documents": 213,
+      "frequent": 7,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/check/8/qwen9/unprompted": {
+      "distinct": 4412,
+      "documents": 213,
+      "frequent": 3,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/10/glm9/compact": {
+      "distinct": 1670,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/glm9/loose": {
+      "distinct": 15089,
+      "documents": 213,
+      "frequent": 5,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/10/glm9/unprompted": {
+      "distinct": 1648,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/human/compact": {
+      "distinct": 3021,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/human/loose": {
+      "distinct": 15093,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/human/unprompted": {
+      "distinct": 3021,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/ministral14/compact": {
+      "distinct": 2144,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/ministral14/loose": {
+      "distinct": 15094,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/ministral14/unprompted": {
+      "distinct": 2144,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/qwen9/compact": {
+      "distinct": 2462,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/qwen9/loose": {
+      "distinct": 15094,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/10/qwen9/unprompted": {
+      "distinct": 2428,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/6/glm9/compact": {
+      "distinct": 6177,
+      "documents": 213,
+      "frequent": 61,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/glm9/loose": {
+      "distinct": 15839,
+      "documents": 213,
+      "frequent": 95,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/glm9/unprompted": {
+      "distinct": 6089,
+      "documents": 213,
+      "frequent": 61,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/human/compact": {
+      "distinct": 7273,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/6/human/loose": {
+      "distinct": 15937,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/6/human/unprompted": {
+      "distinct": 7265,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/6/ministral14/compact": {
+      "distinct": 6696,
+      "documents": 213,
+      "frequent": 5,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/ministral14/loose": {
+      "distinct": 15933,
+      "documents": 213,
+      "frequent": 9,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/ministral14/unprompted": {
+      "distinct": 6695,
+      "documents": 213,
+      "frequent": 5,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/6/qwen9/compact": {
+      "distinct": 7303,
+      "documents": 213,
+      "frequent": 23,
+      "peak": 5,
+      "queries": 213
+    },
+    "personal-essay/main/6/qwen9/loose": {
+      "distinct": 15917,
+      "documents": 213,
+      "frequent": 25,
+      "peak": 5,
+      "queries": 213
+    },
+    "personal-essay/main/6/qwen9/unprompted": {
+      "distinct": 7194,
+      "documents": 213,
+      "frequent": 23,
+      "peak": 5,
+      "queries": 213
+    },
+    "personal-essay/main/8/glm9/compact": {
+      "distinct": 3429,
+      "documents": 213,
+      "frequent": 10,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/8/glm9/loose": {
+      "distinct": 15496,
+      "documents": 213,
+      "frequent": 23,
+      "peak": 3,
+      "queries": 213
+    },
+    "personal-essay/main/8/glm9/unprompted": {
+      "distinct": 3385,
+      "documents": 213,
+      "frequent": 10,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/8/human/compact": {
+      "distinct": 4753,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/human/loose": {
+      "distinct": 15517,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/human/unprompted": {
+      "distinct": 4752,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/ministral14/compact": {
+      "distinct": 3965,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/ministral14/loose": {
+      "distinct": 15519,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/ministral14/unprompted": {
+      "distinct": 3965,
+      "documents": 213,
+      "frequent": 0,
+      "peak": 1,
+      "queries": 213
+    },
+    "personal-essay/main/8/qwen9/compact": {
+      "distinct": 4460,
+      "documents": 213,
+      "frequent": 2,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/8/qwen9/loose": {
+      "distinct": 15518,
+      "documents": 213,
+      "frequent": 2,
+      "peak": 2,
+      "queries": 213
+    },
+    "personal-essay/main/8/qwen9/unprompted": {
+      "distinct": 4397,
+      "documents": 213,
+      "frequent": 2,
+      "peak": 2,
+      "queries": 213
+    }
+  },
+  "measurements": "4be5cc76e1693614aeff2ecc7bbd7dc78ffb27bb8de8f774f45199b872ba076f",
+  "version": "writer-echo-v1"
+}

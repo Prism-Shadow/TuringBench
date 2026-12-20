@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 938,
+    "dev": 988,
+    "test": 4150
+  },
+  "dependencies": {
+    "cross": "1dfbb5e92bd680c2f1586196159e4c3c6d5f1deb67b8c8be12478b3945727629",
+    "data": "721b05ed0d497c2daa2f124ba82d35786ebc42cc2198e8654da4b62136afd726",
+    "domain": "fiction",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "e35e2ec1b170436d4f6064e0fc9cee06de3316ed066e4093be82ecce91d7276d",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "c580b60016207af72e43644a78e4896b7e6fea76fe0742aead7163f1f764ec6f",
+  "totals": {
+    "free": 24,
+    "items": 6076,
+    "prompts": 14376,
+    "tokens": 500282
+  }
+}

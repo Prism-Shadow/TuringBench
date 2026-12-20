@@ -1,0 +1,22 @@
+{
+  "finished-video": {
+    "base": "21e76e23560bb9798f0f1609b25cbf0530f688849065461ebb6cfa530bda1a61",
+    "sha256": "37b03213d7335760635290c5feb9d1e4eecbb2e822c745b6d16c99b76111e9f3",
+    "tasks": 730
+  },
+  "poster": {
+    "base": "a6cddcfd15ce37d3d705a2e2a0331758d48107082f142ba7490b024671945489",
+    "sha256": "b8c44699bb0b811d14ec0750ebfce71c474bcc2b08e54c0cd71b3a48b4ad2aad",
+    "tasks": 128
+  },
+  "slide-aesthetics": {
+    "base": "a83a119102bf704fdfeb5a901b7524adb20d4bd43c7cdc712c34176d27c4fe49",
+    "sha256": "5d19281507726501f9ad7e99e7c30d3519f4b985e5841bafd7173657e0b41f93",
+    "tasks": 58
+  },
+  "storyboard": {
+    "base": "75fe09863bcd993ef1bcbc41654f7e370ee443d4e6dc8207675471fa2b9ce3d6",
+    "sha256": "220723cb54e66a38291d8339a5134a65f9f1f6b6fd297fd47acab2564e127b35",
+    "tasks": 291
+  }
+}

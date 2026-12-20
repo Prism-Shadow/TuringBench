@@ -1,0 +1,88 @@
+{
+  "accepted": {
+    "bytes": 13201
+  },
+  "aligned": 13201,
+  "alignment": [
+    "lag_frames",
+    "envelope",
+    "band_change_db"
+  ],
+  "blocks": 74,
+  "bytes": 45046253997,
+  "codecs": {
+    "diffwave": {
+      "FLOAT": 13201
+    },
+    "gt": {
+      "PCM_16": 13201
+    },
+    "melgan": {
+      "PCM_16": 13201
+    },
+    "parallel_wave_gan": {
+      "PCM_16": 13201
+    },
+    "wavegrad": {
+      "FLOAT": 13201
+    },
+    "wavenet": {
+      "PCM_16": 13201
+    },
+    "wavernn": {
+      "PCM_16": 13201
+    }
+  },
+  "columns": [
+    "active_fraction",
+    "centroid",
+    "centroid_sd",
+    "clipped_sample",
+    "energy_jump",
+    "energy_range",
+    "energy_step",
+    "entropy_freq",
+    "entropy_sd",
+    "exact_zero",
+    "flatness",
+    "flux",
+    "flux_sd",
+    "noise_floor",
+    "peak_share",
+    "periodic",
+    "periodic_sd",
+    "rolloff",
+    "seconds",
+    "silent",
+    "silent_runs",
+    "spectral_high",
+    "spectral_low",
+    "spectral_mid",
+    "spectral_top",
+    "zcr",
+    "zcr_sd"
+  ],
+  "full_archive_checked": true,
+  "groups": 221,
+  "invalid": {},
+  "n": 13201,
+  "origin": {
+    "bytes": 13201
+  },
+  "overlength": {
+    "diffwave": 7,
+    "gt": 7,
+    "melgan": 7,
+    "parallel_wave_gan": 7,
+    "wavegrad": 7,
+    "wavenet": 7,
+    "wavernn": 6
+  },
+  "revision": "phrase-v1",
+  "sha256": "ad15e46e1fc37c76ea93c751287c461a4bc4a1bd92dc4ea992d99e678ca2c682",
+  "views": [
+    "native",
+    "matched",
+    "narrow"
+  ]
+}

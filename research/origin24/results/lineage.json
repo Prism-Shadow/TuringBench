@@ -1,0 +1,152 @@
+{
+  "cells": 52,
+  "combined": {
+    "all": {
+      "domain_groups": 119124,
+      "groups": 110170,
+      "in_multiple": 8954,
+      "pairs": 162252
+    },
+    "cal": {
+      "domain_groups": 17913,
+      "groups": 16574,
+      "in_multiple": 1339,
+      "pairs": 23571
+    },
+    "dev": {
+      "domain_groups": 11894,
+      "groups": 10987,
+      "in_multiple": 907,
+      "pairs": 16177
+    },
+    "external": {
+      "domain_groups": 324,
+      "groups": 324,
+      "in_multiple": 0,
+      "pairs": 1113
+    },
+    "test": {
+      "domain_groups": 19030,
+      "groups": 17676,
+      "in_multiple": 1354,
+      "pairs": 29596
+    },
+    "train": {
+      "domain_groups": 69963,
+      "groups": 64609,
+      "in_multiple": 5354,
+      "pairs": 91795
+    }
+  },
+  "core": {
+    "all": {
+      "domain_groups": 45638,
+      "groups": 36684,
+      "in_multiple": 8954,
+      "pairs": 79261
+    },
+    "cal": {
+      "domain_groups": 6783,
+      "groups": 5444,
+      "in_multiple": 1339,
+      "pairs": 11674
+    },
+    "dev": {
+      "domain_groups": 4614,
+      "groups": 3707,
+      "in_multiple": 907,
+      "pairs": 8152
+    },
+    "external": {
+      "domain_groups": 165,
+      "groups": 165,
+      "in_multiple": 0,
+      "pairs": 954
+    },
+    "test": {
+      "domain_groups": 6868,
+      "groups": 5514,
+      "in_multiple": 1354,
+      "pairs": 12097
+    },
+    "train": {
+      "domain_groups": 27208,
+      "groups": 21854,
+      "in_multiple": 5354,
+      "pairs": 46384
+    }
+  },
+  "extras": {
+    "all": {
+      "domain_groups": 73486,
+      "groups": 73486,
+      "in_multiple": 0,
+      "pairs": 82991
+    },
+    "cal": {
+      "domain_groups": 11130,
+      "groups": 11130,
+      "in_multiple": 0,
+      "pairs": 11897
+    },
+    "dev": {
+      "domain_groups": 7280,
+      "groups": 7280,
+      "in_multiple": 0,
+      "pairs": 8025
+    },
+    "external": {
+      "domain_groups": 159,
+      "groups": 159,
+      "in_multiple": 0,
+      "pairs": 159
+    },
+    "test": {
+      "domain_groups": 12162,
+      "groups": 12162,
+      "in_multiple": 0,
+      "pairs": 17499
+    },
+    "train": {
+      "domain_groups": 42755,
+      "groups": 42755,
+      "in_multiple": 0,
+      "pairs": 45411
+    }
+  },
+  "shared": {
+    "banter__disagreement": {
+      "train": 3
+    },
+    "banter__empathy": {
+      "dev": 1,
+      "train": 2
+    },
+    "disagreement__empathy": {
+      "test": 1
+    },
+    "error-recovery__interaction-pace": {
+      "cal": 1291,
+      "dev": 874,
+      "test": 1308,
+      "train": 5152
+    },
+    "fiction__personal-essay": {
+      "cal": 3,
+      "train": 1
+    },
+    "poster__slide-aesthetics": {
+      "cal": 21,
+      "dev": 16,
+      "test": 26,
+      "train": 102
+    },
+    "proactive-speaking__restraint": {
+      "cal": 24,
+      "dev": 16,
+      "test": 19,
+      "train": 94
+    }
+  },
+  "sources": 47
+}

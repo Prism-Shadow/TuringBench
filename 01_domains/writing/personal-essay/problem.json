@@ -1,0 +1,9 @@
+{
+  "id": "personal-essay",
+  "family": "writing",
+  "name": "生活随笔",
+  "gap_hypothesis": "检验个人口吻和观察是否具体，避免每段都上升到人生道理。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

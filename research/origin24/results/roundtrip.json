@@ -1,0 +1,30 @@
+{
+  "domains": {
+    "abstract": 382,
+    "architecture": 956,
+    "banter": 1402,
+    "browser-exploration": 2454,
+    "context-recall": 882,
+    "copywriting": 1036,
+    "data-viz": 212,
+    "desktop-workflow": 802,
+    "disagreement": 1430,
+    "empathy": 1662,
+    "error-recovery": 2652,
+    "fiction": 1812,
+    "game-cooperation": 80,
+    "game-exploration": 192,
+    "interaction-pace": 2646,
+    "localization": 1246,
+    "open-qa": 2178,
+    "personal-essay": 860,
+    "poster": 256,
+    "proactive-speaking": 396,
+    "python": 610,
+    "restraint": 1618,
+    "slide-aesthetics": 116,
+    "technical-blog": 1286,
+    "web-ui": 64
+  },
+  "items": 27230
+}

@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "speech",
+  "run": "table-evidence-117731",
+  "sha256": "a2403a9609163f62ad6f0a059844bebbbc3ea35cd6ce403eee7274bd0551bb43",
+  "source": "bfe35fabe37925944dbff29644355d134898161f2e90b6b497a3fbdb14036a75",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

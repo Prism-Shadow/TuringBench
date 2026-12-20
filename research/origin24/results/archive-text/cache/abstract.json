@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "d77d7c14c520e76aff91ac53911e1f101930e4efdc97b9ddf0989bf31a69c711",
+      "domain": "abstract",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "6acfe1a834444b79e8e5c2051c0578906768a25c7191e5bf9ebbaae240260f48"
+    },
+    "inputs": "1182e443cc9571bbe2a843fdd80425dac2cbca06132a2affd1f47bda3f75b564",
+    "queries": 7412,
+    "samples": 1689,
+    "tasks": "8a7862bbb4ca8e1e4c5be67a26db49cfabe088383060df689aba7e987ca5d516"
+  },
+  "sha256": "3dbd5ddaece98ec91578d24697e784383276253f8d24fc6bee47068d43534893"
+}

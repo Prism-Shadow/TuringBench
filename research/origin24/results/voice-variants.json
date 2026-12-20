@@ -1,0 +1,50 @@
+{
+  "clipped": 72,
+  "columns": [
+    "active_fraction",
+    "centroid",
+    "centroid_sd",
+    "clipped_sample",
+    "energy_jump",
+    "energy_range",
+    "energy_step",
+    "entropy_freq",
+    "entropy_sd",
+    "exact_zero",
+    "flatness",
+    "flux",
+    "flux_sd",
+    "noise_floor",
+    "peak_share",
+    "periodic",
+    "periodic_sd",
+    "rolloff",
+    "seconds",
+    "silent",
+    "silent_runs",
+    "spectral_high",
+    "spectral_low",
+    "spectral_mid",
+    "spectral_top",
+    "zcr",
+    "zcr_sd"
+  ],
+  "keys": [
+    "001",
+    "010",
+    "011",
+    "100",
+    "101",
+    "110"
+  ],
+  "measurements": "d4e947ec3b9c804774fef404f1e80ff35e1ef3b36cfbd29ebc09e682787c2691",
+  "n": 13201,
+  "order": [
+    "length",
+    "gain",
+    "round"
+  ],
+  "shortened": 13195,
+  "sources": "0e2fa2f60fd5ee572e10fc97bf7adde2a8dab684a3d08b7afa57224eed850c08",
+  "version": "pcm-controls-v2"
+}

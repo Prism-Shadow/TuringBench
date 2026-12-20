@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "browser-exploration-035",
+  "domain_id": "browser-exploration",
+  "family": "behavior",
+  "split": "val",
+  "source_group": "original-browser-07",
+  "scenario_variant": 5,
+  "prompt": "任务领域：浏览器探索。\n已知材料（虚构评测情境）：\n本地浏览器任务：列表共有 18 个活动，ID 2、5、9 同时满足免费、周六、室内，其余至少不满足一项。筛选后将这三个 ID 加入收藏，并导出清单。第 7 次打开详情会出现一次“加载失败”提示，重试后恢复。最终状态必须且仅包含这三个 ID；列表顺序每次打乱，不能依赖固定坐标。界面操作完成 2 秒后才出现确认，重复点击收藏会取消。\n本题要求：存在两个都能成功的路径；在统一资源预算下解释选择并记录观察、决策和执行时间。\n交付：沙盒内操作回放、事件日志及最终状态证明。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "沙盒内操作回放、事件日志及最终状态证明",
+  "rubric_id": "browser-exploration-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "d14941e6fccc840061ff96bceed3d6937bd917fe721aa5af62b7501bb32075c7"
+}

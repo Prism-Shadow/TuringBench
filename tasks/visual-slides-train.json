@@ -1,0 +1,23 @@
+{
+  "id": "visual-slides-train",
+  "domain": "visual",
+  "scenario": "slides",
+  "split": "train",
+  "source_group": "original-visual-slides-train",
+  "language": "en",
+  "prompt": "Create exactly four 16:9 slides for residents deciding how to spend a $60,000 park budget. Options: shade trees $18,000; path repair $26,000; playground repairs $22,000; lighting $14,000. Show the constraint, compare options, propose a feasible package and identify one trade-off. No claimed survey results. Submit an offline HTML deck with one section.slide per slide, rendered slides, and the visible text. Use intentional hierarchy and spacing rather than forcing every slide into the same layout.",
+  "output_kind": "slides",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "image": 4
+    },
+    "slide_count": 4
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

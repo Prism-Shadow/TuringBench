@@ -1,0 +1,14 @@
+id = "turingbench-text-mini-test"
+title = "TuringBench · Text sampler"
+title_zh = "TuringBench · 文本试用"
+description = "12 Origin24 cases, one passage pair per case. Identify the generated side. Exact match, 100 points per case."
+description_zh = "共 12 题。每题一对续写。判断哪一侧由模型生成，每题满分 100 分。"
+version = "1.0.0"
+last_update = "2026-12-19T04:45:28Z"
+status = "published"
+runs = 1
+data_url = "https://github.com/Prism-Shadow/TuringBench"
+references = ["https://github.com/Prism-Shadow/TuringBench/blob/3df7c7325f07d3a603ed90517508ae756a92dc4c/research/origin24/DATA.md"]
+
+[author]
+name = "Prism-Shadow"

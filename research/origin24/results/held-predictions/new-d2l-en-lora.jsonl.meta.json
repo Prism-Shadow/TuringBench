@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "architecture",
+    "records": "84f6f42f92b686e0b9a04e31",
+    "study": "1e31da3c3861a21c7104db3d13e0b7fe739eeb32d461e7f1bce49d28303b276d"
+  },
+  "sha256": "9e61a4fbfb0841f9f904771814acfd781082a4a7e688121c621d6980fe4eba86"
+}

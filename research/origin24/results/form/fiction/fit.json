@@ -1,0 +1,47 @@
+{
+  "cal": 528,
+  "calibration": "67fe0c8465c39f3165b147d67e0cbd12a6c65db8b54a1782d544c9172715289e",
+  "domain": "fiction",
+  "order": [
+    "shape",
+    "characters"
+  ],
+  "parameters": {
+    "characters": {
+      "calibration": {
+        "offset": 0.029828297832765693,
+        "slope": 1.4833566394383422
+      },
+      "features": 32768,
+      "optimizer": {
+        "gradient": 0.00020525225347256537,
+        "iterations": 80,
+        "value": 969.4505878164316
+      }
+    },
+    "shape": {
+      "calibration": {
+        "offset": -0.1235356663703565,
+        "slope": 1.1356980140035215
+      },
+      "features": 1706,
+      "intercept": -0.4394944904756338,
+      "optimizer": {
+        "gradient": 0.00015289333736090427,
+        "iterations": 176,
+        "value": 1628.4685719264685
+      },
+      "sha256": "6ee044d8177bc57789af32e95cc3132f638162546541a0d45e48f28c95d876e2"
+    }
+  },
+  "scores": "3c76c1ec84dac5e212af7757875723588ec3b24c1e848be6aed7db1f628def4c",
+  "test": 1656,
+  "train_groups": 241,
+  "training": {
+    "dev_pairs": 96,
+    "input_set_sha256": "87a11e3556c2a61a60c0e3e761c3019f24eeb27006d82ea80514698a937610b8",
+    "supervision_sha256": "733ec1048eb078dc0044b7e383bae02ca438d63533fa8fe3835c6ce80221648b",
+    "train_pairs": 2000
+  },
+  "version": "sequence-check-v1"
+}

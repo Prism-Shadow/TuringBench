@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "photo",
+    "records": "234859e682e7de1107ad8fd9",
+    "study": "1300b743f57a75c9db03be4c979b725d9799be767b1e0ff4bb1bd86b141bff61"
+  },
+  "sha256": "86117e212f12f115143f72d31b3303d73bfe48d6be8454fa5ed6868529135b03"
+}

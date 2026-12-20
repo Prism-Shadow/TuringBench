@@ -1,0 +1,30 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 74,
+    "dev": 86,
+    "external": 1318,
+    "test": 142
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "1428644003e3c8e84f0b7e00eef5ce1d65344a8356c369eba9634bd9464abb05",
+    "domain": "finished-video",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "1a6510995234715f1eb399ec74e1b0af4b71e3c2e1d5f5464a2517d2cf91d5ae",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "8a7049f0d227d6b81b63fa21cd426aa3f2ce32d4406d8774cc1a4c11d8257c74",
+  "totals": {
+    "free": 24,
+    "items": 1620,
+    "prompts": 4540,
+    "tokens": 151139
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-tech-crawler",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "technical-blog",
+  "domain_name": "科技博客",
+  "title": "并发爬虫的任务定义",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html",
+    "fetched_at": "2026-12-06T03:02:44.721814+00:00",
+    "sha256": "66a22832cbde8e8d3c0ce3614c6fa4bfc217e4aa67299dadadf53417fc1839fc",
+    "bytes": 86337,
+    "github_blob_sha": null,
+    "cache_file": "aosa-crawler.html",
+    "title": "A Web Crawler With asyncio Coroutines",
+    "author": "A. Jesse Jiryu Davis; Guido van Rossum",
+    "publication_date": "2016",
+    "license": "CC BY 3.0（AOSA 网站）",
+    "license_url": "https://aosabook.org/en/",
+    "source_group": "aosa-author:A. Jesse Jiryu Davis; Guido van Rossum",
+    "human_evidence": "图书章节具名作者及历史出版系列；原始正文可读取。",
+    "event_type": "technical_exposition",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "有署名、开放许可和可定位章节；解释过程可逐段核对。",
+    "limitations": [
+      "英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。",
+      "历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "The Task",
+    "files": [
+      {
+        "path": "02_questions/writing/technical-blog/public/pub-tech-crawler/reference.txt",
+        "sha256": "b938929b4e1aaeb926f6e1c4c3633b3011bf57fd1aa93baa2d09c728f410a2bb",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/technical-blog/public/pub-tech-crawler/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "说明去重和未访问链接队列",
+      "并发上限与在途请求关系正确",
+      "终止条件不会漏掉正在产生新链接的请求"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/technical-blog/public/pub-tech-crawler/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "AOSA/500 Lines 编辑选编的具名专业作者章节；仍须技术审核，不把作者名气当作免检理由。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "follow": "5ffb65657469abda3df5857109a002347be1ae83008b216095bf9042b528c577",
+  "partitions": {
+    "external": {
+      "ai": {
+        "isolated": {
+          "different": 2,
+          "match": 280,
+          "unresolved": 1
+        },
+        "repeated": {
+          "different-different": 3
+        },
+        "transitions": {
+          "unknown-conflict": 1,
+          "unknown-pass": 2
+        }
+      },
+      "glm9": {
+        "isolated": {
+          "match": 362,
+          "unresolved": 22
+        },
+        "repeated": {
+          "different-different": 2
+        },
+        "transitions": {
+          "unknown-pass": 2,
+          "unknown-unknown": 2
+        }
+      },
+      "human": {
+        "isolated": {
+          "match": 989,
+          "unresolved": 64
+        },
+        "repeated": {
+          "different-different": 10
+        },
+        "transitions": {
+          "unknown-pass": 8,
+          "unknown-unknown": 4
+        }
+      },
+      "ministral14": {
+        "isolated": {
+          "match": 269,
+          "unresolved": 19
+        },
+        "repeated": {
+          "different-different": 4
+        },
+        "transitions": {
+          "unknown-pass": 2,
+          "unknown-unknown": 1
+        }
+      },
+      "qwen9": {
+        "isolated": {
+          "match": 285,
+          "unresolved": 3
+        },
+        "repeated": {
+          "different-different": 3
+        },
+        "transitions": {
+          "unknown-pass": 2,
+          "unknown-unknown": 1
+        }
+      }
+    },
+    "test": {
+      "ai": {
+        "isolated": {
+          "match": 96
+        },
+        "repeated": {
+          "different-different": 3,
+          "exception-exception": 4
+        },
+        "transitions": {
+          "unknown-pass": 1
+        }
+      },
+      "glm9": {
+        "isolated": {
+          "different": 48,
+          "exception": 47,
+          "match": 1
+        },
+        "repeated": {
+          "different-different": 3,
+          "exception-exception": 3
+        },
+        "transitions": {
+          "unknown-conflict": 1
+        }
+      },
+      "human": {
+        "isolated": {
+          "exception": 56,
+          "match": 154,
+          "unresolved": 69
+        },
+        "repeated": {
+          "different-different": 7,
+          "exception-exception": 6
+        },
+        "transitions": {
+          "unknown-conflict": 1,
+          "unknown-unknown": 2
+        }
+      },
+      "ministral14": {
+        "isolated": {},
+        "repeated": {
+          "different-different": 3,
+          "exception-exception": 3
+        },
+        "transitions": {}
+      },
+      "qwen9": {
+        "isolated": {
+          "match": 36,
+          "unresolved": 60
+        },
+        "repeated": {
+          "different-different": 3,
+          "exception-exception": 2
+        },
+        "transitions": {
+          "unknown-unknown": 1
+        }
+      }
+    }
+  },
+  "primary": "48b8143bc200116008384ffddd35bf87debf852cc827ac16ad9b797302cd6522"
+}

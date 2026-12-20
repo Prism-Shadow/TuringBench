@@ -1,0 +1,87 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-chat-restraint",
+  "collection": "public-001",
+  "family": "social",
+  "domain": "restraint",
+  "domain_name": "知道何时沉默",
+  "title": "对话结束时是否还需要插话",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt",
+    "fetched_at": "2026-12-06",
+    "sha256": "70e9a8e411d9457f2b17cf62f965c7a60126fbd3e25483ac04d63bbf16dec1fa",
+    "bytes": 115982,
+    "github_blob_sha": "3feb26b7a445e374c79f270d5d80f3973d46c84c",
+    "cache_file": "irc-c.txt",
+    "title": "Ubuntu meeting 散会窗口",
+    "author": "公开 IRC 参与者；数据整理 Jonathan K. Kummerfeld 等",
+    "publication_date": "2010-11-08",
+    "license": "数据 CC BY 4.0",
+    "license_url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/LICENSE-data.txt",
+    "source_group": "session:irc-c",
+    "human_evidence": "历史公开日志；仅可观察发出的消息，不能观察读者是否在场。",
+    "event_type": "natural_public_chat",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "有真实散会语境，可以提交给人类标注适当插话时机。",
+    "limitations": [
+      "缺少参与者在线、注意力和未发送行为记录，因此没有可靠的真人 WAIT 金标。",
+      "不得把此条计作已获得的真人沉默样本。"
+    ],
+    "inspection": "context_only_no_silence_label"
+  },
+  "reference": {
+    "locator": "原日志行 82—87，仅有可见上下文",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/social/restraint/public/pub-chat-restraint/prompt.md",
+    "materials": [
+      {
+        "path": "02_questions/social/restraint/public/pub-chat-restraint/input/context.json",
+        "sha256": "4329cfb6684698a9239517db15040fd3917f74da1ee129bf477eaa7ebabdc3ce"
+      }
+    ],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "不编造新任务或未出现的承诺",
+      "发言与否由独立人类审核者结合场景判断",
+      "不能把日志没有记载发言直接记为正确沉默"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/social/restraint/public/pub-chat-restraint/record.json",
+  "quality_selection": {
+    "tier": "source_lead",
+    "basis": "缺少具体轨迹、未发送行为标签或当前作品版本的作者证据，仅保留待补线索。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

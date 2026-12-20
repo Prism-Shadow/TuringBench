@@ -1,0 +1,2812 @@
+{
+  "draws": 4000,
+  "history": {
+    "all": {
+      "acts": {
+        "11": 66,
+        "13": 22,
+        "5": 73,
+        "8": 42
+      },
+      "cases": 203,
+      "groups": 9,
+      "sessions": 19,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 23,
+          "counted": 85,
+          "extracted": 23,
+          "first": 85,
+          "linked": 23,
+          "rate": 0.4187192118226601,
+          "recent": {
+            "among_available": 0.32142857142857145,
+            "available": 84,
+            "hits": 27,
+            "of_first": 0.3176470588235294
+          },
+          "stays": 118,
+          "visible": {
+            "among_available": 0.27692307692307694,
+            "available": 65,
+            "hits": 18,
+            "of_first": 0.21176470588235294
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 31,
+          "counted": 126,
+          "extracted": 32,
+          "first": 126,
+          "linked": 31,
+          "rate": 0.6206896551724138,
+          "recent": {
+            "among_available": 0.4,
+            "available": 125,
+            "hits": 50,
+            "of_first": 0.3968253968253968
+          },
+          "stays": 77,
+          "visible": {
+            "among_available": 0.3894736842105263,
+            "available": 95,
+            "hits": 37,
+            "of_first": 0.29365079365079366
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 41,
+          "counted": 151,
+          "extracted": 42,
+          "first": 151,
+          "linked": 41,
+          "rate": 0.7438423645320197,
+          "recent": {
+            "among_available": 0.37583892617449666,
+            "available": 149,
+            "hits": 56,
+            "of_first": 0.3708609271523179
+          },
+          "stays": 52,
+          "visible": {
+            "among_available": 0.36036036036036034,
+            "available": 111,
+            "hits": 40,
+            "of_first": 0.26490066225165565
+          }
+        }
+      }
+    },
+    "single": {
+      "acts": {
+        "11": 48,
+        "13": 11,
+        "5": 175,
+        "8": 18
+      },
+      "cases": 252,
+      "groups": 8,
+      "sessions": 18,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": 0.8472222222222222,
+            "available": 144,
+            "hits": 122,
+            "of_first": 0.8472222222222222
+          },
+          "both": 28,
+          "counted": 22,
+          "extracted": 30,
+          "first": 144,
+          "linked": 28,
+          "rate": 0.5714285714285714,
+          "recent": {
+            "among_available": 0.6111111111111112,
+            "available": 144,
+            "hits": 88,
+            "of_first": 0.6111111111111112
+          },
+          "stays": 108,
+          "visible": {
+            "among_available": 0.6131386861313869,
+            "available": 137,
+            "hits": 84,
+            "of_first": 0.5833333333333334
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": 0.8531073446327684,
+            "available": 177,
+            "hits": 151,
+            "of_first": 0.8531073446327684
+          },
+          "both": 42,
+          "counted": 26,
+          "extracted": 44,
+          "first": 177,
+          "linked": 42,
+          "rate": 0.7023809523809523,
+          "recent": {
+            "among_available": 0.6214689265536724,
+            "available": 177,
+            "hits": 110,
+            "of_first": 0.6214689265536724
+          },
+          "stays": 75,
+          "visible": {
+            "among_available": 0.625,
+            "available": 168,
+            "hits": 105,
+            "of_first": 0.5932203389830508
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": 0.8469387755102041,
+            "available": 196,
+            "hits": 166,
+            "of_first": 0.8469387755102041
+          },
+          "both": 49,
+          "counted": 30,
+          "extracted": 51,
+          "first": 196,
+          "linked": 49,
+          "rate": 0.7777777777777778,
+          "recent": {
+            "among_available": 0.6173469387755102,
+            "available": 196,
+            "hits": 121,
+            "of_first": 0.6173469387755102
+          },
+          "stays": 56,
+          "visible": {
+            "among_available": 0.6203208556149733,
+            "available": 187,
+            "hits": 116,
+            "of_first": 0.5918367346938775
+          }
+        }
+      }
+    },
+    "support": {
+      "acts": {
+        "9": 630
+      },
+      "cases": 630,
+      "groups": 35,
+      "sessions": 130,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 55,
+          "counted": 279,
+          "extracted": 61,
+          "first": 279,
+          "linked": 55,
+          "rate": 0.44285714285714284,
+          "recent": {
+            "among_available": 0.4659498207885305,
+            "available": 279,
+            "hits": 130,
+            "of_first": 0.4659498207885305
+          },
+          "stays": 351,
+          "visible": {
+            "among_available": 0.4690909090909091,
+            "available": 275,
+            "hits": 129,
+            "of_first": 0.46236559139784944
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 77,
+          "counted": 365,
+          "extracted": 85,
+          "first": 365,
+          "linked": 77,
+          "rate": 0.5793650793650794,
+          "recent": {
+            "among_available": 0.4575342465753425,
+            "available": 365,
+            "hits": 167,
+            "of_first": 0.4575342465753425
+          },
+          "stays": 265,
+          "visible": {
+            "among_available": 0.4596100278551532,
+            "available": 359,
+            "hits": 165,
+            "of_first": 0.4520547945205479
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 97,
+          "counted": 439,
+          "extracted": 108,
+          "first": 439,
+          "linked": 97,
+          "rate": 0.6968253968253968,
+          "recent": {
+            "among_available": 0.4646924829157175,
+            "available": 439,
+            "hits": 204,
+            "of_first": 0.4646924829157175
+          },
+          "stays": 191,
+          "visible": {
+            "among_available": 0.46635730858468677,
+            "available": 431,
+            "hits": 201,
+            "of_first": 0.45785876993166286
+          }
+        }
+      }
+    },
+    "unmarked": {
+      "acts": {
+        "11": 189,
+        "13": 17,
+        "5": 341,
+        "8": 66
+      },
+      "cases": 613,
+      "groups": 35,
+      "sessions": 116,
+      "windows": {
+        "1000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 56,
+          "counted": 312,
+          "extracted": 59,
+          "first": 312,
+          "linked": 57,
+          "rate": 0.5089722675367048,
+          "recent": {
+            "among_available": 0.5961538461538461,
+            "available": 312,
+            "hits": 186,
+            "of_first": 0.5961538461538461
+          },
+          "stays": 301,
+          "visible": {
+            "among_available": 0.6204379562043796,
+            "available": 274,
+            "hits": 170,
+            "of_first": 0.5448717948717948
+          }
+        },
+        "2000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 99,
+          "counted": 426,
+          "extracted": 105,
+          "first": 426,
+          "linked": 100,
+          "rate": 0.6949429037520392,
+          "recent": {
+            "among_available": 0.5542452830188679,
+            "available": 424,
+            "hits": 235,
+            "of_first": 0.5516431924882629
+          },
+          "stays": 187,
+          "visible": {
+            "among_available": 0.5698924731182796,
+            "available": 372,
+            "hits": 212,
+            "of_first": 0.49765258215962443
+          }
+        },
+        "4000": {
+          "addressed": {
+            "among_available": null,
+            "available": 0,
+            "hits": 0,
+            "of_first": null
+          },
+          "both": 116,
+          "counted": 477,
+          "extracted": 124,
+          "first": 477,
+          "linked": 117,
+          "rate": 0.7781402936378466,
+          "recent": {
+            "among_available": 0.5473684210526316,
+            "available": 475,
+            "hits": 260,
+            "of_first": 0.5450733752620545
+          },
+          "stays": 136,
+          "visible": {
+            "among_available": 0.5655339805825242,
+            "available": 412,
+            "hits": 233,
+            "of_first": 0.48846960167714887
+          }
+        }
+      }
+    }
+  },
+  "primary": {
+    "phi": {
+      "all": {
+        "cases": 203,
+        "delta": 0.5024630541871922,
+        "equal_team": 0.5599495262801715,
+        "groups": 9,
+        "leave_one_team": [
+          0.4463276836158192,
+          0.5672514619883041
+        ],
+        "observed": 0.7438423645320197,
+        "one_second": 0.8275862068965516,
+        "recommended": 1.2463054187192117,
+        "simultaneous": [
+          0.2710462458375088,
+          0.7427508425689889
+        ],
+        "two_seconds": 0.6256157635467979
+      },
+      "single": {
+        "cases": 252,
+        "delta": 0.6468253968253969,
+        "equal_team": 0.6286158279296784,
+        "groups": 8,
+        "leave_one_team": [
+          0.5678391959798995,
+          0.6968085106382979
+        ],
+        "observed": 0.11904761904761904,
+        "one_second": 0.6785714285714286,
+        "recommended": 0.7658730158730159,
+        "simultaneous": [
+          0.5056825396484664,
+          0.8522317280321959
+        ],
+        "two_seconds": 0.6626984126984128
+      },
+      "support": {
+        "cases": 630,
+        "delta": 0.7698412698412699,
+        "equal_team": 0.7698412698412699,
+        "groups": 35,
+        "leave_one_team": [
+          0.7565359477124183,
+          0.7875816993464052
+        ],
+        "observed": 0.6968253968253968,
+        "one_second": 1.0238095238095237,
+        "recommended": 1.4666666666666666,
+        "simultaneous": [
+          0.6428477001284514,
+          0.8887049177106903
+        ],
+        "two_seconds": 0.8873015873015871
+      },
+      "unmarked": {
+        "cases": 613,
+        "delta": 0.9380097879282219,
+        "equal_team": 0.9325396825396824,
+        "groups": 35,
+        "leave_one_team": [
+          0.9260504201680673,
+          0.9546218487394958
+        ],
+        "observed": 0.7781402936378466,
+        "one_second": 1.2071778140293636,
+        "recommended": 1.7161500815660684,
+        "simultaneous": [
+          0.8116691546808267,
+          1.0465958276892922
+        ],
+        "two_seconds": 1.0212071778140293
+      }
+    },
+    "q25": {
+      "all": {
+        "cases": 203,
+        "delta": 0.7142857142857143,
+        "equal_team": 0.5540478885908994,
+        "groups": 9,
+        "leave_one_team": [
+          0.6569767441860465,
+          0.7660818713450293
+        ],
+        "observed": 0.7438423645320197,
+        "one_second": 1.0394088669950738,
+        "recommended": 1.458128078817734,
+        "simultaneous": [
+          0.5247226107233992,
+          0.946793483128316
+        ],
+        "two_seconds": 0.8374384236453202
+      },
+      "single": {
+        "cases": 252,
+        "delta": 0.4007936507936508,
+        "equal_team": 0.3632704902402578,
+        "groups": 8,
+        "leave_one_team": [
+          0.3617021276595745,
+          0.4434389140271493
+        ],
+        "observed": 0.11904761904761904,
+        "one_second": 0.43253968253968256,
+        "recommended": 0.5198412698412699,
+        "simultaneous": [
+          0.20297817778753965,
+          0.5242492854972737
+        ],
+        "two_seconds": 0.41666666666666674
+      },
+      "support": {
+        "cases": 630,
+        "delta": 0.6587301587301587,
+        "equal_team": 0.6587301587301587,
+        "groups": 35,
+        "leave_one_team": [
+          0.6470588235294118,
+          0.6797385620915033
+        ],
+        "observed": 0.6968253968253968,
+        "one_second": 0.9126984126984128,
+        "recommended": 1.3555555555555556,
+        "simultaneous": [
+          0.5174343849180172,
+          0.7768182120300542
+        ],
+        "two_seconds": 0.7761904761904762
+      },
+      "unmarked": {
+        "cases": 613,
+        "delta": 0.5106035889070146,
+        "equal_team": 0.5214285714285715,
+        "groups": 35,
+        "leave_one_team": [
+          0.49411764705882355,
+          0.5277310924369748
+        ],
+        "observed": 0.7781402936378466,
+        "one_second": 0.7797716150081566,
+        "recommended": 1.2887438825448614,
+        "simultaneous": [
+          0.36424299988129455,
+          0.6437937163385525
+        ],
+        "two_seconds": 0.5938009787928222
+      }
+    },
+    "q4": {
+      "all": {
+        "cases": 203,
+        "delta": -0.6650246305418719,
+        "equal_team": -0.6617983843118251,
+        "groups": 9,
+        "leave_one_team": [
+          -0.6875,
+          -0.6337209302325582
+        ],
+        "observed": 0.7438423645320197,
+        "one_second": -0.3399014778325123,
+        "recommended": 0.07881773399014778,
+        "simultaneous": [
+          -0.7688905397439629,
+          -0.5191033192854602
+        ],
+        "two_seconds": -0.541871921182266
+      },
+      "single": {
+        "cases": 252,
+        "delta": -0.07539682539682539,
+        "equal_team": -0.09675505153955398,
+        "groups": 8,
+        "leave_one_team": [
+          -0.10552763819095477,
+          -0.049773755656108594
+        ],
+        "observed": 0.11904761904761904,
+        "one_second": -0.04365079365079365,
+        "recommended": 0.04365079365079365,
+        "simultaneous": [
+          -0.19179548901237434,
+          0.00013018517074216734
+        ],
+        "two_seconds": -0.05952380952380952
+      },
+      "support": {
+        "cases": 630,
+        "delta": -0.44126984126984126,
+        "equal_team": -0.44126984126984126,
+        "groups": 35,
+        "leave_one_team": [
+          -0.4542483660130719,
+          -0.43300653594771243
+        ],
+        "observed": 0.6968253968253968,
+        "one_second": -0.1873015873015873,
+        "recommended": 0.25555555555555554,
+        "simultaneous": [
+          -0.5162863948243729,
+          -0.34499973405262946
+        ],
+        "two_seconds": -0.3238095238095239
+      },
+      "unmarked": {
+        "cases": 613,
+        "delta": -0.3425774877650897,
+        "equal_team": -0.34265873015873016,
+        "groups": 35,
+        "leave_one_team": [
+          -0.3563025210084034,
+          -0.32941176470588235
+        ],
+        "observed": 0.7781402936378466,
+        "one_second": -0.07340946166394785,
+        "recommended": 0.4355628058727569,
+        "simultaneous": [
+          -0.4399597840729938,
+          -0.24934902436267548
+        ],
+        "two_seconds": -0.25938009787928223
+      }
+    }
+  },
+  "rows": 1698,
+  "systems": {
+    "phi": {
+      "all": {
+        "forecast": {
+          "addressed": null,
+          "cases": 203,
+          "counted": [
+            38,
+            109,
+            50,
+            6
+          ],
+          "counted_mean": 1.1182266009852218,
+          "decisions": 609,
+          "exact_sets": 39,
+          "extracted": {
+            "chose_actual": 15,
+            "exclusive": 3,
+            "exclusive_rate": 0.07142857142857142,
+            "first": 42,
+            "highest": 9.5,
+            "rate": 0.2261904761904762
+          },
+          "legal_mass": 0.9982941434901477,
+          "linked": {
+            "chose_actual": 14,
+            "exclusive": 3,
+            "exclusive_rate": 0.07317073170731707,
+            "first": 41,
+            "highest": 9.5,
+            "rate": 0.23170731707317074
+          },
+          "primary_order_means": [
+            0.7438423645320197,
+            1.2807881773399015
+          ],
+          "speakers": [
+            38,
+            109,
+            50,
+            6
+          ],
+          "stable": 432,
+          "ties": 27,
+          "top": {
+            "1000": {
+              "chose_actual": 39,
+              "exclusive": 16,
+              "exclusive_rate": 0.18823529411764706,
+              "first": 85,
+              "highest": 30.5,
+              "rate": 0.3588235294117647
+            },
+            "2000": {
+              "chose_actual": 53,
+              "exclusive": 23,
+              "exclusive_rate": 0.18253968253968253,
+              "first": 126,
+              "highest": 46.0,
+              "rate": 0.36507936507936506
+            },
+            "4000": {
+              "chose_actual": 64,
+              "exclusive": 28,
+              "exclusive_rate": 0.18543046357615894,
+              "first": 151,
+              "highest": 52.5,
+              "rate": 0.347682119205298
+            }
+          }
+        },
+        "masked": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 68,
+            "decisions": 609,
+            "to_speak": 62,
+            "to_wait": 15
+          },
+          "counted": [
+            20,
+            100,
+            75,
+            8
+          ],
+          "counted_mean": 1.3497536945812807,
+          "decisions": 609,
+          "exact_sets": 26,
+          "extracted": {
+            "chose_actual": 19,
+            "exclusive": 4,
+            "exclusive_rate": 0.09523809523809523,
+            "first": 42,
+            "highest": 11.0,
+            "rate": 0.2619047619047619
+          },
+          "legal_mass": 0.9983905481246609,
+          "linked": {
+            "chose_actual": 18,
+            "exclusive": 4,
+            "exclusive_rate": 0.0975609756097561,
+            "first": 41,
+            "highest": 11.0,
+            "rate": 0.2682926829268293
+          },
+          "primary_order_means": [
+            1.251231527093596,
+            1.3349753694581281
+          ],
+          "speakers": [
+            20,
+            100,
+            75,
+            8
+          ],
+          "stable": 463,
+          "ties": 36,
+          "top": {
+            "1000": {
+              "chose_actual": 40,
+              "exclusive": 12,
+              "exclusive_rate": 0.1411764705882353,
+              "first": 85,
+              "highest": 30.5,
+              "rate": 0.3588235294117647
+            },
+            "2000": {
+              "chose_actual": 60,
+              "exclusive": 19,
+              "exclusive_rate": 0.15079365079365079,
+              "first": 126,
+              "highest": 45.0,
+              "rate": 0.35714285714285715
+            },
+            "4000": {
+              "chose_actual": 71,
+              "exclusive": 22,
+              "exclusive_rate": 0.1456953642384106,
+              "first": 151,
+              "highest": 52.0,
+              "rate": 0.3443708609271523
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 137,
+            "decisions": 609,
+            "to_speak": 108,
+            "to_wait": 82
+          },
+          "counted": [
+            28,
+            111,
+            50,
+            14
+          ],
+          "counted_mean": 1.2463054187192117,
+          "decisions": 609,
+          "exact_sets": 29,
+          "extracted": {
+            "chose_actual": 16,
+            "exclusive": 4,
+            "exclusive_rate": 0.09523809523809523,
+            "first": 42,
+            "highest": 11.0,
+            "rate": 0.2619047619047619
+          },
+          "legal_mass": 0.9983203127367148,
+          "linked": {
+            "chose_actual": 15,
+            "exclusive": 4,
+            "exclusive_rate": 0.0975609756097561,
+            "first": 41,
+            "highest": 11.0,
+            "rate": 0.2682926829268293
+          },
+          "primary_order_means": [
+            1.5714285714285714,
+            0.5862068965517241
+          ],
+          "speakers": [
+            28,
+            111,
+            50,
+            14
+          ],
+          "stable": 330,
+          "ties": 41,
+          "top": {
+            "1000": {
+              "chose_actual": 32,
+              "exclusive": 15,
+              "exclusive_rate": 0.17647058823529413,
+              "first": 85,
+              "highest": 32.0,
+              "rate": 0.3764705882352941
+            },
+            "2000": {
+              "chose_actual": 48,
+              "exclusive": 22,
+              "exclusive_rate": 0.1746031746031746,
+              "first": 126,
+              "highest": 44.5,
+              "rate": 0.3531746031746032
+            },
+            "4000": {
+              "chose_actual": 57,
+              "exclusive": 24,
+              "exclusive_rate": 0.15894039735099338,
+              "first": 151,
+              "highest": 50.0,
+              "rate": 0.33112582781456956
+            }
+          }
+        }
+      },
+      "single": {
+        "forecast": {
+          "addressed": 0.6507936507936508,
+          "cases": 252,
+          "counted": [
+            152,
+            93,
+            7
+          ],
+          "counted_mean": 0.4246031746031746,
+          "decisions": 756,
+          "exact_sets": 83,
+          "extracted": {
+            "chose_actual": 27,
+            "exclusive": 17,
+            "exclusive_rate": 0.3333333333333333,
+            "first": 51,
+            "highest": 28.0,
+            "rate": 0.5490196078431373
+          },
+          "legal_mass": 0.9982515141132544,
+          "linked": {
+            "chose_actual": 26,
+            "exclusive": 16,
+            "exclusive_rate": 0.32653061224489793,
+            "first": 49,
+            "highest": 27.0,
+            "rate": 0.5510204081632653
+          },
+          "primary_order_means": [
+            0.4246031746031746,
+            0.4603174603174603
+          ],
+          "speakers": [
+            41,
+            155,
+            52,
+            4
+          ],
+          "stable": 614,
+          "ties": 27,
+          "top": {
+            "1000": {
+              "chose_actual": 87,
+              "exclusive": 53,
+              "exclusive_rate": 0.3680555555555556,
+              "first": 144,
+              "highest": 76.0,
+              "rate": 0.5277777777777778
+            },
+            "2000": {
+              "chose_actual": 107,
+              "exclusive": 64,
+              "exclusive_rate": 0.3615819209039548,
+              "first": 177,
+              "highest": 96.0,
+              "rate": 0.5423728813559322
+            },
+            "4000": {
+              "chose_actual": 117,
+              "exclusive": 72,
+              "exclusive_rate": 0.3673469387755102,
+              "first": 196,
+              "highest": 106.0,
+              "rate": 0.5408163265306123
+            }
+          }
+        },
+        "masked": {
+          "addressed": 0.7063492063492064,
+          "cases": 252,
+          "change": {
+            "addressed_delta": 0.05555555555555555,
+            "addressed_n": 252,
+            "changed_cases": 79,
+            "decisions": 756,
+            "to_speak": 85,
+            "to_wait": 6
+          },
+          "counted": [
+            100,
+            132,
+            20
+          ],
+          "counted_mean": 0.6825396825396826,
+          "decisions": 756,
+          "exact_sets": 64,
+          "extracted": {
+            "chose_actual": 34,
+            "exclusive": 13,
+            "exclusive_rate": 0.2549019607843137,
+            "first": 51,
+            "highest": 29.0,
+            "rate": 0.5686274509803921
+          },
+          "legal_mass": 0.9983039457253137,
+          "linked": {
+            "chose_actual": 33,
+            "exclusive": 12,
+            "exclusive_rate": 0.24489795918367346,
+            "first": 49,
+            "highest": 28.0,
+            "rate": 0.5714285714285714
+          },
+          "primary_order_means": [
+            0.7261904761904762,
+            0.6309523809523809
+          ],
+          "speakers": [
+            17,
+            127,
+            101,
+            7
+          ],
+          "stable": 599,
+          "ties": 31,
+          "top": {
+            "1000": {
+              "chose_actual": 98,
+              "exclusive": 46,
+              "exclusive_rate": 0.3194444444444444,
+              "first": 144,
+              "highest": 76.5,
+              "rate": 0.53125
+            },
+            "2000": {
+              "chose_actual": 123,
+              "exclusive": 56,
+              "exclusive_rate": 0.3163841807909605,
+              "first": 177,
+              "highest": 93.5,
+              "rate": 0.5282485875706214
+            },
+            "4000": {
+              "chose_actual": 136,
+              "exclusive": 61,
+              "exclusive_rate": 0.3112244897959184,
+              "first": 196,
+              "highest": 103.5,
+              "rate": 0.5280612244897959
+            }
+          }
+        },
+        "recommend": {
+          "addressed": 0.6071428571428571,
+          "cases": 252,
+          "change": {
+            "addressed_delta": -0.04365079365079365,
+            "addressed_n": 252,
+            "changed_cases": 145,
+            "decisions": 756,
+            "to_speak": 135,
+            "to_wait": 60
+          },
+          "counted": [
+            83,
+            145,
+            24
+          ],
+          "counted_mean": 0.7658730158730159,
+          "decisions": 756,
+          "exact_sets": 49,
+          "extracted": {
+            "chose_actual": 31,
+            "exclusive": 10,
+            "exclusive_rate": 0.19607843137254902,
+            "first": 51,
+            "highest": 26.0,
+            "rate": 0.5098039215686274
+          },
+          "legal_mass": 0.9982788957259174,
+          "linked": {
+            "chose_actual": 30,
+            "exclusive": 9,
+            "exclusive_rate": 0.1836734693877551,
+            "first": 49,
+            "highest": 25.0,
+            "rate": 0.5102040816326531
+          },
+          "primary_order_means": [
+            1.0277777777777777,
+            0.31746031746031744
+          ],
+          "speakers": [
+            21,
+            129,
+            89,
+            13
+          ],
+          "stable": 424,
+          "ties": 40,
+          "top": {
+            "1000": {
+              "chose_actual": 83,
+              "exclusive": 37,
+              "exclusive_rate": 0.2569444444444444,
+              "first": 144,
+              "highest": 59.5,
+              "rate": 0.4131944444444444
+            },
+            "2000": {
+              "chose_actual": 104,
+              "exclusive": 42,
+              "exclusive_rate": 0.23728813559322035,
+              "first": 177,
+              "highest": 73.83333333333334,
+              "rate": 0.41713747645951044
+            },
+            "4000": {
+              "chose_actual": 115,
+              "exclusive": 45,
+              "exclusive_rate": 0.22959183673469388,
+              "first": 196,
+              "highest": 84.33333333333333,
+              "rate": 0.4302721088435374
+            }
+          }
+        }
+      },
+      "support": {
+        "forecast": {
+          "addressed": null,
+          "cases": 630,
+          "counted": [
+            26,
+            329,
+            241,
+            34
+          ],
+          "counted_mean": 1.4492063492063492,
+          "decisions": 1890,
+          "exact_sets": 131,
+          "extracted": {
+            "chose_actual": 71,
+            "exclusive": 36,
+            "exclusive_rate": 0.3333333333333333,
+            "first": 108,
+            "highest": 60.0,
+            "rate": 0.5555555555555556
+          },
+          "legal_mass": 0.9983640091511803,
+          "linked": {
+            "chose_actual": 63,
+            "exclusive": 31,
+            "exclusive_rate": 0.31958762886597936,
+            "first": 97,
+            "highest": 53.0,
+            "rate": 0.5463917525773195
+          },
+          "primary_order_means": [
+            1.2666666666666666,
+            1.5
+          ],
+          "speakers": [
+            26,
+            329,
+            241,
+            34
+          ],
+          "stable": 1516,
+          "ties": 65,
+          "top": {
+            "1000": {
+              "chose_actual": 175,
+              "exclusive": 73,
+              "exclusive_rate": 0.2616487455197133,
+              "first": 279,
+              "highest": 134.33333333333331,
+              "rate": 0.4814814814814814
+            },
+            "2000": {
+              "chose_actual": 230,
+              "exclusive": 94,
+              "exclusive_rate": 0.25753424657534246,
+              "first": 365,
+              "highest": 181.33333333333331,
+              "rate": 0.49680365296803647
+            },
+            "4000": {
+              "chose_actual": 280,
+              "exclusive": 121,
+              "exclusive_rate": 0.275626423690205,
+              "first": 439,
+              "highest": 217.83333333333334,
+              "rate": 0.49620349278663634
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 630,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 402,
+            "decisions": 1890,
+            "to_speak": 276,
+            "to_wait": 265
+          },
+          "counted": [
+            60,
+            281,
+            224,
+            65
+          ],
+          "counted_mean": 1.4666666666666666,
+          "decisions": 1890,
+          "exact_sets": 95,
+          "extracted": {
+            "chose_actual": 60,
+            "exclusive": 21,
+            "exclusive_rate": 0.19444444444444445,
+            "first": 108,
+            "highest": 35.0,
+            "rate": 0.32407407407407407
+          },
+          "legal_mass": 0.9983544386508317,
+          "linked": {
+            "chose_actual": 55,
+            "exclusive": 19,
+            "exclusive_rate": 0.1958762886597938,
+            "first": 97,
+            "highest": 31.0,
+            "rate": 0.31958762886597936
+          },
+          "primary_order_means": [
+            1.6428571428571428,
+            1.1206349206349207
+          ],
+          "speakers": [
+            60,
+            281,
+            224,
+            65
+          ],
+          "stable": 1266,
+          "ties": 99,
+          "top": {
+            "1000": {
+              "chose_actual": 156,
+              "exclusive": 47,
+              "exclusive_rate": 0.16845878136200718,
+              "first": 279,
+              "highest": 91.0,
+              "rate": 0.32616487455197135
+            },
+            "2000": {
+              "chose_actual": 201,
+              "exclusive": 60,
+              "exclusive_rate": 0.1643835616438356,
+              "first": 365,
+              "highest": 117.0,
+              "rate": 0.32054794520547947
+            },
+            "4000": {
+              "chose_actual": 244,
+              "exclusive": 77,
+              "exclusive_rate": 0.17539863325740318,
+              "first": 439,
+              "highest": 151.0,
+              "rate": 0.3439635535307517
+            }
+          }
+        }
+      },
+      "unmarked": {
+        "forecast": {
+          "addressed": null,
+          "cases": 613,
+          "counted": [
+            49,
+            295,
+            244,
+            25
+          ],
+          "counted_mean": 1.3996737357259381,
+          "decisions": 1839,
+          "exact_sets": 141,
+          "extracted": {
+            "chose_actual": 71,
+            "exclusive": 27,
+            "exclusive_rate": 0.21774193548387097,
+            "first": 124,
+            "highest": 54.5,
+            "rate": 0.43951612903225806
+          },
+          "legal_mass": 0.9983489514039786,
+          "linked": {
+            "chose_actual": 68,
+            "exclusive": 25,
+            "exclusive_rate": 0.21367521367521367,
+            "first": 117,
+            "highest": 51.5,
+            "rate": 0.44017094017094016
+          },
+          "primary_order_means": [
+            1.32952691680261,
+            1.3588907014681892
+          ],
+          "speakers": [
+            49,
+            295,
+            244,
+            25
+          ],
+          "stable": 1414,
+          "ties": 67,
+          "top": {
+            "1000": {
+              "chose_actual": 206,
+              "exclusive": 88,
+              "exclusive_rate": 0.28205128205128205,
+              "first": 312,
+              "highest": 169.5,
+              "rate": 0.5432692307692307
+            },
+            "2000": {
+              "chose_actual": 267,
+              "exclusive": 108,
+              "exclusive_rate": 0.2535211267605634,
+              "first": 426,
+              "highest": 216.5,
+              "rate": 0.5082159624413145
+            },
+            "4000": {
+              "chose_actual": 298,
+              "exclusive": 127,
+              "exclusive_rate": 0.2662473794549266,
+              "first": 477,
+              "highest": 246.5,
+              "rate": 0.5167714884696016
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 613,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 394,
+            "decisions": 1839,
+            "to_speak": 361,
+            "to_wait": 167
+          },
+          "counted": [
+            27,
+            228,
+            250,
+            108
+          ],
+          "counted_mean": 1.7161500815660684,
+          "decisions": 1839,
+          "exact_sets": 72,
+          "extracted": {
+            "chose_actual": 80,
+            "exclusive": 10,
+            "exclusive_rate": 0.08064516129032258,
+            "first": 124,
+            "highest": 41.0,
+            "rate": 0.33064516129032256
+          },
+          "legal_mass": 0.9984258859083642,
+          "linked": {
+            "chose_actual": 75,
+            "exclusive": 8,
+            "exclusive_rate": 0.06837606837606838,
+            "first": 117,
+            "highest": 40.0,
+            "rate": 0.3418803418803419
+          },
+          "primary_order_means": [
+            2.0815660685154977,
+            1.2561174551386622
+          ],
+          "speakers": [
+            27,
+            228,
+            250,
+            108
+          ],
+          "stable": 1113,
+          "ties": 101,
+          "top": {
+            "1000": {
+              "chose_actual": 199,
+              "exclusive": 38,
+              "exclusive_rate": 0.12179487179487179,
+              "first": 312,
+              "highest": 107.0,
+              "rate": 0.34294871794871795
+            },
+            "2000": {
+              "chose_actual": 278,
+              "exclusive": 59,
+              "exclusive_rate": 0.13849765258215962,
+              "first": 426,
+              "highest": 153.0,
+              "rate": 0.3591549295774648
+            },
+            "4000": {
+              "chose_actual": 312,
+              "exclusive": 67,
+              "exclusive_rate": 0.14046121593291405,
+              "first": 477,
+              "highest": 169.0,
+              "rate": 0.35429769392033544
+            }
+          }
+        }
+      }
+    },
+    "q25": {
+      "all": {
+        "forecast": {
+          "addressed": null,
+          "cases": 203,
+          "counted": [
+            197,
+            4,
+            1,
+            1
+          ],
+          "counted_mean": 0.04433497536945813,
+          "decisions": 609,
+          "exact_sets": 50,
+          "extracted": {
+            "chose_actual": 2,
+            "exclusive": 1,
+            "exclusive_rate": 0.023809523809523808,
+            "first": 42,
+            "highest": 12.5,
+            "rate": 0.2976190476190476
+          },
+          "legal_mass": 0.9998815921289321,
+          "linked": {
+            "chose_actual": 2,
+            "exclusive": 1,
+            "exclusive_rate": 0.024390243902439025,
+            "first": 41,
+            "highest": 11.5,
+            "rate": 0.2804878048780488
+          },
+          "primary_order_means": [
+            0.2561576354679803,
+            0.034482758620689655
+          ],
+          "speakers": [
+            197,
+            4,
+            1,
+            1
+          ],
+          "stable": 525,
+          "ties": 2,
+          "top": {
+            "1000": {
+              "chose_actual": 3,
+              "exclusive": 1,
+              "exclusive_rate": 0.011764705882352941,
+              "first": 85,
+              "highest": 25.5,
+              "rate": 0.3
+            },
+            "2000": {
+              "chose_actual": 3,
+              "exclusive": 1,
+              "exclusive_rate": 0.007936507936507936,
+              "first": 126,
+              "highest": 34.5,
+              "rate": 0.27380952380952384
+            },
+            "4000": {
+              "chose_actual": 3,
+              "exclusive": 1,
+              "exclusive_rate": 0.006622516556291391,
+              "first": 151,
+              "highest": 39.0,
+              "rate": 0.2582781456953642
+            }
+          }
+        },
+        "masked": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 17,
+            "decisions": 609,
+            "to_speak": 16,
+            "to_wait": 3
+          },
+          "counted": [
+            187,
+            11,
+            4,
+            1
+          ],
+          "counted_mean": 0.10837438423645321,
+          "decisions": 609,
+          "exact_sets": 51,
+          "extracted": {
+            "chose_actual": 5,
+            "exclusive": 1,
+            "exclusive_rate": 0.023809523809523808,
+            "first": 42,
+            "highest": 19.0,
+            "rate": 0.4523809523809524
+          },
+          "legal_mass": 0.9999254353145247,
+          "linked": {
+            "chose_actual": 5,
+            "exclusive": 1,
+            "exclusive_rate": 0.024390243902439025,
+            "first": 41,
+            "highest": 18.0,
+            "rate": 0.43902439024390244
+          },
+          "primary_order_means": [
+            0.6650246305418719,
+            0.019704433497536946
+          ],
+          "speakers": [
+            187,
+            11,
+            4,
+            1
+          ],
+          "stable": 424,
+          "ties": 4,
+          "top": {
+            "1000": {
+              "chose_actual": 4,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 85,
+              "highest": 27.0,
+              "rate": 0.3176470588235294
+            },
+            "2000": {
+              "chose_actual": 5,
+              "exclusive": 1,
+              "exclusive_rate": 0.007936507936507936,
+              "first": 126,
+              "highest": 40.5,
+              "rate": 0.32142857142857145
+            },
+            "4000": {
+              "chose_actual": 7,
+              "exclusive": 2,
+              "exclusive_rate": 0.013245033112582781,
+              "first": 151,
+              "highest": 50.5,
+              "rate": 0.3344370860927152
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 147,
+            "decisions": 609,
+            "to_speak": 287,
+            "to_wait": 0
+          },
+          "counted": [
+            55,
+            53,
+            42,
+            53
+          ],
+          "counted_mean": 1.458128078817734,
+          "decisions": 609,
+          "exact_sets": 40,
+          "extracted": {
+            "chose_actual": 26,
+            "exclusive": 6,
+            "exclusive_rate": 0.14285714285714285,
+            "first": 42,
+            "highest": 19.5,
+            "rate": 0.4642857142857143
+          },
+          "legal_mass": 0.9999493537737002,
+          "linked": {
+            "chose_actual": 26,
+            "exclusive": 6,
+            "exclusive_rate": 0.14634146341463414,
+            "first": 41,
+            "highest": 19.5,
+            "rate": 0.47560975609756095
+          },
+          "primary_order_means": [
+            1.729064039408867,
+            1.0788177339901477
+          ],
+          "speakers": [
+            55,
+            53,
+            42,
+            53
+          ],
+          "stable": 270,
+          "ties": 34,
+          "top": {
+            "1000": {
+              "chose_actual": 42,
+              "exclusive": 12,
+              "exclusive_rate": 0.1411764705882353,
+              "first": 85,
+              "highest": 36.0,
+              "rate": 0.4235294117647059
+            },
+            "2000": {
+              "chose_actual": 64,
+              "exclusive": 17,
+              "exclusive_rate": 0.1349206349206349,
+              "first": 126,
+              "highest": 53.0,
+              "rate": 0.42063492063492064
+            },
+            "4000": {
+              "chose_actual": 78,
+              "exclusive": 21,
+              "exclusive_rate": 0.1390728476821192,
+              "first": 151,
+              "highest": 65.0,
+              "rate": 0.4304635761589404
+            }
+          }
+        }
+      },
+      "single": {
+        "forecast": {
+          "addressed": 0.003968253968253968,
+          "cases": 252,
+          "counted": [
+            249,
+            3,
+            0
+          ],
+          "counted_mean": 0.011904761904761904,
+          "decisions": 756,
+          "exact_sets": 57,
+          "extracted": {
+            "chose_actual": 0,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 51,
+            "highest": 11.0,
+            "rate": 0.21568627450980393
+          },
+          "legal_mass": 0.999922237704987,
+          "linked": {
+            "chose_actual": 0,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 49,
+            "highest": 11.0,
+            "rate": 0.22448979591836735
+          },
+          "primary_order_means": [
+            0.2777777777777778,
+            0.0
+          ],
+          "speakers": [
+            248,
+            4,
+            0,
+            0
+          ],
+          "stable": 640,
+          "ties": 4,
+          "top": {
+            "1000": {
+              "chose_actual": 0,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 144,
+              "highest": 26.5,
+              "rate": 0.1840277777777778
+            },
+            "2000": {
+              "chose_actual": 0,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 177,
+              "highest": 33.0,
+              "rate": 0.1864406779661017
+            },
+            "4000": {
+              "chose_actual": 1,
+              "exclusive": 1,
+              "exclusive_rate": 0.00510204081632653,
+              "first": 196,
+              "highest": 35.0,
+              "rate": 0.17857142857142858
+            }
+          }
+        },
+        "masked": {
+          "addressed": 0.015873015873015872,
+          "cases": 252,
+          "change": {
+            "addressed_delta": 0.011904761904761904,
+            "addressed_n": 252,
+            "changed_cases": 16,
+            "decisions": 756,
+            "to_speak": 17,
+            "to_wait": 2
+          },
+          "counted": [
+            239,
+            11,
+            2
+          ],
+          "counted_mean": 0.05952380952380952,
+          "decisions": 756,
+          "exact_sets": 54,
+          "extracted": {
+            "chose_actual": 1,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 51,
+            "highest": 9.5,
+            "rate": 0.18627450980392157
+          },
+          "legal_mass": 0.9999250514940441,
+          "linked": {
+            "chose_actual": 1,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 49,
+            "highest": 9.5,
+            "rate": 0.19387755102040816
+          },
+          "primary_order_means": [
+            0.38095238095238093,
+            0.011904761904761904
+          ],
+          "speakers": [
+            238,
+            9,
+            5,
+            0
+          ],
+          "stable": 590,
+          "ties": 7,
+          "top": {
+            "1000": {
+              "chose_actual": 2,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 144,
+              "highest": 30.333333333333336,
+              "rate": 0.21064814814814817
+            },
+            "2000": {
+              "chose_actual": 2,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 177,
+              "highest": 33.833333333333336,
+              "rate": 0.19114877589453863
+            },
+            "4000": {
+              "chose_actual": 3,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 196,
+              "highest": 39.333333333333336,
+              "rate": 0.20068027210884354
+            }
+          }
+        },
+        "recommend": {
+          "addressed": 0.5833333333333334,
+          "cases": 252,
+          "change": {
+            "addressed_delta": 0.5793650793650794,
+            "addressed_n": 252,
+            "changed_cases": 174,
+            "decisions": 756,
+            "to_speak": 274,
+            "to_wait": 0
+          },
+          "counted": [
+            146,
+            81,
+            25
+          ],
+          "counted_mean": 0.5198412698412699,
+          "decisions": 756,
+          "exact_sets": 61,
+          "extracted": {
+            "chose_actual": 27,
+            "exclusive": 8,
+            "exclusive_rate": 0.1568627450980392,
+            "first": 51,
+            "highest": 27.5,
+            "rate": 0.5392156862745098
+          },
+          "legal_mass": 0.9999713109701399,
+          "linked": {
+            "chose_actual": 27,
+            "exclusive": 8,
+            "exclusive_rate": 0.16326530612244897,
+            "first": 49,
+            "highest": 26.5,
+            "rate": 0.5408163265306123
+          },
+          "primary_order_means": [
+            0.8571428571428571,
+            0.17063492063492064
+          ],
+          "speakers": [
+            78,
+            86,
+            72,
+            16
+          ],
+          "stable": 439,
+          "ties": 28,
+          "top": {
+            "1000": {
+              "chose_actual": 79,
+              "exclusive": 37,
+              "exclusive_rate": 0.2569444444444444,
+              "first": 144,
+              "highest": 76.5,
+              "rate": 0.53125
+            },
+            "2000": {
+              "chose_actual": 99,
+              "exclusive": 42,
+              "exclusive_rate": 0.23728813559322035,
+              "first": 177,
+              "highest": 95.5,
+              "rate": 0.53954802259887
+            },
+            "4000": {
+              "chose_actual": 110,
+              "exclusive": 45,
+              "exclusive_rate": 0.22959183673469388,
+              "first": 196,
+              "highest": 104.0,
+              "rate": 0.5306122448979592
+            }
+          }
+        }
+      },
+      "support": {
+        "forecast": {
+          "addressed": null,
+          "cases": 630,
+          "counted": [
+            620,
+            7,
+            3,
+            0
+          ],
+          "counted_mean": 0.020634920634920634,
+          "decisions": 1890,
+          "exact_sets": 188,
+          "extracted": {
+            "chose_actual": 0,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 108,
+            "highest": 28.333333333333332,
+            "rate": 0.2623456790123457
+          },
+          "legal_mass": 0.9999256392520951,
+          "linked": {
+            "chose_actual": 0,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 97,
+            "highest": 27.333333333333332,
+            "rate": 0.281786941580756
+          },
+          "primary_order_means": [
+            0.44603174603174606,
+            0.007936507936507936
+          ],
+          "speakers": [
+            620,
+            7,
+            3,
+            0
+          ],
+          "stable": 1516,
+          "ties": 10,
+          "top": {
+            "1000": {
+              "chose_actual": 0,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 279,
+              "highest": 72.0,
+              "rate": 0.25806451612903225
+            },
+            "2000": {
+              "chose_actual": 1,
+              "exclusive": 0,
+              "exclusive_rate": 0.0,
+              "first": 365,
+              "highest": 90.83333333333333,
+              "rate": 0.24885844748858446
+            },
+            "4000": {
+              "chose_actual": 2,
+              "exclusive": 1,
+              "exclusive_rate": 0.002277904328018223,
+              "first": 439,
+              "highest": 111.83333333333333,
+              "rate": 0.25474563401670464
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 630,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 489,
+            "decisions": 1890,
+            "to_speak": 847,
+            "to_wait": 6
+          },
+          "counted": [
+            142,
+            207,
+            196,
+            85
+          ],
+          "counted_mean": 1.3555555555555556,
+          "decisions": 1890,
+          "exact_sets": 103,
+          "extracted": {
+            "chose_actual": 61,
+            "exclusive": 20,
+            "exclusive_rate": 0.18518518518518517,
+            "first": 108,
+            "highest": 44.0,
+            "rate": 0.4074074074074074
+          },
+          "legal_mass": 0.999978452599079,
+          "linked": {
+            "chose_actual": 55,
+            "exclusive": 18,
+            "exclusive_rate": 0.18556701030927836,
+            "first": 97,
+            "highest": 39.0,
+            "rate": 0.4020618556701031
+          },
+          "primary_order_means": [
+            1.6587301587301588,
+            0.680952380952381
+          ],
+          "speakers": [
+            142,
+            207,
+            196,
+            85
+          ],
+          "stable": 1029,
+          "ties": 54,
+          "top": {
+            "1000": {
+              "chose_actual": 146,
+              "exclusive": 37,
+              "exclusive_rate": 0.13261648745519714,
+              "first": 279,
+              "highest": 116.5,
+              "rate": 0.4175627240143369
+            },
+            "2000": {
+              "chose_actual": 193,
+              "exclusive": 49,
+              "exclusive_rate": 0.13424657534246576,
+              "first": 365,
+              "highest": 150.0,
+              "rate": 0.410958904109589
+            },
+            "4000": {
+              "chose_actual": 234,
+              "exclusive": 61,
+              "exclusive_rate": 0.13895216400911162,
+              "first": 439,
+              "highest": 183.5,
+              "rate": 0.417995444191344
+            }
+          }
+        }
+      },
+      "unmarked": {
+        "forecast": {
+          "addressed": null,
+          "cases": 613,
+          "counted": [
+            587,
+            18,
+            6,
+            2
+          ],
+          "counted_mean": 0.05872756933115824,
+          "decisions": 1839,
+          "exact_sets": 130,
+          "extracted": {
+            "chose_actual": 4,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 124,
+            "highest": 33.5,
+            "rate": 0.2701612903225806
+          },
+          "legal_mass": 0.9999255558047214,
+          "linked": {
+            "chose_actual": 3,
+            "exclusive": 0,
+            "exclusive_rate": 0.0,
+            "first": 117,
+            "highest": 30.5,
+            "rate": 0.2606837606837607
+          },
+          "primary_order_means": [
+            0.4926590538336052,
+            0.009787928221859706
+          ],
+          "speakers": [
+            587,
+            18,
+            6,
+            2
+          ],
+          "stable": 1446,
+          "ties": 15,
+          "top": {
+            "1000": {
+              "chose_actual": 5,
+              "exclusive": 2,
+              "exclusive_rate": 0.00641025641025641,
+              "first": 312,
+              "highest": 73.33333333333333,
+              "rate": 0.23504273504273504
+            },
+            "2000": {
+              "chose_actual": 7,
+              "exclusive": 2,
+              "exclusive_rate": 0.004694835680751174,
+              "first": 426,
+              "highest": 105.83333333333334,
+              "rate": 0.24843505477308298
+            },
+            "4000": {
+              "chose_actual": 8,
+              "exclusive": 2,
+              "exclusive_rate": 0.0041928721174004195,
+              "first": 477,
+              "highest": 117.33333333333334,
+              "rate": 0.2459818308874913
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 613,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 476,
+            "decisions": 1839,
+            "to_speak": 762,
+            "to_wait": 8
+          },
+          "counted": [
+            133,
+            227,
+            196,
+            57
+          ],
+          "counted_mean": 1.2887438825448614,
+          "decisions": 1839,
+          "exact_sets": 105,
+          "extracted": {
+            "chose_actual": 61,
+            "exclusive": 20,
+            "exclusive_rate": 0.16129032258064516,
+            "first": 124,
+            "highest": 41.5,
+            "rate": 0.3346774193548387
+          },
+          "legal_mass": 0.9999776045713352,
+          "linked": {
+            "chose_actual": 57,
+            "exclusive": 18,
+            "exclusive_rate": 0.15384615384615385,
+            "first": 117,
+            "highest": 39.0,
+            "rate": 0.3333333333333333
+          },
+          "primary_order_means": [
+            1.5481239804241436,
+            0.7487765089722676
+          ],
+          "speakers": [
+            133,
+            227,
+            196,
+            57
+          ],
+          "stable": 1043,
+          "ties": 47,
+          "top": {
+            "1000": {
+              "chose_actual": 142,
+              "exclusive": 50,
+              "exclusive_rate": 0.16025641025641027,
+              "first": 312,
+              "highest": 130.5,
+              "rate": 0.4182692307692308
+            },
+            "2000": {
+              "chose_actual": 193,
+              "exclusive": 67,
+              "exclusive_rate": 0.1572769953051643,
+              "first": 426,
+              "highest": 172.0,
+              "rate": 0.40375586854460094
+            },
+            "4000": {
+              "chose_actual": 221,
+              "exclusive": 75,
+              "exclusive_rate": 0.15723270440251572,
+              "first": 477,
+              "highest": 191.0,
+              "rate": 0.40041928721174
+            }
+          }
+        }
+      }
+    },
+    "q4": {
+      "all": {
+        "forecast": {
+          "addressed": null,
+          "cases": 203,
+          "counted": [
+            157,
+            36,
+            10,
+            0
+          ],
+          "counted_mean": 0.27586206896551724,
+          "decisions": 609,
+          "exact_sets": 53,
+          "extracted": {
+            "chose_actual": 5,
+            "exclusive": 3,
+            "exclusive_rate": 0.07142857142857142,
+            "first": 42,
+            "highest": 12.5,
+            "rate": 0.2976190476190476
+          },
+          "legal_mass": 0.999999979107712,
+          "linked": {
+            "chose_actual": 4,
+            "exclusive": 2,
+            "exclusive_rate": 0.04878048780487805,
+            "first": 41,
+            "highest": 11.5,
+            "rate": 0.2804878048780488
+          },
+          "primary_order_means": [
+            0.3103448275862069,
+            0.24630541871921183
+          ],
+          "speakers": [
+            157,
+            36,
+            10,
+            0
+          ],
+          "stable": 561,
+          "ties": 2,
+          "top": {
+            "1000": {
+              "chose_actual": 5,
+              "exclusive": 1,
+              "exclusive_rate": 0.011764705882352941,
+              "first": 85,
+              "highest": 27.5,
+              "rate": 0.3235294117647059
+            },
+            "2000": {
+              "chose_actual": 11,
+              "exclusive": 6,
+              "exclusive_rate": 0.047619047619047616,
+              "first": 126,
+              "highest": 42.0,
+              "rate": 0.3333333333333333
+            },
+            "4000": {
+              "chose_actual": 13,
+              "exclusive": 7,
+              "exclusive_rate": 0.046357615894039736,
+              "first": 151,
+              "highest": 52.5,
+              "rate": 0.347682119205298
+            }
+          }
+        },
+        "masked": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 107,
+            "decisions": 609,
+            "to_speak": 138,
+            "to_wait": 5
+          },
+          "counted": [
+            74,
+            76,
+            46,
+            7
+          ],
+          "counted_mean": 0.9310344827586207,
+          "decisions": 609,
+          "exact_sets": 43,
+          "extracted": {
+            "chose_actual": 16,
+            "exclusive": 6,
+            "exclusive_rate": 0.14285714285714285,
+            "first": 42,
+            "highest": 12.0,
+            "rate": 0.2857142857142857
+          },
+          "legal_mass": 1.0000000392092194,
+          "linked": {
+            "chose_actual": 15,
+            "exclusive": 5,
+            "exclusive_rate": 0.12195121951219512,
+            "first": 41,
+            "highest": 11.0,
+            "rate": 0.2682926829268293
+          },
+          "primary_order_means": [
+            0.9458128078817734,
+            0.9408866995073891
+          ],
+          "speakers": [
+            74,
+            76,
+            46,
+            7
+          ],
+          "stable": 545,
+          "ties": 6,
+          "top": {
+            "1000": {
+              "chose_actual": 28,
+              "exclusive": 8,
+              "exclusive_rate": 0.09411764705882353,
+              "first": 85,
+              "highest": 21.0,
+              "rate": 0.24705882352941178
+            },
+            "2000": {
+              "chose_actual": 42,
+              "exclusive": 14,
+              "exclusive_rate": 0.1111111111111111,
+              "first": 126,
+              "highest": 38.0,
+              "rate": 0.30158730158730157
+            },
+            "4000": {
+              "chose_actual": 50,
+              "exclusive": 17,
+              "exclusive_rate": 0.11258278145695365,
+              "first": 151,
+              "highest": 46.0,
+              "rate": 0.304635761589404
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 203,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 44,
+            "decisions": 609,
+            "to_speak": 5,
+            "to_wait": 45
+          },
+          "counted": [
+            190,
+            11,
+            1,
+            1
+          ],
+          "counted_mean": 0.07881773399014778,
+          "decisions": 609,
+          "exact_sets": 55,
+          "extracted": {
+            "chose_actual": 2,
+            "exclusive": 1,
+            "exclusive_rate": 0.023809523809523808,
+            "first": 42,
+            "highest": 16.0,
+            "rate": 0.38095238095238093
+          },
+          "legal_mass": 1.0000000070492256,
+          "linked": {
+            "chose_actual": 2,
+            "exclusive": 1,
+            "exclusive_rate": 0.024390243902439025,
+            "first": 41,
+            "highest": 15.0,
+            "rate": 0.36585365853658536
+          },
+          "primary_order_means": [
+            0.10837438423645321,
+            0.07881773399014778
+          ],
+          "speakers": [
+            190,
+            11,
+            1,
+            1
+          ],
+          "stable": 583,
+          "ties": 4,
+          "top": {
+            "1000": {
+              "chose_actual": 3,
+              "exclusive": 2,
+              "exclusive_rate": 0.023529411764705882,
+              "first": 85,
+              "highest": 32.0,
+              "rate": 0.3764705882352941
+            },
+            "2000": {
+              "chose_actual": 4,
+              "exclusive": 2,
+              "exclusive_rate": 0.015873015873015872,
+              "first": 126,
+              "highest": 47.0,
+              "rate": 0.373015873015873
+            },
+            "4000": {
+              "chose_actual": 5,
+              "exclusive": 3,
+              "exclusive_rate": 0.019867549668874173,
+              "first": 151,
+              "highest": 53.0,
+              "rate": 0.3509933774834437
+            }
+          }
+        }
+      },
+      "single": {
+        "forecast": {
+          "addressed": 0.3253968253968254,
+          "cases": 252,
+          "counted": [
+            209,
+            42,
+            1
+          ],
+          "counted_mean": 0.1746031746031746,
+          "decisions": 756,
+          "exact_sets": 83,
+          "extracted": {
+            "chose_actual": 20,
+            "exclusive": 15,
+            "exclusive_rate": 0.29411764705882354,
+            "first": 51,
+            "highest": 30.5,
+            "rate": 0.5980392156862745
+          },
+          "legal_mass": 1.0000000147680035,
+          "linked": {
+            "chose_actual": 20,
+            "exclusive": 15,
+            "exclusive_rate": 0.30612244897959184,
+            "first": 49,
+            "highest": 30.5,
+            "rate": 0.6224489795918368
+          },
+          "primary_order_means": [
+            0.2222222222222222,
+            0.1349206349206349
+          ],
+          "speakers": [
+            141,
+            97,
+            13,
+            1
+          ],
+          "stable": 649,
+          "ties": 14,
+          "top": {
+            "1000": {
+              "chose_actual": 43,
+              "exclusive": 38,
+              "exclusive_rate": 0.2638888888888889,
+              "first": 144,
+              "highest": 83.0,
+              "rate": 0.5763888888888888
+            },
+            "2000": {
+              "chose_actual": 56,
+              "exclusive": 47,
+              "exclusive_rate": 0.2655367231638418,
+              "first": 177,
+              "highest": 105.0,
+              "rate": 0.5932203389830508
+            },
+            "4000": {
+              "chose_actual": 59,
+              "exclusive": 49,
+              "exclusive_rate": 0.25,
+              "first": 196,
+              "highest": 112.0,
+              "rate": 0.5714285714285714
+            }
+          }
+        },
+        "masked": {
+          "addressed": 0.5119047619047619,
+          "cases": 252,
+          "change": {
+            "addressed_delta": 0.1865079365079365,
+            "addressed_n": 252,
+            "changed_cases": 118,
+            "decisions": 756,
+            "to_speak": 129,
+            "to_wait": 17
+          },
+          "counted": [
+            152,
+            91,
+            9
+          ],
+          "counted_mean": 0.43253968253968256,
+          "decisions": 756,
+          "exact_sets": 74,
+          "extracted": {
+            "chose_actual": 23,
+            "exclusive": 16,
+            "exclusive_rate": 0.3137254901960784,
+            "first": 51,
+            "highest": 27.0,
+            "rate": 0.5294117647058824
+          },
+          "legal_mass": 1.0000000148963322,
+          "linked": {
+            "chose_actual": 23,
+            "exclusive": 16,
+            "exclusive_rate": 0.32653061224489793,
+            "first": 49,
+            "highest": 26.0,
+            "rate": 0.5306122448979592
+          },
+          "primary_order_means": [
+            0.46825396825396826,
+            0.4007936507936508
+          ],
+          "speakers": [
+            79,
+            114,
+            53,
+            6
+          ],
+          "stable": 666,
+          "ties": 9,
+          "top": {
+            "1000": {
+              "chose_actual": 65,
+              "exclusive": 35,
+              "exclusive_rate": 0.24305555555555555,
+              "first": 144,
+              "highest": 77.0,
+              "rate": 0.5347222222222222
+            },
+            "2000": {
+              "chose_actual": 82,
+              "exclusive": 47,
+              "exclusive_rate": 0.2655367231638418,
+              "first": 177,
+              "highest": 95.0,
+              "rate": 0.536723163841808
+            },
+            "4000": {
+              "chose_actual": 90,
+              "exclusive": 52,
+              "exclusive_rate": 0.2653061224489796,
+              "first": 196,
+              "highest": 102.5,
+              "rate": 0.5229591836734694
+            }
+          }
+        },
+        "recommend": {
+          "addressed": 0.25,
+          "cases": 252,
+          "change": {
+            "addressed_delta": -0.07539682539682539,
+            "addressed_n": 252,
+            "changed_cases": 81,
+            "decisions": 756,
+            "to_speak": 19,
+            "to_wait": 71
+          },
+          "counted": [
+            242,
+            9,
+            1
+          ],
+          "counted_mean": 0.04365079365079365,
+          "decisions": 756,
+          "exact_sets": 85,
+          "extracted": {
+            "chose_actual": 13,
+            "exclusive": 12,
+            "exclusive_rate": 0.23529411764705882,
+            "first": 51,
+            "highest": 31.0,
+            "rate": 0.6078431372549019
+          },
+          "legal_mass": 1.0000000462941439,
+          "linked": {
+            "chose_actual": 13,
+            "exclusive": 12,
+            "exclusive_rate": 0.24489795918367346,
+            "first": 49,
+            "highest": 31.0,
+            "rate": 0.6326530612244898
+          },
+          "primary_order_means": [
+            0.07142857142857142,
+            0.06349206349206349
+          ],
+          "speakers": [
+            184,
+            62,
+            6,
+            0
+          ],
+          "stable": 690,
+          "ties": 7,
+          "top": {
+            "1000": {
+              "chose_actual": 33,
+              "exclusive": 31,
+              "exclusive_rate": 0.2152777777777778,
+              "first": 144,
+              "highest": 88.0,
+              "rate": 0.6111111111111112
+            },
+            "2000": {
+              "chose_actual": 43,
+              "exclusive": 39,
+              "exclusive_rate": 0.22033898305084745,
+              "first": 177,
+              "highest": 110.0,
+              "rate": 0.6214689265536724
+            },
+            "4000": {
+              "chose_actual": 45,
+              "exclusive": 41,
+              "exclusive_rate": 0.20918367346938777,
+              "first": 196,
+              "highest": 120.0,
+              "rate": 0.6122448979591837
+            }
+          }
+        }
+      },
+      "support": {
+        "forecast": {
+          "addressed": null,
+          "cases": 630,
+          "counted": [
+            155,
+            376,
+            89,
+            10
+          ],
+          "counted_mean": 0.926984126984127,
+          "decisions": 1890,
+          "exact_sets": 171,
+          "extracted": {
+            "chose_actual": 43,
+            "exclusive": 28,
+            "exclusive_rate": 0.25925925925925924,
+            "first": 108,
+            "highest": 48.5,
+            "rate": 0.44907407407407407
+          },
+          "legal_mass": 1.0000000127106332,
+          "linked": {
+            "chose_actual": 38,
+            "exclusive": 25,
+            "exclusive_rate": 0.25773195876288657,
+            "first": 97,
+            "highest": 42.5,
+            "rate": 0.4381443298969072
+          },
+          "primary_order_means": [
+            0.8825396825396825,
+            0.9682539682539683
+          ],
+          "speakers": [
+            155,
+            376,
+            89,
+            10
+          ],
+          "stable": 1693,
+          "ties": 23,
+          "top": {
+            "1000": {
+              "chose_actual": 115,
+              "exclusive": 82,
+              "exclusive_rate": 0.2939068100358423,
+              "first": 279,
+              "highest": 122.0,
+              "rate": 0.43727598566308246
+            },
+            "2000": {
+              "chose_actual": 147,
+              "exclusive": 105,
+              "exclusive_rate": 0.2876712328767123,
+              "first": 365,
+              "highest": 160.0,
+              "rate": 0.4383561643835616
+            },
+            "4000": {
+              "chose_actual": 179,
+              "exclusive": 130,
+              "exclusive_rate": 0.296127562642369,
+              "first": 439,
+              "highest": 199.0,
+              "rate": 0.4533029612756264
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 630,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 365,
+            "decisions": 1890,
+            "to_speak": 4,
+            "to_wait": 427
+          },
+          "counted": [
+            482,
+            137,
+            9,
+            2
+          ],
+          "counted_mean": 0.25555555555555554,
+          "decisions": 1890,
+          "exact_sets": 191,
+          "extracted": {
+            "chose_actual": 8,
+            "exclusive": 8,
+            "exclusive_rate": 0.07407407407407407,
+            "first": 108,
+            "highest": 44.5,
+            "rate": 0.41203703703703703
+          },
+          "legal_mass": 1.0000000213227305,
+          "linked": {
+            "chose_actual": 8,
+            "exclusive": 8,
+            "exclusive_rate": 0.08247422680412371,
+            "first": 97,
+            "highest": 39.5,
+            "rate": 0.4072164948453608
+          },
+          "primary_order_means": [
+            0.19206349206349208,
+            0.49682539682539684
+          ],
+          "speakers": [
+            482,
+            137,
+            9,
+            2
+          ],
+          "stable": 1651,
+          "ties": 7,
+          "top": {
+            "1000": {
+              "chose_actual": 33,
+              "exclusive": 31,
+              "exclusive_rate": 0.1111111111111111,
+              "first": 279,
+              "highest": 109.5,
+              "rate": 0.3924731182795699
+            },
+            "2000": {
+              "chose_actual": 39,
+              "exclusive": 36,
+              "exclusive_rate": 0.09863013698630137,
+              "first": 365,
+              "highest": 142.0,
+              "rate": 0.38904109589041097
+            },
+            "4000": {
+              "chose_actual": 48,
+              "exclusive": 45,
+              "exclusive_rate": 0.10250569476082004,
+              "first": 439,
+              "highest": 181.5,
+              "rate": 0.4134396355353075
+            }
+          }
+        }
+      },
+      "unmarked": {
+        "forecast": {
+          "addressed": null,
+          "cases": 613,
+          "counted": [
+            172,
+            286,
+            120,
+            35
+          ],
+          "counted_mean": 1.0293637846655792,
+          "decisions": 1839,
+          "exact_sets": 164,
+          "extracted": {
+            "chose_actual": 58,
+            "exclusive": 29,
+            "exclusive_rate": 0.23387096774193547,
+            "first": 124,
+            "highest": 58.5,
+            "rate": 0.4717741935483871
+          },
+          "legal_mass": 1.0000000259392874,
+          "linked": {
+            "chose_actual": 55,
+            "exclusive": 28,
+            "exclusive_rate": 0.23931623931623933,
+            "first": 117,
+            "highest": 55.5,
+            "rate": 0.47435897435897434
+          },
+          "primary_order_means": [
+            1.0195758564437194,
+            1.0130505709624795
+          ],
+          "speakers": [
+            172,
+            286,
+            120,
+            35
+          ],
+          "stable": 1563,
+          "ties": 22,
+          "top": {
+            "1000": {
+              "chose_actual": 158,
+              "exclusive": 82,
+              "exclusive_rate": 0.26282051282051283,
+              "first": 312,
+              "highest": 163.5,
+              "rate": 0.5240384615384616
+            },
+            "2000": {
+              "chose_actual": 206,
+              "exclusive": 107,
+              "exclusive_rate": 0.2511737089201878,
+              "first": 426,
+              "highest": 215.0,
+              "rate": 0.5046948356807511
+            },
+            "4000": {
+              "chose_actual": 228,
+              "exclusive": 118,
+              "exclusive_rate": 0.24737945492662475,
+              "first": 477,
+              "highest": 240.0,
+              "rate": 0.5031446540880503
+            }
+          }
+        },
+        "recommend": {
+          "addressed": null,
+          "cases": 613,
+          "change": {
+            "addressed_delta": null,
+            "addressed_n": 0,
+            "changed_cases": 327,
+            "decisions": 1839,
+            "to_speak": 27,
+            "to_wait": 391
+          },
+          "counted": [
+            414,
+            143,
+            44,
+            12
+          ],
+          "counted_mean": 0.4355628058727569,
+          "decisions": 1839,
+          "exact_sets": 151,
+          "extracted": {
+            "chose_actual": 27,
+            "exclusive": 12,
+            "exclusive_rate": 0.0967741935483871,
+            "first": 124,
+            "highest": 52.0,
+            "rate": 0.41935483870967744
+          },
+          "legal_mass": 1.0000000116919339,
+          "linked": {
+            "chose_actual": 27,
+            "exclusive": 12,
+            "exclusive_rate": 0.10256410256410256,
+            "first": 117,
+            "highest": 49.0,
+            "rate": 0.4188034188034188
+          },
+          "primary_order_means": [
+            0.35889070146818924,
+            0.6133768352365416
+          ],
+          "speakers": [
+            414,
+            143,
+            44,
+            12
+          ],
+          "stable": 1553,
+          "ties": 14,
+          "top": {
+            "1000": {
+              "chose_actual": 69,
+              "exclusive": 42,
+              "exclusive_rate": 0.1346153846153846,
+              "first": 312,
+              "highest": 145.5,
+              "rate": 0.46634615384615385
+            },
+            "2000": {
+              "chose_actual": 89,
+              "exclusive": 54,
+              "exclusive_rate": 0.1267605633802817,
+              "first": 426,
+              "highest": 189.0,
+              "rate": 0.44366197183098594
+            },
+            "4000": {
+              "chose_actual": 98,
+              "exclusive": 60,
+              "exclusive_rate": 0.12578616352201258,
+              "first": 477,
+              "highest": 210.0,
+              "rate": 0.44025157232704404
+            }
+          }
+        }
+      }
+    }
+  },
+  "tests": 12,
+  "version": "four-person-meetings-1"
+}

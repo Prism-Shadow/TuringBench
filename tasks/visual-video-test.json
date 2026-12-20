@@ -1,0 +1,26 @@
+{
+  "id": "visual-video-test",
+  "domain": "visual",
+  "scenario": "video",
+  "split": "test",
+  "source_group": "original-visual-video-test",
+  "language": "zh",
+  "prompt": "制作16–20秒无声短片，展示面包店开门前的流程：擦净展示柜、摆放两类面包、翻转营业牌。提交带时间戳的分镜与完整MP4/WebM，使用原创或有许可素材。镜头应保持物体位置连续，字幕清晰，动作有完成过程。不得只交静态分镜；矢量动画可以，但应具有可观看的时序叙事。",
+  "output_kind": "video",
+  "requirements": {
+    "min_assets": {
+      "text": 1,
+      "video": 1
+    },
+    "duration_ms": [
+      16000,
+      20000
+    ]
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "base": "f184d44c789f57d5b7acf3622e539b806e7be2fa2578397ffe2f27fed5639b24",
+  "cells": 244,
+  "equal_film": {
+    "human_inner_other": 0.00018426158432768532,
+    "human_inner_same": 0.000161214144281024,
+    "human_intact_other": 0.0005658261907085202,
+    "human_intact_same": 0.0004169460180709031,
+    "output_inner_other": 0.001567084118394969,
+    "output_inner_same": 0.052341209818610394,
+    "output_intact_other": 0.002295055900464848,
+    "output_intact_same": 0.08258390964255677
+  },
+  "groups": 28,
+  "pairs": 2377,
+  "reference_counts": {
+    "claude-3.5-haiku": {
+      "director": 212,
+      "emotion": 209,
+      "guide": 197,
+      "implicit": 213,
+      "professional": 200,
+      "setup": 185,
+      "symbol": 213,
+      "technical": 206,
+      "viewer": 219
+    },
+    "deepseek-r1": {
+      "director": 214,
+      "emotion": 217,
+      "guide": 233,
+      "implicit": 237,
+      "professional": 214,
+      "setup": 232,
+      "symbol": 220,
+      "technical": 213,
+      "viewer": 241
+    },
+    "deepseek-v3": {
+      "director": 208,
+      "emotion": 211,
+      "guide": 221,
+      "implicit": 221,
+      "professional": 208,
+      "setup": 205,
+      "symbol": 208,
+      "technical": 213,
+      "viewer": 220
+    },
+    "doubao-1.5-pro": {
+      "director": 203,
+      "emotion": 236,
+      "guide": 221,
+      "implicit": 231,
+      "professional": 205,
+      "setup": 230,
+      "symbol": 219,
+      "technical": 206,
+      "viewer": 235
+    },
+    "gemini-2.5-flash": {
+      "director": 217,
+      "emotion": 226,
+      "guide": 236,
+      "implicit": 206,
+      "professional": 207,
+      "setup": 222,
+      "symbol": 203,
+      "technical": 207,
+      "viewer": 224
+    },
+    "gpt-3.5-turbo": {
+      "director": 195,
+      "emotion": 218,
+      "guide": 198,
+      "implicit": 199,
+      "professional": 216,
+      "setup": 191,
+      "symbol": 198,
+      "technical": 195,
+      "viewer": 204
+    },
+    "gpt-4o": {
+      "director": 214,
+      "emotion": 212,
+      "guide": 224,
+      "implicit": 208,
+      "professional": 227,
+      "setup": 227,
+      "symbol": 236,
+      "technical": 200,
+      "viewer": 219
+    },
+    "qwen-2.5": {
+      "director": 240,
+      "emotion": 231,
+      "guide": 221,
+      "implicit": 236,
+      "professional": 237,
+      "setup": 243,
+      "symbol": 212,
+      "technical": 201,
+      "viewer": 237
+    },
+    "qwen-3": {
+      "director": 230,
+      "emotion": 232,
+      "guide": 235,
+      "implicit": 226,
+      "professional": 206,
+      "setup": 229,
+      "symbol": 223,
+      "technical": 217,
+      "viewer": 215
+    }
+  },
+  "sha256": "49562c8820722baf5c8d6d7f53d1ac6555016b4ee8987287e940cba072a82f0e"
+}

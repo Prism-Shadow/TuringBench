@@ -1,0 +1,12 @@
+{
+  "source_revision": "990b2711a36180dd19d9c94b8627844866f8982a",
+  "url": "https://huggingface.co/datasets/nvidia/HelpSteer2/resolve/990b2711a36180dd19d9c94b8627844866f8982a/preference/preference.jsonl.gz",
+  "records": 50,
+  "selection": "first unique source-train prompts in original order; not a representative sample",
+  "sha256": "6d8a8bf417fa82b35be7a96a7aa7c7d6295d4cb8930ab5173287448eb292a4a1",
+  "label_meaning": "General response preference, not human authorship or human-likeness",
+  "license": "CC-BY-4.0",
+  "attribution": "NVIDIA HelpSteer2 authors",
+  "transformations": "Select subset, normalize sign to preferred response, retain row hash; no text translation",
+  "retrieved_at": "2026-12-03T14:19:53.362347+00:00"
+}

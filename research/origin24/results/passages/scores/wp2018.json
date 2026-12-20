@@ -1,0 +1,33 @@
+{
+  "details": "530ace7c3b2f0decaf49a2c10ccd8cb806220ccee4fbba4e266d3a7897e12d79",
+  "inputs": 750,
+  "queries": "65deef784d999f6590f3426c9e0adf6518668916651ae70b4c33b5e7b8c7335f",
+  "requests": 6703,
+  "sha256": "c86c7b62de53d46e7fac33232614411139bc9b3b16e51b088f106b9672d87c26",
+  "source": {
+    "equal": 750,
+    "generation": {
+      "glm9": {
+        "clipped": 1,
+        "mean_tokens": 52.946666666666665,
+        "ok": 750
+      },
+      "ministral14": {
+        "clipped": 6,
+        "mean_tokens": 87.21466666666667,
+        "ok": 750
+      },
+      "qwen9": {
+        "clipped": 0,
+        "mean_tokens": 56.55866666666667,
+        "ok": 750
+      }
+    },
+    "private": "6374832686ab66308b12b9acfb5d15503ddecbdc0c864c0e476ae317ece7ad1f",
+    "rows": 750,
+    "sha256": "c1bdef40efa4b0301a2c8e54f2de67da2f5627d126b0ea2f99b8c89e5e076751"
+  },
+  "training": "d6d77009e7ba3739c253e54c200505f02d0f150a597f33c50222448da0b69d32",
+  "version": "independent-passages-v1",
+  "weights": "ec60e062319670917f1b849b55209163c7471028fe9eca7c909792e38409e146"
+}

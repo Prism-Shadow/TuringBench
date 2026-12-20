@@ -1,0 +1,89 @@
+{
+  "blockers": [],
+  "curve": {
+    "coefficient": [
+      -0.7007892286362953,
+      0.10024186880721517,
+      -0.32526871068423213,
+      0.7081851022725263,
+      0.8932425251289676,
+      2.643028007479046,
+      3.9139996619591804,
+      1.615384539614646
+    ],
+    "location": 0.6456709956709956,
+    "scale": 6.456411526015926
+  },
+  "dev_auc": 0.9858597761131218,
+  "high": 0.8226757553265159,
+  "input": "c99efa723c78ed32768641d92d5162440ce79d40769885662cdf086a4d3ecf65",
+  "low": 0.14842187975495566,
+  "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+  "samples": {
+    "curve": {
+      "groups": 22,
+      "pairs": 165
+    },
+    "tail": {
+      "groups": 23,
+      "pairs": 154
+    }
+  },
+  "split": {
+    "098b2894cb8ed8e536ea85a0": "tail",
+    "0c92b0b2705bfc9fc0a64b46": "curve",
+    "11547c80b77a89d900d23e31": "tail",
+    "11effec2b93315580e81bc5a": "curve",
+    "1a1214978b12fcdafc6fb39a": "curve",
+    "290532d920165e0f306039ae": "curve",
+    "293af9e01e71abcba7178174": "curve",
+    "2e703ba8a3637948c07241ce": "curve",
+    "337b372db2871919b79b0e83": "curve",
+    "3ad35596ba2a12f62744daac": "tail",
+    "3d04259fafe1453c69b4ea7f": "tail",
+    "43635e1378ac9d349d0bb7a8": "tail",
+    "469824fa81a00fd30c4c2d33": "curve",
+    "4b532ad9e4ee2d2cd75cbfa3": "tail",
+    "617bb2c9c27fe7bffbba6bf4": "tail",
+    "65094a1a0ab0077907ac099d": "curve",
+    "703df891a4a568fd1c222688": "tail",
+    "7675381319f1f81acb8eceba": "curve",
+    "7a5d572782ded89de712ed55": "tail",
+    "82f1bc13e5413d4a62ac946b": "tail",
+    "89fa61638fff9af88a0e785a": "tail",
+    "8bd605fa04df344c7f48a6b8": "tail",
+    "97c60b48e93626feb3025519": "tail",
+    "9e3ce5b9f4fc462116dd7b93": "curve",
+    "a13abfcf9213c6735caa4a43": "curve",
+    "a13bce411faf3a3e2621a80b": "curve",
+    "a27feaa1598c6ba0b01c1403": "tail",
+    "aa3eeaff737f57fd6378bc29": "curve",
+    "ab63abc1ab54c881410998e2": "tail",
+    "adaea4468ea07b626f127cb1": "curve",
+    "b02a0d2c7de2a215f3921e06": "tail",
+    "c056537610280f21b4f05dde": "curve",
+    "c460efa581b34a7a86ea3226": "tail",
+    "cd1052e27ef26cbb03af29cb": "tail",
+    "d5ccebec1dcf09cc79abe427": "tail",
+    "d7e4a12cae8fecd3510cebc6": "tail",
+    "db10d8da9b406e60c62878d1": "curve",
+    "dce0382a79d3c3ac52422aac": "tail",
+    "e3804d175d81aef3db5cbad7": "tail",
+    "e974bbfc292b31f5251c9ee3": "tail",
+    "eca06df9ced0996243f561b1": "curve",
+    "f4862d7acb83e97296272a67": "curve",
+    "f9581343cd8c53b8b3de113d": "curve",
+    "fe1f6f2499e187fc41135ddd": "curve",
+    "fedad57d86a424d72a1ed630": "curve"
+  },
+  "version": "length-robust-1",
+  "views": [
+    "native",
+    "first12",
+    "first24",
+    "first48",
+    "first96",
+    "middle48",
+    "stripped"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "archive": "f5203511cd8d6a608008af0aa290aa516d983abc16aa510471e3c4ee6bca7886",
+  "compared": 6820506,
+  "date": [
+    2020,
+    9,
+    13
+  ],
+  "equal": 6820506,
+  "member": "LCCC-base_train.json",
+  "selected": {
+    "banter": 1800,
+    "disagreement": 1800,
+    "empathy": 1799
+  },
+  "shards": [
+    "109efaea888b3579ef160d671833d6a2cc700d88d004b24d5b72bc3716fe136e",
+    "179296291cbd7223b2b2f5193bb0034c6d1004b223a955644049af10f2f5f38e"
+  ]
+}

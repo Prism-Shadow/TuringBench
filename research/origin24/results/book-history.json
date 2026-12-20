@@ -1,0 +1,370 @@
+{
+  "anchors": "c3d4b5dcad572b8551c9c434805b8f8d5f5cbf2c483fbbebafb9c89e356e15e7",
+  "coverage": {
+    "all": {
+      "all": {
+        "alnum": {
+          "adjacent": 4166,
+          "context": 4166,
+          "human": 4166,
+          "ordered": 4166
+        },
+        "anchored": 4166,
+        "books": 523,
+        "byte_equal": 1,
+        "dates": {
+          "2018-09-16": 1,
+          "2018-09-17": 1,
+          "2018-10-18": 36,
+          "2019-09-16": 485
+        },
+        "line_equal": 485,
+        "n": 4166,
+        "snapshots": 523,
+        "strict": {
+          "adjacent": 4166,
+          "context": 4166,
+          "human": 4166,
+          "ordered": 4166
+        }
+      },
+      "cal": {
+        "alnum": {
+          "adjacent": 469,
+          "context": 469,
+          "human": 469,
+          "ordered": 469
+        },
+        "anchored": 469,
+        "books": 55,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 6,
+          "2019-09-16": 49
+        },
+        "line_equal": 49,
+        "n": 469,
+        "snapshots": 55,
+        "strict": {
+          "adjacent": 469,
+          "context": 469,
+          "human": 469,
+          "ordered": 469
+        }
+      },
+      "dev": {
+        "alnum": {
+          "adjacent": 476,
+          "context": 476,
+          "human": 476,
+          "ordered": 476
+        },
+        "anchored": 476,
+        "books": 58,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 5,
+          "2019-09-16": 53
+        },
+        "line_equal": 53,
+        "n": 476,
+        "snapshots": 58,
+        "strict": {
+          "adjacent": 476,
+          "context": 476,
+          "human": 476,
+          "ordered": 476
+        }
+      },
+      "test": {
+        "alnum": {
+          "adjacent": 797,
+          "context": 797,
+          "human": 797,
+          "ordered": 797
+        },
+        "anchored": 797,
+        "books": 107,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 4,
+          "2019-09-16": 103
+        },
+        "line_equal": 103,
+        "n": 797,
+        "snapshots": 107,
+        "strict": {
+          "adjacent": 797,
+          "context": 797,
+          "human": 797,
+          "ordered": 797
+        }
+      },
+      "train": {
+        "alnum": {
+          "adjacent": 2424,
+          "context": 2424,
+          "human": 2424,
+          "ordered": 2424
+        },
+        "anchored": 2424,
+        "books": 303,
+        "byte_equal": 1,
+        "dates": {
+          "2018-09-16": 1,
+          "2018-09-17": 1,
+          "2018-10-18": 21,
+          "2019-09-16": 280
+        },
+        "line_equal": 280,
+        "n": 2424,
+        "snapshots": 303,
+        "strict": {
+          "adjacent": 2424,
+          "context": 2424,
+          "human": 2424,
+          "ordered": 2424
+        }
+      }
+    },
+    "en": {
+      "all": {
+        "alnum": {
+          "adjacent": 3380,
+          "context": 3380,
+          "human": 3380,
+          "ordered": 3380
+        },
+        "anchored": 3380,
+        "books": 485,
+        "byte_equal": 1,
+        "dates": {
+          "2019-09-16": 485
+        },
+        "line_equal": 485,
+        "n": 3380,
+        "snapshots": 485,
+        "strict": {
+          "adjacent": 3380,
+          "context": 3380,
+          "human": 3380,
+          "ordered": 3380
+        }
+      },
+      "cal": {
+        "alnum": {
+          "adjacent": 343,
+          "context": 343,
+          "human": 343,
+          "ordered": 343
+        },
+        "anchored": 343,
+        "books": 49,
+        "byte_equal": 0,
+        "dates": {
+          "2019-09-16": 49
+        },
+        "line_equal": 49,
+        "n": 343,
+        "snapshots": 49,
+        "strict": {
+          "adjacent": 343,
+          "context": 343,
+          "human": 343,
+          "ordered": 343
+        }
+      },
+      "dev": {
+        "alnum": {
+          "adjacent": 371,
+          "context": 371,
+          "human": 371,
+          "ordered": 371
+        },
+        "anchored": 371,
+        "books": 53,
+        "byte_equal": 0,
+        "dates": {
+          "2019-09-16": 53
+        },
+        "line_equal": 53,
+        "n": 371,
+        "snapshots": 53,
+        "strict": {
+          "adjacent": 371,
+          "context": 371,
+          "human": 371,
+          "ordered": 371
+        }
+      },
+      "test": {
+        "alnum": {
+          "adjacent": 713,
+          "context": 713,
+          "human": 713,
+          "ordered": 713
+        },
+        "anchored": 713,
+        "books": 103,
+        "byte_equal": 0,
+        "dates": {
+          "2019-09-16": 103
+        },
+        "line_equal": 103,
+        "n": 713,
+        "snapshots": 103,
+        "strict": {
+          "adjacent": 713,
+          "context": 713,
+          "human": 713,
+          "ordered": 713
+        }
+      },
+      "train": {
+        "alnum": {
+          "adjacent": 1953,
+          "context": 1953,
+          "human": 1953,
+          "ordered": 1953
+        },
+        "anchored": 1953,
+        "books": 280,
+        "byte_equal": 1,
+        "dates": {
+          "2019-09-16": 280
+        },
+        "line_equal": 280,
+        "n": 1953,
+        "snapshots": 280,
+        "strict": {
+          "adjacent": 1953,
+          "context": 1953,
+          "human": 1953,
+          "ordered": 1953
+        }
+      }
+    },
+    "zh": {
+      "all": {
+        "alnum": {
+          "adjacent": 786,
+          "context": 786,
+          "human": 786,
+          "ordered": 786
+        },
+        "anchored": 786,
+        "books": 38,
+        "byte_equal": 0,
+        "dates": {
+          "2018-09-16": 1,
+          "2018-09-17": 1,
+          "2018-10-18": 36
+        },
+        "line_equal": 0,
+        "n": 786,
+        "snapshots": 38,
+        "strict": {
+          "adjacent": 786,
+          "context": 786,
+          "human": 786,
+          "ordered": 786
+        }
+      },
+      "cal": {
+        "alnum": {
+          "adjacent": 126,
+          "context": 126,
+          "human": 126,
+          "ordered": 126
+        },
+        "anchored": 126,
+        "books": 6,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 6
+        },
+        "line_equal": 0,
+        "n": 126,
+        "snapshots": 6,
+        "strict": {
+          "adjacent": 126,
+          "context": 126,
+          "human": 126,
+          "ordered": 126
+        }
+      },
+      "dev": {
+        "alnum": {
+          "adjacent": 105,
+          "context": 105,
+          "human": 105,
+          "ordered": 105
+        },
+        "anchored": 105,
+        "books": 5,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 5
+        },
+        "line_equal": 0,
+        "n": 105,
+        "snapshots": 5,
+        "strict": {
+          "adjacent": 105,
+          "context": 105,
+          "human": 105,
+          "ordered": 105
+        }
+      },
+      "test": {
+        "alnum": {
+          "adjacent": 84,
+          "context": 84,
+          "human": 84,
+          "ordered": 84
+        },
+        "anchored": 84,
+        "books": 4,
+        "byte_equal": 0,
+        "dates": {
+          "2018-10-18": 4
+        },
+        "line_equal": 0,
+        "n": 84,
+        "snapshots": 4,
+        "strict": {
+          "adjacent": 84,
+          "context": 84,
+          "human": 84,
+          "ordered": 84
+        }
+      },
+      "train": {
+        "alnum": {
+          "adjacent": 471,
+          "context": 471,
+          "human": 471,
+          "ordered": 471
+        },
+        "anchored": 471,
+        "books": 23,
+        "byte_equal": 0,
+        "dates": {
+          "2018-09-16": 1,
+          "2018-09-17": 1,
+          "2018-10-18": 21
+        },
+        "line_equal": 0,
+        "n": 471,
+        "snapshots": 23,
+        "strict": {
+          "adjacent": 471,
+          "context": 471,
+          "human": 471,
+          "ordered": 471
+        }
+      }
+    }
+  },
+  "fiction": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75"
+}

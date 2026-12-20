@@ -1,0 +1,82 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-slides-cdh",
+  "collection": "public-001",
+  "family": "visual",
+  "domain": "slide-aesthetics",
+  "domain_name": "PPT 审美",
+  "title": "中国数字人文的双语学术交流",
+  "reference_language": "zh-en",
+  "output_language": "zh-en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zenodo.org/records/8210137",
+    "fetched_at": "2026-12-06T03:12:17.788084+00:00",
+    "sha256": "f2a5309c9bef35bcb4401521d246dbe4143ed7a3ec89391f42ab6763914fce64",
+    "bytes": 4514850,
+    "github_blob_sha": null,
+    "cache_file": "cdh-slides.pdf",
+    "title": "全球化社区中中国数字人文的在地化研究",
+    "author": "Simon Mahony；付雅明",
+    "publication_date": "2022-11-17（演讲）；2023（存档）",
+    "license": "Zenodo 记录标注 CC BY 4.0；幻灯片内第三方图像权利尚待逐项核对。",
+    "license_url": "https://zenodo.org/records/8210137",
+    "source_group": "talk:cdh2022-mahony-fu",
+    "human_evidence": "Zenodo 元数据给出作者、演讲日期和 DOI；PDF 首页中英文署名一致。",
+    "event_type": "conference_slides",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "找到有明确中英文作者和历史演讲日期的双语原作。",
+    "limitations": [
+      "已查看前 12 页；本任务对应第 5—8 页。原作含第三方图片，尚未逐件核权。",
+      "普通学术报告，不是已经获得人类审美偏好标注的优选。"
+    ],
+    "inspection": "pages_1_to_12_contact_sheet_reviewed"
+  },
+  "reference": {
+    "locator": "PDF 物理页 5—8",
+    "files": [],
+    "access": "source_link_only"
+  },
+  "generator": {
+    "prompt_path": "02_questions/visual/slide-aesthetics/public/pub-slides-cdh/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "两种语言传达的主要含义一致",
+      "区分讨论性观点与实证结论",
+      "双语层级不互相挤压"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/visual/slide-aesthetics/public/pub-slides-cdh/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

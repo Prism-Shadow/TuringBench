@@ -1,0 +1,54 @@
+{
+  "archives": {
+    "blogs.zip": {
+      "sha256": "1dfa6996663515a4baf8c1b71713ce8fe9a314b13778701447e4663bbc64c983",
+      "years": {
+        "2004": 19320
+      }
+    },
+    "daily.zip": {
+      "sha256": "c5179ab5a9a86a77b9d29114087c6b82cc4cb366abea25a43a0c24be761133f7",
+      "years": {
+        "2017": 3
+      }
+    },
+    "ed.tgz": {
+      "sha256": "56f234d77b7dd1f005fd365bb17769cfe346c3c84295b69bc069c8ccb83be03d",
+      "years": {
+        "2019": 3
+      }
+    },
+    "keys.zip": {
+      "sha256": "5fb217e0e1273017a6789c5c7ebcc00eed624f2f6426c284da2077a88e270420",
+      "years": {
+        "2018": 168595
+      }
+    },
+    "wmt18.tgz": {
+      "sha256": "d4094eb9949571e90b162a690d8bb064fa10986d8f2afb9ae709809ca6bd92ff",
+      "years": {
+        "2018": 28
+      }
+    },
+    "wmt19.tgz": {
+      "sha256": "5ef66d76e183ed40450086ad6fa7beccda1fbb290c5556b93273d515fd6683fb",
+      "years": {
+        "2019": 38
+      }
+    },
+    "wmt20.tgz": {
+      "sha256": "22b23a6e59d77d0987b8a01b5dbc3794feccdb5e37bfc5c6094df6bdbe943f6e",
+      "years": {
+        "2020": 54
+      }
+    }
+  },
+  "cooperation": {
+    "git_blob": "fb0e8b98b63283155186380892c2959e883d466c",
+    "git_lfs_blob": "d6472e987dc6dd561e97d6220fb68a1a8514010d",
+    "git_lfs_sha256": "3e3c66024c36a247bd6bb66827b5dd763a8fe8d13bfcb17e2962c9230f1d5155",
+    "git_lfs_size": 117299862,
+    "revision": "712adf84d696233fc1ccbab34b797a5bacdd3ebd",
+    "year": 2019
+  }
+}

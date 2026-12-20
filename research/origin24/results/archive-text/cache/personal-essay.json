@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+      "domain": "personal-essay",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "6694ba2686041279f45289bb8e4a2a229fd8432c6240a02fa1c07474bb9b3ee7"
+    },
+    "inputs": "88451f902ad3467147967c7162d1d4fadfeb434e12a51b9101254af67dc01fe0",
+    "queries": 12231,
+    "samples": 3363,
+    "tasks": "a4fb77b70594bc3993800ab62292884eee82a4a5a37f91cfc69062fdd5b3f902"
+  },
+  "sha256": "313e8fced2161c78348f36874f18d0716d9677a8bd3fde5190d5a5a7326510df"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "writing-architecture-val",
+  "domain": "writing",
+  "scenario": "architecture",
+  "split": "val",
+  "source_group": "original-writing-architecture-val",
+  "language": "en",
+  "prompt": "Prepare a 600–900 word design note for rebuilding a search index while queries continue. There are 5 million source records, concurrent writes, and readers must see either a complete old generation or a complete new generation. Explain snapshot and change capture, cutover, failures, reconciliation, and rollback. Include a worked interleaving demonstrating how one write during the rebuild is retained.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

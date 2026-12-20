@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "name": "education",
+      "reader": "direct-fragments-v1",
+      "route": "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e",
+      "settings": "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+      "source": "c2c5d5850ddb88d311af688a9f0861b54ff34c03f6afcb5b25ffe20541d1637a",
+      "task": "public-audit-v1"
+    },
+    "inputs": "ed31a6dea27a53b7238dceaee3abc3b6e27375bbf0910a64c8e340b4751671a4",
+    "queries": 67203,
+    "samples": 4826,
+    "tasks": "18605bb5005bac78289e7158997d0cde8e77360f095e4c0a104fee4319414aff"
+  },
+  "sha256": "7f11b64d867ac7092bf33fe8f70b866333f6989ecb5447cbd29089c3200616e1"
+}

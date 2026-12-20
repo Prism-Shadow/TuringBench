@@ -1,0 +1,32 @@
+{
+  "chromium": "159.0.8154.59",
+  "coordinates": 216,
+  "drifts": [
+    {
+      "case": "99c38eb15bbd9b4bcb76efff",
+      "max_abs": 0.00024710000000016663,
+      "pixels_changed": 0.0010711805555555555,
+      "same_decoder_inputs": true,
+      "system": "human"
+    },
+    {
+      "case": "e74c65026cc882684c3d207b",
+      "max_abs": 7.69999999983284e-06,
+      "pixels_changed": 6.944444444444445e-06,
+      "same_decoder_inputs": true,
+      "system": "q25"
+    },
+    {
+      "case": "66a7f344e770adfd4ce3264f",
+      "max_abs": 0.0001302999999994725,
+      "pixels_changed": 1.3020833333333334e-05,
+      "same_decoder_inputs": true,
+      "system": "q25"
+    }
+  ],
+  "matched_original": {
+    "changed": 3,
+    "unchanged": 333
+  },
+  "tasks": 141
+}

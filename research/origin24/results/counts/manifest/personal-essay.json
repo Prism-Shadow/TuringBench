@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 806,
+    "dev": 602,
+    "test": 1955
+  },
+  "dependencies": {
+    "cross": "6694ba2686041279f45289bb8e4a2a229fd8432c6240a02fa1c07474bb9b3ee7",
+    "data": "42039a0c1c662102fb072cbd0be574e1c978574c492b85e1aee0d788b8e8d6a3",
+    "domain": "personal-essay",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "0196e4e5b302a3dcd9bf451e3f041684d3a9de6df67cd18ff8e3ab5d95e5b310",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "5646a612aa16368fde7fe8d4e50acbaf28615afda2f49946b42022bbf9d8fbdd",
+  "totals": {
+    "free": 24,
+    "items": 3363,
+    "prompts": 7273,
+    "tokens": 280314
+  }
+}

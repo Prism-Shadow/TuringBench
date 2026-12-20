@@ -1,0 +1,175 @@
+{
+  "either": 6,
+  "fermata": 6,
+  "results": {
+    "bach": {
+      "after_hold_removed": {
+        "any": 7,
+        "empty": 3,
+        "events": 7,
+        "mean": 0.00039930070880439246,
+        "opportunities": 18711,
+        "pieces": 301
+      },
+      "both_removed": {
+        "any": 7,
+        "empty": 3,
+        "events": 7,
+        "mean": 0.0004096773451171738,
+        "opportunities": 18381,
+        "pieces": 301
+      },
+      "large_leap_removed": {
+        "any": 11,
+        "empty": 0,
+        "events": 11,
+        "mean": 0.0005240376835299906,
+        "opportunities": 25568,
+        "pieces": 301
+      },
+      "original": {
+        "any": 14,
+        "empty": 0,
+        "events": 14,
+        "mean": 0.0006306028968840367,
+        "opportunities": 26326,
+        "pieces": 301
+      },
+      "step_only": {
+        "any": 8,
+        "empty": 0,
+        "events": 8,
+        "mean": 0.0003180027188169863,
+        "opportunities": 26326,
+        "pieces": 301
+      }
+    },
+    "coco": {
+      "after_hold_removed": {
+        "any": 2657,
+        "empty": 250,
+        "events": 3076,
+        "mean": 0.00462669820845184,
+        "opportunities": 611904,
+        "pieces": 24000
+      },
+      "both_removed": {
+        "any": 2654,
+        "empty": 254,
+        "events": 3073,
+        "mean": 0.0046518425449804494,
+        "opportunities": 605979,
+        "pieces": 24000
+      },
+      "large_leap_removed": {
+        "any": 6146,
+        "empty": 0,
+        "events": 7799,
+        "mean": 0.004948662555934011,
+        "opportunities": 1513350,
+        "pieces": 24000
+      },
+      "original": {
+        "any": 6160,
+        "empty": 0,
+        "events": 7816,
+        "mean": 0.0049000432281266736,
+        "opportunities": 1533212,
+        "pieces": 24000
+      },
+      "step_only": {
+        "any": 5356,
+        "empty": 0,
+        "events": 6687,
+        "mean": 0.004190356341779365,
+        "opportunities": 1533212,
+        "pieces": 24000
+      }
+    },
+    "extension": {
+      "after_hold_removed": {
+        "any": 259,
+        "empty": 0,
+        "events": 354,
+        "mean": 0.00819553475726922,
+        "opportunities": 41671,
+        "pieces": 684
+      },
+      "both_removed": {
+        "any": 259,
+        "empty": 0,
+        "events": 354,
+        "mean": 0.008263344572113657,
+        "opportunities": 41216,
+        "pieces": 684
+      },
+      "large_leap_removed": {
+        "any": 323,
+        "empty": 0,
+        "events": 503,
+        "mean": 0.00881860502163995,
+        "opportunities": 56714,
+        "pieces": 684
+      },
+      "original": {
+        "any": 323,
+        "empty": 0,
+        "events": 506,
+        "mean": 0.00869989715598035,
+        "opportunities": 57945,
+        "pieces": 684
+      },
+      "step_only": {
+        "any": 294,
+        "empty": 0,
+        "events": 435,
+        "mean": 0.007485352877927488,
+        "opportunities": 57945,
+        "pieces": 684
+      }
+    },
+    "ks": {
+      "after_hold_removed": {
+        "any": 178,
+        "empty": 1,
+        "events": 234,
+        "mean": 0.007903797005999368,
+        "opportunities": 29012,
+        "pieces": 489
+      },
+      "both_removed": {
+        "any": 178,
+        "empty": 1,
+        "events": 234,
+        "mean": 0.007981980672742785,
+        "opportunities": 28709,
+        "pieces": 489
+      },
+      "large_leap_removed": {
+        "any": 223,
+        "empty": 1,
+        "events": 332,
+        "mean": 0.008302521360779908,
+        "opportunities": 39886,
+        "pieces": 489
+      },
+      "original": {
+        "any": 224,
+        "empty": 1,
+        "events": 333,
+        "mean": 0.008138897262792138,
+        "opportunities": 40827,
+        "pieces": 489
+      },
+      "step_only": {
+        "any": 203,
+        "empty": 1,
+        "events": 292,
+        "mean": 0.007126159467798446,
+        "opportunities": 40827,
+        "pieces": 489
+      }
+    }
+  },
+  "section": 2
+}

@@ -1,0 +1,25 @@
+{
+  "id": "behavior-game-val",
+  "domain": "behavior",
+  "scenario": "game",
+  "split": "val",
+  "source_group": "original-behavior-game-val",
+  "language": "en",
+  "prompt": "Play the supplied warehouse puzzle. Push the crate onto the target without pushing it into a corner; the level supports undo. Inspect the layout before acting. Submit the recorded actions and replay from the same initial seed. The evaluator independently replays the actions and checks target occupancy. Human-likeness is compared only under the same action interface and game conditions.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "game",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

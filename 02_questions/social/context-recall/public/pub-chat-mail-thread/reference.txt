@@ -1,0 +1,14 @@
+[
+  {
+    "line": 208,
+    "time": "19:15",
+    "speaker": "P011",
+    "text": "looking at the meeting log from last meeting we want to move the discussion about how to move on to the mailing list "
+  },
+  {
+    "line": 209,
+    "time": "19:16",
+    "speaker": "P011",
+    "text": "I remember writing an e-mail about it but didn't see any reaction to it "
+  }
+]

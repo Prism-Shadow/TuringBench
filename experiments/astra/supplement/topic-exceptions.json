@@ -1,0 +1,27 @@
+{
+  "kept": 1236,
+  "note": "Only known mismatches excluded. Not a claim that every remaining pair was manually verified.",
+  "original": 1240,
+  "removed": [
+    {
+      "id": "55b76e280d5173901ef24c30",
+      "reason": "编辑器教程转为快速排序教程",
+      "source_id": "659a65b402f969346061b910"
+    },
+    {
+      "id": "5d6e574383f7fcadd45d13bb",
+      "reason": "OI Wiki 贡献指南被解读为 HTC 手机题材",
+      "source_id": "fe02befe04aaf35336fb3aec"
+    },
+    {
+      "id": "b9e49150fec2289987234f48",
+      "reason": "OI Wiki 贡献指南被解读为 HTC 手机题材",
+      "source_id": "fe02befe04aaf35336fb3aec"
+    },
+    {
+      "id": "e16fcb57f37031889470d4b6",
+      "reason": "OI Wiki 贡献指南被解读为 HTC 手机题材",
+      "source_id": "fe02befe04aaf35336fb3aec"
+    }
+  ]
+}

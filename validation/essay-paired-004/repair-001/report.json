@@ -1,0 +1,144 @@
+{
+  "schema": "essay-targeted-repair-report/1",
+  "plan_sha256": "ff38ec61fc1bbdfe5ef33b6812ffeda05a23b238ac690fc19c8123c81c2921e0",
+  "human_report_sha256": "68aa3d0829e20a0e76b6090e754d2e6abb8c4345d359e9e79907e2ec99f1fe33",
+  "bundle_sha256": "2b2e1a045b7cde47b05c1268542d48e49b88c6db4b986c03c4f807ad8743ebc8",
+  "unique_source_works": 2,
+  "additional_independent_sources": 0,
+  "drafts": 3,
+  "targeted_edits": 4,
+  "candidate_drafts": 3,
+  "machine_checks_passed": 3,
+  "calls_by_stage": {
+    "edit": 3,
+    "semantic": 3,
+    "quality": 3
+  },
+  "calls_recorded": 9,
+  "max_calls": 9,
+  "cli_calls": 3,
+  "requested_output_token_ceiling": 49152,
+  "cli_budget_ceiling_usd": 0.75,
+  "cli_list_price_estimate_usd": 0.035514,
+  "quality_profile": "Q-v3-expansion-004",
+  "rows": [
+    {
+      "job_id": "R01",
+      "source_id": "essay-004-city-memory",
+      "editor_family": "claude",
+      "semantic_reviewer_family": "deepseek",
+      "conditions_sha256": "c869b5afd0526672b95fb4177ae01843a6b93d40f3ff0326c0ada4652de6992c",
+      "before_sha256": "a64b6da71cf7798a064096d39c9fcc2b2d59fd33ab60f11d3270d4394b56bb62",
+      "after_sha256": "aa3b4184a3a3f596db96188712c6e97e5ee7587d396a8a555d7ccdf3130b0d94",
+      "edit_status": "candidate",
+      "target_count": 2,
+      "objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 2236,
+        "length_ok": true,
+        "passed": true
+      },
+      "semantic_protocol": "valid",
+      "semantic_all_pass": true,
+      "semantic_verdicts": [
+        {
+          "id": "E1",
+          "resolved": "pass",
+          "fidelity": "pass"
+        },
+        {
+          "id": "E2",
+          "resolved": "pass",
+          "fidelity": "pass"
+        }
+      ],
+      "quality_protocol": "valid",
+      "quality_verdict": "pass",
+      "outside_targets_unchanged": true,
+      "accepted_detail_count": 0,
+      "accepted_details_unchanged": true,
+      "human_after_review": "not_requested_or_received",
+      "machine_checks_passed": true
+    },
+    {
+      "job_id": "R02",
+      "source_id": "essay-004-nanxiong-day",
+      "editor_family": "deepseek",
+      "semantic_reviewer_family": "claude",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "before_sha256": "cebf734d2e721126d31c4ffe737b3344b6144cab55dfee8690f2dba95ddb1585",
+      "after_sha256": "d6c8ddfee436e384a55b853a4b8532340c7696f2e6a0a6b8f526deb643b2a875",
+      "edit_status": "candidate",
+      "target_count": 1,
+      "objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1185,
+        "length_ok": true,
+        "passed": true
+      },
+      "semantic_protocol": "valid",
+      "semantic_all_pass": true,
+      "semantic_verdicts": [
+        {
+          "id": "E1",
+          "resolved": "pass",
+          "fidelity": "pass"
+        }
+      ],
+      "quality_protocol": "valid",
+      "quality_verdict": "pass",
+      "outside_targets_unchanged": true,
+      "accepted_detail_count": 1,
+      "accepted_details_unchanged": true,
+      "human_after_review": "not_requested_or_received",
+      "machine_checks_passed": true
+    },
+    {
+      "job_id": "R03",
+      "source_id": "essay-004-nanxiong-day",
+      "editor_family": "claude",
+      "semantic_reviewer_family": "deepseek",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "before_sha256": "db657a85de06a60fe26d4cc1dac4b4802e5118bfd97d6d315289522cc16d0c5a",
+      "after_sha256": "5f2d3af6b2b5e0d541e7411089f3b588603ac40a87732021a8eed44bfc97ea86",
+      "edit_status": "candidate",
+      "target_count": 1,
+      "objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1213,
+        "length_ok": true,
+        "passed": true
+      },
+      "semantic_protocol": "valid",
+      "semantic_all_pass": true,
+      "semantic_verdicts": [
+        {
+          "id": "E1",
+          "resolved": "pass",
+          "fidelity": "pass"
+        }
+      ],
+      "quality_protocol": "valid",
+      "quality_verdict": "pass",
+      "outside_targets_unchanged": true,
+      "accepted_detail_count": 0,
+      "accepted_details_unchanged": true,
+      "human_after_review": "not_requested_or_received",
+      "machine_checks_passed": true
+    }
+  ],
+  "source_classifier_calls": 0,
+  "blind_source_trials": 0,
+  "formal_accepted": 0,
+  "human_after_reviews": 0,
+  "old_results_changed": false,
+  "limitations": [
+    "定点真人意见参与修订，本轮属于开发案例，不是独立测试或 RSI 效果证明。",
+    "跨模型含义核对与全文 Q 均为未校准的机器检查，不等于新稿人工验收。",
+    "本次认可的具体细节保留，不泛化为所有新增日期均可接受。",
+    "模型身份由服务商报告，CLI 费用为工具估算，不是服务商账单。"
+  ]
+}

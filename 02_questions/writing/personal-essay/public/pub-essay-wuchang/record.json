@@ -1,0 +1,91 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-essay-wuchang",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "personal-essay",
+  "domain_name": "生活随笔",
+  "title": "出门之前被叫停",
+  "reference_language": "zh",
+  "output_language": "zh",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://www.gutenberg.org/ebooks/25271",
+    "fetched_at": "2026-12-06T03:02:43.145612+00:00",
+    "sha256": "25ddb5c8ae34764e9e4995c3eee783d08a576ae5ed569030969593180057bcb4",
+    "bytes": 129898,
+    "github_blob_sha": null,
+    "cache_file": "luxun-text.txt",
+    "title": "朝花夕拾·五猖會",
+    "author": "鲁迅",
+    "publication_date": "1926（篇章写作）；1927（小引）",
+    "license": "Project Gutenberg 标注美国公有领域；电子书分发另遵守其许可说明。",
+    "license_url": "https://www.gutenberg.org/policy/license.html",
+    "source_group": "author:鲁迅",
+    "human_evidence": "电子书作者署名；篇章内历史署记；eBook #25271 于 2008 发布、2021 更新。",
+    "event_type": "literary_recollection",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "有可下载历史电子文本；人物评价有转折，适合观察反讽、留白和复杂情绪。",
+    "limitations": [
+      "公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。",
+      "真人作者证据不等于逐件事件经独立史料核实；回忆及抒情内容按作者叙述处理。",
+      "比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。",
+      "电子版保留硬换行；已删除私用区乱码。仍有异体字/方框字等转录问题，正式盲比前须按扫描版校对。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "章节 五猖會",
+    "files": [
+      {
+        "path": "02_questions/writing/personal-essay/public/pub-essay-wuchang/reference.txt",
+        "sha256": "e32949cfade012e0fe4022fd9fd360f38d7609c14e1e72382de89e518beaa8fc",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/personal-essay/public/pub-essay-wuchang/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "叙述者前后态度的变化有具体场景支撑",
+      "保持回忆叙述中的不确定性",
+      "人物关系、发生顺序与素材相容"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/personal-essay/public/pub-essay-wuchang/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名作家或译者的历史代表作品；保留明确篇名、署名和原作版本，不用随机互联网文章凑数。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

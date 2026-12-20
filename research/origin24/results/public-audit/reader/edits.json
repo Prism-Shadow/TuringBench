@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "model": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "name": "edits",
+      "reader": "direct-fragments-v1",
+      "route": "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e",
+      "settings": "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+      "source": "05127119bacbbdaa5337676cf5b32cb3f26983f568e1157b3d34e85c41977be0",
+      "task": "public-audit-v1"
+    },
+    "inputs": "f8d1c4d64c17a1b048fb236c1d5c07ef1f0fbc7e2b7a60ef234c9c84d83b29f7",
+    "queries": 45575,
+    "samples": 7020,
+    "tasks": "52d788ffec1d20506c74949ca420e91f78ff1f8b3ef82ad37871b13afd5090ed"
+  },
+  "sha256": "682b471ba3b858c20acd2e8ad42236c84313ed4fb853286f7222842fd3382ac1"
+}

@@ -1,0 +1,66 @@
+{
+  "members": {
+    "eli5/baike_qa_train.json": {
+      "archive": "baike2018qa.zip",
+      "crc32": "9c43e2e7",
+      "date": "2019-02-09T02:04:50",
+      "identical": true,
+      "member": "baike_qa_train.json",
+      "sha256": "9ad304c5779ff359de1dc8014ca93c7886552184b944b7171989992917974bb4",
+      "size": 1542626171
+    },
+    "eli5/baike_qa_valid.json": {
+      "archive": "baike2018qa.zip",
+      "crc32": "1c87aa46",
+      "date": "2019-02-09T02:04:50",
+      "identical": true,
+      "member": "baike_qa_valid.json",
+      "sha256": "6f51d066002dda21db91b94501fb87b3626772dd81ff91cd19cc4ae2c73c12a7",
+      "size": 48524625
+    },
+    "eli5/webtext_zh_testa.json": {
+      "archive": "webtext2019zh.zip",
+      "crc32": "6147badd",
+      "date": "2019-02-18T02:39:14",
+      "identical": true,
+      "member": "web_text_zh_testa.json",
+      "sha256": "ba22f2606413f1ea46ab72f79b3045f574d7e37341b21c636fa1da5d130bc196",
+      "size": 64345976
+    },
+    "eli5/webtext_zh_train.json": {
+      "archive": "webtext2019zh.zip",
+      "crc32": "d2aa568f",
+      "date": "2019-02-18T02:51:04",
+      "identical": true,
+      "member": "web_text_zh_train.json",
+      "sha256": "58c913cdf244d5314ccddad13a8247a58c1f180ae66b965e49e97a4e998432b4",
+      "size": 3908571527
+    },
+    "eli5/webtext_zh_valid.json": {
+      "archive": "webtext2019zh.zip",
+      "crc32": "b57ffff0",
+      "date": "2019-02-18T02:39:04",
+      "identical": true,
+      "member": "web_text_zh_valid.json",
+      "sha256": "4d1efa15b9e6effbbca0186c073bc9c2ca2bc5a83333f7fcfc7438928bcf631c",
+      "size": 64794612
+    }
+  },
+  "registered": {
+    "eli5/split.json": {
+      "checksum": "e605c4854787f3db85415b90ab80bb9ca2e2bd5208391e02aff081be2690923f",
+      "num_bytes": 6326543,
+      "record": "eli5.json"
+    },
+    "older-qa/eli5-dev-kilt.jsonl": {
+      "checksum": "10387a08e3277d3e5722305cef8e739279c83de0218e7b3db76b301949822303",
+      "num_bytes": 14149811,
+      "record": "kilt_tasks.json"
+    },
+    "older-qa/eli5-train-kilt.jsonl": {
+      "checksum": "66f19183bda5f5185fe98a5fe84925f6802d9b53a5bb12728ded760fd80ef0a0",
+      "num_bytes": 548249898,
+      "record": "kilt_tasks.json"
+    }
+  }
+}

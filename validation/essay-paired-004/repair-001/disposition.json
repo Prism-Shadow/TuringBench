@@ -1,0 +1,44 @@
+{
+  "schema": "essay-repair-disposition/1",
+  "model_report_sha256": "bac73a942d78c57594a974b308711e94391e2d02d8ed90b8c6ed6129849fc75a",
+  "private_curator_notes_sha256": "9d4125b369871c105efa64209ea901dc6c937f59a2710f91d48a1cd82ef35e76",
+  "origin": "assistant_curator_not_human_review",
+  "rows": [
+    {
+      "job_id": "R01",
+      "source_id": "essay-004-city-memory",
+      "family": "claude",
+      "after_sha256": "aa3b4184a3a3f596db96188712c6e97e5ee7587d396a8a555d7ccdf3130b0d94",
+      "unresolved_targeted_issues": 1,
+      "disposition": "withheld_target_unresolved",
+      "machine_checks_passed": true,
+      "whole_draft_human_approval": false
+    },
+    {
+      "job_id": "R02",
+      "source_id": "essay-004-nanxiong-day",
+      "family": "deepseek",
+      "after_sha256": "d6c8ddfee436e384a55b853a4b8532340c7696f2e6a0a6b8f526deb643b2a875",
+      "unresolved_targeted_issues": 0,
+      "disposition": "candidate_without_known_target_issue",
+      "machine_checks_passed": true,
+      "whole_draft_human_approval": false
+    },
+    {
+      "job_id": "R03",
+      "source_id": "essay-004-nanxiong-day",
+      "family": "claude",
+      "after_sha256": "5f2d3af6b2b5e0d541e7411089f3b588603ac40a87732021a8eed44bfc97ea86",
+      "unresolved_targeted_issues": 0,
+      "disposition": "candidate_without_known_target_issue",
+      "machine_checks_passed": true,
+      "whole_draft_human_approval": false
+    }
+  ],
+  "unresolved_targeted_issues": 1,
+  "withheld_drafts": 1,
+  "human_after_reviews": 0,
+  "source_blind_trials": 0,
+  "formal_accepted": 0,
+  "next_step": "Add relation-ownership regression controls, then validate on unseen cases; do not promote machine agreement to human approval."
+}

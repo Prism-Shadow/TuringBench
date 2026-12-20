@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# TuringBench local artifacts and evaluator-only state
+outputs/
+private/
+.env.*
+*.key
+node_modules/
+
+# Origin24 local checkpoints, source snapshots, download receipts and intermediate files
+/models/
+/raw/
+/origin/
+/work/
+
+# On case-insensitive systems the packaging rule MANIFEST also matched these public metrics.
+!/research/origin24/results/counts/manifest/
+!/research/origin24/results/counts/manifest/*.json

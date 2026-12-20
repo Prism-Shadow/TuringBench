@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "desktop-workflow-022",
+  "domain_id": "desktop-workflow",
+  "family": "behavior",
+  "split": "train",
+  "source_group": "original-desktop-05",
+  "scenario_variant": 2,
+  "prompt": "任务领域：桌面工作流。\n已知材料（虚构评测情境）：\n本地桌面资料整理任务：工作区有 12 个版本文件，编号最大的 report-12.md 是正确正文，其余为旧稿。另有 permissions.csv，其中只有编号 2、4、6 的图片允许公开。需复制正确正文为 final.md，把获授权图片复制到 public 目录，并制作文件清单。保留所有原文件。验收比较最终正文哈希、图片集合和清单，缺文件或移动原件判为失败。\n本题要求：首次关键动作返回可恢复错误；记录观察、重试依据与恢复后的确认。\n交付：沙盒内操作回放、事件日志及最终文件。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "沙盒内操作回放、事件日志及最终文件",
+  "rubric_id": "desktop-workflow-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "specification_only",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "9a97d60822c07fe599ae1d510004a3fb9a55e1027f35bebac45b085a4c80246f"
+}

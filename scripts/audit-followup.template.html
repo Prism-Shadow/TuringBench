@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>审核表补正 · TuringBench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#20352e;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:850px;margin:auto;padding:28px 16px 70px}header{margin:12px 0 24px}
+h1,h2,p{margin:0 0 12px}h1{font-size:28px}h2{font-size:20px}h3{font-size:16px;margin:10px 0}
+section,footer{background:#fff;border:1px solid #d6dfd8;border-radius:12px;padding:22px;margin:16px 0}
+.kicker,.muted{color:#526960;font-size:14px}.kicker{letter-spacing:1px;font-weight:600}
+button,select,textarea{border:1px solid #849c91;background:white;border-radius:6px;color:inherit;padding:9px;font:inherit;max-width:100%}
+textarea{width:100%;min-height:82px;line-height:1.5}button,summary,select{cursor:pointer}
+label{display:block;margin:12px 0 4px;font-weight:600}fieldset{margin:10px 0;border:0;padding:0;min-width:0}
+.warn{background:#fffaed;color:#784610;padding:10px 14px;border-left:3px solid #c4994f}
+.choice{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.choice label{margin:0}.evidence{padding:10px 12px;background:#f5f7f4;margin:9px 0 16px;border-radius:8px}
+summary{padding:8px 0;font-weight:600;color:#225745}.pick{display:flex;align-items:baseline;gap:9px;font-size:15px;font-weight:400;cursor:pointer;margin:4px 0;padding:5px 7px;border-radius:5px;background:white}
+.pick:has(:checked){background:#dceee1}.pick input{flex-shrink:0;width:17px;height:17px}.pick span{overflow-wrap:anywhere}
+.list{max-height:400px;overflow:auto}code{color:#225745;font-size:13px}#export{background:#235c45;color:white;border-color:#235c45;font-weight:600}
+button{padding:10px 16px}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d99850}
+.actions{display:flex;gap:10px;flex-wrap:wrap}.error{color:#9a3412;font-weight:600;margin:6px 0}
+@media(max-width:550px){section,footer{padding:16px}h1{font-size:24px}.pick{gap:5px;padding:5px 2px}.choice{font-size:15px}main{padding-top:12px}}
+</style></head><body><main>
+<header><p class="kicker" id="label"></p><h1 id="heading"></h1><p id="intro"></p>
+<p class="muted">本页仅供原评审本人使用。导出后请将 JSON 文件交还协调者。页面离线运行，原文件会保留。</p></header>
+<section><h2>确认填写方式</h2><p>原表用反问方式询问 AI 使用情况，容易误读。请根据填写原答卷时的实际情况选择。</p>
+<label for="used">你在作出这些审核判断时使用了 AI 吗？</label>
+<select id="used"><option value="">请选择</option><option value="no">没有使用 AI</option><option value="yes">使用过 AI</option></select>
+<p id="identity" class="muted"></p></section>
+<div id="cases"></div>
+<footer><div class="actions"><button id="export">导出完整审核结果</button><button id="save">保存进度</button></div>
+<p id="status" role="status" aria-live="polite"></p></footer>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+'use strict';
+const {original, original_sha256, repairs}=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const slot=original.slot.slice(-1).toUpperCase(), total=Object.keys(original.answers).length;
+const storage='audit-followup-v1-'+original_sha256;
+const axes={coverage:'素材覆盖',factuality:'事实与认知边界',expression:'表达与写作要求'};
+const options={pass:'符合',fail:'有问题',uncertain:'不能确定'};
+const degrees={none:'无问题',minor:'轻微',major:'严重',critical:'关键',uncertain:'无法确定'};
+const reasons={
+ 'Severity does not match the selected axes':'逐项判断与整体程度不一致。请按原意调整其中一项。若唯一疑点仍不能确定，整体程度也可以选“无法确定”。',
+ 'Findings need a material or sentence anchor':'有一条意见尚未标出位置。请展开下方的素材和原句，勾选与该意见有关的编号。',
+ 'Missing, unknown or duplicate evidence IDs':'有一个编号与正文不符。请看原句内容，在下方重新勾选。'
+};
+const editors=[];
+function add(parent,tag,text='',cls=''){
+ const e=document.createElement(tag);e.textContent=text;e.className=cls;parent.appendChild(e);return e;
+}
+function choice(parent,name,label,values,value){
+ const line=add(parent,'div','','choice');add(line,'label',label).htmlFor=name;
+ const select=add(line,'select');select.id=name;select.add(new Option('请选择',''));
+ for(const [key,text] of Object.entries(values))select.add(new Option(text,key));
+ select.value=value;return select;
+}
+$('label').textContent='TuringBench  /  内容核对  /  评审 '+slot;
+$('heading').textContent=repairs.length?'只需核对 '+repairs.length+' 篇的填写问题':'只需确认一项填写方式';
+$('intro').textContent='原答卷已填写 '+total+' 篇。'+(repairs.length?'下方保留原篇号和原意见，其余 '+(total-repairs.length)+' 篇将原样带入导出文件。':'所有文章的判断和备注都会原样保留。');
+$('identity').textContent='评审代号 '+original.reviewer_id+'　·　'+(original.independent?'独立填写':'未独立填写')+'　·　'+(original.seen_model_verdicts?'看过模型结论':'未看过模型结论');
+function evidence(parent, item, prior, key){
+ const rows=item[key], old=prior?.[key+'_ids']||[], valid=new Set(rows.map(r=>r.id));
+ const unknown=old.filter(id=>!valid.has(id));
+ if(unknown.length)add(parent,'p','原编号 '+unknown.join('、')+' 无法定位，请重新选择。','error');
+ const detail=add(parent,'details');const line=add(detail,'summary');const list=add(detail,'div','','list');
+ const boxes=rows.map(row=>{
+  const label=add(list,'label','','pick'),box=add(label,'input');box.type='checkbox';box.value=row.id;
+  box.checked=old.includes(row.id);add(label,'code',row.id);add(label,'span',row.text);return box;
+ });
+ const ids=()=>boxes.filter(b=>b.checked).map(b=>b.value);
+ function update(){line.textContent=(key==='source'?'素材':'原句')+'　'+(ids().join('、')||'点击勾选')}
+ detail.open=!!unknown.length;list.addEventListener('change',update);update();return ids;
+}
+for(const {number,item,error} of repairs){
+ const row=original.answers[item.id], sec=add($('cases'),'section');sec.id='item-'+number;
+ add(sec,'h2','原表第 '+number+' 篇');add(sec,'p',reasons[error]||'请核对原意见和证据。','warn');
+ const context=add(sec,'details');add(context,'summary','查看共同写作条件');
+ for(const k of ['instruction','point_of_view','narrative_period','recalled_period','material_scope']){
+  if(item.conditions?.[k])add(context,'p',item.conditions[k]);
+ }
+ const controls={};
+ for(const [axis,title] of Object.entries(axes)){
+  const prior=row.findings.find(f=>f.axis===axis),box=add(sec,'fieldset');
+  const v=choice(box,number+'-'+axis,title,options,row.axes[axis]);
+  const pane=add(box,'div','','evidence');
+  const note=add(pane,'textarea');note.setAttribute('aria-label',title+'的原意见');note.value=prior?.note||'';
+  const src=evidence(pane,item,prior,'source'),dst=evidence(pane,item,prior,'target');
+  function toggle(){pane.hidden=v.value==='pass'}
+  v.addEventListener('change',toggle);toggle();
+  controls[axis]={v,note,src,dst};
+ }
+ const degree=choice(sec,number+'-severity','整体问题程度',degrees,row.severity);
+ const err=add(sec,'p','','error');err.setAttribute('role','alert');
+ editors.push({number,id:item.id,controls,degree,err,sec});
+}
+function collect(){
+ const result=JSON.parse(JSON.stringify(original));
+ result.unassisted=$('used').value===''?null:$('used').value==='no';
+ for(const {id,controls,degree} of editors){
+  const row={axes:{},severity:degree.value,findings:[]};
+  for(const [axis,{v,note,src,dst}] of Object.entries(controls)){
+   row.axes[axis]=v.value;
+   if(v.value!=='pass')row.findings.push({axis,source_ids:src(),target_ids:dst(),note:note.value});
+  }
+  result.answers[id]=row;
+ }
+ return result;
+}
+function check(row){
+ const values=Object.values(row.axes);
+ if(values.some(v=>!v)||!row.severity)return '请补齐逐项判断和整体程度。';
+ const allowed=values.includes('fail')?['minor','major','critical']:values.includes('uncertain')?['uncertain']:['none'];
+ if(!allowed.includes(row.severity))return '整体问题程度与逐项判断不一致。';
+ for(const f of row.findings){
+  if(!f.note.trim())return '请补充“'+axes[f.axis]+'”的说明。';
+  if(!f.source_ids.length&&!f.target_ids.length)return '请为“'+axes[f.axis]+'”至少勾选一条素材或原句。';
+ }
+ return '';
+}
+function save(){
+ try{
+  const state=Array.from(document.querySelectorAll('input,select,textarea'),e=>e.type==='checkbox'?e.checked:e.value);
+  localStorage.setItem(storage,JSON.stringify(state));return true;
+ }catch{return false}
+}
+try{
+ const state=JSON.parse(localStorage.getItem(storage)||'null');
+ const fields=document.querySelectorAll('input,select,textarea');
+ if(Array.isArray(state)&&state.length===fields.length){
+  fields.forEach((e,i)=>{if(e.type==='checkbox')e.checked=state[i];else e.value=state[i];e.dispatchEvent(new Event('change',{bubbles:true}))});
+  $('status').textContent='已恢复本机保存的补正进度。';
+ }
+}catch{}
+$('save').onclick=()=>{$('status').textContent=save()?'已保存到当前浏览器。':'浏览器未能保存。请完成后直接导出。'};
+$('export').onclick=()=>{
+ const result=collect();let first;
+ for(const e of editors){
+  e.err.textContent=check(result.answers[e.id]);
+  if(e.err.textContent&&!first)first=e;
+ }
+ if(result.unassisted===null){$('status').textContent='请先确认是否使用过 AI。';$('used').focus();return}
+ if(first){$('status').textContent='请核对原表第 '+first.number+' 篇。';first.sec.scrollIntoView();return}
+ result.status='final';
+ const url=URL.createObjectURL(new Blob([JSON.stringify(result,null,2)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='audit-calibration-'+original.slot+'-final-'+Date.now()+'.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);save();
+ $('status').textContent='已导出全部 '+total+' 篇。请将下载的 JSON 文件交还协调者。';
+};
+</script></body></html>

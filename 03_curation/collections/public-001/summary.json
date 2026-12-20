@@ -1,0 +1,19 @@
+{
+  "task_cards": 49,
+  "quality_candidates": 27,
+  "pilot_cards": 29,
+  "held_cards": 20,
+  "domain_cards": 24,
+  "domains_with_quality_candidate": 9,
+  "domains_with_pilot": 11,
+  "source_urls": 37,
+  "conservative_source_groups": 26,
+  "reference_languages": {
+    "zh": 16,
+    "en": 31,
+    "zh-en": 1,
+    "nonlinguistic": 1
+  },
+  "human_accepted": 0,
+  "formal_benchmark_tasks": 0
+}

@@ -1,0 +1,12 @@
+{
+  "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "peft": "0.18.1",
+  "platform": "Windows",
+  "python": "3.11.15",
+  "sha256": "4a3c69008be56299fa2bb85315145184f4e30993e5b173e1dc5c218527526f72",
+  "threads": 4,
+  "torch": "2.10.0+cu128",
+  "transformers": "5.3.0"
+}

@@ -1,0 +1,27 @@
+{
+  "cmrc": {
+    "budget": 411,
+    "edited_pairs": 757,
+    "eligible_yes": 876,
+    "groups": 249,
+    "impossible": 0,
+    "no_3_spans": 149,
+    "non_string_annotation": 27,
+    "records": 3219,
+    "scope": 1756,
+    "selected": 876
+  },
+  "squad": {
+    "budget": 355,
+    "duplicate": 3,
+    "edited_pairs": 823,
+    "eligible_no": 4363,
+    "eligible_yes": 4041,
+    "groups": 35,
+    "impossible": 1200,
+    "no_3_spans": 92,
+    "records": 11873,
+    "scope": 3019,
+    "selected": 2400
+  }
+}

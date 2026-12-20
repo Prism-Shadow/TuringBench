@@ -1,0 +1,54 @@
+{
+  "schema_version": "pipeline-1.0",
+  "structural": {
+    "valid": true,
+    "domains": 24,
+    "candidate_questions": 1200,
+    "by_domain": {
+      "browser-exploration": 50,
+      "desktop-workflow": 50,
+      "error-recovery": 50,
+      "game-cooperation": 50,
+      "game-exploration": 50,
+      "interaction-pace": 50,
+      "banter": 50,
+      "context-recall": 50,
+      "disagreement": 50,
+      "empathy": 50,
+      "proactive-speaking": 50,
+      "restraint": 50,
+      "data-viz": 50,
+      "finished-video": 50,
+      "poster": 50,
+      "slide-aesthetics": 50,
+      "storyboard": 50,
+      "web-ui": 50,
+      "architecture": 50,
+      "copywriting": 50,
+      "fiction": 50,
+      "localization": 50,
+      "personal-essay": 50,
+      "technical-blog": 50
+    },
+    "by_split": {
+      "train": 720,
+      "val": 240,
+      "test": 240
+    },
+    "question_targets_complete": true,
+    "incomplete_domains": [],
+    "declared_source_groups": 60,
+    "note": "Structural validation only. Related variants are not independent observations."
+  },
+  "curation_status": {
+    "needs_environment": 300,
+    "needs_human_review": 900
+  },
+  "human_review_records": 0,
+  "ai_review_records": 0,
+  "accepted_ids": [],
+  "stale_reviews": [
+    "03_curation/writing/fiction/reviews/fiction-001-dddc63a8805226e2d6e87bb1.json"
+  ],
+  "source_group_warning": "Five variants share each source stimulus; do not report them as five independent samples."
+}

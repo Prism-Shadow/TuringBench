@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "python",
+    "engine": "lora",
+    "observations": {
+      "measurement_sha256": "02325085e018ab1d48527ff148f666f2616e8e8a0f43e822afb4622fd34ad994",
+      "novel_phrases": 0,
+      "pairs": 305,
+      "sha256": "e0313ed1c28bace0bef0de7336343c0f563915b7bb10bbe391ccddbd464adffc"
+    },
+    "ref": "72e7674bae1f34687f8bcaa3213e5a892c025c13aba1108119f9dcdcf3d95370"
+  },
+  "sha256": "9464661d638674316eb031323cc96ef94dcda80dfcfbe713562e6917c9112362"
+}

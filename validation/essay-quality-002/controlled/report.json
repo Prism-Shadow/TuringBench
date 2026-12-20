@@ -1,0 +1,27 @@
+{
+  "schema": "essay-quality-report/2",
+  "group": "controlled",
+  "plan_sha256": "745fdb5214f43aecf76fdf5332030d5340793133149563cfbe6fa1a1b40ce41a",
+  "planned_items": 12,
+  "completed_items": 12,
+  "protocol_valid": 12,
+  "actual_calls": 12,
+  "max_calls": 12,
+  "independent_groups": 4,
+  "decisions": {
+    "pass": 8,
+    "defect": 4,
+    "uncertain": 0
+  },
+  "human_quality_accuracy": null,
+  "source_discriminator_accuracy": null,
+  "rsi_claim": false,
+  "assistant_labeled_controls": {
+    "correct": 12,
+    "denominator": 12,
+    "defects_detected": 4,
+    "defect_denominator": 4,
+    "acceptable_flagged": 0,
+    "acceptable_denominator": 8
+  }
+}

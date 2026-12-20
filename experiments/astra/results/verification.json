@@ -1,0 +1,16 @@
+{
+  "blind_prompts": 2103,
+  "cross_fold_overlaps_80_or_more": 0,
+  "documents": 2103,
+  "full_session_outputs": 60,
+  "groups": 777,
+  "held_out_body_writer": "Qwen3-4B-Instruct-2507",
+  "independent_measurements": 112475,
+  "native_outputs": 488,
+  "pairs": 1198,
+  "score_tables_checked": 12,
+  "selected_epoch": 3,
+  "supervised_examples": 4499,
+  "training_epochs": 3,
+  "verified_free_decodes": 488
+}

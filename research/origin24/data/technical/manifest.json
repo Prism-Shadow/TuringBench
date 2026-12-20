@@ -1,0 +1,29 @@
+{
+  "architecture": {
+    "kept": 428,
+    "no_reference": 30,
+    "short": 20
+  },
+  "catalog": "dc4e66af66cab058a8537b21",
+  "minimum": 20,
+  "overlap": 12,
+  "proposal_numbers": {
+    "pep": 576,
+    "rfc": 511,
+    "se": 336
+  },
+  "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+  "sha256": "cda92c4b75ae6ad54445b2ea0876b01dfb24eaddcc08d998e188b514b697c37a",
+  "systems": [
+    "human",
+    "ai",
+    "glm9",
+    "ministral14",
+    "qwen9"
+  ],
+  "technical-blog": {
+    "kept": 284,
+    "no_reference": 8,
+    "short": 13
+  }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "line": 1427,
+    "time": "05:40",
+    "speaker": "P085",
+    "text": "P039: Thank you for being patient enough to report bugs :)"
+  }
+]

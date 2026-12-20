@@ -1,0 +1,853 @@
+{
+  "by_source": {
+    "test": {
+      "answer_id": 439,
+      "cached": 439,
+      "english": 446,
+      "flags": {
+        "answer_alnum": 439,
+        "answer_equal": 439,
+        "title_equal": 0,
+        "title_in_query": 446
+      },
+      "located": 446,
+      "n": 446,
+      "newly_confirmed": 305,
+      "previous": 134,
+      "relaxed": 439,
+      "remaining": 7,
+      "total": 439
+    },
+    "train": {
+      "answer_id": 3881,
+      "cached": 3881,
+      "english": 3906,
+      "flags": {
+        "answer_alnum": 3881,
+        "answer_equal": 3881,
+        "title_equal": 0,
+        "title_in_query": 3906
+      },
+      "located": 3906,
+      "n": 3906,
+      "newly_confirmed": 0,
+      "previous": 3882,
+      "relaxed": 3881,
+      "remaining": 24,
+      "total": 3882
+    },
+    "validation": {
+      "answer_id": 215,
+      "cached": 215,
+      "english": 217,
+      "flags": {
+        "answer_alnum": 215,
+        "answer_equal": 215,
+        "title_equal": 0,
+        "title_in_query": 217
+      },
+      "located": 217,
+      "n": 217,
+      "newly_confirmed": 141,
+      "previous": 74,
+      "relaxed": 215,
+      "remaining": 2,
+      "total": 215
+    }
+  },
+  "coverage": {
+    "all": {
+      "answer_id": 4535,
+      "cached": 4535,
+      "english": 4569,
+      "flags": {
+        "answer_alnum": 4535,
+        "answer_equal": 4535,
+        "title_equal": 0,
+        "title_in_query": 4569
+      },
+      "located": 4569,
+      "n": 7429,
+      "newly_confirmed": 446,
+      "previous": 6950,
+      "relaxed": 4535,
+      "remaining": 33,
+      "total": 7396
+    },
+    "cal": {
+      "answer_id": 694,
+      "cached": 694,
+      "english": 698,
+      "flags": {
+        "answer_alnum": 694,
+        "answer_equal": 694,
+        "title_equal": 0,
+        "title_in_query": 698
+      },
+      "located": 698,
+      "n": 1158,
+      "newly_confirmed": 60,
+      "previous": 1094,
+      "relaxed": 694,
+      "remaining": 4,
+      "total": 1154
+    },
+    "dev": {
+      "answer_id": 471,
+      "cached": 471,
+      "english": 476,
+      "flags": {
+        "answer_alnum": 471,
+        "answer_equal": 471,
+        "title_equal": 0,
+        "title_in_query": 476
+      },
+      "located": 476,
+      "n": 761,
+      "newly_confirmed": 52,
+      "previous": 705,
+      "relaxed": 471,
+      "remaining": 4,
+      "total": 757
+    },
+    "test": {
+      "answer_id": 658,
+      "cached": 658,
+      "english": 663,
+      "flags": {
+        "answer_alnum": 658,
+        "answer_equal": 658,
+        "title_equal": 0,
+        "title_in_query": 663
+      },
+      "located": 663,
+      "n": 1089,
+      "newly_confirmed": 67,
+      "previous": 1017,
+      "relaxed": 658,
+      "remaining": 5,
+      "total": 1084
+    },
+    "train": {
+      "answer_id": 2712,
+      "cached": 2712,
+      "english": 2732,
+      "flags": {
+        "answer_alnum": 2712,
+        "answer_equal": 2712,
+        "title_equal": 0,
+        "title_in_query": 2732
+      },
+      "located": 2732,
+      "n": 4421,
+      "newly_confirmed": 267,
+      "previous": 4134,
+      "relaxed": 2712,
+      "remaining": 20,
+      "total": 4401
+    }
+  },
+  "evidence": "1d0f5163350925e156c1a1fd602169fe31f0eee7b528757ceee016cb58e5fc7c",
+  "previous": "081e546ea89cec73e718ddb47ff82f76e3e457e9c295804001543246932c8add",
+  "revisions": "ffb04349a8fabbfb71f02ee8ae405618401451b7c1bc3ddf317bf8e1973ae131",
+  "test": {
+    "all": {
+      "all": {
+        "accepted": 1911,
+        "auc": 0.9997470320535685,
+        "brier": 0.00600474461742344,
+        "coverage": 0.8774104683195593,
+        "ece": 0.020389509605149642,
+        "errors": 1,
+        "errors_per_input": 0.0004591368227731864,
+        "fpr": 0.0,
+        "fpr50": 0.0073461891643709825,
+        "groups": 1089,
+        "human_as_human": 0.7722681359044995,
+        "interval": {
+          "auc": [
+            0.9993928136865777,
+            0.9999578386755947
+          ],
+          "brier": [
+            0.004406543492865058,
+            0.00780607286258527
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9788797061524335,
+            0.992653810835629
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8650137741046832,
+            0.8902662993572085
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0013774104683195593
+          ],
+          "human_as_human": [
+            0.7474747474747475,
+            0.797979797979798
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9724517906336089,
+            0.9889807162534435
+          ],
+          "model_as_human": [
+            0.0,
+            0.0027548209366391185
+          ]
+        },
+        "issued_tpr": 0.9816345270890725,
+        "mean_human": 0.041749469071012395,
+        "mean_model": 0.9888853021412379,
+        "model_as_human": 0.0009182736455463728,
+        "n": 2178,
+        "pairs": 1089,
+        "real": 1089,
+        "selective_error": 0.0005232862375719519,
+        "synthetic": 1089,
+        "tpr": 0.9862258953168044,
+        "tpr50": 0.9935720844811754
+      },
+      "corroborated": {
+        "accepted": 1907,
+        "auc": 0.9997600114377527,
+        "brier": 0.005816912303216224,
+        "coverage": 0.8796125461254612,
+        "ece": 0.020531978520495826,
+        "errors": 1,
+        "errors_per_input": 0.00046125461254612545,
+        "fpr": 0.0,
+        "fpr50": 0.007380073800738007,
+        "groups": 1084,
+        "human_as_human": 0.775830258302583,
+        "interval": {
+          "auc": [
+            0.9994237934192073,
+            0.9999634059993736
+          ],
+          "brier": [
+            0.004280376702872394,
+            0.00756632949883389
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9797047970479705,
+            0.992619926199262
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8671586715867159,
+            0.8920779520295202
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0013952952029520189
+          ],
+          "human_as_human": [
+            0.7518450184501845,
+            0.8007380073800738
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.974169741697417,
+            0.988929889298893
+          ],
+          "model_as_human": [
+            0.0,
+            0.0027905904059040377
+          ]
+        },
+        "issued_tpr": 0.9824723247232472,
+        "mean_human": 0.0414747654511543,
+        "mean_model": 0.9894083313391655,
+        "model_as_human": 0.0009225092250922509,
+        "n": 2168,
+        "pairs": 1084,
+        "real": 1084,
+        "selective_error": 0.0005243838489774515,
+        "synthetic": 1084,
+        "tpr": 0.9870848708487084,
+        "tpr50": 0.9944649446494465
+      },
+      "other": {
+        "accepted": 4,
+        "auc": 1.0,
+        "brier": 0.04672679033754786,
+        "coverage": 0.4,
+        "ece": 0.11290632091285879,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.0,
+        "groups": 5,
+        "human_as_human": 0.0,
+        "interval": {
+          "auc": [
+            1.0,
+            1.0
+          ],
+          "brier": [
+            0.0013545524284651824,
+            0.12340163786210803
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.4,
+            1.0
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.2,
+            0.5
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.4,
+            1.0
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.8,
+        "mean_human": 0.10130521385624927,
+        "mean_model": 0.8754925720305315,
+        "model_as_human": 0.0,
+        "n": 10,
+        "pairs": 5,
+        "real": 5,
+        "selective_error": 0.0,
+        "synthetic": 5,
+        "tpr": 0.8,
+        "tpr50": 0.8
+      }
+    },
+    "baike": {
+      "all": {
+        "accepted": 213,
+        "auc": 0.9968341907400079,
+        "brier": 0.017534155979569286,
+        "coverage": 0.8007518796992481,
+        "ece": 0.044806056368457386,
+        "errors": 1,
+        "errors_per_input": 0.0037593984962406013,
+        "fpr": 0.0,
+        "fpr50": 0.022556390977443608,
+        "groups": 133,
+        "human_as_human": 0.631578947368421,
+        "interval": {
+          "auc": [
+            0.9905534512974165,
+            1.0
+          ],
+          "brier": [
+            0.010077499899079733,
+            0.026673865002096078
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7556390977443609,
+            0.8458646616541353
+          ],
+          "errors_per_input": [
+            0.0,
+            0.011278195488721804
+          ],
+          "human_as_human": [
+            0.5413533834586466,
+            0.7142857142857143
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ],
+          "model_as_human": [
+            0.0,
+            0.022556390977443608
+          ]
+        },
+        "issued_tpr": 0.9624060150375939,
+        "mean_human": 0.09291874062757927,
+        "mean_model": 0.979667424621587,
+        "model_as_human": 0.007518796992481203,
+        "n": 266,
+        "pairs": 133,
+        "real": 133,
+        "selective_error": 0.004694835680751174,
+        "synthetic": 133,
+        "tpr": 0.9624060150375939,
+        "tpr50": 0.9924812030075187
+      },
+      "corroborated": {
+        "accepted": 213,
+        "auc": 0.9968341907400079,
+        "brier": 0.017534155979569286,
+        "coverage": 0.8007518796992481,
+        "ece": 0.044806056368457386,
+        "errors": 1,
+        "errors_per_input": 0.0037593984962406013,
+        "fpr": 0.0,
+        "fpr50": 0.022556390977443608,
+        "groups": 133,
+        "human_as_human": 0.631578947368421,
+        "interval": {
+          "auc": [
+            0.9905534512974165,
+            1.0
+          ],
+          "brier": [
+            0.010077499899079733,
+            0.026673865002096078
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.7556390977443609,
+            0.8458646616541353
+          ],
+          "errors_per_input": [
+            0.0,
+            0.011278195488721804
+          ],
+          "human_as_human": [
+            0.5413533834586466,
+            0.7142857142857143
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.924812030075188,
+            0.9924812030075187
+          ],
+          "model_as_human": [
+            0.0,
+            0.022556390977443608
+          ]
+        },
+        "issued_tpr": 0.9624060150375939,
+        "mean_human": 0.09291874062757927,
+        "mean_model": 0.979667424621587,
+        "model_as_human": 0.007518796992481203,
+        "n": 266,
+        "pairs": 133,
+        "real": 133,
+        "selective_error": 0.004694835680751174,
+        "synthetic": 133,
+        "tpr": 0.9624060150375939,
+        "tpr50": 0.9924812030075187
+      }
+    },
+    "eli5": {
+      "all": {
+        "accepted": 1172,
+        "auc": 0.9999408511519238,
+        "brier": 0.003604456420492425,
+        "coverage": 0.8838612368024132,
+        "ece": 0.013685587163451127,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.004524886877828055,
+        "groups": 663,
+        "human_as_human": 0.7812971342383107,
+        "interval": {
+          "auc": [
+            0.999827103367162,
+            1.0
+          ],
+          "brier": [
+            0.002133488090437248,
+            0.005401920218914991
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9864253393665159,
+            0.9984917043740573
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8687594268476622,
+            0.9012066365007542
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7526395173453997,
+            0.8145173453996983
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9773755656108597,
+            0.9939668174962293
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9864253393665159,
+        "mean_human": 0.026524170863366794,
+        "mean_model": 0.9923018448364035,
+        "model_as_human": 0.0,
+        "n": 1326,
+        "pairs": 663,
+        "real": 663,
+        "selective_error": 0.0,
+        "synthetic": 663,
+        "tpr": 0.9924585218702866,
+        "tpr50": 0.995475113122172
+      },
+      "corroborated": {
+        "accepted": 1168,
+        "auc": 0.9999561164438614,
+        "brier": 0.003276779111092309,
+        "coverage": 0.8875379939209727,
+        "ece": 0.01386935113309679,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.004559270516717325,
+        "groups": 658,
+        "human_as_human": 0.7872340425531915,
+        "interval": {
+          "auc": [
+            0.9998590529466653,
+            1.0
+          ],
+          "brier": [
+            0.0018247636588150646,
+            0.005067535054656011
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9878419452887538,
+            0.9984802431610942
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.871580547112462,
+            0.9027355623100304
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7568009118541034,
+            0.8191489361702128
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.9787234042553191,
+            0.9954407294832827
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9878419452887538,
+        "mean_human": 0.025955925855822088,
+        "mean_model": 0.9931894532923752,
+        "model_as_human": 0.0,
+        "n": 1316,
+        "pairs": 658,
+        "real": 658,
+        "selective_error": 0.0,
+        "synthetic": 658,
+        "tpr": 0.993920972644377,
+        "tpr50": 0.9969604863221885
+      },
+      "other": {
+        "accepted": 4,
+        "auc": 1.0,
+        "brier": 0.04672679033754786,
+        "coverage": 0.4,
+        "ece": 0.11290632091285879,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.0,
+        "groups": 5,
+        "human_as_human": 0.0,
+        "interval": {
+          "auc": [
+            1.0,
+            1.0
+          ],
+          "brier": [
+            0.0013545524284651824,
+            0.12340163786210803
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.4,
+            1.0
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.2,
+            0.5
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.0,
+            0.0
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.4,
+            1.0
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.8,
+        "mean_human": 0.10130521385624927,
+        "mean_model": 0.8754925720305315,
+        "model_as_human": 0.0,
+        "n": 10,
+        "pairs": 5,
+        "real": 5,
+        "selective_error": 0.0,
+        "synthetic": 5,
+        "tpr": 0.8,
+        "tpr50": 0.8
+      }
+    },
+    "webtext": {
+      "all": {
+        "accepted": 526,
+        "auc": 0.9999068131253713,
+        "brier": 0.006202626403771102,
+        "coverage": 0.8976109215017065,
+        "ece": 0.02936760416828441,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.006825938566552901,
+        "groups": 293,
+        "human_as_human": 0.8156996587030717,
+        "interval": {
+          "auc": [
+            0.9997204393761139,
+            1.0
+          ],
+          "brier": [
+            0.003521661165116099,
+            0.009127195984150259
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9692832764505119,
+            0.9965870307167235
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8737201365187713,
+            0.9197952218430034
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7679180887372014,
+            0.8600682593856656
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.962457337883959,
+            0.9931740614334471
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9795221843003413,
+        "mean_human": 0.05297424584454702,
+        "mean_model": 0.9853385782614389,
+        "model_as_human": 0.0,
+        "n": 586,
+        "pairs": 293,
+        "real": 293,
+        "selective_error": 0.0,
+        "synthetic": 293,
+        "tpr": 0.9829351535836177,
+        "tpr50": 0.9897610921501706
+      },
+      "corroborated": {
+        "accepted": 526,
+        "auc": 0.9999068131253713,
+        "brier": 0.006202626403771102,
+        "coverage": 0.8976109215017065,
+        "ece": 0.02936760416828441,
+        "errors": 0,
+        "errors_per_input": 0.0,
+        "fpr": 0.0,
+        "fpr50": 0.006825938566552901,
+        "groups": 293,
+        "human_as_human": 0.8156996587030717,
+        "interval": {
+          "auc": [
+            0.9997204393761139,
+            1.0
+          ],
+          "brier": [
+            0.003521661165116099,
+            0.009127195984150259
+          ],
+          "fpr": [
+            0.0,
+            0.0
+          ],
+          "tpr": [
+            0.9692832764505119,
+            0.9965870307167235
+          ]
+        },
+        "issued_fpr": 0.0,
+        "issued_interval": {
+          "coverage": [
+            0.8737201365187713,
+            0.9197952218430034
+          ],
+          "errors_per_input": [
+            0.0,
+            0.0
+          ],
+          "human_as_human": [
+            0.7679180887372014,
+            0.8600682593856656
+          ],
+          "issued_fpr": [
+            0.0,
+            0.0
+          ],
+          "issued_tpr": [
+            0.962457337883959,
+            0.9931740614334471
+          ],
+          "model_as_human": [
+            0.0,
+            0.0
+          ]
+        },
+        "issued_tpr": 0.9795221843003413,
+        "mean_human": 0.05297424584454702,
+        "mean_model": 0.9853385782614389,
+        "model_as_human": 0.0,
+        "n": 586,
+        "pairs": 293,
+        "real": 293,
+        "selective_error": 0.0,
+        "synthetic": 293,
+        "tpr": 0.9829351535836177,
+        "tpr50": 0.9897610921501706
+      }
+    }
+  }
+}

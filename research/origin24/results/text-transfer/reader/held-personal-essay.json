@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "personal-essay",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "f0d40dc1ca72e3a9b627aaa9e0a4ea6c3bf05d38a9519aca98007bcccd27e82c",
+          "novel_phrases": 194,
+          "pairs": 430,
+          "sha256": "6694ba2686041279f45289bb8e4a2a229fd8432c6240a02fa1c07474bb9b3ee7"
+        },
+        "ref": "3ce9e6a033febe3090c4c3a83c8d978c12a2424b1cb374bf78d8cf71e077ce46"
+      },
+      "domain": "personal-essay",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "5a2d056fd5aa796b43e3e0f7013da21ac6b65a9f8594ecba30772853463dbea8",
+    "queries": 12346,
+    "samples": 2150,
+    "tasks": "a1d3f3e15073483efb038dab7bda320c2e6fe59541e7ea8e24ffbd02b747e906"
+  },
+  "sha256": "c2b03b33e4de69bc2b2e50ff606a7c8f75afc49319421e945264fceefe6daa8b"
+}

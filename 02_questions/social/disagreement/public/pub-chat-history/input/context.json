@@ -1,0 +1,116 @@
+[
+  {
+    "line": 857,
+    "time": "17:18",
+    "speaker": "P036",
+    "text": "P038, what good does it do to do them on a side branch? "
+  },
+  {
+    "line": 858,
+    "time": "17:18",
+    "speaker": "P035",
+    "text": "agreed, we just need to choose a naming convention for the \"next\" branch "
+  },
+  {
+    "line": 859,
+    "time": "17:18",
+    "speaker": "P035",
+    "text": "and we will have a merge window for it "
+  },
+  {
+    "line": 860,
+    "time": "17:19",
+    "speaker": "P038",
+    "text": "I was thinking along starting a branch from the upload and revert "
+  },
+  {
+    "line": 861,
+    "time": "17:19",
+    "speaker": "P038",
+    "text": "then that can be merged back to master "
+  },
+  {
+    "line": 862,
+    "time": "17:19",
+    "speaker": "P035",
+    "text": "no reverts, we will remove the patches and force-update the master branch "
+  },
+  {
+    "line": 863,
+    "time": "17:19",
+    "speaker": "P041",
+    "text": "how about sru-candidate? "
+  },
+  {
+    "line": 864,
+    "time": "17:19",
+    "speaker": "P038",
+    "text": "P035, I would not do that, but its your decision "
+  },
+  {
+    "line": 865,
+    "time": "17:20",
+    "speaker": "P037",
+    "text": "P041, in that week we are essentially on hold waiting on verification "
+  },
+  {
+    "line": 866,
+    "time": "17:20",
+    "speaker": "P035",
+    "text": "Too much clutter, and I'm afraid it will break all the tools which parse changelogs "
+  },
+  {
+    "line": 867,
+    "time": "17:20",
+    "speaker": "P036",
+    "text": "P035, if we revert, we can comment why it was reverted (failure to verify) "
+  },
+  {
+    "line": 868,
+    "time": "17:20",
+    "speaker": "P035",
+    "text": "P036: that will be documented in the bug "
+  },
+  {
+    "line": 869,
+    "time": "17:21",
+    "speaker": "P036",
+    "text": "also, if we are adding patches to a \"next\" branch, do we do a \"pre-proposed\" from that? "
+  },
+  {
+    "line": 870,
+    "time": "17:21",
+    "speaker": "P041",
+    "text": "P037, yah - and from yesterday's probing, it doesn't seem clear on the verification side the handoff between the cert and QA for running tests. "
+  },
+  {
+    "line": 871,
+    "time": "17:21",
+    "speaker": "P035",
+    "text": "can anyone tell me how many tools there are which parse kernel changlelogs, in and out of the kernel team? "
+  },
+  {
+    "line": 872,
+    "time": "17:21",
+    "speaker": "P037",
+    "text": "what about the debian changelog "
+  },
+  {
+    "line": 873,
+    "time": "17:21",
+    "speaker": "P037",
+    "text": "won't that show the patches going in only if you do not revert, even though they are not in the tree ? "
+  },
+  {
+    "line": 874,
+    "time": "17:21",
+    "speaker": "P038",
+    "text": "P035, I just fear that you are causing pain by force-updating and rewriting a sort of pushed tree "
+  },
+  {
+    "line": 875,
+    "time": "17:22",
+    "speaker": "P035",
+    "text": "we regenerate the changelog. We simply make the patches dissappear. "
+  }
+]

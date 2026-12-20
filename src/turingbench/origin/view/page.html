@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <title>TuringBench · 人类与模型作品对照研究</title>
+  <style>/*__CSS__*/</style>
+</head>
+<body>
+<header>
+  <div class="shell nav">
+    <a href="#overview" class="logo" aria-label="TuringBench 首页">
+      <svg viewBox="0 0 36 36" width="35" height="35" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="10" fill="#123e39"/>
+        <path d="M8 12 H28 M12 17 H24 M18 17 V28" fill="none" stroke="#f3f4e9" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="26.5" cy="25.5" r="3" fill="#ff916b"/>
+      </svg>
+      TuringBench
+    </a>
+    <nav aria-label="主导航">
+      <a href="#overview">研究概览</a><a href="#domains">领域对比</a><a href="#gallery">同题盲看</a><a href="#analyze">素材分析</a>
+    </nav>
+    <span id="mode" class="pill"><i></i> 离线报告</span>
+  </div>
+</header>
+<noscript>请启用 JavaScript 查看交互报告，或直接阅读同目录中的 Markdown 研究报告。</noscript>
+<main class="shell">
+  <section id="overview">
+    <div class="hero">
+      <div class="intro">
+        <div class="kicker">ORIGIN 24 <b></b> 作品与行为研究</div>
+        <h1>哪些差异，<br>能说明作品的来源？</h1>
+        <p>把 2022 年前已存在的人类材料与模型产物放在同类任务中比较。先看能力差距，再看一份新材料能否提供可靠的来源线索。</p>
+        <div class="ctas"><a class="primary" href="#domains">查看逐域结果 <span>↗</span></a><a class="secondary" href="#analyze">试用检测器 <span>→</span></a></div>
+      </div>
+      <div id="hero-chart" class="figure"></div>
+    </div>
+    <div id="totals" class="numbers"></div>
+    <div class="sectiontitle">
+      <div><div class="kicker">01 <b></b> 任务质量</div><h2>哪些问题有实测证据</h2></div>
+      <p>条形表示两组均值，差值按模型减人类计算。复用对照的补充实验不加入主要配对总数。</p>
+    </div>
+    <div id="findings"></div>
+    <div class="sectiontitle">
+      <div><div class="kicker">02 <b></b> 来源识别</div><h2>判断错一次意味着什么</h2></div>
+      <p>模拟不同来源比例下，收到“疑似模型生成”提示的材料中有多少可能来自人类。</p>
+    </div>
+    <div class="prior-box">
+      <div>
+        <div class="row"><label for="rate">假设模型产物占比</label><output id="rateout" for="rate"></output></div>
+        <input type="range" min="1" max="99" value="10" id="rate">
+        <div class="scale"><span>1%</span><span>50%</span><span>99%</span></div>
+        <p class="hint">保持各领域等权测试的误报和检出率不变，每类内部按领域等量取样。实际分布不同，预测会变。</p>
+      </div>
+      <div id="scenario" aria-live="polite"></div>
+    </div>
+    <section id="alerts" hidden aria-labelledby="alerts-head">
+      <div class="sectiontitle">
+        <div><div class="kicker">03 <b></b> 文字复核</div><h2 id="alerts-head">换个模型，提示还可信吗？</h2></div>
+        <p>选定一组文本和一个生成器。假设每千份材料里有一定比例出自该生成器，比较沿用默认比例和按场景调整时的结果。</p>
+      </div>
+      <div class="box alerts-wrap">
+        <div class="alert-options">
+          <label>文本来源<select id="alert-archive"></select></label>
+          <label>生成器<select id="alert-engine"></select></label>
+          <label>假设模型占比<select id="alert-rate"></select></label>
+          <label>查看哪种提示<select id="alert-side">
+            <option value="model">疑似模型生成</option>
+            <option value="human">偏向人类材料</option>
+          </select></label>
+        </div>
+        <div id="alert-summary" aria-live="polite" aria-atomic="true"></div>
+        <details>
+          <summary>怎样看区间和每千份的数量</summary>
+          <p>文字复核使用已知领域和原始版本。两种设置下，千份材料的假定构成都不变。调整的是分析工具计算时的先验。上方滑杆单独演示跨域模型的平均情况。</p>
+          <p>每组按固定规则抽取一题，确保各生成器对照同一批人类材料。用两类提示的触发率折算每千份的期望数量，可能包含小数。只有发出所选提示的材料进入可信比例的分母。没有这类提示时记为无法估计。</p>
+          <p>同一来源的各生成器、提示方向、比例按精确二项区间做多重比较校正，合并为保守的 95% 范围。它假设分组独立，只反映抽样误差。观察到零次误报仍可能有很大不确定性。新体裁、混合创作或新模型都可能改变结果。</p>
+        </details>
+      </div>
+    </section>
+    <section id="matched" aria-labelledby="mx-label" hidden>
+      <div class="sectiontitle">
+        <div><div class="kicker">04 <b></b> 同题比较</div><h2 id="mx-label">同一道题，哪一份更像模型稿？</h2></div>
+        <p>将同一份历史稿与多款模型的回答放在一起。分数越高，越偏向模型来源。即使排序全对，工具也可能保留判断。</p>
+      </div>
+      <div class="box mx-wrap">
+        <div class="alert-options mx-controls">
+          <label>判读方法<select id="mx-engine"></select></label>
+          <label>材料来源<select id="mx-topic"></select></label>
+          <label>篇幅对照<select id="mx-view"></select></label>
+        </div>
+        <div id="mx-change" class="hint" role="status" hidden></div>
+        <div id="mx-caption" class="hint"></div>
+        <div class="mx-grid">
+          <div>
+            <div class="mx-heading"><h3>人类稿排在哪里</h3><span id="mx-n"></span></div>
+            <div id="mx-bars" aria-hidden="true"></div>
+            <div id="mx-ranks" role="group" aria-label="按分数排序筛选"></div>
+            <div id="mx-decision"></div>
+          </div>
+          <div class="mx-detail">
+            <label for="mx-filter" class="mx-filter-name">查看题目</label>
+            <select id="mx-filter"></select>
+            <div class="mx-heading mx-step">
+              <span id="mx-count"></span>
+              <div class="cin-step">
+                <button id="mx-back" type="button">上一题</button>
+                <button id="mx-next" type="button">下一题</button>
+              </div>
+            </div>
+            <div id="mx-case" aria-live="polite" aria-atomic="true"></div>
+          </div>
+        </div>
+        <div class="mx-actions">
+          <button type="button" id="mx-download" class="link">导出筛选结果 CSV</button>
+          <a id="mx-example" class="link" hidden>盲看原配对的两份材料 ↗</a>
+        </div>
+        <details>
+          <summary>怎样看同题排序、原长对照和区间</summary>
+          <p>“人类稿最低”要求每份生成稿分数都严格更高。“高低都有”包含一部分分数恰好相等、但同时有更高和更低的题。“边界平分”包括所有分数相同。排序使用未舍入的分数。</p>
+          <p>“全部明确判对”要求历史稿判给人类、所有生成稿判给模型，任一次证据不足都不计为全对。已指定领域，先验两类各半，按完整题目汇总。上方每千份推算用的是另外的抽样和假设。</p>
+          <p>等长版在每道题内按最短稿截取共同的开头长度，最多 48 个字词单元。“原长 · 共同题”只保留有等长版的同一批题。截短也可能删掉句子和标点。19 组及以下的读数只作描述。区间按来源组重加权 2,000 次，不能涵盖其他生成系统和新作品的变化。</p>
+          <p>“原配对模型”随任务而变。中文计数说明版使用另经筛选的历史参照。只有符合公开条件的原配对提供盲看。提交给判读程序的材料不附真实来源或作者。切换题目时可复制浏览器地址，稍后回到同一题。</p>
+        </details>
+      </div>
+    </section>
+    <section id="edits" aria-labelledby="edit-label" hidden>
+      <div class="sectiontitle">
+        <div><div class="kicker">05 <b></b> 多轮编辑</div><h2 id="edit-label">同一批摘要，改得越多越像模型吗？</h2></div>
+        <p>对比原稿与八次改稿。编辑覆盖更多字句，平均分却可能降低。选择一个步骤，查看这一版得到的判断。</p>
+      </div>
+      <div class="box edit-box">
+        <div class="alert-options edit-options">
+          <label>对照范围<select id="edit-cohort"><option value="matched">三款模型共用的论文</option><option value="all">该模型的全部论文</option></select></label>
+          <label>编辑模型<select id="edit-engine"></select></label>
+          <label>查看版本<select id="edit-step"></select></label>
+        </div>
+        <div class="edit-grid">
+          <div class="edit-plot">
+            <div class="edit-legend"><span>平均来源分数</span><span>编辑覆盖率</span></div>
+            <div id="edit-graph"></div>
+            <div role="group" aria-label="选择编辑步骤" id="edit-axis"></div>
+            <p id="edit-foot" class="hint"></p>
+          </div>
+          <div id="edit-info" aria-live="polite" aria-atomic="true"></div>
+        </div>
+        <details id="edit-details">
+          <summary>查看九个版本的读数与计算方法</summary>
+          <div id="edit-rows"></div>
+          <p>历史原稿来自 2022 年以前的英文论文。OpAI-Bench 标注的是编辑操作覆盖的字符区间，可能保留了原来的字句。每个版本分别作来源判断，检测器只看该次提交的文字。</p>
+          <p>采用指定摘要领域的默认文字复核，先验各半。分数为各篇条件估计的平均值。区间按第一作者组重抽 1,000 次。篇目、长度、顺序和不同编辑模型的措辞均有影响。不能由分数推算机器写作占比。</p>
+        </details>
+      </div>
+    </section>
+    <section id="cinema" hidden aria-labelledby="cin-head">
+      <div class="sectiontitle">
+        <div><div class="kicker">06 <b></b> 剪辑与分镜</div><h2 id="cin-head">选最高分会改变节奏吗？</h2></div>
+        <p>给模型八项记录，固定两端。比较历史顺序和中间六项的所有排法，看看只挑最高分对轮换和节奏的影响。</p>
+      </div>
+      <div class="box cin-box">
+        <div class="cin-options">
+          <label>观察对象<select id="cin-track"><option value="scale">景别轮换</option><option value="duration">切镜时长</option><option value="distance">仅保留七种景别</option></select></label>
+          <label>影片年份与编号<select id="cin-film"></select></label>
+          <label>片内窗口<select id="cin-window"></select></label>
+          <label>顺序模型<select id="cin-model"><option value="two">按前两项预测</option><option value="one">按前一项预测</option></select></label>
+        </div>
+        <div class="cin-layout">
+          <div class="cin-example">
+            <div class="cin-top"><h3 id="cin-task"></h3><div class="cin-step">
+              <button type="button" id="cin-prev">上一组</button><button type="button" id="cin-next">下一组</button>
+            </div></div>
+            <div id="cin-human"></div>
+            <div id="cin-order" aria-live="polite" aria-atomic="true"></div>
+            <label class="cin-select">试选其他顺序<select id="cin-option"></select></label>
+            <p id="cin-note" class="hint"></p>
+          </div>
+          <div id="cin-avg"></div>
+        </div>
+        <details><summary>这些数字是怎么得到的？</summary>
+          <p>影片每秒的景别来自 Savardi、Kovács、Signoroni 和 Benini 的 CineScale 2021（CC BY 4.0）。合并相邻同类后，景别变化未必就是切镜。前景和插入不表示远近。时长来自 Cutting 团队的边界记录与 Melican 2020 年存档，按各片内部的时长排名分五档，同档不一定等长。两组影片各自计算。</p>
+          <p>每次为景别留出整位导演，为时长留出一个发行年份，用其余电影学习相邻两项或三项的马尔可夫模型。方案旁的百分数是给定首尾和可用类别时模型分配给这个顺序的概率，不能解释为作者或模型的来源概率。相同得分的最优方案等权。下拉顺序按得分排列，并列首选按序列编号排。全片统计先在每部影片内平均，再按片等权。</p>
+          <p id="cin-key" class="hint"></p>
+        </details>
+      </div>
+    </section>
+    <div id="methods"></div>
+  </section>
+  <section id="domains" hidden>
+    <div class="pagehead">
+      <div><div class="kicker">RESULTS <b></b> 留出测试</div><h1>领域对比</h1></div>
+      <p>选中一行即可查看抽样、误报、检出、跨来源表现和质量差异。清单内各领域等权，六个扩展领域单列。</p>
+    </div>
+    <div class="filters">
+      <div id="families" class="choices" aria-label="按研究大类筛选"></div>
+      <label class="sort">排序 <select id="sort">
+        <option value="default">清单顺序</option><option value="auc">AUC 从高到低</option>
+        <option value="coverage">判定率从高到低</option><option value="fpr">误报从高到低</option>
+        <option value="n">测试对数从多到少</option>
+      </select></label>
+    </div>
+    <div class="compare">
+      <div class="box forest">
+        <div class="row"><strong>来源区分度</strong><span class="hint">AUC 与 95% 区间</span></div>
+        <div class="axis"><span>领域</span><div><span>0</span><span>0.5</span><span>1</span></div><span>AUC</span><span>误报率</span></div>
+        <div id="domainrows"></div>
+        <div class="legend">
+          <span><i class="circle"></i><span class="engine-name"></span></span>
+          <span><i class="diamond"></i>单一规模指标</span>
+          <span>误报率按校准阈值统计，含拒判前全部样本</span>
+        </div>
+      </div>
+      <article id="detail" class="box" tabindex="-1"></article>
+    </div>
+  </section>
+  <section id="gallery" hidden>
+    <div class="pagehead">
+      <div><div class="kicker">SIDE BY SIDE <b></b> 可公开样本</div><h1>同题盲看</h1></div>
+      <p>每组包含一份历史材料和一份模型产物。先选出你认为来自模型的一份，或选“无法区分”。揭晓后可查看文字与图表的预测，或检查不同版面的放置效果。</p>
+    </div>
+    <div class="filters">
+      <div id="pair-filter" class="choices" aria-label="按材料筛选"></div>
+      <div class="switcher">
+        <button type="button" id="pair-prev" aria-label="上一组">←</button>
+        <label for="pair-index">第</label>
+        <input type="number" id="pair-index" value="1" min="1" step="1" inputmode="numeric">
+        <span id="pair-total"></span>
+        <button type="button" id="pair-next" aria-label="下一组">→</button>
+      </div>
+    </div>
+    <article class="box" id="pair" tabindex="-1">
+      <div id="pair-title" class="row"></div>
+      <div id="pair-task"></div>
+      <div id="pair-items" class="twin"></div>
+      <div id="pair-ballot" class="row">
+        <strong>哪一份来自模型？</strong>
+        <div class="options">
+          <button class="secondary" type="button" data-choice="0">材料 A</button>
+          <button class="secondary" type="button" data-choice="1">材料 B</button>
+          <button class="secondary" type="button" data-choice="2">无法区分</button>
+        </div>
+        <button class="link" type="button" data-choice="3">直接揭晓</button>
+      </div>
+      <section id="pair-answer" aria-live="polite" tabindex="-1"></section>
+    </article>
+    <div class="fineprint">
+      <span id="pair-played"></span>
+      <p id="pair-scope"></p>
+      <p>本页只记录当前页面里的第一次选择。刷新后清空，不会上传答案或把它当作人工标注。部分材料保留原作的时代用语和观点。</p>
+    </div>
+  </section>
+  <section id="analyze" hidden>
+    <div class="pagehead">
+      <div><div class="kicker">ANALYZE <b></b> 一次分析一份材料</div><h1>素材分析</h1></div>
+      <p>每次判断都列出可重算的支持和反对线索。材料很短、类型不明或证据矛盾时，结果可能为“证据不足”。</p>
+    </div>
+    <div class="workspace">
+      <div class="box form">
+        <div class="choices" id="input-modes">
+          <button type="button" data-input="demo">测试记录</button>
+          <button type="button" data-input="text">输入文字</button>
+          <button type="button" data-input="file">本机文件</button>
+        </div>
+        <div id="live-tips" hidden>
+          <strong>本页处于离线模式</strong>
+          <p>测试记录可以直接查看。分析自己的素材，请在安装依赖后从仓库目录启动本机服务，并打开终端显示的本机地址。</p>
+          <code>python -m turingbench.origin --serve</code>
+          <p>无需下载模型即可运行轻量对照。</p>
+          <code>python -m turingbench.origin --serve --engine reference</code>
+        </div>
+        <form id="analysis-form">
+          <label for="domain">材料类型</label>
+          <select id="domain"></select>
+          <div id="demo-input">
+            <div class="choices" id="sides"><button type="button" data-side="0">材料 A</button><button type="button" data-side="1">材料 B</button></div>
+            <p class="hint">同一个测试任务的两份材料，顺序已打乱。只显示提取的数值，回放已保存的预测。标签不参与推断。</p>
+          </div>
+          <div id="text-input" hidden>
+            <label for="material">文本、Python 或事件 JSON</label>
+            <textarea id="material" maxlength="20000" rows="8" placeholder="放入一段中英文文字，或一条按约定格式整理的操作记录"></textarea>
+            <div class="row"><span class="hint">建议明确领域</span><span class="hint" id="count">0 / 20,000</span></div>
+          </div>
+          <div id="file-input" hidden>
+            <label for="upload" class="drop"><b>选择一份本机素材</b><br>图片、PDF 单页、短视频、语音、文本或事件 JSON。<br>分镜可多选 6 至 8 张图片，按文件名排序。<br>总量不超过 64 MiB。</label>
+            <input id="upload" type="file" multiple>
+            <div id="filenames" class="hint"></div>
+            <div id="page-pick" hidden>
+              <label for="pdf-page">PDF 页码</label>
+              <input type="number" min="1" value="1" id="pdf-page" inputmode="numeric">
+              <p class="hint">请指定海报或幻灯片领域。只分析选中页，文字框可读取时另查位置。请仅打开可信文件。</p>
+            </div>
+          </div>
+          <div id="prior-control" hidden>
+            <div class="row"><label for="prior">模型来源先验</label><output for="prior" id="priorout">50%</output></div>
+            <input type="range" id="prior" min="1" max="99" value="50">
+            <div class="scale"><span>1%</span><span>50%</span><span>99%</span></div>
+          </div>
+          <label id="both-option" hidden>
+            <input type="checkbox" id="both-readers" autocomplete="off">
+            <span>再用逐段模型核对<small>保留两个估计，方向一致时才判定。需再加载一次模型。</small></span>
+          </label>
+          <div id="submitarea"><button class="primary wide" id="submit" type="submit">开始分析 <span>→</span></button>
+          <p class="hint">材料仅发往此电脑的本机服务，不写入研究数据集。二进制文件在解析后清理。</p></div>
+        </form>
+        <div id="error" role="alert" hidden></div>
+      </div>
+      <article class="box" aria-live="polite" id="result"></article>
+    </div>
+  </section>
+</main>
+<footer class="shell">
+  <b>TuringBench <span> / </span> Origin 24</b>
+  <span>仅供研究和辅助复核，不能单独用于认定违规或作者身份。</span>
+  <a href="https://github.com/Prism-Shadow/TuringBench/tree/work/three-stage-pipeline/research/origin24" target="_blank" rel="noreferrer">方法、数据与代码 ↗</a>
+</footer>
+<script type="application/json" id="study">/*__DATA__*/</script>
+<script>/*__SCRIPT__*/</script>
+</body>
+</html>

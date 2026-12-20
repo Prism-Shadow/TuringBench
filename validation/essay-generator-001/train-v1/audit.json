@@ -1,0 +1,9 @@
+{
+  "verified": true,
+  "plan_sha256": "ec643399612546222f9cda7baf0a9deb125475f7237758b15e48f7206098be11",
+  "works": 3,
+  "actual_calls": 9,
+  "max_calls": 15,
+  "validator_sha256": "f4539d6a5bd2b57d15c6e45004356c02350f8c9eeb4b3749a0557d19c64ec0c5",
+  "scope": "Request/body/edit/budget replay only; not semantic accuracy, independent human quality, source classification or RSI validation."
+}

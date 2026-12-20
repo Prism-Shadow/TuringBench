@@ -1,0 +1,11 @@
+{
+  "fixture_only": true,
+  "human_reviews_created": 0,
+  "checks": [
+    "Source reader: 20 cards and filter works under file://",
+    "Audit dashboard: two runs, explicit non-calibration, ten generation task rows",
+    "Private review: empty defaults, partial submission, typed JSON, draft round-trip, invalid quote rejection",
+    "Mobile width: no horizontal page overflow"
+  ],
+  "javascript_errors": []
+}

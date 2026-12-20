@@ -1,0 +1,237 @@
+[
+  {
+    "accuracy": 0.981675392670157,
+    "confident_accuracy": 0.9946666666666667,
+    "confusion": {
+      "abstract": 375,
+      "banter": 1,
+      "fiction": 1,
+      "open-qa": 5
+    },
+    "coverage": 0.981675392670157,
+    "domain": "abstract",
+    "n": 382,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.9403765690376569,
+    "confident_accuracy": 0.9708846584546472,
+    "confusion": {
+      "architecture": 899,
+      "localization": 2,
+      "open-qa": 14,
+      "personal-essay": 3,
+      "technical-blog": 38
+    },
+    "coverage": 0.9341004184100419,
+    "domain": "architecture",
+    "n": 956,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.6954350927246791,
+    "confident_accuracy": 0.7708737864077669,
+    "confusion": {
+      "architecture": 1,
+      "banter": 975,
+      "context-recall": 25,
+      "disagreement": 173,
+      "empathy": 201,
+      "fiction": 3,
+      "localization": 13,
+      "open-qa": 3,
+      "personal-essay": 6,
+      "technical-blog": 2
+    },
+    "coverage": 0.7346647646219686,
+    "domain": "banter",
+    "n": 1402,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.927437641723356,
+    "confident_accuracy": 0.9758883248730964,
+    "confusion": {
+      "banter": 21,
+      "context-recall": 818,
+      "copywriting": 1,
+      "disagreement": 18,
+      "empathy": 9,
+      "localization": 13,
+      "open-qa": 1,
+      "personal-essay": 1
+    },
+    "coverage": 0.8934240362811792,
+    "domain": "context-recall",
+    "n": 882,
+    "split": "test"
+  },
+  {
+    "accuracy": 1.0,
+    "confident_accuracy": 1.0,
+    "confusion": {
+      "copywriting": 1036
+    },
+    "coverage": 1.0,
+    "domain": "copywriting",
+    "n": 1036,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.7335664335664336,
+    "confident_accuracy": 0.8515406162464986,
+    "confusion": {
+      "architecture": 4,
+      "banter": 132,
+      "context-recall": 39,
+      "disagreement": 1049,
+      "empathy": 140,
+      "fiction": 4,
+      "localization": 15,
+      "open-qa": 18,
+      "personal-essay": 27,
+      "technical-blog": 2
+    },
+    "coverage": 0.7489510489510489,
+    "domain": "disagreement",
+    "n": 1430,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.7833935018050542,
+    "confident_accuracy": 0.8650852483320979,
+    "confusion": {
+      "banter": 167,
+      "context-recall": 24,
+      "copywriting": 1,
+      "disagreement": 127,
+      "empathy": 1302,
+      "fiction": 3,
+      "localization": 7,
+      "open-qa": 11,
+      "personal-essay": 19,
+      "technical-blog": 1
+    },
+    "coverage": 0.8116726835138387,
+    "domain": "empathy",
+    "n": 1662,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.9100441501103753,
+    "confident_accuracy": 0.9590316573556797,
+    "confusion": {
+      "architecture": 3,
+      "banter": 5,
+      "context-recall": 2,
+      "disagreement": 7,
+      "empathy": 5,
+      "fiction": 1649,
+      "localization": 20,
+      "open-qa": 29,
+      "personal-essay": 92
+    },
+    "coverage": 0.8890728476821192,
+    "domain": "fiction",
+    "n": 1812,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.9373996789727127,
+    "confident_accuracy": 0.987072945521699,
+    "confusion": {
+      "banter": 2,
+      "context-recall": 24,
+      "disagreement": 12,
+      "empathy": 12,
+      "fiction": 5,
+      "localization": 1168,
+      "open-qa": 11,
+      "personal-essay": 3,
+      "technical-blog": 9
+    },
+    "coverage": 0.8691813804173355,
+    "domain": "localization",
+    "n": 1246,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.911386593204775,
+    "confident_accuracy": 0.9571209800918836,
+    "confusion": {
+      "abstract": 2,
+      "architecture": 9,
+      "banter": 28,
+      "context-recall": 6,
+      "copywriting": 1,
+      "disagreement": 25,
+      "empathy": 24,
+      "fiction": 21,
+      "localization": 21,
+      "open-qa": 1985,
+      "personal-essay": 43,
+      "technical-blog": 13
+    },
+    "coverage": 0.8994490358126722,
+    "domain": "open-qa",
+    "n": 2178,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.8046511627906977,
+    "confident_accuracy": 0.8774373259052924,
+    "confusion": {
+      "architecture": 4,
+      "banter": 1,
+      "context-recall": 1,
+      "disagreement": 14,
+      "empathy": 9,
+      "fiction": 77,
+      "localization": 3,
+      "open-qa": 52,
+      "personal-essay": 692,
+      "technical-blog": 7
+    },
+    "coverage": 0.8348837209302326,
+    "domain": "personal-essay",
+    "n": 860,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.8434466019417476,
+    "confident_accuracy": 0.8934993084370678,
+    "confusion": {
+      "architecture": 89,
+      "disagreement": 1,
+      "fiction": 3,
+      "localization": 6,
+      "open-qa": 22,
+      "personal-essay": 8,
+      "technical-blog": 695
+    },
+    "coverage": 0.8774271844660194,
+    "domain": "technical-blog",
+    "n": 824,
+    "split": "test"
+  },
+  {
+    "accuracy": 0.22077922077922077,
+    "confident_accuracy": 0.2529182879377432,
+    "confusion": {
+      "banter": 2,
+      "context-recall": 2,
+      "copywriting": 1,
+      "disagreement": 8,
+      "empathy": 9,
+      "fiction": 21,
+      "localization": 66,
+      "open-qa": 237,
+      "personal-essay": 14,
+      "technical-blog": 102
+    },
+    "coverage": 0.5562770562770563,
+    "domain": "technical-blog",
+    "n": 462,
+    "split": "external"
+  }
+]

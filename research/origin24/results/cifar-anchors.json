@@ -1,0 +1,49 @@
+{
+  "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+  "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+  "candidate_fields": [
+    "batch",
+    "zero_based_row",
+    "cifar_label",
+    "sum_absolute_rgb_difference"
+  ],
+  "mapping_sha256": "6d7d661a56294b9382bd95d1cc468effa4af5104289f5dbe38778282ed9bb1b6",
+  "matches": {
+    "test": {
+      "human": 10000,
+      "human_exact": 1523,
+      "human_within_3": 9862,
+      "human_within_5": 9994,
+      "model": 10000,
+      "model_exact": 0,
+      "model_within_5": 0,
+      "released": 9962,
+      "released_exact": 1519,
+      "released_unique": 9956,
+      "released_within_3": 9825,
+      "released_within_5": 9956,
+      "same_partition": 9994,
+      "unique": 9994
+    },
+    "train": {
+      "human": 50000,
+      "human_exact": 7488,
+      "human_within_3": 49354,
+      "human_within_5": 49980,
+      "model": 50000,
+      "model_exact": 0,
+      "model_within_5": 0,
+      "released": 48691,
+      "released_exact": 7278,
+      "released_unique": 48671,
+      "released_within_3": 48065,
+      "released_within_5": 48671,
+      "same_partition": 49980,
+      "unique": 49980
+    }
+  },
+  "mean_error_threshold": 5,
+  "reused_unique": 0,
+  "total_released": 58653,
+  "unique_anchors": 58627
+}

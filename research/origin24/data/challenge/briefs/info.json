@@ -1,0 +1,27 @@
+{
+  "challenge": "f24601d5fbf360c80dfe1cdc7f9af7c0d425af7b985d57d1c13edafeb9d3e603",
+  "files": {
+    "attributes": "eb0e80f59957ca63422447b465b090cd45ce65a698300848088d223ddcc78d63",
+    "products": "2a7c1891efe509a538f3f0d68641db309b5925186a9193753b95c1cc5e65eca8",
+    "windows": "b78f12cc3478e8b48d72df281506ed1373b40d6499a13da18dd3ccef68544ec9"
+  },
+  "filters": [
+    "all",
+    "attributes",
+    "strict"
+  ],
+  "k": 6,
+  "originals": "92ee002f6f83ce124f48ecce59eb3a131e2595c48e71a7c79d23924b3e0a1ee4",
+  "pairs": {
+    "attributes": 23723,
+    "windows": 55978
+  },
+  "sources": [
+    "original",
+    "ai",
+    "glm9",
+    "ministral14",
+    "qwen9"
+  ],
+  "units": 96
+}

@@ -1,0 +1,18 @@
+{
+  "deps": {
+    "adapter": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+    "domain": "technical-blog",
+    "reference": "e7278714ffa6cc2b74ad8b89027bd48f033a7285c0351d589066d2bb6dd61ea4",
+    "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10"
+  },
+  "direct": {
+    "blockers": [],
+    "calibration_fpr": 0.0425531914893617,
+    "calibration_tpr": 0.9787234042553191,
+    "dev_auc": 0.9844679924517347,
+    "high": 0.14436927985983863,
+    "low": 0.5661454205496832,
+    "offset": -0.7566614282372655,
+    "slope": 0.5844588529404803
+  }
+}

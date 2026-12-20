@@ -1,0 +1,90 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-tech-git",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "architecture",
+  "domain_name": "算法与架构文档",
+  "title": "工作区、暂存区与仓库",
+  "reference_language": "en",
+  "output_language": "en",
+  "prompt_language": "zh",
+  "status": "hold",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://aosabook.org/en/v2/git.html",
+    "fetched_at": "2026-12-06T03:02:43.947126+00:00",
+    "sha256": "f64ebfd8ef993f346e81d7f42fed7eebca642b738af6c78bf9e6cb4b627c38e2",
+    "bytes": 31255,
+    "github_blob_sha": null,
+    "cache_file": "aosa-git.html",
+    "title": "Git",
+    "author": "Susan Potter",
+    "publication_date": "2012",
+    "license": "CC BY 3.0（AOSA 网站）",
+    "license_url": "https://aosabook.org/en/",
+    "source_group": "aosa-author:Susan Potter",
+    "human_evidence": "图书章节具名作者及历史出版系列；原始正文可读取。",
+    "event_type": "technical_exposition",
+    "evidence_level": "documentary_pending_independent_audit"
+  },
+  "selection": {
+    "reason": "有署名、开放许可和可定位章节；解释过程可逐段核对。",
+    "limitations": [
+      "英文原作；中文提示词要求生成英文，避免把译文与原作直接盲比。",
+      "历史技术说明须按指定版本/范围复核，公开教材存在训练污染风险。",
+      "原文 6.5 中 git add 后仓库不变的表述不严谨；另 6.3 把 three-way merge 与三父提交混同。保留为技术纠错候选，不能直接充当正确性金标准。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "6.5.",
+    "files": [
+      {
+        "path": "02_questions/writing/architecture/public/pub-tech-git/reference.txt",
+        "sha256": "af4bc72b836b986ad6d6d48657e64c4bdf188155c4be9aa01244a7bf01aa975f",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/architecture/public/pub-tech-git/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "git add 会写入对象并更新索引，不能宣称仓库完全无变化",
+      "初始分支未有提交时的状态准确",
+      "示例应在隔离临时仓库中复现"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/architecture/public/pub-tech-git/record.json",
+  "quality_selection": {
+    "tier": "human_control",
+    "basis": "可验证的真人行为或真实课程材料；没有证据表明达到优秀创作者代表作的质量。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

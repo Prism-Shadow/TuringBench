@@ -1,0 +1,95 @@
+{
+  "schema": "essay-audit-calibration-report/1",
+  "package_sha256": "09297611a5f087f00f01c23cd12919cc233acbf1cd0a5a9abf90130ef7ab4860",
+  "model_plan_sha256": "9445d0380ad83350f7cdeb9b814e805240b5cd436190ceae4fb793b87c7274db",
+  "stage": "development_pilot",
+  "planned_cases": 15,
+  "source_groups": 5,
+  "human_review": {
+    "submissions_including_corrections": 0,
+    "current_reviewers": 0,
+    "eligible_reviewers": 0,
+    "independence": "self_attested_not_identity_verified",
+    "double_reviewed": 0,
+    "exact_axis_and_severity_agreements": 0,
+    "adjudication_needed": [],
+    "unresolved_cases": 15
+  },
+  "resolved_human_labels": 0,
+  "gold_statuses": {},
+  "metrics": {
+    "serious_errors_among_auto_candidates": {
+      "errors": 0,
+      "total": 0,
+      "labelled": 0,
+      "rate": null,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "serious_defect_escape": {
+      "errors": 0,
+      "total": 0,
+      "labelled": 0,
+      "rate": null,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "normal_false_alarm": {
+      "errors": 0,
+      "total": 0,
+      "labelled": 0,
+      "rate": null,
+      "one_sided_95_upper": null,
+      "bound_applicability": "missing_labels_or_correlated_groups_or_empty_denominator"
+    },
+    "automation_coverage": 0.0,
+    "failed_or_missing_cases": 15,
+    "human_time_saving": null
+  },
+  "gate_checks": {
+    "approved_serious_error_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "serious_defect_escape_bound": {
+      "value": null,
+      "limit": 0.01,
+      "status": "pending"
+    },
+    "normal_false_alarm_point_rate": {
+      "value": null,
+      "limit": 0.05,
+      "status": "pending"
+    },
+    "automation_coverage": {
+      "value": 0.0,
+      "minimum": 0.7,
+      "status": "not_met"
+    },
+    "human_time_saving": {
+      "value": null,
+      "minimum": 0.5,
+      "status": "pending"
+    },
+    "held_out_test": {
+      "status": "pending",
+      "reason": "This package is explicitly development data"
+    },
+    "complete_independent_labels": {
+      "status": "pending"
+    }
+  },
+  "acceptance_claim": "not_established",
+  "automatic_release_enabled": false,
+  "metrics_complete": false,
+  "remaining": [
+    "Independent human votes and adjudication for unresolved cases",
+    "Representative 100-200 case calibration; current variants are correlated",
+    "Freeze routing and new-author final test before seeing outcomes",
+    "Meet both serious-error bounds in their own denominators",
+    "Measure comparable baseline and assisted human time",
+    "Run shadow review and ongoing random audits"
+  ],
+  "scope_note": "Content labels do not validate source D, human-likeness, readability, or factual truth of the source."
+}

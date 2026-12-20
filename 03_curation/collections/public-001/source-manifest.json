@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "ami-download",
+    "url": "https://groups.inf.ed.ac.uk/ami/download/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:24.877675+00:00",
+    "cache_file": "ami-download.html",
+    "bytes": 15655,
+    "sha256": "b1ac1a1828f742137b3b784db0a427b9f87c3d1f4715d081a84a66d3e24f69ac"
+  },
+  {
+    "id": "ami-license",
+    "url": "https://groups.inf.ed.ac.uk/ami/corpus/license.shtml",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:31.126668+00:00",
+    "cache_file": "ami-license.html",
+    "bytes": 30267,
+    "sha256": "2b5328846c1db44dad89e473ae74a7497ff2a637efaceb83a2d45148eb5db5a6"
+  },
+  {
+    "id": "ami-manual",
+    "url": "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:04:00.143949+00:00",
+    "cache_file": "ami-manual.zip",
+    "bytes": 22887865,
+    "sha256": "b56e5babb2496b8795deeeda7e71178d7fbc9963f94276cf2a3f4b56ebbc9f9d"
+  },
+  {
+    "id": "aosa-crawler",
+    "url": "https://aosabook.org/en/500L/a-web-crawler-with-asyncio-coroutines.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:44.721814+00:00",
+    "cache_file": "aosa-crawler.html",
+    "bytes": 86337,
+    "sha256": "66a22832cbde8e8d3c0ce3614c6fa4bfc217e4aa67299dadadf53417fc1839fc"
+  },
+  {
+    "id": "aosa-git",
+    "url": "https://aosabook.org/en/v2/git.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:43.947126+00:00",
+    "cache_file": "aosa-git.html",
+    "bytes": 31255,
+    "sha256": "f64ebfd8ef993f346e81d7f42fed7eebca642b738af6c78bf9e6cb4b627c38e2"
+  },
+  {
+    "id": "aosa-interpreter",
+    "url": "https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:45.359461+00:00",
+    "cache_file": "aosa-interpreter.html",
+    "bytes": 84571,
+    "sha256": "1e145c210c29f79792e522efff526f3f759aeeb3d6d2f73aadce96b9e478c6eb"
+  },
+  {
+    "id": "aosa-llvm",
+    "url": "https://aosabook.org/en/v1/llvm.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:43.630157+00:00",
+    "cache_file": "aosa-llvm.html",
+    "bytes": 48699,
+    "sha256": "45a4e406d7e480f0889e2da8a7533c5953fd49b786022676498dd6de350a3d9b"
+  },
+  {
+    "id": "aosa-server",
+    "url": "https://aosabook.org/en/500L/a-simple-web-server.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:45.700496+00:00",
+    "cache_file": "aosa-server.html",
+    "bytes": 47831,
+    "sha256": "82c27107e2ea25fe4d262390c95d9e54aec7431d11c5f834804b2e9ae547c49d"
+  },
+  {
+    "id": "aosa",
+    "url": "https://aosabook.org/en/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:20.532429+00:00",
+    "cache_file": "aosa.html",
+    "bytes": 26181,
+    "sha256": "ef1c1fc2ad2453b88964aaa977cb5b104a575b9467428825ecaf762db06f7c52"
+  },
+  {
+    "id": "atari-head",
+    "url": "https://zenodo.org/api/records/3451402",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:36.521697+00:00",
+    "cache_file": "atari-head.json",
+    "bytes": 16911,
+    "sha256": "6e743623b49b90285563e4c1fc989c1d367b00fee4579b99f21f931f4074b01c"
+  },
+  {
+    "id": "cdh-slides",
+    "url": "https://zenodo.org/api/records/8210137/files/CDH2022.pdf/content",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:12:17.788084+00:00",
+    "cache_file": "cdh-slides.pdf",
+    "bytes": 4514850,
+    "sha256": "f2a5309c9bef35bcb4401521d246dbe4143ed7a3ec89391f42ab6763914fce64"
+  },
+  {
+    "id": "cedric-slides",
+    "url": "https://raw.githubusercontent.com/Z3tt/bespokeDS/master/docs/presentation.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:13:41.277809+00:00",
+    "cache_file": "cedric-slides.pdf",
+    "bytes": 40328101,
+    "sha256": "1046bbc0cafc7fe1591522e0dcdbfc8866b818710d14c9f5306e8bd43bbb1a4a"
+  },
+  {
+    "id": "irc-a",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/train/2004-12-25.train-c.raw.txt",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-a.txt",
+    "bytes": 101296,
+    "sha256": "8ec6001087dadf312ed68453e735ca385ba334775413040247a135f8830caeb0"
+  },
+  {
+    "id": "irc-b",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/train/2005-02-06.train-c.raw.txt",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-b.txt",
+    "bytes": 93553,
+    "sha256": "640e0ea407fbe6012aae85220eee884928ddd58af237577b7c77917752398827"
+  },
+  {
+    "id": "irc-c",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/ubuntu-meeting.0.ascii.txt",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-c.txt",
+    "bytes": 115982,
+    "sha256": "70e9a8e411d9457f2b17cf62f965c7a60126fbd3e25483ac04d63bbf16dec1fa"
+  },
+  {
+    "id": "irc-extra-readme",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/new-domains/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-extra-readme.txt",
+    "bytes": 1788,
+    "sha256": "d65e47fec243c6c792ba8903e4ee49c170098864829c98b9decf030b11db0f33"
+  },
+  {
+    "id": "irc-license",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/LICENSE-data.txt",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-license.txt",
+    "bytes": 18650,
+    "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+  },
+  {
+    "id": "irc-readme",
+    "url": "https://github.com/jkkummerfeld/irc-disentanglement/blob/master/data/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "irc-readme.txt",
+    "bytes": 4914,
+    "sha256": "a965192a07933a50a2b238c13cd88f4d55376016fe2736cfec9c4aec4f7220d8"
+  },
+  {
+    "id": "lamb-text",
+    "url": "https://www.gutenberg.org/ebooks/10343.txt.utf-8",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:46.318859+00:00",
+    "cache_file": "lamb-text.txt",
+    "bytes": 1162856,
+    "sha256": "add9b3bc1ebd00a3d2bd66b179c4aa85945dd497f28da9c3e0086e26200c6c92"
+  },
+  {
+    "id": "loc-bookmark",
+    "url": "https://www.loc.gov/item/2011645389/?fo=json",
+    "status": "failed",
+    "fetched_at": "2026-12-06",
+    "cache_file": null,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.loc.gov/item/2011645389/?fo=json"
+  },
+  {
+    "id": "loc-posters",
+    "url": "https://www.loc.gov/free-to-use/wpa-posters/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:20.858643+00:00",
+    "cache_file": "loc-posters.html",
+    "bytes": 71264,
+    "sha256": "cd3fe07f46e884ed8c611236eca2868f53152c7d9175daef2cbb9862a4ffed27"
+  },
+  {
+    "id": "loc-workcare",
+    "url": "https://www.loc.gov/item/98517388/?fo=json",
+    "status": "failed",
+    "fetched_at": "2026-12-06",
+    "cache_file": null,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.loc.gov/item/98517388/?fo=json"
+  },
+  {
+    "id": "loc-zoo",
+    "url": "https://www.loc.gov/item/94502738/?fo=json",
+    "status": "failed",
+    "fetched_at": "2026-12-06",
+    "cache_file": null,
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.loc.gov/item/94502738/?fo=json"
+  },
+  {
+    "id": "luxun-text",
+    "url": "https://www.gutenberg.org/ebooks/25271.txt.utf-8",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:43.145612+00:00",
+    "cache_file": "luxun-text.txt",
+    "bytes": 129898,
+    "sha256": "25ddb5c8ae34764e9e4995c3eee783d08a576ae5ed569030969593180057bcb4"
+  },
+  {
+    "id": "mc-dialogue",
+    "url": "https://github.com/prashant-jayan21/minecraft-dialogue-models/blob/master/data/logs/data-3-30/dialogue-with-actions.txt",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "mc-dialogue.txt",
+    "bytes": 62582,
+    "sha256": "a44f97931d2227f887a7765a9113d5da95f456e96bc441d6e3e5c3ff41276f96"
+  },
+  {
+    "id": "mc-readme",
+    "url": "https://github.com/prashant-jayan21/minecraft-dialogue-models/blob/master/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "mc-readme.txt",
+    "bytes": 13752,
+    "sha256": "db88d723b89fb25971da0c3cca37590d9cd3349084dff49c61b684ae6da4c822"
+  },
+  {
+    "id": "minard-image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:12:06.769653+00:00",
+    "cache_file": "minard-image.png",
+    "bytes": 687027,
+    "sha256": "8d48041171daa9d9a29bb97a7c69855f863b286d55f752779fd2bf3c25b41da6"
+  },
+  {
+    "id": "minard-page",
+    "url": "https://commons.wikimedia.org/wiki/File:Minard.png",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:36.076759+00:00",
+    "cache_file": "minard-page.html",
+    "bytes": 140936,
+    "sha256": "2b951a7fe34da07de427089ee885af931d23c168e90cec33e3faa2ae30b7a402"
+  },
+  {
+    "id": "minecraft-detail",
+    "url": "https://juliahmr.cs.illinois.edu/Minecraft/ACL2019.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:46.190836+00:00",
+    "cache_file": "minecraft-detail.html",
+    "bytes": 8515,
+    "sha256": "deb222488ff1b4310be0b17971f27ed4cc92e69ae14d09124a481bb160b0b45c"
+  },
+  {
+    "id": "minecraft-index",
+    "url": "https://juliahmr.cs.illinois.edu/Minecraft/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:24.008093+00:00",
+    "cache_file": "minecraft-index.html",
+    "bytes": 2397,
+    "sha256": "9884a6a6fc7d0550be1db15465c0b9cda16776618cd53f008603cbf0364a7a76"
+  },
+  {
+    "id": "mit-economics-1-pdf",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/8d2727df9d3394021435e575cc8d68e0_MIT14_581S13_Lecslides1.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:21.650475+00:00",
+    "cache_file": "mit-economics-1-pdf.pdf",
+    "bytes": 194276,
+    "sha256": "1a4ed6e217591d87e2119ce40aee47944babd95284fc2bc0f2aaa45cd2d648d4"
+  },
+  {
+    "id": "mit-economics-1",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/resources/mit14_581s13_lecslides1/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:35.237594+00:00",
+    "cache_file": "mit-economics-1.html",
+    "bytes": 56993,
+    "sha256": "b2c73e7da09ccc8a0f41885f107e3d561724f7f9c238bbf335c9881c883bb0f3"
+  },
+  {
+    "id": "mit-economics-2-pdf",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/4076410187ddaf4db233e02110ba4a59_MIT14_581S13_Lecslides2.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:21.736131+00:00",
+    "cache_file": "mit-economics-2-pdf.pdf",
+    "bytes": 225940,
+    "sha256": "cd195ddbbfa20fbe2009bf0269126a694dcfacbdf28859fe2372c32e76882abe"
+  },
+  {
+    "id": "mit-economics-2",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/resources/mit14_581s13_lecslides2/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:35.331688+00:00",
+    "cache_file": "mit-economics-2.html",
+    "bytes": 56993,
+    "sha256": "2631354a88047a0364037fba2069da125a6d42c8eb779fdcf69eaf5a37be1ada"
+  },
+  {
+    "id": "mit-economics-3-pdf",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/27f554c5ae52e38540fecf338c3d7119_MIT14_581S13_Lecslides3.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:21.990346+00:00",
+    "cache_file": "mit-economics-3-pdf.pdf",
+    "bytes": 271608,
+    "sha256": "cc45346c74491d7971b3ceebe845e7990f0946c590d78d5e79c8a7e85a1109cf"
+  },
+  {
+    "id": "mit-economics-3",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/resources/mit14_581s13_lecslides3/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:35.349449+00:00",
+    "cache_file": "mit-economics-3.html",
+    "bytes": 56993,
+    "sha256": "00489f626a94bbf41008a5b788f60c344da73dde02d4d912aa6735562967cb3e"
+  },
+  {
+    "id": "mit-economics-4-pdf",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/12a5a72a57c5cb21fc5dc3c6af00bcbf_MIT14_581S13_Lecslides4.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:22.330874+00:00",
+    "cache_file": "mit-economics-4-pdf.pdf",
+    "bytes": 213166,
+    "sha256": "0a61c1f96f26e82333f3ddb08fe91760f3087e804263e372077679fa069370f4"
+  },
+  {
+    "id": "mit-economics-4",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/resources/mit14_581s13_lecslides4/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:35.909038+00:00",
+    "cache_file": "mit-economics-4.html",
+    "bytes": 56993,
+    "sha256": "3bd013719ade96094edc6c57d336d3ec4fd2a56e2acc7235849ad5e2f8890784"
+  },
+  {
+    "id": "mit-economics-5-pdf",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/b3ce546caa2bd5bf0ec9f6316179cff4_MIT14_581S13_Lecslides5.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.050737+00:00",
+    "cache_file": "mit-economics-5-pdf.pdf",
+    "bytes": 809939,
+    "sha256": "107fefff3d5dca2c0410f1e39c476c561b574c9ef2e304c031f05e8caade3779"
+  },
+  {
+    "id": "mit-economics-5",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/resources/mit14_581s13_lecslides5/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:35.889963+00:00",
+    "cache_file": "mit-economics-5.html",
+    "bytes": 56993,
+    "sha256": "b22cce49ee5c9d3dbe1f93a56db1d8dceaa4de55237e41f4cc5521a22f3e8300"
+  },
+  {
+    "id": "mit-economics",
+    "url": "https://ocw.mit.edu/courses/14-581-international-economics-i-spring-2013/pages/lecture-slides/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:19.874426+00:00",
+    "cache_file": "mit-economics.html",
+    "bytes": 60731,
+    "sha256": "ccc0d3f055176da017b6799efa30d4a09d0fa9f7e3b309e849680ed2c80b607c"
+  },
+  {
+    "id": "mit-marketing-1-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/bae6d8fa5e4036f0a1dbcedcae7b473f_session1.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.129950+00:00",
+    "cache_file": "mit-marketing-1-pdf.pdf",
+    "bytes": 702084,
+    "sha256": "1974056e2a8c02e9bfa2b0cf0b5611b47627c8538acaa7dec78a966cb5840cc8"
+  },
+  {
+    "id": "mit-marketing-1",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session1/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:33.258232+00:00",
+    "cache_file": "mit-marketing-1.html",
+    "bytes": 59080,
+    "sha256": "5cc5282ae361ae1e5313ea7edd55ad09a4ca50cd92590c1af12b7f5a5cc4a76f"
+  },
+  {
+    "id": "mit-marketing-2-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/8148720a64c449f704bbc93d133d23d2_session2.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.029481+00:00",
+    "cache_file": "mit-marketing-2-pdf.pdf",
+    "bytes": 301644,
+    "sha256": "053ae88f010c67912fc2967e213e45faddfb1bcf7f401ac4a0af92d9e5c36b96"
+  },
+  {
+    "id": "mit-marketing-2",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session2/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.210965+00:00",
+    "cache_file": "mit-marketing-2.html",
+    "bytes": 59309,
+    "sha256": "ffc0b315fd9a417f4e2b85219d3936daea6e1a955cf34ed2d5057e0734e60b07"
+  },
+  {
+    "id": "mit-marketing-3-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/980765047dc49a5c9bad209808970edf_session4.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.954747+00:00",
+    "cache_file": "mit-marketing-3-pdf.pdf",
+    "bytes": 355196,
+    "sha256": "426c2a19d10625072042b4fc5ff992e094151923e6e0de3a49edfe96b4de51db"
+  },
+  {
+    "id": "mit-marketing-3",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session4/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.165176+00:00",
+    "cache_file": "mit-marketing-3.html",
+    "bytes": 59184,
+    "sha256": "2aab35b4eb63c725e836ea1474febb5c4effb3e4ec4fa0a28650b22aad98f2f0"
+  },
+  {
+    "id": "mit-marketing-4-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/69978c0b031d140cb4be76e89740214f_session5.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.510710+00:00",
+    "cache_file": "mit-marketing-4-pdf.pdf",
+    "bytes": 205465,
+    "sha256": "820373c7e7973a1a2d531cb3ab475076ee645f1a97d042ef66a722b87e83f9c8"
+  },
+  {
+    "id": "mit-marketing-4",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session5/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.404324+00:00",
+    "cache_file": "mit-marketing-4.html",
+    "bytes": 58977,
+    "sha256": "189e987e529516413bda972752d5a4168437dcf65cf4fbeb32967081cfa3f702"
+  },
+  {
+    "id": "mit-marketing-5-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/4e30eec05db3832728dcca533c270bab_session6.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:23.848090+00:00",
+    "cache_file": "mit-marketing-5-pdf.pdf",
+    "bytes": 774201,
+    "sha256": "6a51fb0696b03ace734bbd142366c6dd8fd0be52a747e7244abd8cbe8144369d"
+  },
+  {
+    "id": "mit-marketing-5",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session6/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.724080+00:00",
+    "cache_file": "mit-marketing-5.html",
+    "bytes": 59316,
+    "sha256": "259cf8458147ad459e9f31433d397a5f69481880a75528f1713aa40d5d550801"
+  },
+  {
+    "id": "mit-marketing-6-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/9fd26a053ed7d04ba13810f2d9ce5dbd_session7.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:24.040721+00:00",
+    "cache_file": "mit-marketing-6-pdf.pdf",
+    "bytes": 73776,
+    "sha256": "6185f56b9f5e04bba348414e53631b4386bc2dfa06a4ea2a3ae66b78188ff235"
+  },
+  {
+    "id": "mit-marketing-6",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session7/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.741642+00:00",
+    "cache_file": "mit-marketing-6.html",
+    "bytes": 59190,
+    "sha256": "ab2414d9852d7c168937d6a8f68042ece92c78e1b6a9b736c3d81f004e4c4848"
+  },
+  {
+    "id": "mit-marketing-7-pdf",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/f60359aece6dd5cabd59541b44408750_session8.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:24.378137+00:00",
+    "cache_file": "mit-marketing-7-pdf.pdf",
+    "bytes": 153529,
+    "sha256": "ae84e7ab5572632e44b15ce2f3ca7c21da2e9f595aa18284c08d78b4fa8b09c5"
+  },
+  {
+    "id": "mit-marketing-7",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/resources/session8/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:34.851545+00:00",
+    "cache_file": "mit-marketing-7.html",
+    "bytes": 59302,
+    "sha256": "208b6ff71283a21da33428d9dfd1ce093f81ca2a447dce41e674ebcd07e1bfcd"
+  },
+  {
+    "id": "mit-marketing",
+    "url": "https://ocw.mit.edu/courses/15-835-entrepreneurial-marketing-spring-2002/pages/lecture-notes/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:19.382026+00:00",
+    "cache_file": "mit-marketing.html",
+    "bytes": 58930,
+    "sha256": "2c46788c272fefee6b7208bad20988597b19c20bc3feb209d4078da39a539434"
+  },
+  {
+    "id": "mit-policy-1-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/7b70ed815a926bc847189d5d285e326f_MITESD_864S13_lecture1.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:26.083388+00:00",
+    "cache_file": "mit-policy-1-pdf.pdf",
+    "bytes": 1122985,
+    "sha256": "e295c18487687ffef087d5afb0a423786ee8f4cf455b5aed8469cf048ccbe4c9"
+  },
+  {
+    "id": "mit-policy-1",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture1/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:31.107531+00:00",
+    "cache_file": "mit-policy-1.html",
+    "bytes": 92255,
+    "sha256": "d80083a6ed20fd0b1e97fad2747d67b156a1602b4918068c1f263a122e4e1881"
+  },
+  {
+    "id": "mit-policy-2-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/eba4eb6e6efab8cecb171c6988d3ab7a_MITESD_864S13_lecture2.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:25.384888+00:00",
+    "cache_file": "mit-policy-2-pdf.pdf",
+    "bytes": 652943,
+    "sha256": "61767d3aaade973c8596b06a47748dcecc0c0a5bae68bc9fde37e22e5e1e808e"
+  },
+  {
+    "id": "mit-policy-2",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture2/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:31.346520+00:00",
+    "cache_file": "mit-policy-2.html",
+    "bytes": 92071,
+    "sha256": "502863942bf1b8884936e9378eb7b71ff40413f0a7798163fb2655b6a242c51c"
+  },
+  {
+    "id": "mit-policy-3-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/b4357c3b59c2746301cd5478386f4ac3_MITESD_864S13_lecture3.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:26.025751+00:00",
+    "cache_file": "mit-policy-3-pdf.pdf",
+    "bytes": 1416420,
+    "sha256": "3fc02275aae3484d8f8a87a4f1817e9f3df7ad2b7c16deb324b6afcb21955053"
+  },
+  {
+    "id": "mit-policy-3",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture3/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:31.409743+00:00",
+    "cache_file": "mit-policy-3.html",
+    "bytes": 92102,
+    "sha256": "6974c550323f64cd233a11695c030d0e74525cb33b9758024bcd9ab30e36fd1a"
+  },
+  {
+    "id": "mit-policy-4-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/d9188db548d756294bfd6e3e6db75908_MITESD_864S13_lecture5.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:26.869516+00:00",
+    "cache_file": "mit-policy-4-pdf.pdf",
+    "bytes": 914864,
+    "sha256": "528382a490280d8682fd8a16dc4b4afd3025f5e87d1cf37966ee87608a129cac"
+  },
+  {
+    "id": "mit-policy-4",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture5/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:31.764458+00:00",
+    "cache_file": "mit-policy-4.html",
+    "bytes": 92231,
+    "sha256": "0ee10f9544091014e3c16c6d817e3e249f5c52dcba538788dca79bc77e10bedf"
+  },
+  {
+    "id": "mit-policy-5-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/84084116f9370114bc18a54c08940250_MITESD_864S13_lecture7.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:27.079388+00:00",
+    "cache_file": "mit-policy-5-pdf.pdf",
+    "bytes": 2637924,
+    "sha256": "9e9d8a0b641f84bbcf0d76f7a91f17adc68cd91f1d9d3f557c72a7f66ff3a9a6"
+  },
+  {
+    "id": "mit-policy-5",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture7/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:31.878437+00:00",
+    "cache_file": "mit-policy-5.html",
+    "bytes": 92352,
+    "sha256": "df92e509f45ed79bd18767d3f74500a4ebf3df102fb5accd8dcbfa6f1dd25704"
+  },
+  {
+    "id": "mit-policy-6-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/5124bdeef9b2df6208ee15c8e0de758f_MITESD_864S13_lecture8.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:27.849727+00:00",
+    "cache_file": "mit-policy-6-pdf.pdf",
+    "bytes": 1109490,
+    "sha256": "fba9258500fa956ed34c164afc04aa22f4fb6987700a9aceeb6e923ae779feb0"
+  },
+  {
+    "id": "mit-policy-6",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture8/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:32.302082+00:00",
+    "cache_file": "mit-policy-6.html",
+    "bytes": 92142,
+    "sha256": "099d830e834b46f363645190c806354431feb092982cd5182859c91c5579a64e"
+  },
+  {
+    "id": "mit-policy-7-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/e548adcdd1d9cefd0ca9a660c24a90a4_MITESD_864S13_lecture12.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:30.725614+00:00",
+    "cache_file": "mit-policy-7-pdf.pdf",
+    "bytes": 1515025,
+    "sha256": "a94d3a54ae39273e339f5493f20890aa888da10c209f87515d9545f127d7d7d5"
+  },
+  {
+    "id": "mit-policy-7",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture12/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:32.952211+00:00",
+    "cache_file": "mit-policy-7.html",
+    "bytes": 92059,
+    "sha256": "54f2720703adbaff2170dd9a538df16482c192188a301a8593bb06d1dc97ca15"
+  },
+  {
+    "id": "mit-policy-8-pdf",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/faa95fc6ec76aa0493bd158bb8a3fede_MITESD_864S13_lecture14.pdf",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:29.956685+00:00",
+    "cache_file": "mit-policy-8-pdf.pdf",
+    "bytes": 1126937,
+    "sha256": "7329690af4661cdeda10c2985ad9c95ccfadc4de5ba737aa57865e3da1a43756"
+  },
+  {
+    "id": "mit-policy-8",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/resources/mitesd_864s13_lecture14/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:33.365008+00:00",
+    "cache_file": "mit-policy-8.html",
+    "bytes": 92009,
+    "sha256": "d623a2961df277807a08ea4d06dc2134f99464660dbc8c0ce5f0f50514065046"
+  },
+  {
+    "id": "mit-policy",
+    "url": "https://ocw.mit.edu/courses/ids-410j-modeling-and-assessment-for-policy-spring-2013/pages/lecture-slides/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:19.124714+00:00",
+    "cache_file": "mit-policy.html",
+    "bytes": 93025,
+    "sha256": "b0da09564105cbd2061c360debf6c9de564dc622d496648eaccd2830377d08b3"
+  },
+  {
+    "id": "nightingale-data",
+    "url": "https://github.com/vincentarelbundock/Rdatasets/blob/master/csv/HistData/Nightingale.csv",
+    "status": "ok",
+    "fetched_at": "2026-12-06",
+    "cache_file": "nightingale-data.csv",
+    "bytes": 1335,
+    "sha256": "8cd1d20268a4cb1f4315d5500e0d2ec735ce6ef86b539b9401a88cb0c6a5e4c9"
+  },
+  {
+    "id": "nightingale-doc",
+    "url": "https://vincentarelbundock.github.io/Rdatasets/doc/HistData/Nightingale.html",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:12:05.544313+00:00",
+    "cache_file": "nightingale-doc.html",
+    "bytes": 9118,
+    "sha256": "85d9209525995b928390fa552f7797216eb6c0c0ffcee203760d4befbf511ef0"
+  },
+  {
+    "id": "nightingale-image",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Nightingale-mortality.jpg",
+    "status": "failed",
+    "fetched_at": "2026-12-06",
+    "cache_file": null,
+    "error": "HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/commons/1/17/Nightingale-mortality.jpg"
+  },
+  {
+    "id": "nightingale-page",
+    "url": "https://commons.wikimedia.org/wiki/File:Nightingale-mortality.jpg",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:37.108932+00:00",
+    "cache_file": "nightingale-page.html",
+    "bytes": 110657,
+    "sha256": "c65a7a4d00035585692bd1ce803b11deeb86ee084c09aaa14f980feaf655864c"
+  },
+  {
+    "id": "pg-lamb",
+    "url": "https://www.gutenberg.org/ebooks/10343",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:18.636529+00:00",
+    "cache_file": "pg-lamb.html",
+    "bytes": 25966,
+    "sha256": "b1cd3040693e6b97fa9ca959b3a5afb5f4dbe458216ab1f6628f663d94830d3d"
+  },
+  {
+    "id": "pg-luxun",
+    "url": "https://www.gutenberg.org/ebooks/25271",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:18.684331+00:00",
+    "cache_file": "pg-luxun.html",
+    "bytes": 23385,
+    "sha256": "6944504734f3d7d7c6c61846927cea2b214399dfa1b2082b4f7c93277db92e54"
+  },
+  {
+    "id": "poster-2011645389",
+    "url": "https://www.loc.gov/static/portals/free-to-use/public-domain/wpa-posters/a-book-mark-would-be-better-loc_6629878315_o.jpg",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:02.535768+00:00",
+    "cache_file": "poster-2011645389.jpg",
+    "bytes": 14732,
+    "sha256": "dba2170b4d7b82f5d6cbb0ec4b1498007372ac4cf8bfecf22a45d41b262f7ba4"
+  },
+  {
+    "id": "poster-94502738",
+    "url": "https://www.loc.gov/static/portals/free-to-use/public-domain/wpa-posters/visit-the-zoo-loc_6629867953_o.jpg",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:03.900004+00:00",
+    "cache_file": "poster-94502738.jpg",
+    "bytes": 13101,
+    "sha256": "bd108ea157ccb75c6162bd5677ef96985595320c5746b7b4d9558c83d45d1fd9"
+  },
+  {
+    "id": "poster-98517388",
+    "url": "https://www.loc.gov/static/portals/free-to-use/public-domain/wpa-posters/work-with-care-loc_6629875181_o.jpg",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:03.211455+00:00",
+    "cache_file": "poster-98517388.jpg",
+    "bytes": 21436,
+    "sha256": "4295d7db6a6f3b4d5e83f266cd51aeaf852813c34019e02d40730e765209f947"
+  },
+  {
+    "id": "sintel-about",
+    "url": "https://durian.blender.org/about/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:22.287695+00:00",
+    "cache_file": "sintel-about.html",
+    "bytes": 29650,
+    "sha256": "270bbe478897467e2b27ff7d3dc62ea0a262306803a9e74b838cde8c9edba693"
+  },
+  {
+    "id": "sintel-animatic",
+    "url": "https://durian.blender.org/news/1st-minute-animatic/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:05:59.954442+00:00",
+    "cache_file": "sintel-animatic.html",
+    "bytes": 61008,
+    "sha256": "4e51bff8591caeaf5d5fa44e12fa2b93ec32a1413e14fab3995e14f590b95350"
+  },
+  {
+    "id": "sintel-download",
+    "url": "https://durian.blender.org/download/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:22.236236+00:00",
+    "cache_file": "sintel-download.html",
+    "bytes": 27144,
+    "sha256": "2645b5f2f12b090dbf4a51029c5580a1cae20558b3416aba51cdf8af1d4275fb"
+  },
+  {
+    "id": "sintel-trailer",
+    "url": "https://download.blender.org/durian/trailer/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:46.724134+00:00",
+    "cache_file": "sintel-trailer.html",
+    "bytes": 2049,
+    "sha256": "a79d74738c40457faf33ccf5d765dc1805ff5888e96b07951c532fe813507b50"
+  },
+  {
+    "id": "sintel-video",
+    "url": "https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:08.093094+00:00",
+    "cache_file": "sintel-video.mp4",
+    "bytes": 4372373,
+    "sha256": "b670602fa00934ca27c4351bb0efe7ea7a07fae57284e44226025eeed7c51254"
+  },
+  {
+    "id": "tagore-en",
+    "url": "https://www.gutenberg.org/ebooks/6524.txt.utf-8",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:43.471062+00:00",
+    "cache_file": "tagore-en.txt",
+    "bytes": 51650,
+    "sha256": "5f148f67550dd8b97d169eed06ad02858a5fa3cd8e7c1bf176b63e64f6a9e3c1"
+  },
+  {
+    "id": "videocua-Conky",
+    "url": "https://huggingface.co/datasets/ServiceNow/VideoCUA/resolve/main/raw_data/Conky.zip",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:06.966946+00:00",
+    "cache_file": "videocua-Conky.zip",
+    "bytes": 6759433,
+    "sha256": "68fea6cd2379f50550c4bb3067f356c1e9a3bd513954d786fc09f3d54ef41ac1"
+  },
+  {
+    "id": "videocua-files",
+    "url": "https://huggingface.co/api/datasets/ServiceNow/VideoCUA/tree/main/raw_data",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:22.959725+00:00",
+    "cache_file": "videocua-files.json",
+    "bytes": 26677,
+    "sha256": "fdc432015122390eb89b397ab7031b429ace6d56599ae37ef27a809abb05f254"
+  },
+  {
+    "id": "videocua-GrassGIS",
+    "url": "https://huggingface.co/datasets/ServiceNow/VideoCUA/resolve/main/raw_data/GrassGIS.zip",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:06.312239+00:00",
+    "cache_file": "videocua-GrassGIS.zip",
+    "bytes": 6245385,
+    "sha256": "6c89cb892960cbc12581dc4bb5b51a441ef47be471ccd232b483beb082fbc12e"
+  },
+  {
+    "id": "videocua-OnlyOffice-Forms",
+    "url": "https://huggingface.co/datasets/ServiceNow/VideoCUA/resolve/main/raw_data/OnlyOffice Forms.zip",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:56.457540+00:00",
+    "cache_file": "videocua-OnlyOffice-Forms.zip",
+    "bytes": 1947588,
+    "sha256": "840bea415524fe55d5809e9762efc12fe5c0c8e70be75f796357641f3b8d18da"
+  },
+  {
+    "id": "videocua-readme",
+    "url": "https://huggingface.co/datasets/ServiceNow/VideoCUA/raw/main/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:31.639403+00:00",
+    "cache_file": "videocua-readme.txt",
+    "bytes": 6248,
+    "sha256": "41b871f55b233cc8424ff55fa4294a66fd2f88fe1dbce9dea924fd651ae1b778"
+  },
+  {
+    "id": "weblinx-aaabtsd",
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX-full/resolve/main/demonstrations/aaabtsd/replay.json",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:03:11.078750+00:00",
+    "cache_file": "weblinx-aaabtsd.json",
+    "bytes": 10719562,
+    "sha256": "60b84ec393134ca2b0d2f32007a64c3b18db3b2fc850b7a780fa9660aee87a2a"
+  },
+  {
+    "id": "weblinx-aajfwoq",
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX-full/resolve/main/demonstrations/aajfwoq/replay.json",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:52.492392+00:00",
+    "cache_file": "weblinx-aajfwoq.json",
+    "bytes": 2121405,
+    "sha256": "27c545db60b8490d25e82cb235cf2ec3a531ba26a9ec32806f8ac955f3463b9d"
+  },
+  {
+    "id": "weblinx-aathhdu",
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX-full/resolve/main/demonstrations/aathhdu/replay.json",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:49.292227+00:00",
+    "cache_file": "weblinx-aathhdu.json",
+    "bytes": 87345,
+    "sha256": "21615a34a6e597e2b9663d43025195d20c3b62f0c1107c3ce5d44c9997763b84"
+  },
+  {
+    "id": "weblinx-files",
+    "url": "https://huggingface.co/api/datasets/McGill-NLP/WebLINX-full/tree/main/demonstrations",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:24.090784+00:00",
+    "cache_file": "weblinx-files.json",
+    "bytes": 111001,
+    "sha256": "35088650895f943c1c87fbd79bbe4aff1afa8fd00a12571da30a81fb39a6364b"
+  },
+  {
+    "id": "weblinx-main-card",
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX/raw/main/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:37.841781+00:00",
+    "cache_file": "weblinx-main-card.txt",
+    "bytes": 7377,
+    "sha256": "9bd7512e257f5914d66b091530d7eb711a6f90bc21dc89cbba53015c7136c527"
+  },
+  {
+    "id": "weblinx-readme",
+    "url": "https://huggingface.co/datasets/McGill-NLP/WebLINX-full/raw/main/README.md",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:24.575700+00:00",
+    "cache_file": "weblinx-readme.txt",
+    "bytes": 7015,
+    "sha256": "8ca6089b295c960dee49b6f48fc0775b17d3bbec71e484e963a2a2be325e4e5b"
+  },
+  {
+    "id": "wiki-honglou-3",
+    "url": "https://zh.wikisource.org/wiki/紅樓夢/第003回",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:23:57.250564+00:00",
+    "cache_file": "wiki-honglou-3.html",
+    "bytes": 89352,
+    "sha256": "5f04caeefcfc0d48bd865bcb2f7af5092e65eed0a7197ac31b3b2d3a7a55a70b"
+  },
+  {
+    "id": "wiki-xiyou-1",
+    "url": "https://zh.wikisource.org/wiki/西遊記/第001回",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:23:57.855677+00:00",
+    "cache_file": "wiki-xiyou-1.html",
+    "bytes": 75694,
+    "sha256": "3ccb0ad56cf75fb07a0683fbb70f8137321889229f0cbffa9e95f5db0b9d686d"
+  },
+  {
+    "id": "wiki-匆匆",
+    "url": "https://zh.wikisource.org/wiki/匆匆",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:36.741582+00:00",
+    "cache_file": "wiki-匆匆.html",
+    "bytes": 62121,
+    "sha256": "d3d1aa95052a18189f11abe4180e125ccbf3603012d520f1408929bd0d103a27"
+  },
+  {
+    "id": "wiki-孔乙己",
+    "url": "https://zh.wikisource.org/wiki/孔乙己",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:40.816470+00:00",
+    "cache_file": "wiki-孔乙己.html",
+    "bytes": 82052,
+    "sha256": "22d17b355bf663bbacb6e87571b3bfc4e1b9ceaccc4c6a80fe30d9a4520daffb"
+  },
+  {
+    "id": "wiki-故鄉",
+    "url": "https://zh.wikisource.org/wiki/故鄉",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:41.364267+00:00",
+    "cache_file": "wiki-故鄉.html",
+    "bytes": 93843,
+    "sha256": "c557af87242f3707e316b41fe21b6201c547b40946e6bb8687a64863532e3c8f"
+  },
+  {
+    "id": "wiki-槳聲燈影裏的秦淮河",
+    "url": "https://zh.wikisource.org/wiki/槳聲燈影裏的秦淮河",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:38.391743+00:00",
+    "cache_file": "wiki-槳聲燈影裏的秦淮河.html",
+    "bytes": 77895,
+    "sha256": "dfe34292d3baebdc36e472ded2f16a8f7537e673230bcb2b675ebf3835f45a7c"
+  },
+  {
+    "id": "wiki-溫州的蹤跡",
+    "url": "https://zh.wikisource.org/wiki/溫州的蹤跡",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:38.163998+00:00",
+    "cache_file": "wiki-溫州的蹤跡.html",
+    "bytes": 79272,
+    "sha256": "ec77a5fec136e3409927acf844dc932eb73cc024d41ab0729c28e0570ce57665"
+  },
+  {
+    "id": "wiki-空山霝雨_(1925)",
+    "url": "https://zh.wikisource.org/wiki/空山霝雨_(1925)",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:05:58.931490+00:00",
+    "cache_file": "wiki-空山霝雨_(1925).html",
+    "bytes": 122601,
+    "sha256": "1e1d750ec379f802877161db711f99042fa278e135f5ab9b3dff24e43cf97ea7"
+  },
+  {
+    "id": "wiki-空山靈雨",
+    "url": "https://zh.wikisource.org/wiki/空山靈雨",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:39.771543+00:00",
+    "cache_file": "wiki-空山靈雨.html",
+    "bytes": 51877,
+    "sha256": "b4d6d7ca55503f470d0cc96c0cf213e5bc6df0b19e89b5302aaa0eb4289a1fe5"
+  },
+  {
+    "id": "wiki-背影",
+    "url": "https://zh.wikisource.org/wiki/背影",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:36.925311+00:00",
+    "cache_file": "wiki-背影.html",
+    "bytes": 66165,
+    "sha256": "19acf107b850654fc449c4766bdeb65875ba4213f417bc0280b60858aa3dcee2"
+  },
+  {
+    "id": "wiki-荷塘月色",
+    "url": "https://zh.wikisource.org/wiki/荷塘月色",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:37.372836+00:00",
+    "cache_file": "wiki-荷塘月色.html",
+    "bytes": 67154,
+    "sha256": "85598e53c008c79d4879044b2ca84a5ec21a1fb1a4a84aafaf0e18f5c54e7bf3"
+  },
+  {
+    "id": "wiki-落花生",
+    "url": "https://zh.wikisource.org/wiki/落花生",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:40.071727+00:00",
+    "cache_file": "wiki-落花生.html",
+    "bytes": 60255,
+    "sha256": "126899504354b15278bc296af7c53cac4b846bf0082624e71b85fb46ec061b10"
+  },
+  {
+    "id": "wiki-阿河",
+    "url": "https://zh.wikisource.org/wiki/阿河",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:38.773447+00:00",
+    "cache_file": "wiki-阿河.html",
+    "bytes": 74174,
+    "sha256": "a9120cd66248387168ded8d4ef335ed81976a772139da7ee7d56c9fd461781c7"
+  },
+  {
+    "id": "wiki-飛鳥集",
+    "url": "https://zh.wikisource.org/wiki/飛鳥集",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:40.017230+00:00",
+    "cache_file": "wiki-飛鳥集.html",
+    "bytes": 109844,
+    "sha256": "5673d1fbdb20c7285e1abb6ceba67e21510f218b5b459ec9bee623509290c79a"
+  },
+  {
+    "id": "xudi-index",
+    "url": "https://zh.wikisource.org/wiki/Author:許地山",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:20.381879+00:00",
+    "cache_file": "xudi-index.html",
+    "bytes": 69100,
+    "sha256": "652cb57f067795342f283f07e316e64695a7fb1b1b03fa2e9a19d465b19b6276"
+  },
+  {
+    "id": "zen-220-css",
+    "url": "https://www.csszengarden.com/220/220.css?v=8may2023",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:37.279738+00:00",
+    "cache_file": "zen-220-css.css",
+    "bytes": 16330,
+    "sha256": "039ac2783f19f3840184ecd3d076e54a68404096be24f93c697ae083f6528d18"
+  },
+  {
+    "id": "zen-220",
+    "url": "https://www.csszengarden.com/220/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:00.210015+00:00",
+    "cache_file": "zen-220.html",
+    "bytes": 13612,
+    "sha256": "ad04b3732f3421f9f64f4b7a863afb8ec97e93c8c6b4f1cfa37309fbefd1c82d"
+  },
+  {
+    "id": "zen-221-css",
+    "url": "https://www.csszengarden.com/221/221.css?v=8may2023",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:37.827364+00:00",
+    "cache_file": "zen-221-css.css",
+    "bytes": 23389,
+    "sha256": "c3b1e8d9acd8316c791b93fe822adfde19e6f7392a1bce717ee615bd198b0a23"
+  },
+  {
+    "id": "zen-221",
+    "url": "https://www.csszengarden.com/221/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:00.721354+00:00",
+    "cache_file": "zen-221.html",
+    "bytes": 13612,
+    "sha256": "db13013f404428b55e40676043325af3e056cf0ba921419d77b3f3511672ce6e"
+  },
+  {
+    "id": "zen-garden",
+    "url": "https://www.csszengarden.com/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:02:47.335085+00:00",
+    "cache_file": "zen-garden.html",
+    "bytes": 13503,
+    "sha256": "4d4aea2433dad069a907e5f6a4787765b021590ad69067ef0e9148122ebe7812"
+  },
+  {
+    "id": "zen-rss",
+    "url": "https://www.csszengarden.com/zengarden.xml",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:23:57.240574+00:00",
+    "cache_file": "zen-rss.xml",
+    "bytes": 1850,
+    "sha256": "abeb6747e9d727a1740d5848e1c17c25aa8f0df91f4f9a9a672717fd6ede1306"
+  },
+  {
+    "id": "zen-translations",
+    "url": "https://www.csszengarden.com/pages/translations/",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:01.092169+00:00",
+    "cache_file": "zen-translations.html",
+    "bytes": 2667,
+    "sha256": "f1307c6526bf6d27f2e49a4e9c9e594e2b4921cd3a11c5e15514f9e2da9a89c3"
+  },
+  {
+    "id": "zenodo-cdh",
+    "url": "https://zenodo.org/api/records/8210137",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:11:36.996512+00:00",
+    "cache_file": "zenodo-cdh.json",
+    "bytes": 12144,
+    "sha256": "141f635e4849b64dbc4f36bba5b27f1efe238c23710ba57ad0339d0f7cb275b9"
+  },
+  {
+    "id": "zenodo-slides",
+    "url": "https://zenodo.org/api/records/3841775",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:06:01.714980+00:00",
+    "cache_file": "zenodo-slides.json",
+    "bytes": 4046,
+    "sha256": "236d724f9cd234b9d2d37aef747bce954a3723e9591c868bc742c7566af2e6ee"
+  },
+  {
+    "id": "zhu-index",
+    "url": "https://zh.wikisource.org/wiki/Author:朱自清",
+    "status": "ok",
+    "fetched_at": "2026-12-06T03:01:18.812074+00:00",
+    "cache_file": "zhu-index.html",
+    "bytes": 130113,
+    "sha256": "7fcee0b008547e6b783edb5816a6aac8faa75e75f55e9fc6395839c97e62271e"
+  }
+]

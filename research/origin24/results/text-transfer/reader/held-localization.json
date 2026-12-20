@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "localization",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "bc0d615b0d4ad9a143968c870dac899f3cc79ea40dffceaeddfba8ccd78e2202",
+          "novel_phrases": 292,
+          "pairs": 623,
+          "sha256": "bdcdfae9047791e8cab911cb32d82e5f8b3f65579cc131880f054e343342af12"
+        },
+        "ref": "b9597dc0d327e6ced6b32e830e21193ea60dce8edf4ffdf42fee44abc500be00"
+      },
+      "domain": "localization",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "8ab45cc1107debb0dfca4041501dd047efea681c11ae820e166694886e08c2af",
+    "queries": 14817,
+    "samples": 3115,
+    "tasks": "5afa53616161676cff920e3495e994f1b231eea869f3ac6728a60e8258f36324"
+  },
+  "sha256": "0caf1d40d580611eba799fbd3065074ae25db4ca75e4150dcba09bb768b46614"
+}

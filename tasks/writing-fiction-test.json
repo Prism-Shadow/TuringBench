@@ -1,0 +1,23 @@
+{
+  "id": "writing-fiction-test",
+  "domain": "writing",
+  "scenario": "fiction",
+  "split": "test",
+  "source_group": "original-writing-fiction-test",
+  "language": "en",
+  "prompt": "During the last evening at a neighborhood kitchen, a regular customer returns a borrowed saucepan. The cook thinks the visitor has come to complain about noise. Only through their conversation do we learn that the visitor is moving away. Write a 350–550 word scene with a consistent viewpoint, a concrete setting and an understated ending.",
+  "output_kind": "text",
+  "requirements": {
+    "min_assets": {
+      "text": 1
+    },
+    "min_chars": 700,
+    "max_chars": 7500
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

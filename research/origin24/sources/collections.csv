@@ -1,0 +1,48 @@
+source,collection,date_basis,grouping,scope,homepage,method
+wiki.tgz,Wikispeedia,点击记录时间,匿名用户,维基百科页面上指向给定目标的路径,https://snap.stanford.edu/data/wikispeedia.html,dated
+apps.zip,ManicTime,2014 年采集说明和 2017 年仓库快照,日志用户,前台应用切换,https://github.com/chenjun082/manictime/tree/028a0f10b436c48bf64b0b7147d8bbb4083a5b00,snapshot
+keys.zip,Aalto 136M,2018 年发表的抄写实验,参与者文件,抄写纠错与键间隔共享一部分参与者,https://userinterfaces.aalto.fi/136Mkeystrokes/,archive
+coop.pkl,Human-Aware RL,与 2019 年仓库对象核对,人类参与者,真人与模型合作时各自的操作,https://github.com/HumanCompatibleAI/human_aware_rl/tree/712adf84d696233fc1ccbab34b797a5bacdd3ebd,snapshot
+grid.csv,Spatially correlated bandits,2018 年实验和 2020 年快照,实验参与者,给定起点与目标的二维网格探索,https://github.com/charleywu/gridsearch/tree/00101202f448150f2a194b75908e6e2604475d4b,snapshot
+irc.zip,Ubuntu IRC,聊天日期和 2021 年快照,日期,根据先前对话提取发言机会,https://github.com/jkkummerfeld/irc-disentanglement/tree/35f0a40eb0abc24ae0116bb9f570d11492880b4d,dated
+lccc*.parquet,LCCC-base,2020 年原始语料论文,对话首句的归一化文本,规则筛选的中文会话回应,https://huggingface.co/datasets/thu-coai/lccc,corpus
+meld.csv,MELD,2019 年语料及 2021 年快照,剧集季和集,英文情景喜剧台词,https://github.com/declare-lab/MELD/tree/352da58b7c6d50dd2955134de0be145aeec37715,snapshot
+mustard.json,MUStARD,2019 年语料及 2020 年快照,原样本键前缀,英文讽刺和反讽片段,https://github.com/soujanyaporia/MUStARD/tree/f45a9e542f9b220c9594264ebb7e87eb8faf0f7d,snapshot
+kdconv.zip,KdConv,2020 年语料及 2021 年快照,主题实体,中文多轮知识对话,https://github.com/thu-coai/KdConv/tree/fcee15bf8d4f6b0a80ffe01a00739755a7f44e0a,snapshot
+daily.zip,DailyDialog,2017 年原始语料论文,对话,英语日常分歧或拒绝情境,https://aclanthology.org/I17-1099/,archive
+ed.tgz,EmpatheticDialogues,2019 年原始语料论文,回应者编号,英语情境回应,https://aclanthology.org/P19-1534/,archive
+vis,FIT3179,2020 至 2021 年仓库提交,作者键,公开的 Vega-Lite 作业图表,https://github.com/topics/fit3179,snapshot
+vl.zip,Vega-Lite,2021 年仓库提交,同一示例系列,外部官方示例,https://github.com/vega/vega-lite/tree/97ea19e9bbae3179cd501f8776bda75b18758adf,snapshot
+web.zip,CSS Zen Garden,样式表日期或 2016 年快照,署名设计者,同一固定页面的不同 CSS 主题,https://github.com/csszengarden/csszengarden.com/tree/b064606eb927bb5907e4fe41d641d61769a04b80,snapshot
+crello*.parquet,Crello,模板标识中的时间和 2021 年首版,模板簇,海报或演示版式的独立文字图层,https://github.com/CyberAgentAILab/canvas-vae/blob/59c03b03cf48d3440b1407952ace05a3eda159f2/docs/crello-dataset.md,linked
+boards,Internet Archive 分镜,上传记录和文件版本上界,归档作者键,动态图板自动切分后选取中间帧,https://archive.org/details/movies,dated
+ducks.zip,Ducks Storyboarder,2017 年仓库快照,同一作品,外部逐帧分镜,https://github.com/wonderunit/ducks-storyboarder/tree/2fcf2305061c82edeb1e7cb92fe99c6240827f75,snapshot
+films,Internet Archive 影片,上传记录和文件版本上界,归档作者键,以自动镜头切分得到的片段顺序为准,https://archive.org/details/movies,dated
+prelinger,Prelinger Archives,上传记录和文件版本上界,归档作者键,外部影片,https://archive.org/details/prelinger,dated
+travel,Internet Archive 旅行等影片,上传记录和文件版本上界,归档作者键,外部影片,https://archive.org/details/movies,dated
+peps.zip,Python PEP,2021 年仓库快照,可解析的首位署名或文档,技术提案的自然语言段落,https://github.com/python/peps/tree/f2f542d54442d7304b95ff6652ec89b6e6a2d45b,snapshot
+rfc.zip,Rust RFC,2021 年仓库快照,可解析的首位署名或文档,技术提案的自然语言段落,https://github.com/rust-lang/rfcs/tree/16f3bc024bdef9db7502ffbefeb602c37cee20bf,snapshot
+swift.zip,Swift Evolution,2021 年仓库快照,可解析的首位署名或文档,技术提案的自然语言段落,https://github.com/swiftlang/swift-evolution/tree/23405a18e3ebbe69fcb37b0d316aa4ec5a7b6c46,snapshot
+oi.zip,OI Wiki,2021 年仓库快照,条目,中文算法解释,https://github.com/OI-wiki/OI-wiki/tree/777cee43cb0eba12092a7af061b6157b0d66a113,snapshot
+go.zip,Go Blog,2021 年仓库快照,可解析的首位署名或文档,英语工程博客,https://github.com/golang/website/tree/f07bd53eacd2d2fce298fb0ea31be6c21f477159,snapshot
+rustblog.zip,Rust Blog,2021 年仓库快照,可解析的首位署名或文档,英语工程博客,https://github.com/rust-lang/blog.rust-lang.org/tree/9c13875bb1aded2812d9acaf5351238c1a2a08e4,snapshot
+meituan,美团技术团队,原文发布日期,提取的首位署名,中文工程博客,https://tech.meituan.com/,dated
+weekly.zip,科技爱好者周刊,2021 年仓库快照,同一作者,外部科技周刊,https://github.com/ruanyf/weekly/tree/02b029b018ec1221be64b374009e48d5c5167252,snapshot
+ad.json,AdvertiseGen,2019 年数据集论文,产品属性键,中文服饰属性到商品文案,https://huggingface.co/datasets/shibing624/AdvertiseGen,corpus
+wmt*.tgz,WMT,2018 至 2020 年翻译测试存档,年份和新闻文档,英文新闻译为中文,https://www.statmt.org/wmt20/translation-task.html,archive
+pg19*.parquet,PG-19,古腾堡书目电子版发布日期,首位署名作者,历史英文小说续写,https://github.com/google-deepmind/pg19,catalogue
+pg,Project Gutenberg,古腾堡书目电子版发布日期,首位署名或书目编号,中文历史小说与选段,https://www.gutenberg.org/,catalogue
+fiction,中国作家网小说,原文发布日期,提取的首位署名,中文小说节选,https://www.chinawriter.com.cn/,dated
+essay,中国作家网随笔,原文发布日期,提取的首位署名,中文随笔选段,https://www.chinawriter.com.cn/,dated
+public-001,本仓库公开历史随笔,参考记录的发表日期,作者,只用历史参考文本及出处,../../../02_questions/writing/personal-essay/public/,dated
+blogs.zip,Blog Authorship Corpus,2004 年历史博客语料,博客账号,每位成年博客作者一则第一人称帖子,https://huggingface.co/datasets/barilan/blog_authorship_corpus,archive
+arxiv,arXiv 与 RAID,按题名取历史版本原摘要，另核对 RAID 底稿,首位作者,英语学术摘要,https://huggingface.co/datasets/liamdugan/raid,dated
+eli5/baike_qa*,百科问答与 HC3,2018 年语料与正文匹配,归一化问题标题,中文知识问答,https://github.com/brightmart/nlp_chinese_corpus,catalogue
+eli5/webtext_zh*,Webtext2019 与 HC3,2019 年语料与正文匹配,归一化问题标题,中文网络问答,https://github.com/brightmart/nlp_chinese_corpus,catalogue
+eli5/[tv]*.json,ELI5 与 HC3,2019 年问题编号和正文匹配,归一化问题标题,英文社区问答,https://aclanthology.org/P19-1346/,catalogue
+paired,COCO 2017 与混合生成照片,与 2017 年原图经过统一处理后逐像素匹配,原始图片,同内容条件的生成图像,https://cocodataset.org/,linked
+cifake,CIFAR-10 与 CIFAKE,2009 年语料的彩色误差与亮度精确匹配,分区内去重配对,仅平衡来源两类数量,https://www.cs.toronto.edu/~kriz/cifar.html,linked
+la,ASVspoof 2019 LA,官方协议和成员校验和,说话人,语音合成或转换,https://doi.org/10.7488/ds/2555,linked
+voice,ASVspoof 2019 LA,官方协议和成员校验和,说话人,语音合成或转换,https://doi.org/10.7488/ds/2555,linked
+mbpp.jsonl,MBPP,2021 年仓库快照,归一化题目键,Python 参考实现和测试,https://github.com/google-research/google-research/tree/cac4a7f3b82ab629e25fa8afe33ce80cc6933e54/mbpp,snapshot
+he.jsonl.gz,HumanEval,2021 年仓库快照,题号,外部 Python 参考实现和测试,https://github.com/openai/human-eval/tree/312c5e5532f0e0470bf47f77a6243e02a61da530,snapshot

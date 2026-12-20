@@ -1,0 +1,87 @@
+{
+  "schema": "essay-quality-protocol-observations/1",
+  "scope": "Post-run structural diagnosis only; no repair or score changes.",
+  "failed_responses": 8,
+  "response_counts": {
+    "missing_sentence_ids": 4,
+    "too_many_sentence_ids": 8
+  },
+  "items": [
+    {
+      "id": "essay-next-yu-hongxuefan",
+      "group": "regression",
+      "result_sha256": "6ab1f4420d2367b24c7388b0e1aa76744cdf5e6fb743e16a0fb0987d3eabb547",
+      "raw_response_sha256": "abe8d736968408cf22b5e907fe1ece6bbd7987d1c4f32dd4ab206a4e85a70f01",
+      "observations": [
+        "missing_sentence_ids",
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "essay-next-yu-liukaiqu",
+      "group": "regression",
+      "result_sha256": "8135c1fd133f9e1648c774ef496ea4c87b52892d5f9956400377a69da6ca277d",
+      "raw_response_sha256": "3e85186c63be66c15148c336f49c369bf895cc6597aefb1eea0c87d98e07fef2",
+      "observations": [
+        "missing_sentence_ids",
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "essay-next-yu-wangyuqi",
+      "group": "regression",
+      "result_sha256": "f5a1b74424ef9c9f916d3c2cc59f61650444ac8afdd2c2e0009b8ee5611010d0",
+      "raw_response_sha256": "6ec198ae741b5afdbb4db7841b611fb3f52e57f703aa0f232844f0578eb93fa1",
+      "observations": [
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "essay-next-yu-zengmengpu",
+      "group": "regression",
+      "result_sha256": "ad63373257a4a50cce4e3ccd49ff4fade76d9226e0aaa1c759d6cb6a9c424d88",
+      "raw_response_sha256": "e8debb9e1bd8a5a67fe224f8278cb676f73f7cb7c6378152d043e1fc1d5c7f1b",
+      "observations": [
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "quality-fresh-bao-cangnan",
+      "group": "fresh",
+      "result_sha256": "a6a35f7012da5eb85d430118ba1c09f9abd93aac3ed095b0b5f8d044fd679ab3",
+      "raw_response_sha256": "e401f133ed27aa8b2ff5ffe87f66a56d14020472ff9d3274ffbbbb92c225d790",
+      "observations": [
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "quality-fresh-hu-waipo",
+      "group": "fresh",
+      "result_sha256": "2dbe3922202dfc80bb78f04d86613ee50bee23b69b504699bd9b937b84af614b",
+      "raw_response_sha256": "14cdc28edc7470e43b3ded169e06ca53dc2ea91f26d28ff5fbd307c1eaf6b15d",
+      "observations": [
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "quality-fresh-su-guang",
+      "group": "fresh",
+      "result_sha256": "b086e18cebabd8b8bc4bac76935c4e3cef106440986d984feff9ec57546b3da0",
+      "raw_response_sha256": "d5a4b16c6e18f960dd78163aabe4ee1b807bd2b251a93a95014b5230a8c162a4",
+      "observations": [
+        "missing_sentence_ids",
+        "too_many_sentence_ids"
+      ]
+    },
+    {
+      "id": "quality-fresh-zhou-dashui",
+      "group": "fresh",
+      "result_sha256": "81ee2a35eff91af6c46ce5949dea1d80056904783f3bcaa28f7df6e111afa056",
+      "raw_response_sha256": "80c8412ecc61107da49e91a2709a43722cc20976e61d8c6d36fbd98ff1704642",
+      "observations": [
+        "missing_sentence_ids",
+        "too_many_sentence_ids"
+      ]
+    }
+  ]
+}

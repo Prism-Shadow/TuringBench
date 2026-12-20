@@ -1,0 +1,678 @@
+{
+  "adapter_sha256": "e79f7fa13a13c6242544e632526d62ad117c460f2aeea8dca2123560f4a95934",
+  "arm": "evidence",
+  "base": "Qwen/Qwen3-0.6B",
+  "best": "epoch-2",
+  "complete": true,
+  "data": {
+    "abstract": {
+      "dev_pairs": 96,
+      "input_set_sha256": "8fcb773446de3c71badda1c1af2ff0b69f7a5a65b16660dcabc81803efeee201",
+      "supervision_sha256": "d8dfec7a494285317661b8ffb566d13eb83ba187ce4e70b310c1d8f32ac7a136",
+      "train_pairs": 799
+    },
+    "architecture": {
+      "dev_pairs": 96,
+      "input_set_sha256": "7f91f4f6639b5f991df81bbe5fc8a8d61757db68ea8853d05493c6797581dd75",
+      "supervision_sha256": "02dee4fae2620004c11bb308f3074fe01d2d955c05a138a8ece85ce7d3a0314e",
+      "train_pairs": 1827
+    },
+    "banter": {
+      "dev_pairs": 96,
+      "input_set_sha256": "628126a553479d4d7b86ff6ed0ff1a94281ff1859a93cfbd3b669164b0975a2e",
+      "supervision_sha256": "72dac481a2d8ca55d99dc7d55699e6e89f9f6f2c2a4227eb30485c95d16dcf4b",
+      "train_pairs": 2000
+    },
+    "context-recall": {
+      "dev_pairs": 96,
+      "input_set_sha256": "fc16a505ab48e1440f6d1e6341c8360a9ea69c59eacf6c2a931b85f54f30e0ea",
+      "supervision_sha256": "a16275a082e94634730d4c3ebd3bf581bf32c1dc62cce093731acd8f967605fc",
+      "train_pairs": 1597
+    },
+    "copywriting": {
+      "dev_pairs": 96,
+      "input_set_sha256": "fc0cd74525eb3c4a593551a3ac7c989a1c3f525ff2f83859e30913ee85c7fc9b",
+      "supervision_sha256": "f7f72c2201c6c14973757001e08ae00a8f5372fbca023b9bf7eca179e0dae2e6",
+      "train_pairs": 2000
+    },
+    "disagreement": {
+      "dev_pairs": 96,
+      "input_set_sha256": "10fd60e7afe378a0241e94173db62750c726381a61f2dcc31301407353c1c340",
+      "supervision_sha256": "53ef98400d1dab4e855f058a90cde0560b23f2b605ae944c215d18168c450ec8",
+      "train_pairs": 2000
+    },
+    "empathy": {
+      "dev_pairs": 96,
+      "input_set_sha256": "378db822774670f1e1b221310cc97ea6dbedcb398538d656bc426ae5f8f1215e",
+      "supervision_sha256": "1cb3948d25e42e309361b3ae4acb0dd9d2390a605c7ca31216f6ca3102e9a270",
+      "train_pairs": 2000
+    },
+    "fiction": {
+      "dev_pairs": 96,
+      "input_set_sha256": "87a11e3556c2a61a60c0e3e761c3019f24eeb27006d82ea80514698a937610b8",
+      "supervision_sha256": "733ec1048eb078dc0044b7e383bae02ca438d63533fa8fe3835c6ce80221648b",
+      "train_pairs": 2000
+    },
+    "localization": {
+      "dev_pairs": 96,
+      "input_set_sha256": "24301e1e23739873ffb868338a4bd433fafb1b0b27506f56c999b3fbf66aa8f8",
+      "supervision_sha256": "9c967bc92328470b3b6cd165200a4382dfcde67e697ed6f6bc914cbd64f08c72",
+      "train_pairs": 1925
+    },
+    "open-qa": {
+      "dev_pairs": 96,
+      "input_set_sha256": "99390e3d0ca373edae2674ebb8cee7e814adf492b51220beaaf1dabd65faa540",
+      "supervision_sha256": "83e0b5386e92ce54ac054b9c8942cad35917583327e69864f16e3bfc4960df5a",
+      "train_pairs": 2000
+    },
+    "personal-essay": {
+      "dev_pairs": 96,
+      "input_set_sha256": "500c36e18250317951ca9546ae399158f3f0c7d46faa58bbb340c6e6f9b2e1ec",
+      "supervision_sha256": "c47bf74b090f47a755121f25f1d25118edbb295078a9340c8a503413eab5a679",
+      "train_pairs": 1753
+    },
+    "technical-blog": {
+      "dev_pairs": 96,
+      "input_set_sha256": "69d4f1ba220f4a4a6ff0047de75945b8decf7b19a3a7bd1226d1abfe2a5bad32",
+      "supervision_sha256": "bc8b26506c6fb2b5fe3c461725066fccbeec895e5dd81f97b2dd116905aacd02",
+      "train_pairs": 1425
+    }
+  },
+  "device": "NVIDIA GeForce RTX 5070",
+  "engine": "direct",
+  "epochs": {
+    "epoch-1": {
+      "dev": {
+        "domains": {
+          "abstract": {
+            "auc": 0.9736870659722222,
+            "evidence_exact": 0.010416666666666666,
+            "evidence_recall": 0.2508680555555555,
+            "grammar": 1.0,
+            "log_loss": 0.19703209614069941,
+            "n": 192
+          },
+          "architecture": {
+            "auc": 0.9974500868055556,
+            "evidence_exact": 0.109375,
+            "evidence_recall": 0.52734375,
+            "grammar": 1.0,
+            "log_loss": 0.04669169980928248,
+            "n": 192
+          },
+          "banter": {
+            "auc": 0.9523111979166666,
+            "evidence_exact": 0.7239583333333334,
+            "evidence_recall": 0.8828125,
+            "grammar": 1.0,
+            "log_loss": 0.3026423879754268,
+            "n": 192
+          },
+          "context-recall": {
+            "auc": 0.9487847222222222,
+            "evidence_exact": 0.5520833333333334,
+            "evidence_recall": 0.8046875,
+            "grammar": 1.0,
+            "log_loss": 0.34692906389752487,
+            "n": 192
+          },
+          "copywriting": {
+            "auc": 1.0,
+            "evidence_exact": 0.020833333333333332,
+            "evidence_recall": 0.42578125,
+            "grammar": 1.0,
+            "log_loss": 0.0018093739771524269,
+            "n": 192
+          },
+          "disagreement": {
+            "auc": 0.9654947916666666,
+            "evidence_exact": 0.6041666666666666,
+            "evidence_recall": 0.8333333333333334,
+            "grammar": 1.0,
+            "log_loss": 0.31196543060420295,
+            "n": 192
+          },
+          "empathy": {
+            "auc": 0.9676649305555556,
+            "evidence_exact": 0.703125,
+            "evidence_recall": 0.8637152777777778,
+            "grammar": 1.0,
+            "log_loss": 0.2612609872701121,
+            "n": 192
+          },
+          "fiction": {
+            "auc": 0.9800889756944445,
+            "evidence_exact": 0.13020833333333334,
+            "evidence_recall": 0.4895833333333333,
+            "grammar": 1.0,
+            "log_loss": 0.1010391582300769,
+            "n": 192
+          },
+          "localization": {
+            "auc": 0.6863606770833333,
+            "evidence_exact": 0.11458333333333333,
+            "evidence_recall": 0.501736111111111,
+            "grammar": 1.0,
+            "log_loss": 0.7155880207790842,
+            "n": 192
+          },
+          "open-qa": {
+            "auc": 1.0,
+            "evidence_exact": 0.057291666666666664,
+            "evidence_recall": 0.37890625,
+            "grammar": 1.0,
+            "log_loss": 0.023849267002875152,
+            "n": 192
+          },
+          "personal-essay": {
+            "auc": 0.9895833333333334,
+            "evidence_exact": 0.057291666666666664,
+            "evidence_recall": 0.40581597222222215,
+            "grammar": 1.0,
+            "log_loss": 0.11206644323181536,
+            "n": 192
+          },
+          "technical-blog": {
+            "auc": 0.98828125,
+            "evidence_exact": 0.052083333333333336,
+            "evidence_recall": 0.390625,
+            "grammar": 1.0,
+            "log_loss": 0.1008997504109322,
+            "n": 192
+          }
+        },
+        "macro": {
+          "auc": 0.9541422526041665,
+          "evidence_exact": 0.26128472222222227,
+          "evidence_recall": 0.5629340277777778,
+          "grammar": 1.0,
+          "log_loss": 0.2101478066107654
+        },
+        "utility": 1.0169677734374998
+      },
+      "loss": [
+        [
+          1,
+          7.329884
+        ],
+        [
+          25,
+          4.658298
+        ],
+        [
+          50,
+          1.083196
+        ],
+        [
+          75,
+          0.779137
+        ],
+        [
+          100,
+          0.722041
+        ],
+        [
+          125,
+          0.662772
+        ],
+        [
+          150,
+          0.613823
+        ],
+        [
+          175,
+          0.542087
+        ],
+        [
+          200,
+          0.499237
+        ],
+        [
+          225,
+          0.537214
+        ],
+        [
+          250,
+          0.480456
+        ],
+        [
+          275,
+          0.453856
+        ],
+        [
+          300,
+          0.437671
+        ],
+        [
+          325,
+          0.435803
+        ],
+        [
+          350,
+          0.430922
+        ],
+        [
+          375,
+          0.442196
+        ],
+        [
+          400,
+          0.41573
+        ],
+        [
+          425,
+          0.447912
+        ],
+        [
+          450,
+          0.416954
+        ],
+        [
+          475,
+          0.428439
+        ],
+        [
+          500,
+          0.421155
+        ],
+        [
+          525,
+          0.394958
+        ],
+        [
+          550,
+          0.425039
+        ],
+        [
+          575,
+          0.400699
+        ],
+        [
+          600,
+          0.386774
+        ],
+        [
+          625,
+          0.387126
+        ],
+        [
+          650,
+          0.380574
+        ],
+        [
+          675,
+          0.395111
+        ],
+        [
+          700,
+          0.382989
+        ],
+        [
+          711,
+          0.391895
+        ]
+      ]
+    },
+    "epoch-2": {
+      "dev": {
+        "domains": {
+          "abstract": {
+            "auc": 0.9880099826388888,
+            "evidence_exact": 0.036458333333333336,
+            "evidence_recall": 0.28081597222222227,
+            "grammar": 1.0,
+            "log_loss": 0.13790969991230737,
+            "n": 192
+          },
+          "architecture": {
+            "auc": 0.997775607638889,
+            "evidence_exact": 0.125,
+            "evidence_recall": 0.5685763888888888,
+            "grammar": 1.0,
+            "log_loss": 0.03728864435796313,
+            "n": 192
+          },
+          "banter": {
+            "auc": 0.9525824652777778,
+            "evidence_exact": 0.7083333333333334,
+            "evidence_recall": 0.8671875,
+            "grammar": 1.0,
+            "log_loss": 0.3150791040694625,
+            "n": 192
+          },
+          "context-recall": {
+            "auc": 0.9551323784722222,
+            "evidence_exact": 0.546875,
+            "evidence_recall": 0.8133680555555555,
+            "grammar": 1.0,
+            "log_loss": 0.276729582002073,
+            "n": 192
+          },
+          "copywriting": {
+            "auc": 1.0,
+            "evidence_exact": 0.03125,
+            "evidence_recall": 0.4778645833333333,
+            "grammar": 1.0,
+            "log_loss": 0.0002000017111069083,
+            "n": 192
+          },
+          "disagreement": {
+            "auc": 0.9794921875,
+            "evidence_exact": 0.6770833333333334,
+            "evidence_recall": 0.8550347222222222,
+            "grammar": 1.0,
+            "log_loss": 0.20903174818181613,
+            "n": 192
+          },
+          "empathy": {
+            "auc": 0.9761284722222222,
+            "evidence_exact": 0.7135416666666666,
+            "evidence_recall": 0.8793402777777778,
+            "grammar": 1.0,
+            "log_loss": 0.22921557560240233,
+            "n": 192
+          },
+          "fiction": {
+            "auc": 0.9815538194444445,
+            "evidence_exact": 0.16666666666666666,
+            "evidence_recall": 0.5646701388888888,
+            "grammar": 1.0,
+            "log_loss": 0.10152030980678639,
+            "n": 192
+          },
+          "localization": {
+            "auc": 0.7865125868055556,
+            "evidence_exact": 0.171875,
+            "evidence_recall": 0.5533854166666666,
+            "grammar": 1.0,
+            "log_loss": 0.555063764584912,
+            "n": 192
+          },
+          "open-qa": {
+            "auc": 1.0,
+            "evidence_exact": 0.0625,
+            "evidence_recall": 0.36675347222222227,
+            "grammar": 1.0,
+            "log_loss": 0.01576206915149114,
+            "n": 192
+          },
+          "personal-essay": {
+            "auc": 0.9852973090277778,
+            "evidence_exact": 0.08333333333333333,
+            "evidence_recall": 0.4227430555555555,
+            "grammar": 1.0,
+            "log_loss": 0.1551617278198326,
+            "n": 192
+          },
+          "technical-blog": {
+            "auc": 0.9869249131944445,
+            "evidence_exact": 0.041666666666666664,
+            "evidence_recall": 0.38715277777777773,
+            "grammar": 1.0,
+            "log_loss": 0.09439304702311209,
+            "n": 192
+          }
+        },
+        "macro": {
+          "auc": 0.9657841435185186,
+          "evidence_exact": 0.2803819444444445,
+          "evidence_recall": 0.5864076967592592,
+          "grammar": 1.0,
+          "log_loss": 0.17727960618527216
+        },
+        "utility": 1.0314344618055555
+      },
+      "loss": [
+        [
+          725,
+          0.358648
+        ],
+        [
+          750,
+          0.372787
+        ],
+        [
+          775,
+          0.362275
+        ],
+        [
+          800,
+          0.36765
+        ],
+        [
+          825,
+          0.350722
+        ],
+        [
+          850,
+          0.340544
+        ],
+        [
+          875,
+          0.360364
+        ],
+        [
+          900,
+          0.376488
+        ],
+        [
+          925,
+          0.371778
+        ],
+        [
+          950,
+          0.331199
+        ],
+        [
+          975,
+          0.354648
+        ],
+        [
+          1000,
+          0.354074
+        ],
+        [
+          1025,
+          0.335731
+        ],
+        [
+          1050,
+          0.344453
+        ],
+        [
+          1075,
+          0.341928
+        ],
+        [
+          1100,
+          0.347444
+        ],
+        [
+          1125,
+          0.330689
+        ],
+        [
+          1150,
+          0.36012
+        ],
+        [
+          1175,
+          0.341377
+        ],
+        [
+          1200,
+          0.336643
+        ],
+        [
+          1225,
+          0.340805
+        ],
+        [
+          1250,
+          0.360301
+        ],
+        [
+          1275,
+          0.343917
+        ],
+        [
+          1300,
+          0.331947
+        ],
+        [
+          1325,
+          0.351242
+        ],
+        [
+          1350,
+          0.33118
+        ],
+        [
+          1375,
+          0.346308
+        ],
+        [
+          1400,
+          0.356468
+        ],
+        [
+          1422,
+          0.328268
+        ]
+      ]
+    }
+  },
+  "length_sum": 5166663,
+  "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "seed": 117731,
+  "settings": {
+    "accumulate": 10,
+    "batch": 6,
+    "cap": 2000,
+    "checkpointing": false,
+    "dev_cap": 96,
+    "device": "cuda",
+    "direct": true,
+    "epochs": 2,
+    "lr": 0.0001,
+    "rank": 16,
+    "skip_zero": false,
+    "threads": 4
+  },
+  "software": {
+    "peft": "0.18.1",
+    "torch": "2.10.0+cu128",
+    "transformers": "5.3.0"
+  },
+  "trainable": 8257536,
+  "untrained": {
+    "domains": {
+      "abstract": {
+        "auc": 0.3701714409722222,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.2886284722222222,
+        "grammar": 0.3989583333333333,
+        "log_loss": 1.342317886302677,
+        "n": 192
+      },
+      "architecture": {
+        "auc": 0.2881944444444444,
+        "evidence_exact": 0.015625,
+        "evidence_recall": 0.4244791666666667,
+        "grammar": 0.3520833333333333,
+        "log_loss": 1.9792080842286317,
+        "n": 192
+      },
+      "banter": {
+        "auc": 0.4737413194444444,
+        "evidence_exact": 0.546875,
+        "evidence_recall": 0.859375,
+        "grammar": 0.3989583333333333,
+        "log_loss": 2.5183826166255656,
+        "n": 192
+      },
+      "context-recall": {
+        "auc": 0.4832356770833333,
+        "evidence_exact": 0.24479166666666666,
+        "evidence_recall": 0.5008680555555556,
+        "grammar": 0.3833333333333333,
+        "log_loss": 2.822646417903661,
+        "n": 192
+      },
+      "copywriting": {
+        "auc": 0.3595377604166667,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.30859375,
+        "grammar": 0.3968749999999999,
+        "log_loss": 1.2380496140053474,
+        "n": 192
+      },
+      "disagreement": {
+        "auc": 0.4786783854166667,
+        "evidence_exact": 0.328125,
+        "evidence_recall": 0.7057291666666666,
+        "grammar": 0.3729166666666666,
+        "log_loss": 2.82774122495319,
+        "n": 192
+      },
+      "empathy": {
+        "auc": 0.5103081597222222,
+        "evidence_exact": 0.5572916666666666,
+        "evidence_recall": 0.84375,
+        "grammar": 0.39375,
+        "log_loss": 2.807473770561715,
+        "n": 192
+      },
+      "fiction": {
+        "auc": 0.35373263888888884,
+        "evidence_exact": 0.010416666666666666,
+        "evidence_recall": 0.4466145833333333,
+        "grammar": 0.3822916666666667,
+        "log_loss": 1.7923360813250218,
+        "n": 192
+      },
+      "localization": {
+        "auc": 0.4752061631944445,
+        "evidence_exact": 0.015625,
+        "evidence_recall": 0.3619791666666667,
+        "grammar": 0.3614583333333334,
+        "log_loss": 2.006724913132231,
+        "n": 192
+      },
+      "open-qa": {
+        "auc": 0.6638454861111112,
+        "evidence_exact": 0.0,
+        "evidence_recall": 0.3029513888888889,
+        "grammar": 0.3895833333333332,
+        "log_loss": 0.9472334954224323,
+        "n": 192
+      },
+      "personal-essay": {
+        "auc": 0.2849392361111111,
+        "evidence_exact": 0.026041666666666668,
+        "evidence_recall": 0.4557291666666667,
+        "grammar": 0.3760416666666666,
+        "log_loss": 1.6849962159103014,
+        "n": 192
+      },
+      "technical-blog": {
+        "auc": 0.3671875,
+        "evidence_exact": 0.010416666666666666,
+        "evidence_recall": 0.3971354166666667,
+        "grammar": 0.3833333333333333,
+        "log_loss": 1.4528411913042607,
+        "n": 192
+      }
+    },
+    "macro": {
+      "auc": 0.425731517650463,
+      "evidence_exact": 0.14626736111111108,
+      "evidence_recall": 0.4913194444444445,
+      "grammar": 0.3824652777777778,
+      "log_loss": 1.9516626259729195
+    },
+    "utility": 0.4785201461226853
+  },
+  "used": "epoch-2",
+  "version": "direct-fragments-v1"
+}

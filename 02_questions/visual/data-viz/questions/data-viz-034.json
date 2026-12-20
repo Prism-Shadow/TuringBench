@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "data-viz-034",
+  "domain_id": "data-viz",
+  "family": "visual",
+  "split": "val",
+  "source_group": "original-visual-07",
+  "scenario_variant": 4,
+  "prompt": "任务领域：数据图表。\n已知材料（虚构评测情境）：\n城市树木观察活动：三条路线分别长 1、2、3 公里，对应树种数 8、12、15；雨天取消，周日上午 9:00 集合。\n本题要求：面向现场远距离观看的人，保证关键信息能被迅速辨认。\n交付：一张 SVG 图表及 100 字解读，标明单位和分母。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一张 SVG 图表及 100 字解读，标明单位和分母",
+  "rubric_id": "data-viz-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "a69977cb9b0b50657664a0462a2f74ff8220561480165f93d487eda0f9a9f6fc"
+}

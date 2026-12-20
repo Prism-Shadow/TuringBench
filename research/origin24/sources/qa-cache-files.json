@@ -1,0 +1,41 @@
+{
+  "sources": {
+    "dataset_info.json": {
+      "generation": "1592577575288155",
+      "md5": "qOhn8/+RSjEvLAf3rHllYQ==",
+      "sha256": "b92b12a6d15654c858c1133e37af18f1e3f979ae026d3603be2af9728eb75480"
+    },
+    "eli5-test_eli5.arrow": {
+      "generation": "1591973384196726",
+      "md5": "mHhnfH8Sn44hWeZUMtcpIw==",
+      "sha256": "d00de4a5bfccc65806a94259de4024f858f0fda6c96cd95933c5434961795045"
+    },
+    "eli5-train_eli5.arrow": {
+      "generation": "1591973432823391",
+      "md5": "1DpVb4IdcMJPsC+uInq96A==",
+      "sha256": "88759a2b0d94370ee73f654cac8e0158d6702ca5583508f355b44bde175483a6"
+    },
+    "eli5-validation_eli5.arrow": {
+      "generation": "1591973484061149",
+      "md5": "czp3OQUEx8+q836+Z09oAg==",
+      "sha256": "092ca2a478d9c9474617d0f91764162e77cc7eadcfe562c66dfefb409cfdc4a4"
+    }
+  },
+  "splits": {
+    "test": {
+      "absent": 2,
+      "questions_in_list": 24514,
+      "rows": 24512
+    },
+    "train": {
+      "absent": 2366,
+      "questions_in_list": 275000,
+      "rows": 272634
+    },
+    "validation": {
+      "absent": 1,
+      "questions_in_list": 9813,
+      "rows": 9812
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "gsm": {
+    "counts": {
+      "last_match": 1208,
+      "marked": 4282,
+      "near": 0,
+      "no_equation": 18,
+      "sound": 1301,
+      "substantive": 1288,
+      "undefined": 0,
+      "unequal": 0,
+      "without_operation": 76
+    },
+    "groups": 1319,
+    "inconsistent": [],
+    "items": 1319
+  },
+  "svamp": {
+    "counts": {
+      "last_match": 1000,
+      "marked": 1000,
+      "near": 0,
+      "no_equation": 0,
+      "sound": 999,
+      "substantive": 998,
+      "undefined": 0,
+      "unequal": 1,
+      "without_operation": 1
+    },
+    "different_questions": {
+      "groups": 201,
+      "items": 549
+    },
+    "groups": 652,
+    "inconsistent": [
+      [
+        680,
+        1
+      ]
+    ],
+    "items": 1000,
+    "symbolic_input": {
+      "constant": 1,
+      "eligible": 990,
+      "outside_input": 1,
+      "reference_error": 1,
+      "repeated_input": 7
+    }
+  }
+}

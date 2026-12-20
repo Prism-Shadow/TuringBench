@@ -1,0 +1,9 @@
+{
+  "deps": {
+    "checkpoint": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+    "domain": "web-ui",
+    "records": "a3cf0f82814b8605f9f3eb1f",
+    "study": "1c9697ac0601aad6a59f5d1be56ce5536c593957f07575cf00d82ee32a9683e1"
+  },
+  "sha256": "67c5891b5f83ddff86087d7845686f9fbbf4854e74e43a316394c30e92dee90f"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "behavior-desktop-val",
+  "domain": "behavior",
+  "scenario": "desktop",
+  "split": "val",
+  "source_group": "original-behavior-desktop-val",
+  "language": "en",
+  "prompt": "In the supplied desktop photo organizer, select only the four images tagged ready, copy them to an Export folder, preserve originals and rename the export set with the supplied sequential names. One image marked review must remain excluded. Use GUI controls and deliver recorded events plus replay. Evaluation checks final files, original hashes, selections and recovery from mistaken selection.",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "desktop",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

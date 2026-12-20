@@ -1,0 +1,45 @@
+{
+  "glm9": {
+    "collection": "unsloth/GLM-4-9B-0414-GGUF",
+    "name": "GLM-4-9B-0414-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "revision": "40a17a0c8f24664ddd851dafd03935553c25a57e",
+    "sha256": "8027e1089273e8817b2df0d91c9aa17c5ea467246dcdacac34989f8919fe6540",
+    "size": 6166574944,
+    "url": "https://huggingface.co/unsloth/GLM-4-9B-0414-GGUF/resolve/40a17a0c8f24664ddd851dafd03935553c25a57e/GLM-4-9B-0414-Q4_K_M.gguf"
+  },
+  "ministral14": {
+    "collection": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
+    "name": "Ministral-3-14B-Instruct-2512-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "revision": "9b948841b705cc11285ff274b84ba6c885908b19",
+    "sha256": "76ce697c065f2e40f1e8e958118b02cab38e2c10a6015f7d7908036a292dc8c8",
+    "size": 8239067840,
+    "url": "https://huggingface.co/unsloth/Ministral-3-14B-Instruct-2512-GGUF/resolve/9b948841b705cc11285ff274b84ba6c885908b19/Ministral-3-14B-Instruct-2512-Q4_K_M.gguf"
+  },
+  "qwen9": {
+    "collection": "unsloth/Qwen3.5-9B-GGUF",
+    "name": "Qwen3.5-9B-Q4_K_M.gguf",
+    "quantization": "Q4_K_M",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+    "size": 5680522464,
+    "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf"
+  },
+  "windows-cudart": {
+    "collection": "ggml-org/llama.cpp",
+    "name": "cudart-llama-bin-win-cuda-13.5-x64.zip",
+    "revision": "b13385",
+    "sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba",
+    "size": 426314199,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13385/cudart-llama-bin-win-cuda-13.5-x64.zip"
+  },
+  "windows-server": {
+    "collection": "ggml-org/llama.cpp",
+    "name": "llama-b13385-bin-win-cuda-13.5-x64.zip",
+    "revision": "b13385",
+    "sha256": "07ac73971ebe64a455cc4448b61ff6a323b79a61e80ed50e13fae8e7986a7980",
+    "size": 229947530,
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13385/llama-b13385-bin-win-cuda-13.5-x64.zip"
+  }
+}

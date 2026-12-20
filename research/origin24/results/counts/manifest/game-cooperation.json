@@ -1,0 +1,29 @@
+{
+  "batch": 24,
+  "chunk": 640,
+  "counts": {
+    "cal": 70,
+    "dev": 60,
+    "test": 80
+  },
+  "dependencies": {
+    "cross": null,
+    "data": "0f53a347b25b29ec0eb2bb9983cff88a7f9534f9a6d3aac8bc6c9294f6a83d6e",
+    "domain": "game-cooperation",
+    "format": 2,
+    "greedy_cap": 12,
+    "limit": 144,
+    "model": "66b42934144b8d321a1b07eb312c956c38d56da9d61129bc2738201560f701b2",
+    "reference": "13e1878f67f31bc5aafa193607e903a151be6c6e60b0f9a24212e160e8dc948e",
+    "version": "paired-counts-v1"
+  },
+  "device": "cuda",
+  "free_batch": 12,
+  "sha256": "5898b64914b111560ea9ba9a3d6d9b33a52dbe0b063f761c079b08cc8156466d",
+  "totals": {
+    "free": 24,
+    "items": 210,
+    "prompts": 364,
+    "tokens": 17962
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schema_version": "public-pair/1",
+  "id": "pub-fiction-guxiang",
+  "collection": "public-001",
+  "family": "writing",
+  "domain": "fiction",
+  "domain_name": "小说叙事",
+  "title": "重逢后的距离",
+  "reference_language": "zh",
+  "output_language": "zh",
+  "prompt_language": "zh",
+  "status": "pilot",
+  "review_state": "ai_screened_pending_human",
+  "formal_benchmark_eligible": false,
+  "split": "unassigned_public_pilot",
+  "source": {
+    "url": "https://zh.wikisource.org/wiki/故鄉",
+    "fetched_at": "2026-12-06T03:02:41.364267+00:00",
+    "sha256": "c557af87242f3707e316b41fe21b6201c547b40946e6bb8687a64863532e3c8f",
+    "bytes": 93843,
+    "github_blob_sha": null,
+    "cache_file": "wiki-故鄉.html",
+    "title": "故鄉",
+    "author": "鲁迅",
+    "publication_date": "1921",
+    "license": "原作品：来源页标注公有领域；维基文库转录版另保留 CC BY-SA 4.0 归属和修订链接。具体适用范围以来源页为准。",
+    "license_url": "https://zh.wikisource.org/wiki/故鄉",
+    "source_group": "author:鲁迅",
+    "human_evidence": "历史小说署名及版本页可核查。",
+    "event_type": "fiction",
+    "evidence_level": "documentary_pending_independent_audit",
+    "revision_id": 2570945,
+    "version_url": "https://zh.wikisource.org/w/index.php?oldid=2570945"
+  },
+  "selection": {
+    "reason": "有人物语言、旁观视角与未说尽的结尾，可作为叙事校准参照。",
+    "limitations": [
+      "公开名篇，模型可能已见过；只用于流程校准，不作未污染隐藏测试。",
+      "这是真人创作的虚构小说，不是真人真事新闻。",
+      "比较前统一繁简字、标点、段落编码和呈现方式，避免把年代或转录特征当作 AI 痕迹。"
+    ],
+    "inspection": "metadata_and_selected_passages_read"
+  },
+  "reference": {
+    "locator": "短篇全文",
+    "files": [
+      {
+        "path": "02_questions/writing/fiction/public/pub-fiction-guxiang/reference.txt",
+        "sha256": "a4e79d188b22604491d7ead3d944ea884da5e0a242612b8566f92b8ea22e976b",
+        "kind": "text"
+      }
+    ],
+    "access": "local_excerpt"
+  },
+  "generator": {
+    "prompt_path": "02_questions/writing/fiction/public/pub-fiction-guxiang/prompt.md",
+    "materials": [],
+    "prompt_origin": "inferred_brief_not_original_instruction",
+    "reference_access": false,
+    "exposure_rule": "仅提供 prompt.md 与 input/。禁止把 record.json、reference.*、来源页或未来话轮给生成器。"
+  },
+  "rubric": {
+    "quality_gate": [
+      "视角稳定、人物动机与处境相容",
+      "主要事件具备前后因果",
+      "虚构作品不能被登记为真实事件"
+    ],
+    "preference_dimensions": [
+      "任务信息准确且完整",
+      "表达或行为适合具体语境",
+      "节奏、层次与细节选择",
+      "可定位的模板化痕迹"
+    ],
+    "scale": {
+      "1": "明显妨碍理解或任务完成",
+      "3": "基本可用，存在可定位问题",
+      "5": "自然、清晰且有效，需给证据"
+    },
+    "rule": "先逐项核对质量门槛；失败时保留结果但不得把低质量伪装当作拟人度提升。偏好评分须附句段/页码/消息/时间位置。此表是拟定规则，不是已有分数。"
+  },
+  "record_path": "02_questions/writing/fiction/public/pub-fiction-guxiang/record.json",
+  "quality_selection": {
+    "tier": "quality_candidate",
+    "basis": "知名作家或译者的历史代表作品；保留明确篇名、署名和原作版本，不用随机互联网文章凑数。",
+    "human_quality_validated": false,
+    "rule": "声誉或机构精选用于优先筛选，不能替代作品级质量复核；普通对照不计入优质作品目标。"
+  },
+  "transformations": [
+    "抽取指定正文，去页面导航/许可栏；保留原文语言。公开参考未作盲测去身份与统一繁简处理。",
+    "公开文本文件统一 LF 换行；原始下载文件 SHA-256 另保持原始字节。"
+  ]
+}

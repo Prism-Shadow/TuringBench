@@ -1,0 +1,185 @@
+{
+  "schema": "essay-revision-report/1",
+  "plan_sha256": "c6ac85899ac743394a63c89d9870d62815ea29f7c8acecd3bc6e1657cbdd5d2d",
+  "approval_report_sha256": "d3739cee1ca2ee3c0a7df6cc0609e729395334d94de4dbed00be81031e0ba961",
+  "proposal_sha256": "090ff49107f907791bd30ea7e8d7782ed4e5edeab883d98cff98985d6f3eb340",
+  "unique_source_works": 1,
+  "additional_independent_sources": 0,
+  "planned_generations": 2,
+  "complete_generations": 2,
+  "generation_calls": 4,
+  "quality_calls": 2,
+  "calls_recorded": 6,
+  "max_calls": 8,
+  "quality_profile": "Q-v3-expansion-004",
+  "cli_list_price_estimate_usd": 0.029408499999999997,
+  "usage_receipts": [
+    {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 1228,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 1385,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 1228
+      },
+      "inference_geo": "global",
+      "iterations": [],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 2833,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 539,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 0,
+        "ephemeral_5m_input_tokens": 2833
+      },
+      "inference_geo": "global",
+      "iterations": [],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    {
+      "input_tokens": 752,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 830,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1735,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 280,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1826,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 896,
+      "output_tokens": 762,
+      "service_tier": "standard"
+    },
+    {
+      "input_tokens": 1968,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 768,
+      "output_tokens": 975,
+      "service_tier": "standard"
+    }
+  ],
+  "cli_usage_reported": [
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 1385,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 1228,
+        "webSearchRequests": 0,
+        "costUSD": 0.016928,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    {
+      "claude-sonnet-5-5": {
+        "inputTokens": 4,
+        "outputTokens": 539,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 2833,
+        "webSearchRequests": 0,
+        "costUSD": 0.0124805,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "family": "deepseek",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "text_sha256": "cebf734d2e721126d31c4ffe737b3344b6144cab55dfee8690f2dba95ddb1585",
+      "generation_status": "returned",
+      "objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1199,
+        "length_ok": true,
+        "passed": true
+      },
+      "initial_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1005,
+        "length_ok": false,
+        "passed": false
+      },
+      "length_edits": 1,
+      "quality_protocol": "valid",
+      "quality_verdict": "pass",
+      "human_content_review": "pending"
+    },
+    {
+      "source_id": "essay-004-nanxiong-day",
+      "family": "claude",
+      "conditions_sha256": "bffdd030b87afaad108d78d28dc41be27207d90540d79c41e1e1664daa23c72e",
+      "text_sha256": "db657a85de06a60fe26d4cc1dac4b4802e5118bfd97d6d315289522cc16d0c5a",
+      "generation_status": "returned",
+      "objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1223,
+        "length_ok": true,
+        "passed": true
+      },
+      "initial_objective": {
+        "complete": true,
+        "format_ok": true,
+        "character_count": 1019,
+        "length_ok": false,
+        "passed": false
+      },
+      "length_edits": 1,
+      "quality_protocol": "valid",
+      "quality_verdict": "pass",
+      "human_content_review": "pending"
+    }
+  ],
+  "source_classifier_calls": 0,
+  "blind_source_trials": 0,
+  "formal_accepted": 0,
+  "limitations": [
+    "共同写作条件已确认；新生成正文尚未获得人审。",
+    "Q 沿用历史开发配置，尚未校准，不证明内容无误或拟人提升。",
+    "Claude 身份由服务商报告；CLI 与 DeepSeek API 参数不完全一致。",
+    "旧稿与新稿是同一来源的变体，不增加作者数或独立作品数。"
+  ]
+}

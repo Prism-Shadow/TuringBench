@@ -1,0 +1,104 @@
+{
+  "archive": "dd80c32ff77735d070d71223745420ee1c92db961271468d5753130e33f4e0cb",
+  "candidates": 3000,
+  "cases": 2735,
+  "complete": 1846,
+  "edges": 319,
+  "generators": {
+    "claude-3.5-haiku": {
+      "available": 2999,
+      "included": 2604,
+      "missing": 1,
+      "removed": {
+        "human": 265,
+        "screen": 130
+      }
+    },
+    "deepseek-r1": {
+      "available": 2969,
+      "included": 2429,
+      "missing": 31,
+      "removed": {
+        "human": 262,
+        "screen": 278
+      }
+    },
+    "deepseek-v3": {
+      "available": 2999,
+      "included": 2551,
+      "missing": 1,
+      "removed": {
+        "human": 264,
+        "screen": 184
+      }
+    },
+    "doubao-1.5-pro": {
+      "available": 2966,
+      "included": 2553,
+      "missing": 34,
+      "removed": {
+        "human": 264,
+        "screen": 149
+      }
+    },
+    "gemini-2.5-flash": {
+      "available": 2846,
+      "included": 2365,
+      "missing": 154,
+      "removed": {
+        "human": 250,
+        "screen": 231
+      }
+    },
+    "gpt-3.5-turbo": {
+      "available": 2997,
+      "included": 2663,
+      "missing": 3,
+      "removed": {
+        "human": 265,
+        "screen": 69
+      }
+    },
+    "gpt-4o": {
+      "available": 2988,
+      "included": 2615,
+      "missing": 12,
+      "removed": {
+        "human": 265,
+        "screen": 108
+      }
+    },
+    "qwen-2.5": {
+      "available": 2995,
+      "included": 2651,
+      "missing": 5,
+      "removed": {
+        "human": 265,
+        "screen": 79
+      }
+    },
+    "qwen-3": {
+      "available": 2999,
+      "included": 2604,
+      "missing": 1,
+      "removed": {
+        "human": 265,
+        "screen": 130
+      }
+    }
+  },
+  "groups": 2589,
+  "matched": 2998,
+  "readings": 25770,
+  "rejected": {
+    "duplicate": 6,
+    "screen": 257,
+    "source": 2
+  },
+  "sha256": "a877b6162ad52a0a8505f1e11e119546d1c95309b401fc6aaec004123fa6080c",
+  "title_matches": {
+    "1": 2981,
+    "2": 18,
+    "3": 1
+  }
+}

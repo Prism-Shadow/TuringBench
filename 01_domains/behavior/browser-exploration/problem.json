@@ -1,0 +1,9 @@
+{
+  "id": "browser-exploration",
+  "family": "behavior",
+  "name": "浏览器探索",
+  "gap_hypothesis": "检验浏览器任务中的检索和筛选路径是否体现有目的的探索。",
+  "evidence_status": "待实测",
+  "target_questions": 50,
+  "description_origin": "AI 辅助研究假设"
+}

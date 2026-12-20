@@ -1,0 +1,54 @@
+{
+  "archive": "632ed5be5d6f078b940e2a1b22e424ea2546ba419e60f01294ac1dfbcca923ac",
+  "by_archive": {
+    "fiction": {
+      "commoncrawl": 68,
+      "wayback": 5
+    },
+    "personal-essay": {
+      "commoncrawl": 426
+    }
+  },
+  "inputs": "94cc3b04191068374e43140f63e6375444d49cf4d5fce92c5d8a3af2d7aed9a9",
+  "stats": {
+    "fiction": {
+      "byline": 3,
+      "kept": 73,
+      "missing_layout": 55,
+      "no_excerpt": 1,
+      "pages": 226,
+      "primary_byline": 15,
+      "repeated_byline": 24,
+      "unparsed_byline_date": 55
+    },
+    "personal-essay": {
+      "byline": 51,
+      "kept": 426,
+      "missing_layout": 32,
+      "no_excerpt": 3,
+      "pages": 815,
+      "primary_byline": 95,
+      "repeated_byline": 131,
+      "structure": 14,
+      "unparsed_byline_date": 63
+    }
+  },
+  "version": "writer-archive-v1",
+  "years": {
+    "fiction": {
+      "2017": 9,
+      "2018": 30,
+      "2019": 22,
+      "2020": 9,
+      "2021": 3
+    },
+    "personal-essay": {
+      "2016": 1,
+      "2017": 7,
+      "2018": 159,
+      "2019": 96,
+      "2020": 99,
+      "2021": 64
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "info": {
+    "deps": {
+      "base_measurements": "7264c5854d8ce36d2d01c4589eb6d23cf49aebf6ab6473b3828730f2b23d7658",
+      "domain": "banter",
+      "experiment": "archive-text-1",
+      "model": "e2c078456be274ecabfe86e107d5b91022d434fcd3c5fef5a5f2fbd30a3edaff",
+      "reader": "direct-fragments-v1",
+      "selection": "d57f371c680c1b5d8f070c4eddc715c8c6b7cde576b5c1a3df533ca18c1a6b10",
+      "tasks": "f69e317799205478e1a92fc4e9a27fcdb2779c4fc33f5476aa43a4f632617575"
+    },
+    "inputs": "9abb81f055389ecd099748ee09c00fbc352beadb9582f8eb8044b987c1e2c591",
+    "queries": 9082,
+    "samples": 5805,
+    "tasks": "b87295e48cc23d9d1b65708e2156ce62cf42fc8389dc766f5d74b1e5804602d6"
+  },
+  "sha256": "bf28d2890ddf91f35066458a1645fe000f79be366cca592ad529a1d2bb9a7fe1"
+}

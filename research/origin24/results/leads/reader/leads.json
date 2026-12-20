@@ -1,0 +1,17 @@
+{
+  "info": {
+    "deps": {
+      "method": "direct-fragments-v1",
+      "reader": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "routes": "e3c8091ce9c59ed77226c033dcbb4e9ced84ae9d092fd60c4361c70a73b3773e",
+      "settings": "78b9664ab9470cf299412543bedd214763c74d2fa9d6f24f76c12760f8b717df",
+      "source": "7fe38d2ebe3e845a507074cff8f535981a2f0ee5e745eb65ee83c663a0fec2f9",
+      "task": "xsum-review-v1"
+    },
+    "inputs": "8f54738f0e24eeaffb3b3d6345b0fd6c306d295a81591a8fe5e716e65bcf2ea0",
+    "queries": 11111,
+    "samples": 2065,
+    "tasks": "0eb9bf9fdcd8124dd968d9cda381284013b57f86cdf47c0f020e9ef635f30044"
+  },
+  "sha256": "82b639527314f646297c2c292fa6f32ba88911744930a62918dda8bd46620b60"
+}

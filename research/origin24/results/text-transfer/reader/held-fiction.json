@@ -1,0 +1,27 @@
+{
+  "info": {
+    "deps": {
+      "adapter": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+      "data": {
+        "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+        "domain": "fiction",
+        "engine": "direct",
+        "observations": {
+          "measurement_sha256": "f3df865b1a68d50bb15c120da2260ad5eeb7a42ee732fa2bc3d5fa199d111b75",
+          "novel_phrases": 609,
+          "pairs": 906,
+          "sha256": "1dfbb5e92bd680c2f1586196159e4c3c6d5f1deb67b8c8be12478b3945727629"
+        },
+        "ref": "51571e5be07f89c09d6644d27c314f1a193edf129319945ebe4bae7651c49311"
+      },
+      "domain": "fiction",
+      "reader": "direct-fragments-v1",
+      "task": "extra-text-v1"
+    },
+    "inputs": "efd92a081f292cac0b461c412bb4f99a119325366f27a1205668aa54ad3b6806",
+    "queries": 26127,
+    "samples": 4530,
+    "tasks": "e28b27b87d84c297ab87fd3a743edbe383740f5e1f7d383cb09eafdca22abfa1"
+  },
+  "sha256": "3180be0d337e176f7fba1c542a47271c4466bef36094a64d7832d38c0ae46efe"
+}

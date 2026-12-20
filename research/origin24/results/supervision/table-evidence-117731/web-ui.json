@@ -1,0 +1,9 @@
+{
+  "batch": 32,
+  "challenge": "b803873a315a3a6c8b9331bbb6b89ec6d78025840cda0ca949913f0949a1c4e0",
+  "domain": "web-ui",
+  "run": "table-evidence-117731",
+  "sha256": "47079968695641c7c95cbcc43939a9da2946df9e0057c1daee2b666f8d0a7249",
+  "source": "1c9697ac0601aad6a59f5d1be56ce5536c593957f07575cf00d82ee32a9683e1",
+  "weights": "416f30db1498443488057b1bdc762349d8117ee45ea8c85c56d388aa6b651c5b"
+}

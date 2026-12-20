@@ -1,0 +1,25 @@
+{
+  "id": "behavior-desktop-test",
+  "domain": "behavior",
+  "scenario": "desktop",
+  "split": "test",
+  "source_group": "original-behavior-desktop-test",
+  "language": "zh",
+  "prompt": "在提供的桌面资料整理程序里，把状态为已核对的两份表格移到归档目录，保留一份待核对表格，将说明草稿重命名为交接说明.txt。存在两个近似文件名，操作前应检查状态。只使用GUI，交付记录器日志和屏幕回放。由评测器核验最终文件结构与内容哈希，不接受文字描述代替实际完成。",
+  "output_kind": "trajectory",
+  "requirements": {
+    "min_assets": {
+      "events": 1,
+      "video": 1
+    },
+    "environment": "desktop",
+    "requires_verified_capture": true,
+    "requires_independent_goal_check": true
+  },
+  "quality_threshold": 0.75,
+  "provenance": {
+    "brief_authorship": "ai_assisted",
+    "license": "Apache-2.0",
+    "sources": []
+  }
+}

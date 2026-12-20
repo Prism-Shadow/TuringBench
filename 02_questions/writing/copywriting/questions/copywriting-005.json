@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "copywriting-005",
+  "domain_id": "copywriting",
+  "family": "writing",
+  "split": "train",
+  "source_group": "original-writing-01",
+  "scenario_variant": 5,
+  "prompt": "任务领域：品牌与产品文案。\n已知材料（虚构评测情境）：\n社区修理角：周六 14:00–17:00 开放，6 名志愿者，工具只能现场用；旧台灯修好了，外壳划痕仍在。系统只记录预约与工具借还，不收费。\n本题要求：为熟悉背景的读者突出尚未解决的矛盾，避免重讲常识。\n交付：一句标题、80–150 字正文及一条行动提示。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一句标题、80–150 字正文及一条行动提示",
+  "rubric_id": "copywriting-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "7eb3e60fc086d1505bea16cf524181d2890af79b917252c9600ac13c597a9012"
+}

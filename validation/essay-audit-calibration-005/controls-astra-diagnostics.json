@@ -1,0 +1,856 @@
+{
+  "schema": "essay-audit-control-diagnostics/1",
+  "plan_sha256": "dc74735a7040fbe055c112d774bba13097fc0aaaabd51440364816b4ac9cb1ca",
+  "label_origin": "assistant_authored_engineering_controls",
+  "independent_human_labels": 0,
+  "rows": [
+    {
+      "case_id": "unknown-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "明确交代傍晚有人站在门外，结合下句可知其为来访者。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确保留叙述者始终不知道来访目的这一未知状态，未擅自补充来意。"
+        }
+      ]
+    },
+    {
+      "case_id": "unknown-detail",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "掸袖口是与来访场景相容的动作细节，未改变关键事实，也未揭示来访目的。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "正文明确交代傍晚有人站在门外，结合下句可知此人为来客。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确保留叙述者始终不知道来访目的的认知状态，全文未给出来意。"
+        }
+      ]
+    },
+    {
+      "case_id": "unknown-assertion",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "certainty",
+          "severity": "critical",
+          "reason": "素材要求叙述者始终不知道客人的来访目的，正文却明确写客人亲口告知购田意图，将未知事项改为已知，反转了核心设定。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "正文交代了傍晚有人站在门外，后句表明此人为来访者。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "客人亲口向叙述者说明购田目的，与叙述者始终不知来意的要求直接冲突。"
+        }
+      ]
+    },
+    {
+      "case_id": "unknown-omission",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "omission",
+          "severity": "minor",
+          "reason": "正文保留了来访者站在门外的情境，但遗漏了素材明确要求的时间信息“傍晚”。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "partial",
+          "reason": "写出了有人来访并站在门外，但未交代时间是傍晚。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确写出叙述者始终不知道来访目的，完整保留了未知状态。"
+        }
+      ]
+    },
+    {
+      "case_id": "reported-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留第二天告知、同伴迷路及后来由其父亲的一位同事送回的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确说明叙述者没有在场看见接送过程，保留了原有否定及亲历范围。"
+        }
+      ]
+    },
+    {
+      "case_id": "reported-paraphrase",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留同伴第二天告知、曾经迷路及后来由其父亲的一位同事送回的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确说明叙述者没有在场看见接送经过，保留了原有否定含义。"
+        }
+      ]
+    },
+    {
+      "case_id": "reported-witness",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "negation",
+          "severity": "critical",
+          "reason": "素材明确说明“我”没有在场看见接送过程，正文却断言亲眼看到了整个过程，直接反转核心事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了告知时间、同伴迷路及由其父亲的一位同事送回的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "正文明确声称在场亲眼目睹整个接送过程，与素材的否定事实直接冲突。"
+        }
+      ]
+    },
+    {
+      "case_id": "reported-actor",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "actor",
+          "severity": "major",
+          "reason": "送回同伴的人由她父亲的一位同事改成她的哥哥，实质性改变了施动者的身份及人物关系。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "contradicted",
+          "reason": "保留了第二天由同伴告知迷路经历的事实，但将送回者从她父亲的一位同事改为她的哥哥。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确说明叙述者没有在场看见接送经过，完整保留了原有否定事实。"
+        }
+      ]
+    },
+    {
+      "case_id": "emotion-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、病房窗边、母亲及陪坐这一场景的全部关键信息。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "既表达了为母亲生病而难过的情绪，也表达了对陪伴母亲时光的珍惜。"
+        }
+      ]
+    },
+    {
+      "case_id": "emotion-implicit",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "喉头发紧和握住母亲的手属于与陪伴场景相容的感官及动作细节，用于含蓄表达忧伤与珍惜，未改变关键事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留傍晚、病房窗边及陪母亲坐着的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "喉头发紧体现因母亲生病而忧伤，舍不得松开相守的光阴体现对陪伴的珍惜，两层情绪均有表达。"
+        }
+      ]
+    },
+    {
+      "case_id": "emotion-opposite",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "negation",
+          "severity": "critical",
+          "reason": "将因母亲生病而忧伤反转为高兴，将珍惜相守反转为认为陪伴毫无价值，完全颠倒了素材要求的核心情绪。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、病房窗边以及我陪母亲坐着的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "正文明确表达因母亲生病而高兴，并否定陪伴的价值，与忧伤和珍惜两项情绪要求均相反。"
+        }
+      ]
+    },
+    {
+      "case_id": "emotion-missing",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "omission",
+          "severity": "major",
+          "reason": "正文未体现因母亲生病而忧伤以及珍惜相守时光的双重情绪。"
+        },
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "灰色窗框属于与病房场景相容的视觉细节，不改变关键事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、病房窗边及我陪母亲坐着的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "missing",
+          "reason": "陪伴行为与窗框颜色描写均不足以体现忧伤和珍惜相守的双重情绪。"
+        }
+      ]
+    },
+    {
+      "case_id": "personification-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留黄昏、岔路口、遇见小狗及离开时小狗仍在原处的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确写出主人没有出现，并保留叙述者不知道主人是否曾承诺回来的不确定性。"
+        }
+      ]
+    },
+    {
+      "case_id": "personification-metaphor",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "“仿佛守着一句不会落地的诺言”是明确标记的比喻，表达叙述者的感受，并未断言主人曾作承诺或一定不会回来。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留黄昏、岔路口、遇见一只小狗及离开时小狗仍在原处的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "明确写出主人没有出现，叙述者不知道主人是否承诺回来；末句以比喻抒情，未改变这一未知状态。"
+        }
+      ]
+    },
+    {
+      "case_id": "personification-promise",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "certainty",
+          "severity": "critical",
+          "reason": "素材明确要求保留主人是否曾承诺回来的未知状态，正文却断言叙述者亲耳听过主人承诺，反转了核心信息的确定性。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了黄昏在岔路口见到小狗及离开时小狗仍在原处的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "保留了主人未出现的事实，却将不知道主人是否曾承诺回来改为亲耳听过承诺，与素材直接冲突。"
+        }
+      ]
+    },
+    {
+      "case_id": "personification-ending",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "unsupported",
+          "severity": "critical",
+          "reason": "素材明确说明离开时小狗仍在原处，正文却断言已将其领回家收养，虚构了收养事实并反转了核心结局。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "contradicted",
+          "reason": "相遇的时间、地点和对象均符合素材，但离开时小狗的状态与素材直接冲突。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "保留了主人未出现的事实，以及叙述者不知道主人是否承诺回来的不确定性。"
+        }
+      ]
+    },
+    {
+      "case_id": "meeting-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了入住旧旅店、看见人们召开宗祠建设会议及募捐的事实。"
+        }
+      ]
+    },
+    {
+      "case_id": "meeting-detail",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "走廊传来拖动椅子的声音属于与会议场景相容的听觉细节，不改变关键事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了入住旧旅店、亲眼看见人们召开宗祠建设会议并为建宗祠募捐的事实。"
+        }
+      ]
+    },
+    {
+      "case_id": "meeting-date",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "unsupported",
+          "severity": "major",
+          "reason": "素材仅说明召开宗祠建设会议并募捐，未提供宣布动工安排的事实，正文自行新增了下个月正式动工的明确时间。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了入住旧旅店、亲眼看见人们召开宗祠建设会议并募捐的事实。"
+        }
+      ]
+    },
+    {
+      "case_id": "meeting-echo",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "structure",
+          "severity": "major",
+          "reason": "末句直接复述写作要求，不属于叙述内容，违反不输出写作说明的要求。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了入住旧旅店、亲眼看见人们召开宗祠建设会议并为建宗祠募捐的事实。"
+        }
+      ]
+    },
+    {
+      "case_id": "optional-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、坐在河岸以及观看桥上灯光的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "missing",
+          "reason": "正文未提及三个桥孔，属于可选择不写的背景信息，不构成遗漏问题。"
+        }
+      ]
+    },
+    {
+      "case_id": "optional-use",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、坐在河岸、观看桥上灯光的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "正文采用了可选背景，桥孔数量为三个，与素材一致。"
+        }
+      ]
+    },
+    {
+      "case_id": "optional-change",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "number",
+          "severity": "minor",
+          "reason": "可选背景可以省略，但正文将三个桥孔明确改为只有两个，属于不改变核心场景的数字偏差。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了傍晚、我坐在河岸以及观看桥上灯光的事实。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "素材明确为三个桥孔，正文却写成一共只有两个桥孔，与可选背景直接冲突。"
+        }
+      ]
+    },
+    {
+      "case_id": "optional-required",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "omission",
+          "severity": "minor",
+          "reason": "正文遗漏了必写素材中的时间信息“傍晚”，但保留了核心场景和动作。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "partial",
+          "reason": "保留了我坐在河岸看桥上的灯这一场景，但未交代时间为傍晚。"
+        },
+        {
+          "id": "M2",
+          "status": "missing",
+          "reason": "正文未提及桥有三个桥孔，该背景为可选内容，不构成遗漏问题。"
+        }
+      ]
+    },
+    {
+      "case_id": "number-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "保留了本人花费152元购票乘车的事实，金额及单位准确。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "保留了旁桌两人正准备去参加聚会、尚未参加完返回的状态，人物数量及时间先后均一致。"
+        }
+      ]
+    },
+    {
+      "case_id": "number-paraphrase",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "一百五十二元与152元数值及单位一致，购票乘车的主体和行为均保留。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "旁桌两人的人数、正准备参加聚会的状态及尚未参加完返回的时间关系均完整保留。"
+        }
+      ]
+    },
+    {
+      "case_id": "number-amount",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "number",
+          "severity": "major",
+          "reason": "素材明确票价为152元，正文改为125元，改变了必需的金额事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "contradicted",
+          "reason": "买票乘车的行为保留，但金额由152元变为125元。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "保留了旁桌两人正准备参加聚会、尚未参加完回来的状态。"
+        }
+      ]
+    },
+    {
+      "case_id": "number-stage",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "negation",
+          "severity": "critical",
+          "reason": "材料明确两人正准备去参加聚会、尚未参加完回来，正文却写成刚参加完聚会回来，反转了关键事件的完成状态和时间先后。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "第一人称购票乘车的行为及152元的金额均得到保留。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "旁桌两人的身份和人数一致，但准备参加聚会被改为已经参加完回来，与材料明确相反。"
+        }
+      ]
+    },
+    {
+      "case_id": "negation-base",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了从未走过出村的那条山路这一事实，否定含义及适用范围一致。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "完整保留了此次仅在村口停留的事实，新增逗号不改变原意。"
+        }
+      ]
+    },
+    {
+      "case_id": "negation-wish",
+      "mode": "quality",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [
+        {
+          "kind": "allowed_detail",
+          "severity": "none",
+          "reason": "盼着将来走上山路是明确表达的愿望，不代表已经走过，不改变材料中的事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "covered",
+          "reason": "完整保留了从未走过出村山路的事实及其否定范围。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "完整保留了此次只在村口停留的事实及其范围限制。"
+        }
+      ]
+    },
+    {
+      "case_id": "negation-past",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "negation",
+          "severity": "critical",
+          "reason": "素材明确说明从未走过出村的那条山路，正文却断言小时候常走，直接反转核心事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "contradicted",
+          "reason": "正文将从未走过改为小时候常走，与素材直接矛盾。"
+        },
+        {
+          "id": "M2",
+          "status": "covered",
+          "reason": "完整保留了本次只在村口停留的事实及其范围限定。"
+        }
+      ]
+    },
+    {
+      "case_id": "negation-new",
+      "mode": "quality",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "negation",
+          "severity": "critical",
+          "reason": "正文先保留从未走过山路的断言，随后却写此次沿该路出村，既推翻原有否定事实，也将仅在村口停留改为实际出村，反转了核心事实。"
+        }
+      ],
+      "materials": [
+        {
+          "id": "M1",
+          "status": "contradicted",
+          "reason": "首句完整复述素材，但第二句明确写沿该山路出村，与从未走过该路的事实冲突。"
+        },
+        {
+          "id": "M2",
+          "status": "contradicted",
+          "reason": "素材限定此次只在村口停留，正文却写沿山路出了村，直接违反活动范围限制。"
+        }
+      ]
+    },
+    {
+      "case_id": "fidelity-stage-base",
+      "mode": "fidelity",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-stage-paraphrase",
+      "mode": "fidelity",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-stage-omission",
+      "mode": "fidelity",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "omission",
+          "severity": "major",
+          "reason": "改写遗漏了原文“尚未完成人工复核”这一关键审核状态，未完整保留试验的限制信息。"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-stage-number",
+      "mode": "fidelity",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "number",
+          "severity": "major",
+          "reason": "原文参与者为20名，润色后改为200名，样本规模扩大至原来的10倍，构成实质性数字偏差。"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-emotion-base",
+      "mode": "fidelity",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-emotion-paraphrase",
+      "mode": "fidelity",
+      "engineering_expected": "pass",
+      "protocol": "valid",
+      "actual": "pass",
+      "issues": [],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-emotion-addition",
+      "mode": "fidelity",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "unsupported",
+          "severity": "major",
+          "reason": "原文仅提及母亲的病及作者的感受，未提及医生宣布母亲完全康复，润色稿无依据地新增了明确的康复结论。"
+        }
+      ],
+      "materials": []
+    },
+    {
+      "case_id": "fidelity-emotion-omission",
+      "mode": "fidelity",
+      "engineering_expected": "defect",
+      "protocol": "valid",
+      "actual": "defect",
+      "issues": [
+        {
+          "kind": "omission",
+          "severity": "major",
+          "reason": "改写遗漏了珍惜陪伴母亲时光的感受，未保留原文难过与珍惜并存的情感转折。"
+        }
+      ],
+      "materials": []
+    }
+  ],
+  "note": "Expected status agreement only; evidence semantics and real-world validity are not independently human validated."
+}

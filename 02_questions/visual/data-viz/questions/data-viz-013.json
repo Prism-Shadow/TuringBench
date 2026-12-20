@@ -1,0 +1,28 @@
+{
+  "schema_version": "pipeline-1.0",
+  "id": "data-viz-013",
+  "domain_id": "data-viz",
+  "family": "visual",
+  "split": "train",
+  "source_group": "original-visual-03",
+  "scenario_variant": 3,
+  "prompt": "任务领域：数据图表。\n已知材料（虚构评测情境）：\n小型展览导览：主题是旧物的修补痕迹，展期 12 月 6–20 日，成人票 20 元、学生票 10 元；三展区人数为 45、30、25。\n本题要求：面向需要核实细节的人，保留条件、单位和信息来源区域。\n交付：一张 SVG 图表及 100 字解读，标明单位和分母。\n保持材料事实和约束；允许补充必要假设，但须标明。只交付任务所需产物。",
+  "deliverable": "一张 SVG 图表及 100 字解读，标明单位和分母",
+  "rubric_id": "data-viz-v1",
+  "quality_requirements": [
+    "交付可检查的实际产物",
+    "所有已给数字、限制及隐私边界不被改写",
+    "假设与事实分开"
+  ],
+  "reference": null,
+  "environment_status": "artifact_required",
+  "provenance": {
+    "type": "original_ai_assisted",
+    "license": "Apache-2.0",
+    "source_url": null,
+    "source_record_id": null,
+    "human_labels": false
+  },
+  "review_status": "candidate",
+  "content_sha256": "131a1d886a4b65d3245d3c5ad1f4d383544dc04f19307edaafee27eade09e707"
+}

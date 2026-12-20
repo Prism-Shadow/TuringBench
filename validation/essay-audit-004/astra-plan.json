@@ -1,0 +1,70 @@
+{
+  "sha256": "f6b4946e3fe8ff7a8f9fd2e4fccb27eacac049b47127f6aeaa54bf1a760d3013",
+  "data": {
+    "schema": "essay-audit-plan/1",
+    "created_at": "2026-12-13T09:09:22.730923+00:00",
+    "dataset_sha256": "74957ee42166cf1ae62662bff48822ed2022aff006b0d1b77dcf59d0a2840c58",
+    "jobs_sha256": "981ffc8a37c0f62b1ed0a729219b381e57bb47163095daba9100626147b53cbb",
+    "profiles": [
+      {
+        "id": "packy-astra",
+        "family": "openai-gpt",
+        "protocol": "responses",
+        "base_url": "https://cf.api.fan/v1",
+        "model": "gpt-6.3-astra",
+        "key_env": "PACKYCODE_OPENAI_API_KEY",
+        "strict_json": true,
+        "effort": "high"
+      }
+    ],
+    "variants": [
+      "q3",
+      "adapted"
+    ],
+    "code_sha256": {
+      "src/turingbench/__init__.py": "781a9e548a2956121482854dab8284802cd4eb7ac5f256ac915c970ff520eb8b",
+      "src/turingbench/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "src/turingbench/audit_api.py": "a8d6c53a0ecd7bd2de633d721caa9857c86d40263f204676df2f4d8360bab8e4",
+      "src/turingbench/audit_batch.py": "06eccc8f9307a44d7b27a138bf3e1b8bf4be1d9e72d1f869f040cce1f6482761",
+      "src/turingbench/audit_prompts.py": "c12b5124b9c22337467c6d38e750f0b0ab59049a8de749547155c34a236d6678",
+      "src/turingbench/blind.py": "91d403e61c8593b719efee2de04c71ce351d7530e5bf0022ca1e7c0b670a690b",
+      "src/turingbench/capture.py": "19dea91a9591103f8e74662a39af3435d2a68520a0d03695c261ab05399a4d9c",
+      "src/turingbench/cli.py": "4bc1ade71e7a9366103e15a0b9e7b9836f8e409279db6758d9a0f0c45e7a304b",
+      "src/turingbench/diagnostics.py": "66f370ba13f5da4843da343dcbdccf0efac778bb679bac951afb81e1367e9c4c",
+      "src/turingbench/essay_audit.py": "87db1ac87e2918876c8f6aa05eddb3c3cdb777d89b508a23311a3fb5f85d7f0f",
+      "src/turingbench/essay_content_review.py": "1dc0e82888377495e38bca0f534e8af8f3bbe10538e3513abfd0bca77a02d8e6",
+      "src/turingbench/essay_data.py": "e0eaa04b20ec1064ccef164a8bcdfd600a6008796b609d3c4d9e2930784c1ed3",
+      "src/turingbench/essay_discriminator.py": "0cd51323aa32e7952871120411889f4b37470adc29e0191fba3298d4d817a69e",
+      "src/turingbench/essay_expansion.py": "76c1e9f947689a11511adb3075edd047dbc45c0556e0f92fb06da7c91c967fa4",
+      "src/turingbench/essay_fact_check.py": "265ba31d4231814a4b50be2233723b0ce730c9e3266246288841172206a26e93",
+      "src/turingbench/essay_generator.py": "28e1e947ea98176860d4b6fa036fe328dbf9a4b33a7c03cffbbad3ae37da92a7",
+      "src/turingbench/essay_quality.py": "3ff873e7ac327e9b7b18752022cf6e051135fbc56c97c7e9dfbfc08b7c52dd07",
+      "src/turingbench/essay_review_intake.py": "aac690ba8e17648c3286e6c1286275c1d63dcc8f1ec17b91c88e09c78261f4d2",
+      "src/turingbench/io.py": "fa5cf45ed859e98842b55b5c83b7a79bac2045f18a9e15840fe9186beffb20da",
+      "src/turingbench/judge.py": "2e83b2668f0919d5380a0052e7b38936828db89a50516a26e211de695fce1941",
+      "src/turingbench/model_api.py": "0f2e4f6dcc641a02cb980c545cdb468ace4129e3df2b573500135175c02f428c",
+      "src/turingbench/packages.py": "347ae25a7992142c307ec0db8bb03240679578b7fb07ac4b24c11578baffa76f",
+      "src/turingbench/paired_review.py": "b84b51e5cf89330f0dd047deb968aff80a36b0d170e8613e638104d3eca18815",
+      "src/turingbench/pilot_review.py": "e3927912dee00aa3019ca96660ee148bf139059a39f5925b3733fb39a68890f2",
+      "src/turingbench/pipeline.py": "080a5091818639e08894675a5ac1a06f0d69ba497805116fb6421812b444c326",
+      "src/turingbench/protocol.py": "11f7fde833c1bc34f0b607cd009274496a68f1983270b8eff9d850cdb96cceca",
+      "src/turingbench/quality.py": "de3a1ae102d9c61d288f920fec77f13a8930aae03a8d1fc2634da08f0d14cfa7",
+      "src/turingbench/quality_review.py": "afcfc2002d5bda6f288c5443ad2c52e7b11ed9b73628d827423a75668de7efdd",
+      "src/turingbench/readiness.py": "44a7eac932cf7a7f984b1008028e33f6721390d442c4923a29b5ed67ac0b849c",
+      "src/turingbench/render.py": "a6d98d39f3d51980354430dfd669ae1830fe80be3a1b7d54003fd8b2988fd5b2",
+      "src/turingbench/rsi.py": "1bd2e3ec535ceaf1ce5bc974527f60585d84b8165e81cd947a17cda64b326362",
+      "src/turingbench/run.py": "0eea78cc958ce27dbf0e5ef9f9147c8a4cba286e60b2328ac13104a1ad95e806",
+      "src/turingbench/scoring.py": "45eeaf4c749f13e6c15bb788ecb5a67d18e47b2d3b8a35280252d8e1432f7194",
+      "scripts/essay_audit.py": "a02f592332a244cc952214cdc254799f6ab4d323f65936a8d67aa4683044c3bf"
+    },
+    "max_calls": 12,
+    "planned_calls": 12,
+    "max_output_tokens_per_call": 4096,
+    "max_output_tokens_total": 49152,
+    "native_strict_json": false,
+    "network_retries": 0,
+    "stop_after_consecutive_failures": 3,
+    "automatic_release_enabled": false,
+    "human_calibrated": false
+  }
+}

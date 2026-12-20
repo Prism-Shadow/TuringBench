@@ -1,0 +1,8 @@
+{
+  "adapter_sha256": "d010b6d9b058a233574cb81d53aec147a5cb0da381dde71662abc093dbd1fd20",
+  "n": 6767,
+  "reference_sha256": "57e88e3fb29b1e2db70ba65d15d3c3858abfd23856a997f9cee2f964500de267",
+  "schema_sha256": "9bee9146c5f2f12d1a81049702c327c510cc31f09ec400eda091e36ca854f9d6",
+  "sha256": "109502f81c12956a6d66a2d7e786f9aa0e7c21c705d0b177c6051b8d92e03d82",
+  "version": "paired-evidence-v1"
+}

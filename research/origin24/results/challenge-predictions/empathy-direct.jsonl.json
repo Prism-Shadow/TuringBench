@@ -1,0 +1,15 @@
+{
+  "deps": {
+    "checkpoint": "43e983ca354a7475bde33057a0e1542e85f27092714ca0d724934b26d40efb29",
+    "domain": "empathy",
+    "engine": "direct",
+    "observations": {
+      "measurement_sha256": "d0be606906aceea6eb4708ba5f8127e0c56fefdfeadb12e5cc3922905216c04d",
+      "novel_phrases": 326,
+      "pairs": 831,
+      "sha256": "06b8717465e2f8d77fe880b2fe7221b710574adc6f9273df19084b52c75f4f94"
+    },
+    "ref": "57e88e3fb29b1e2db70ba65d15d3c3858abfd23856a997f9cee2f964500de267"
+  },
+  "sha256": "71d66a4028572769778d1bdbeb4e5e97475ab955ab98b50dcf4f2c91f660a8df"
+}

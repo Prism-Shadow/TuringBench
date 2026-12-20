@@ -1,0 +1,59 @@
+{
+  "archive_without_metadata": 2,
+  "digest": "254d9fa902acc22218e3e54d69e0a8fe97a342f800df06eb1369ce7b021067ac",
+  "domains": {
+    "fiction": {
+      "abs_gap_pp": {
+        "max": 14.421800947867297,
+        "mean": 1.7574737093330521,
+        "median": 1.4343395888386254,
+        "within1": 298,
+        "within5": 802
+      },
+      "api_input": 404157,
+      "api_retained": 383535,
+      "events": 1626418,
+      "gross_input_gap_pp": {
+        "max": 1.5520628683693545,
+        "median": 0.25849773336695137,
+        "within_half": 829
+      },
+      "groups": 57,
+      "ignored_embeds": 0,
+      "selected": 8152,
+      "sessions": 830,
+      "user_inserted": 1113800,
+      "user_retained": 1007153,
+      "windows": 4650
+    },
+    "personal-essay": {
+      "abs_gap_pp": {
+        "max": 15.963572267920085,
+        "mean": 1.8796644540419682,
+        "median": 1.318681318681314,
+        "within1": 247,
+        "within5": 577
+      },
+      "api_input": 297419,
+      "api_retained": 271220,
+      "events": 1069788,
+      "gross_input_gap_pp": {
+        "max": 1.4201680672268893,
+        "median": 0.22807017543858876,
+        "within_half": 613
+      },
+      "groups": 47,
+      "ignored_embeds": 1,
+      "selected": 4649,
+      "sessions": 615,
+      "user_inserted": 753539,
+      "user_retained": 682791,
+      "windows": 2981
+    }
+  },
+  "excluded_logs": {},
+  "groups": 61,
+  "metadata": 1445,
+  "parsed": 1445,
+  "sessions_in_archive": 1447
+}

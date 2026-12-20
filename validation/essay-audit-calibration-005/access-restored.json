@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-12-14T00:57:09.489729+00:00",
+  "operation": "GET /v1/models",
+  "inference_calls": 0,
+  "http_status": 200,
+  "target_listed": true,
+  "catalog_count": 9
+}
