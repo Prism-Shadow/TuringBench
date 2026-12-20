@@ -1,5 +1,7 @@
 # TuringBench 数据集
 
+中英文文章专项实验另有 [2,145 篇的测量值、1,240 对配对记录和复算方法](../experiments/astra/README.md)。可先看[一组样例](../experiments/astra/preview.json)。该实验与下列主研究分开统计。
+
 [按领域看样本量和字段](DOMAINS.md) · [对照原文和图表](../examples/origin24/README.md) · [导入 PenguinHarness](../packages/README.md) · [下载目录 JSON](catalog.json)
 
 ## 选哪份数据

@@ -1,0 +1,12 @@
+{
+  "full": {
+    "lexical": 0.898026,
+    "punctuation": 0.758211,
+    "structure": 0.911079
+  },
+  "matched": {
+    "lexical": 0.875888,
+    "punctuation": 0.700473,
+    "structure": 0.849815
+  }
+}

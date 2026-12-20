@@ -1,0 +1,620 @@
+{
+  "all": {
+    "documents": 488,
+    "generated": 329,
+    "groups": 137,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.00248,
+          0.01184
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.99822,
+          0.99989
+        ],
+        "balanced_accuracy_95": [
+          0.93366,
+          0.97069
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          0.98685,
+          0.99731
+        ],
+        "balanced_accuracy_95": [
+          0.89636,
+          0.94083
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.999318,
+        "balanced_accuracy": 0.953878,
+        "brier": 0.044105,
+        "ece10": 0.045711,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.359374,
+        "tpr": 0.907757
+      },
+      "p_single_paragraph": {
+        "auc": 0.992906,
+        "balanced_accuracy": 0.919287,
+        "brier": 0.079655,
+        "ece10": 0.080419,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.729442,
+        "tpr": 0.838574
+      }
+    },
+    "sources": 159
+  },
+  "domain/en-blog": {
+    "documents": 61,
+    "generated": 42,
+    "groups": 10,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          -0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 1e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1e-06,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 9e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 9e-06,
+        "tpr": 1.0
+      }
+    },
+    "sources": 19
+  },
+  "domain/en-proposal": {
+    "documents": 199,
+    "generated": 134,
+    "groups": 52,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          -0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 3e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 3e-06,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 3.5e-05,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 3.5e-05,
+        "tpr": 1.0
+      }
+    },
+    "sources": 65
+  },
+  "domain/zh-essay": {
+    "documents": 122,
+    "generated": 81,
+    "groups": 41,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.00803,
+          0.05265
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.99554,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          0.81301,
+          0.90655
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          0.94431,
+          0.99197
+        ],
+        "balanced_accuracy_95": [
+          0.70732,
+          0.77846
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.998959,
+        "balanced_accuracy": 0.863821,
+        "brier": 0.12837,
+        "ece10": 0.134495,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.997688,
+        "tpr": 0.727642
+      },
+      "p_single_paragraph": {
+        "auc": 0.973528,
+        "balanced_accuracy": 0.745935,
+        "brier": 0.253915,
+        "ece10": 0.255046,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2.352777,
+        "tpr": 0.49187
+      }
+    },
+    "sources": 41
+  },
+  "domain/zh-fiction": {
+    "documents": 27,
+    "generated": 18,
+    "groups": 9,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          -0.01852,
+          0.13992
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.94136,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          0.72222,
+          0.91667
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          0.84969,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          0.67593,
+          0.77778
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.978395,
+        "balanced_accuracy": 0.805556,
+        "brier": 0.194389,
+        "ece10": 0.194848,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.803894,
+        "tpr": 0.611111
+      },
+      "p_single_paragraph": {
+        "auc": 0.921811,
+        "balanced_accuracy": 0.731481,
+        "brier": 0.250515,
+        "ece10": 0.258562,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2.168249,
+        "tpr": 0.462963
+      }
+    },
+    "sources": 9
+  },
+  "domain/zh-tutorial": {
+    "documents": 79,
+    "generated": 54,
+    "groups": 25,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          -0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 3e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 3e-06,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 2.6e-05,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2.7e-05,
+        "tpr": 1.0
+      }
+    },
+    "sources": 25
+  },
+  "flips": 21,
+  "lang/en": {
+    "documents": 260,
+    "generated": 176,
+    "groups": 62,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          -0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 2e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 3e-06,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 2.9e-05,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 2.9e-05,
+        "tpr": 1.0
+      }
+    },
+    "sources": 84
+  },
+  "lang/zh": {
+    "documents": 228,
+    "generated": 153,
+    "groups": 75,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.01096,
+          0.04291
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.99415,
+          0.99964
+        ],
+        "balanced_accuracy_95": [
+          0.86997,
+          0.93447
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          0.95281,
+          0.98839
+        ],
+        "balanced_accuracy_95": [
+          0.79331,
+          0.86222
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.997644,
+        "balanced_accuracy": 0.902222,
+        "brier": 0.093502,
+        "ece10": 0.096906,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.761871,
+        "tpr": 0.804444
+      },
+      "p_single_paragraph": {
+        "auc": 0.972178,
+        "balanced_accuracy": 0.828889,
+        "brier": 0.168869,
+        "ece10": 0.170456,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.546383,
+        "tpr": 0.657778
+      }
+    },
+    "sources": 75
+  },
+  "method": "Fold paragraphs into one without changing non-space code points. Recompute statistics, use the frozen adapter and original full-text calibration.",
+  "track/astra": {
+    "documents": 36,
+    "generated": 18,
+    "groups": 17,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 0.00011,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.00011,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.00015,
+        "ece10": 0.00256,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.002639,
+        "tpr": 1.0
+      }
+    },
+    "sources": 18
+  },
+  "track/control": {
+    "documents": 304,
+    "generated": 152,
+    "groups": 130,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.0,
+          0.0
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          1.0,
+          1.0
+        ],
+        "balanced_accuracy_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 1e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1e-06,
+        "tpr": 1.0
+      },
+      "p_single_paragraph": {
+        "auc": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier": 0.0,
+        "ece10": 3e-06,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 3e-06,
+        "tpr": 1.0
+      }
+    },
+    "sources": 152
+  },
+  "track/transfer": {
+    "documents": 318,
+    "generated": 159,
+    "groups": 137,
+    "intervals": {
+      "auc_difference_95": {
+        "p_single_paragraph": [
+          0.00407,
+          0.01955
+        ]
+      },
+      "p_ai": {
+        "auc_95": [
+          0.9964,
+          0.99977
+        ],
+        "balanced_accuracy_95": [
+          0.88486,
+          0.94621
+        ]
+      },
+      "p_single_paragraph": {
+        "auc_95": [
+          0.97779,
+          0.99547
+        ],
+        "balanced_accuracy_95": [
+          0.8095,
+          0.8889
+        ]
+      }
+    },
+    "methods": {
+      "p_ai": {
+        "auc": 0.998616,
+        "balanced_accuracy": 0.918239,
+        "brier": 0.077714,
+        "ece10": 0.080668,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 0.629584,
+        "tpr": 0.836478
+      },
+      "p_single_paragraph": {
+        "auc": 0.987599,
+        "balanced_accuracy": 0.852201,
+        "brier": 0.145666,
+        "ece10": 0.147017,
+        "fpr": 0.0,
+        "high_confidence_fpr": 0.0,
+        "log_loss": 1.309831,
+        "tpr": 0.704403
+      }
+    },
+    "sources": 159
+  }
+}

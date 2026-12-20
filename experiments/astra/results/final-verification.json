@@ -1,0 +1,24 @@
+{
+  "adapter_parameters": 10092544,
+  "by_model": {
+    "Qwen2.5-1.5B-Instruct": 979,
+    "Qwen3-4B-Instruct-2507": 159,
+    "gpt-6.3-astra": 102,
+    "historical": 905
+  },
+  "documents": 2145,
+  "external_pairs": 1793,
+  "pairs": 1240,
+  "standalone_verified": [
+    "cpu",
+    "cuda"
+  ],
+  "topic_review_subset": 1236,
+  "train": 2482,
+  "viewers": {
+    "all-2145": 1240,
+    "astra-102": 102,
+    "astra-60": 60,
+    "dataset": 1198
+  }
+}

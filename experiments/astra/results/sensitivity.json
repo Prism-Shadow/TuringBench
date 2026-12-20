@@ -1,0 +1,46 @@
+{
+  "full": {
+    "excluding_review_sources": {
+      "auc": 0.999282,
+      "balanced_accuracy": 0.955376,
+      "brier": 0.042556,
+      "ece10": 0.044203,
+      "fpr": 0.0,
+      "high_confidence_fpr": 0.0,
+      "log_loss": 0.344998,
+      "tpr": 0.910753
+    },
+    "retained_sources": 155,
+    "within_pair": {
+      "all": 1.0,
+      "astra": 1.0,
+      "control": 1.0,
+      "transfer": 1.0
+    }
+  },
+  "low_alignment_test_source_ids": [
+    "31f0eeadd9e1dbddd5651054",
+    "659a65b402f969346061b910",
+    "9b3620907a8bdf2c2baeb88b",
+    "b2bed104d151089bc73fbbef"
+  ],
+  "matched": {
+    "excluding_review_sources": {
+      "auc": 0.996114,
+      "balanced_accuracy": 0.930108,
+      "brier": 0.067844,
+      "ece10": 0.069322,
+      "fpr": 0.0,
+      "high_confidence_fpr": 0.0,
+      "log_loss": 0.58251,
+      "tpr": 0.860215
+    },
+    "retained_sources": 155,
+    "within_pair": {
+      "all": 0.9937106918238994,
+      "astra": 1.0,
+      "control": 1.0,
+      "transfer": 0.9937106918238994
+    }
+  }
+}

@@ -4,6 +4,14 @@ TuringBench 比较人和 AI 在同类任务中的表现。小说续写用同一�
 
 主研究覆盖 30 个领域，共 162,252 对样本。人类作品和操作记录取自 2022 年以前的档案。
 
+[项目介绍](docs/route-1.md) · [两页说明 PDF](docs/TuringBench.pdf) · [中英文文章实验](experiments/astra/README.md) · [判别工具包](experiments/astra/detector-kit.zip)
+
+## 中英文文章实验
+
+905 篇历史稿与 1,240 篇生成稿组成 1,240 对，其中 102 篇由 GPT-6.3 Astra 写作。可以[看一对文章的测量值](experiments/astra/preview.json)，也可以[对照生成样稿](experiments/astra/examples/sample.txt)和[判别器给出的证据](experiments/astra/examples/result.json)。
+
+微调的 Qwen3-0.6B 在五类文章的 488 篇主测试稿上取得 95.4% 的平衡准确率。换成 Qwen3.5 生成的英文问答，沿用原阈值只检出 239 份中的 9 份。[实验报告](experiments/astra/REPORT.md)列出了分题材结果和误判情况。读者感受到的「AI 味」另做真人盲测。
+
 ## 看数据
 
 [对照《牛郎織女傳》原文和 AI 续写](examples/origin24/README.md) · [按领域下载数据](datasets/DOMAINS.md) · [数据来源](research/origin24/DATA.md) · [研究结果](research/origin24/README.md)

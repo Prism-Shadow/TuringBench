@@ -4,6 +4,9 @@
 *.mp4 binary
 *.pdf binary
 packages/*.zip binary
+experiments/astra/*.zip binary
+experiments/astra/**/*.gz binary
+experiments/astra/*.gz binary
 # Keep quoted book titles and original licence notices identical to the ZIP entries.
 packages/*/CASE-*/rubric/README.md -text whitespace=cr-at-eol
 packages/*/CASE-*/rubric/NOTICE.txt -text -whitespace

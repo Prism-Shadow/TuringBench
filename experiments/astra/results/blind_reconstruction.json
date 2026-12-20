@@ -1,0 +1,16 @@
+{
+  "by_split": {
+    "cal-full": 241,
+    "cal-matched": 250,
+    "dev-full": 188,
+    "dev-matched": 192,
+    "test-full": 488,
+    "test-matched": 658,
+    "train-full": 1186,
+    "train-matched": 1296
+  },
+  "checked": 4499,
+  "checked_through": "after verified analysis, immediately before label token",
+  "different": 0,
+  "inputs": "normalized body plus a training-only reference. Reference fold only for training records."
+}
